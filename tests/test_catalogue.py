@@ -23,6 +23,12 @@ class CatalogueTests(unittest.TestCase):
     def test_projector_is_not_standalone_model(self):
         self.assertEqual(group_gguf([{'path': 'mmproj-model-f16.gguf'}]), [])
 
+    def test_calibration_artifact_is_not_model_weights(self):
+        for path in ['imatrix.gguf', 'Model.imatrix.gguf', 'data/importance_matrix.gguf', 'calibration.gguf']:
+            self.assertEqual(group_gguf([{'path': path}]), [])
+        actual = group_gguf([{'path': 'Model-imatrix-Q4_K_M.gguf'}])
+        self.assertEqual(actual[0][1], 'Q4_K_M')
+
     def test_rejects_mixed_shard_counts(self):
         self.assertEqual(group_gguf([{'path': 'M-Q4-00001-of-00002.gguf'}, {'path': 'M-Q4-00002-of-00003.gguf'}]), [])
 

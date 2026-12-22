@@ -7,7 +7,7 @@ Owner and maintainer: Ayush Vij (@notcoderhuman).
 - [x] Phase 1 initial catalogue foundation: versioned schemas, full taxonomy, paginated discovery, evidence review, model and quantization metadata, statistics, generated catalogue, maintenance workflows and validation. Continuing evidence review remains maintenance work; coverage gaps are documented.
 - [x] Phase 2 initial hardware foundation: 17 sourced component records, runtime constraints, explicit memory methodology and documented absence of physical measurements. Four hardware-data tests passed; coverage gaps remain explicit and manual configuration is required for unlisted components.
 - [x] Phase 3 initial recommendation engine: pure TypeScript, conservative architecture-specific cache calculation, individual GPU allocation, unified/CPU/offload paths, real-variant ranking, dynamic categories and 17 passing boundary tests. Unmeasured speed and unsupported modalities remain Unknown. No Optimal status is emitted without physical evidence.
-- [ ] Phase 4: accessible responsive website consuming the validated dataset.
+- [x] Phase 4 initial website: 167 static pages, original branding, responsive light/dark UI, accessible Radix comparison dialog, local hardware analysis and real file inventories. Production build, browser behavior and automated WCAG A/AA checks pass. Chromium tested; physical inference and broader browser certification remain outside the current evidence.
 - [ ] Phase 5: production build, GitHub publication, Vercel deployment and live verification.
 - [ ] Phase 6: scheduled maintenance and contributor review process.
 
@@ -32,6 +32,7 @@ The workspace is an empty Git repository. Node and Python are available. No Git 
 - Completed all pages of 11 public Hub queries: 29,955 unique candidates; 13 initial publisher-claimed checkpoint reviews. One contradictory Gemma card held for clarification.
 - Phase 1 gate passed: 13 checkpoints, 773 weight configurations, 117 repository inventories checked without unresolved errors, 15 tests passing, schema/relationship validation and byte-reproducible documentation. Found 82 duplicate-content groups; kept alternative sources. No model weights downloaded and no independent verification claimed.
 - Created the public `notcoderhuman/abliterated` repository using the owner's signed-in account.
+- Phase 4 visual review caught three calibration importance-matrix GGUF files incorrectly included as weights. Removed them from the public inventory, preserved their records in `data/sources/excluded-artifacts.json`, and added a collector regression test. Corrected inventory: 770 configurations; discovery still 29,955 candidates and 13 reviewed checkpoints.
 
 ## Phase 4 design additions
 

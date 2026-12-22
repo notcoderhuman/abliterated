@@ -27366,57 +27366,6 @@
     "link_validation": "repository-file-inventory"
   },
   {
-    "id": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF:Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated.imatrix.gguf",
-    "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
-    "repository": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
-    "revision": "55e4fd1638fc3b146ab3ca562aed42ce67e65d27",
-    "format": "GGUF",
-    "precision": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "files": [
-      {
-        "path": "Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated.imatrix.gguf",
-        "size_bytes": 122029312,
-        "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF/resolve/55e4fd1638fc3b146ab3ca562aed42ce67e65d27/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated.imatrix.gguf",
-        "sha256": "06467cb9822449b8fabd8411faddd41328402c67442ed573dd99b1794fc45b39"
-      }
-    ],
-    "weight_size_bytes": {
-      "value": 122029312,
-      "provenance": "publisher-reported",
-      "source": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF/blob/55e4fd1638fc3b146ab3ca562aed42ce67e65d27/README.md"
-    },
-    "companion_files": [
-      {
-        "path": ".gitattributes",
-        "size_bytes": 3857,
-        "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF/resolve/55e4fd1638fc3b146ab3ca562aed42ce67e65d27/.gitattributes",
-        "sha256": null
-      },
-      {
-        "path": "README.md",
-        "size_bytes": 7496,
-        "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF/resolve/55e4fd1638fc3b146ab3ca562aed42ce67e65d27/README.md",
-        "sha256": null
-      }
-    ],
-    "optional_projector_files": [],
-    "runtime_support": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "lineage_source": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF/blob/55e4fd1638fc3b146ab3ca562aed42ce67e65d27/README.md",
-    "lineage_status": "publisher-claimed",
-    "gated": false,
-    "license": "apache-2.0",
-    "retrieved_at": "2026-12-22T13:35:20.704887Z",
-    "link_validation": "repository-file-inventory"
-  },
-  {
     "id": "mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF:Huihui-Qwen3-4B-abliterated-v2.IQ4_XS.gguf",
     "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
     "repository": "mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF",
@@ -33338,57 +33287,6 @@
     ],
     "weight_size_bytes": {
       "value": 1417756832,
-      "provenance": "publisher-reported",
-      "source": "https://huggingface.co/mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF/blob/e0960cb5e533ec9dceec53c840d08eee3891cac4/README.md"
-    },
-    "companion_files": [
-      {
-        "path": ".gitattributes",
-        "size_bytes": 3780,
-        "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF/resolve/e0960cb5e533ec9dceec53c840d08eee3891cac4/.gitattributes",
-        "sha256": null
-      },
-      {
-        "path": "README.md",
-        "size_bytes": 7395,
-        "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF/resolve/e0960cb5e533ec9dceec53c840d08eee3891cac4/README.md",
-        "sha256": null
-      }
-    ],
-    "optional_projector_files": [],
-    "runtime_support": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "lineage_source": "https://huggingface.co/mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF/blob/e0960cb5e533ec9dceec53c840d08eee3891cac4/README.md",
-    "lineage_status": "publisher-claimed",
-    "gated": false,
-    "license": "apache-2.0",
-    "retrieved_at": "2026-12-22T13:36:02.070623Z",
-    "link_validation": "repository-file-inventory"
-  },
-  {
-    "id": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-VL-2B-Instruct-abliterated.imatrix.gguf",
-    "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
-    "repository": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF",
-    "revision": "e0960cb5e533ec9dceec53c840d08eee3891cac4",
-    "format": "GGUF",
-    "precision": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "files": [
-      {
-        "path": "Huihui-Qwen3-VL-2B-Instruct-abliterated.imatrix.gguf",
-        "size_bytes": 2094560,
-        "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF/resolve/e0960cb5e533ec9dceec53c840d08eee3891cac4/Huihui-Qwen3-VL-2B-Instruct-abliterated.imatrix.gguf",
-        "sha256": "ccac4152c3a86354d48b48597e341af6017e09557d2420043647e4d7953e7c16"
-      }
-    ],
-    "weight_size_bytes": {
-      "value": 2094560,
       "provenance": "publisher-reported",
       "source": "https://huggingface.co/mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF/blob/e0960cb5e533ec9dceec53c840d08eee3891cac4/README.md"
     },
@@ -44746,76 +44644,6 @@
     ],
     "weight_size_bytes": {
       "value": 1834428000,
-      "provenance": "publisher-reported",
-      "source": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/blob/5ed601c9635da33a268c3b491c1348d1db39e71a/README.md"
-    },
-    "companion_files": [
-      {
-        "path": ".gitattributes",
-        "size_bytes": 3296,
-        "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/resolve/5ed601c9635da33a268c3b491c1348d1db39e71a/.gitattributes",
-        "sha256": null
-      },
-      {
-        "path": "README.md",
-        "size_bytes": 830,
-        "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/resolve/5ed601c9635da33a268c3b491c1348d1db39e71a/README.md",
-        "sha256": null
-      }
-    ],
-    "optional_projector_files": [
-      {
-        "path": "mmproj-BF16.gguf",
-        "size_bytes": 822540896,
-        "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/resolve/5ed601c9635da33a268c3b491c1348d1db39e71a/mmproj-BF16.gguf",
-        "sha256": "da195e9b3a79e5edca4a3cee8a089cd7c3f93f186c2384b671fff2d9141f8ba2"
-      },
-      {
-        "path": "mmproj-F16.gguf",
-        "size_bytes": 819395168,
-        "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/resolve/5ed601c9635da33a268c3b491c1348d1db39e71a/mmproj-F16.gguf",
-        "sha256": "3c334d6d2d95d20521465c673ad5538331cd4e058d6a80dede3036ad4fa532e4"
-      },
-      {
-        "path": "mmproj-F32.gguf",
-        "size_bytes": 1627847264,
-        "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/resolve/5ed601c9635da33a268c3b491c1348d1db39e71a/mmproj-F32.gguf",
-        "sha256": "c12a756b71a5ca60e21b09bb518188d58ec75bbe9335c05ba0f7a532c8a0f89d"
-      }
-    ],
-    "runtime_support": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "lineage_source": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/blob/5ed601c9635da33a268c3b491c1348d1db39e71a/README.md",
-    "lineage_status": "publisher-claimed",
-    "gated": false,
-    "license": null,
-    "retrieved_at": "2026-12-22T13:36:03.676924Z",
-    "link_validation": "repository-file-inventory"
-  },
-  {
-    "id": "noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF:imatrix.gguf",
-    "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
-    "repository": "noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF",
-    "revision": "5ed601c9635da33a268c3b491c1348d1db39e71a",
-    "format": "GGUF",
-    "precision": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "files": [
-      {
-        "path": "imatrix.gguf",
-        "size_bytes": 2094560,
-        "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/resolve/5ed601c9635da33a268c3b491c1348d1db39e71a/imatrix.gguf",
-        "sha256": "4746843bea2ecb2abda6ede15308cc4b85dfe96bc8d7503abaa618ed152307f3"
-      }
-    ],
-    "weight_size_bytes": {
-      "value": 2094560,
       "provenance": "publisher-reported",
       "source": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF/blob/5ed601c9635da33a268c3b491c1348d1db39e71a/README.md"
     },

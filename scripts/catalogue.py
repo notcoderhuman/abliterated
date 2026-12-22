@@ -26,6 +26,10 @@ def group_gguf(files):
         name = f['path']
         if not name.lower().endswith('.gguf') or re.search(r'mmproj|projector|vision', name, re.I):
             continue
+        # Importance matrices are calibration data, even when serialized as GGUF.
+        # Keep actual quantized weights whose name merely mentions calibration.
+        if re.search(r'(?:^|[./_-])(?:imatrix|importance[-_]matrix|calibration)\.gguf$', name, re.I):
+            continue
         key = re.sub(r'-\d{5}-of-\d{5}(?=\.gguf$)', '', name, flags=re.I)
         groups[key].append(f)
     result = []
