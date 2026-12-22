@@ -1,0 +1,733 @@
+[
+  {
+    "id": "rtx-3060-12",
+    "name": "GeForce RTX 3060 · 12 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 12,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-3060-8",
+    "name": "GeForce RTX 3060 · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-4090",
+    "name": "GeForce RTX 4090 · 24 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ada Lovelace",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 24,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090.html"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-4090-laptop",
+    "name": "GeForce RTX 4090 Laptop · 16 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ada Lovelace",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 16,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-5090",
+    "name": "GeForce RTX 5090 · 32 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Blackwell",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 32,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090.html"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rx-7900-xtx",
+    "name": "Radeon RX 7900 XTX · 24 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 24,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "arc-a770-16",
+    "name": "Intel Arc A770 · 16 GB",
+    "kind": "gpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 16,
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/229151/intel-arc-a770-graphics-16gb/specifications.html"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/229151/intel-arc-a770-graphics-16gb/specifications.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "h100-sxm",
+    "name": "H100 SXM · 80 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 80,
+      "provenance": "publisher-reported",
+      "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components"
+    },
+    "unified_memory": false,
+    "variant": "server",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "h200-sxm",
+    "name": "H200 SXM · 141 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 141,
+      "provenance": "publisher-reported",
+      "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components"
+    },
+    "unified_memory": false,
+    "variant": "server",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "b200-sxm",
+    "name": "B200 SXM · 180 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 180,
+      "provenance": "publisher-reported",
+      "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components"
+    },
+    "unified_memory": false,
+    "variant": "server",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "m1-max-64",
+    "name": "Apple M1 Max · 64 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/"
+    },
+    "ram_gib": {
+      "value": 64,
+      "provenance": "publisher-reported",
+      "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "pi5-2",
+    "name": "Raspberry Pi 5 · 2 GB",
+    "kind": "device",
+    "manufacturer": "Raspberry Pi",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "ram_gib": {
+      "value": 2,
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "single-board",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "pi5-4",
+    "name": "Raspberry Pi 5 · 4 GB",
+    "kind": "device",
+    "manufacturer": "Raspberry Pi",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "ram_gib": {
+      "value": 4,
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "single-board",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "pi5-8",
+    "name": "Raspberry Pi 5 · 8 GB",
+    "kind": "device",
+    "manufacturer": "Raspberry Pi",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "ram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "single-board",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "pi5-16",
+    "name": "Raspberry Pi 5 · 16 GB",
+    "kind": "device",
+    "manufacturer": "Raspberry Pi",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "ram_gib": {
+      "value": 16,
+      "provenance": "publisher-reported",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "single-board",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "ryzen-5-5600",
+    "name": "AMD Ryzen 5 5600",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "core-i7-12700k",
+    "name": "Intel Core i7-12700K",
+    "kind": "cpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/134594/intel-core-i712700k-processor-25m-cache-up-to-5-00-ghz/specifications.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/134594/intel-core-i712700k-processor-25m-cache-up-to-5-00-ghz/specifications.html",
+    "checked_at": "2026-12-22",
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  }
+]

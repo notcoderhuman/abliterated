@@ -5,7 +5,7 @@ Owner and maintainer: Ayush Vij (@notcoderhuman).
 ## Delivery gates
 
 - [x] Phase 1 initial catalogue foundation: versioned schemas, full taxonomy, paginated discovery, evidence review, model and quantization metadata, statistics, generated catalogue, maintenance workflows and validation. Continuing evidence review remains maintenance work; coverage gaps are documented.
-- [ ] Phase 2: sourced hardware records, runtime compatibility, memory methodology and available measurements.
+- [x] Phase 2 initial hardware foundation: 17 sourced component records, runtime constraints, explicit memory methodology and documented absence of physical measurements. Four hardware-data tests passed; coverage gaps remain explicit and manual configuration is required for unlisted components.
 - [ ] Phase 3: conservative compatibility and ranking engine with boundary tests.
 - [ ] Phase 4: accessible responsive website consuming the validated dataset.
 - [ ] Phase 5: production build, GitHub publication, Vercel deployment and live verification.
