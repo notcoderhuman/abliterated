@@ -1,0 +1,109 @@
+{
+  "started_at": "2026-12-22T13:21:55.243460Z",
+  "queries": [
+    {
+      "query": {
+        "search": "abliterated"
+      },
+      "pages": 22,
+      "observations": 10815,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "search": "abliteration"
+      },
+      "pages": 1,
+      "observations": 100,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "search": "heretic"
+      },
+      "pages": 18,
+      "observations": 8924,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "search": "orthogonalized"
+      },
+      "pages": 1,
+      "observations": 21,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "search": "ablation"
+      },
+      "pages": 7,
+      "observations": 3160,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "filter": "abliterated"
+      },
+      "pages": 35,
+      "observations": 17177,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "filter": "abliteration"
+      },
+      "pages": 4,
+      "observations": 1895,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "filter": "heretic"
+      },
+      "pages": 17,
+      "observations": 8387,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "author": "failspy"
+      },
+      "pages": 1,
+      "observations": 33,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "author": "huihui-ai"
+      },
+      "pages": 1,
+      "observations": 161,
+      "complete": true,
+      "error": null
+    },
+    {
+      "query": {
+        "author": "mlabonne"
+      },
+      "pages": 1,
+      "observations": 181,
+      "complete": true,
+      "error": null
+    }
+  ],
+  "scope": "Configured public Hub searches, tags and publishers; not exhaustive.",
+  "finished_at": "2026-12-22T13:24:52.206573Z",
+  "unique_candidates": 29955,
+  "observations": 50854,
+  "overlapping_observations": 20899
+}

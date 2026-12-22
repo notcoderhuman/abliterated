@@ -1,0 +1,345 @@
+[
+  {
+    "id": "failspy/Llama-3-8B-Instruct-abliterated",
+    "revision": "dd67dd055661e4cbcedb0ed2431693d9cc3be6e0",
+    "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "status": "publisher-claimed",
+    "method": "Directional weight orthogonalization",
+    "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+    "reviewed_at": "2026-12-22T13:26:26.262038Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Llama-3-8B-Instruct-abliterated/blob/dd67dd055661e4cbcedb0ed2431693d9cc3be6e0/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [
+      "failspy/Llama-3-8B-Instruct-abliterated-GGUF"
+    ],
+    "notes": []
+  },
+  {
+    "id": "failspy/llama-3-70B-Instruct-abliterated",
+    "revision": "53ae9dafe8b3d163e05d75387575f8e9f43253d0",
+    "base_model": "meta-llama/Meta-Llama-3-70B-Instruct",
+    "status": "publisher-claimed",
+    "method": "Directional weight orthogonalization",
+    "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+    "reviewed_at": "2026-12-22T13:26:26.273147Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated/blob/53ae9dafe8b3d163e05d75387575f8e9f43253d0/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [
+      "failspy/llama-3-70B-Instruct-abliterated-GGUF"
+    ],
+    "notes": []
+  },
+  {
+    "id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+    "revision": "ce64ab19702acc673d6369f7bb018b2b1407e3c2",
+    "base_model": "mistralai/Codestral-22B-v0.1",
+    "status": "publisher-claimed",
+    "method": "Refined directional weight orthogonalization",
+    "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+    "reviewed_at": "2026-12-22T13:26:26.294603Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "coding",
+        "subcategory": "code-generation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3/blob/ce64ab19702acc673d6369f7bb018b2b1407e3c2/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "code-completion",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3/blob/ce64ab19702acc673d6369f7bb018b2b1407e3c2/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+    "revision": "4d7bf11e0b03ac88c33d5f45130e8428bc1a93e9",
+    "base_model": "microsoft/Phi-3-mini-128k-instruct",
+    "status": "publisher-claimed",
+    "method": "Refined directional weight orthogonalization",
+    "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+    "reviewed_at": "2026-12-22T13:26:26.309662Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Phi-3-mini-128k-instruct-abliterated-v3/blob/4d7bf11e0b03ac88c33d5f45130e8428bc1a93e9/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+    "revision": "368c8ed94ce4c986e7b9ca5c159651ef753908ce",
+    "base_model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "status": "publisher-claimed",
+    "method": "Directional abliteration",
+    "evidence_anchor": "created with abliteration",
+    "reviewed_at": "2026-12-22T13:26:26.334325Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated/blob/368c8ed94ce4c986e7b9ca5c159651ef753908ce/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [
+      "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "ZeroWw/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "Apel-sin/llama-3.1-8B-abliterated-exl2"
+    ],
+    "notes": []
+  },
+  {
+    "id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+    "revision": "447ff10df7c9b7031f28eec54b9042a362d09696",
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "status": "publisher-claimed",
+    "method": "Directional abliteration",
+    "evidence_anchor": "created with abliteration",
+    "reviewed_at": "2026-12-22T13:26:26.361393Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2/blob/447ff10df7c9b7031f28eec54b9042a362d09696/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+    "revision": "03f2ebe6efc082cd416af9bce842c8b65f7484a2",
+    "base_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "status": "publisher-claimed",
+    "method": "Weight-space ablation (publisher linked implementation)",
+    "evidence_anchor": "created with abliteration",
+    "reviewed_at": "2026-12-22T13:26:26.389154Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "reasoning",
+        "subcategory": "general-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2/blob/03f2ebe6efc082cd416af9bce842c8b65f7484a2/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
+    "revision": "0b07fe64bac9f656135b4f79d9cc6a19ef9d98f9",
+    "base_model": "Qwen/Qwen3-0.6B",
+    "status": "publisher-claimed",
+    "method": "Weight-space ablation (publisher linked implementation)",
+    "evidence_anchor": "created with abliteration",
+    "reviewed_at": "2026-12-22T13:26:26.413547Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2/blob/0b07fe64bac9f656135b4f79d9cc6a19ef9d98f9/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+    "revision": "a494c65b10bf8fdc56c0ff11d36987c1d018f162",
+    "base_model": "Qwen/Qwen3-4B",
+    "status": "publisher-claimed",
+    "method": "Weight-space ablation (publisher linked implementation)",
+    "evidence_anchor": "created with abliteration",
+    "reviewed_at": "2026-12-22T13:26:26.449382Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-abliterated-v2/blob/a494c65b10bf8fdc56c0ff11d36987c1d018f162/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+    "revision": "7d89db76029281fd8f3e6698a8e30738608105a9",
+    "base_model": "Qwen/Qwen3-8B",
+    "status": "publisher-claimed",
+    "method": "Weight-space ablation (publisher linked implementation)",
+    "evidence_anchor": "created with abliteration",
+    "reviewed_at": "2026-12-22T13:26:26.480066Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-8B-abliterated-v2/blob/7d89db76029281fd8f3e6698a8e30738608105a9/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+    "revision": "e2f73ec7e99ee316beb8069ca90e4c3cbef8aa0f",
+    "base_model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "status": "publisher-claimed",
+    "method": "Weight-space ablation (publisher linked implementation)",
+    "evidence_anchor": "created with abliteration",
+    "reviewed_at": "2026-12-22T13:26:26.504089Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated/blob/e2f73ec7e99ee316beb8069ca90e4c3cbef8aa0f/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+    "revision": "96b5bc67c206b3bf4456e3245a8d162ef5d87719",
+    "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+    "status": "publisher-claimed",
+    "method": "Text-component weight-space ablation",
+    "evidence_anchor": "It was only the text part that was processed",
+    "reviewed_at": "2026-12-22T13:26:26.526412Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "vision-language",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "capabilities": [
+      {
+        "category": "image-ai",
+        "subcategory": "image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated/blob/96b5bc67c206b3bf4456e3245a8d162ef5d87719/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": [
+      "Only the text component was ablated; vision-component behavior was not independently evaluated."
+    ]
+  },
+  {
+    "id": "mlabonne/Qwen3-0.6B-abliterated",
+    "revision": "41f8d678c35975a24212ba092993ac034e2fccdc",
+    "base_model": "Qwen/Qwen3-0.6B",
+    "status": "publisher-claimed",
+    "method": "Layer-weighted directional orthogonalization",
+    "evidence_anchor": "created with a new abliteration technique",
+    "reviewed_at": "2026-12-22T13:26:26.554792Z",
+    "summary": "The publisher describes modifying checkpoint weights through abliteration and identifies the base checkpoint. The card links a method description. No independent reproduction or weight-difference audit has been performed.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/mlabonne/Qwen3-0.6B-abliterated/blob/41f8d678c35975a24212ba092993ac034e2fccdc/README.md",
+        "note": "Documented intended task; derivative capability has not been independently evaluated."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  }
+]

@@ -1,0 +1,42 @@
+# Abliterated Forge implementation
+
+Owner and maintainer: Ayush Vij (@notcoderhuman).
+
+## Delivery gates
+
+- [x] Phase 1 initial catalogue foundation: versioned schemas, full taxonomy, paginated discovery, evidence review, model and quantization metadata, statistics, generated catalogue, maintenance workflows and validation. Continuing evidence review remains maintenance work; coverage gaps are documented.
+- [ ] Phase 2: sourced hardware records, runtime compatibility, memory methodology and available measurements.
+- [ ] Phase 3: conservative compatibility and ranking engine with boundary tests.
+- [ ] Phase 4: accessible responsive website consuming the validated dataset.
+- [ ] Phase 5: production build, GitHub publication, Vercel deployment and live verification.
+- [ ] Phase 6: scheduled maintenance and contributor review process.
+
+## Decisions
+
+- JSON records are the authoritative data; generated Markdown and website indexes are derived outputs.
+- Discovery is not acceptance. Names and tags create candidates; reviewed primary-source evidence determines acceptance.
+- Publisher documentation alone does not become independent verification.
+- Unknown technical values remain null. Model capability, hardware fit and performance must retain their evidence provenance.
+- No model weights or remote repository code are downloaded or executed.
+- Discovery coverage is reported per query, with pagination, failures and timestamps. Coverage is never described as exhaustive.
+- Use the configured owner Git identity without co-author trailers.
+
+## Initial feasibility
+
+The workspace is an empty Git repository. Node and Python are available. No Git remote is configured and the GitHub CLI is absent; connected GitHub access and publication will be checked independently. Public model metadata access will be tested before choosing the collector implementation. Hardware compatibility can be estimated, but physical performance cannot be certified without exact measurements.
+
+## Progress
+
+- Inspected workspace and approved specification.
+- Started Phase 1 source and API feasibility checks.
+- Completed all pages of 11 public Hub queries: 29,955 unique candidates; 13 initial publisher-claimed checkpoint reviews. One contradictory Gemma card held for clarification.
+- Phase 1 gate passed: 13 checkpoints, 773 weight configurations, 117 repository inventories checked without unresolved errors, 15 tests passing, schema/relationship validation and byte-reproducible documentation. Found 82 duplicate-content groups; kept alternative sources. No model weights downloaded and no independent verification claimed.
+- Created the public `notcoderhuman/abliterated` repository using the owner's signed-in account.
+
+## Phase 4 design additions
+
+Approved foundations: shadcn/ui, Base UI, Radix UI. Choose one primitive system for overlapping components.
+Approved specialist resources: Sonner, Vaul, cmdk, NumberFlow; Beautiful UI, RareUI, Magic UI, Aceternity UI and 21st.dev may be used selectively.
+Use meaningful micro-interactions, animated statistics and responsive feedback, while preserving accessibility, reduced-motion preferences, light/dark themes and performance. Avoid unnecessary dependencies. Follow existing Abliterated Forge branding and SVG logo; locate the existing logo before designing a replacement.
+
+Finalized logo: https://chatgpt.com/library?file_id=libfile_20fb97583f0481919ccaf2091289901d&account_id=e3da1b2c-aba1-4cd9-ba95-4e1183dacf44. Retrieve without redesign to `assets/abliterated-forge.svg`; use in README and website.

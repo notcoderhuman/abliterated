@@ -1,0 +1,87 @@
+import copy
+import json
+import unittest
+from unittest.mock import patch
+from scripts.catalogue import fact, group_gguf, make_variants, materialize, lineage_eligible
+from scripts.hub import Hub, read, safe_url
+from scripts.validate import validate_data
+from scripts.generate import escape
+
+
+class CatalogueTests(unittest.TestCase):
+    def test_unknown_is_not_zero(self):
+        self.assertEqual(fact()['provenance'], 'unknown')
+        self.assertEqual(fact(0, 'https://huggingface.co')['value'], 0)
+
+    def test_partial_shards_are_not_downloadable(self):
+        files = [{'path': 'Model-Q4_K_M-00001-of-00002.gguf'}]
+        self.assertEqual(group_gguf(files), [])
+        files.append({'path': 'Model-Q4_K_M-00002-of-00002.gguf'})
+        self.assertEqual(len(group_gguf(files)), 1)
+        self.assertEqual(group_gguf(files)[0][1], 'Q4_K_M')
+
+    def test_projector_is_not_standalone_model(self):
+        self.assertEqual(group_gguf([{'path': 'mmproj-model-f16.gguf'}]), [])
+
+    def test_rejects_mixed_shard_counts(self):
+        self.assertEqual(group_gguf([{'path': 'M-Q4-00001-of-00002.gguf'}, {'path': 'M-Q4-00002-of-00003.gguf'}]), [])
+
+    def test_copied_ancestor_metadata_is_not_direct_lineage(self):
+        info = {'id': 'x/Another-Merge-GGUF', 'tags': ['merge'], 'cardData': {'base_model': 'a/Original'}}
+        self.assertFalse(lineage_eligible(info, 'a/Original'))
+        info['tags'] = []
+        self.assertFalse(lineage_eligible(info, 'a/Original'))
+        info['id'] = 'x/Original-GGUF'
+        self.assertTrue(lineage_eligible(info, 'a/Original'))
+        info['cardData']['base_model'] = 'a/Other'
+        self.assertFalse(lineage_eligible(info, 'a/Original'))
+
+    def test_normal_finetune_not_treated_as_conversion(self):
+        info = {'id': 'x/Original-finetune', 'sha': 'a'*40, 'siblings': [{'rfilename': 'model.safetensors', 'size': 10}]}
+        self.assertEqual(make_variants(info, 'a/Original', 'https://huggingface.co', '2026-01-01T00:00:00Z'), [])
+
+    def test_pagination_follows_all_pages_and_stops(self):
+        hub = Hub()
+        responses = [{'text': '[{"id":"a/one"}]', 'retrieved_at': 't', 'link': '<https://huggingface.co/api/models?cursor=2>; rel="next"'},
+                     {'text': '[{"id":"a/two"}]', 'retrieved_at': 't', 'link': ''}]
+        with patch.object(hub, 'get', side_effect=responses) as get:
+            self.assertEqual(len(list(hub.pages('https://huggingface.co/api/models'))), 2)
+            self.assertEqual(get.call_count, 2)
+
+    def test_pagination_cycle_and_foreign_next_rejected(self):
+        for target in ['https://huggingface.co/api/models', 'https://evil.example/api/models']:
+            hub = Hub()
+            with patch.object(hub, 'get', return_value={'text': '[]', 'retrieved_at': 't', 'link': f'<{target}>; rel="next"'}):
+                with self.assertRaises(ValueError):
+                    list(hub.pages('https://huggingface.co/api/models'))
+
+    def test_urls_and_markdown_are_safe(self):
+        for url in ['http://huggingface.co/a', 'https://huggingface.co.evil.test/a', 'https://u:p@huggingface.co/a', 'file:///x']:
+            with self.assertRaises(ValueError):
+                safe_url(url)
+        self.assertNotIn('<script>', escape('<script>|[link]'))
+        self.assertNotIn('|', escape('a|b'))
+
+    def test_live_dataset_and_relational_failures(self):
+        models = read('data/models/catalogue.json')
+        variants = read('data/quantizations/variants.json')
+        cats = read('data/categories/taxonomy.json')
+        self.assertEqual(validate_data(models, variants, cats), [])
+        self.assertTrue(validate_data(models + models[:1], variants, cats))
+        broken = copy.deepcopy(variants[:1])
+        broken[0]['checkpoint_id'] = 'missing/model'
+        self.assertTrue(validate_data(models, broken, cats))
+
+    def test_independent_verification_cannot_be_invented(self):
+        models = copy.deepcopy(read('data/models/catalogue.json'))
+        models[0]['abliteration']['status'] = 'verified'
+        self.assertTrue(any('independent verification' in e for e in validate_data(models, read('data/quantizations/variants.json'), read('data/categories/taxonomy.json'))))
+
+    def test_schema_rejects_claim_without_source(self):
+        models = copy.deepcopy(read('data/models/catalogue.json'))
+        models[0]['parameter_count']['source'] = None
+        self.assertTrue(validate_data(models, read('data/quantizations/variants.json'), read('data/categories/taxonomy.json')))
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,244 @@
+"""Materialize reviewed checkpoints and explicitly linked conversions."""
+import argparse
+import hashlib
+import json
+import re
+from collections import defaultdict
+from urllib.parse import quote, urlencode
+from scripts.hub import Hub, ROOT, now, read, write
+
+
+def fact(value=None, source=None, provenance='publisher-reported'):
+    return {'value': value, 'provenance': provenance if value is not None else 'unknown',
+            'source': source if value is not None else None}
+
+
+def file_record(item, ident, revision):
+    path = item['rfilename']
+    return {'path': path, 'size_bytes': item.get('size'),
+            'url': f'https://huggingface.co/{ident}/resolve/{revision}/' + quote(path, safe='/'),
+            'sha256': (item.get('lfs') or {}).get('sha256')}
+
+
+def group_gguf(files):
+    groups = defaultdict(list)
+    for f in files:
+        name = f['path']
+        if not name.lower().endswith('.gguf') or re.search(r'mmproj|projector|vision', name, re.I):
+            continue
+        key = re.sub(r'-\d{5}-of-\d{5}(?=\.gguf$)', '', name, flags=re.I)
+        groups[key].append(f)
+    result = []
+    for name, members in sorted(groups.items()):
+        parts = [re.search(r'-(\d{5})-of-(\d{5})\.gguf$', f['path'], re.I) for f in members]
+        if any(parts):
+            if not all(parts):
+                continue
+            total = int(parts[0][2])
+            if any(int(p[2]) != total for p in parts) or {int(p[1]) for p in parts} != set(range(1, total + 1)):
+                continue
+        match = re.search(r'(?i)(?:^|[.\-_])((?:I?Q\d[\w-]*|BF16|F16|F32|FP16|FP32|TQ[\w-]*))\.gguf$', name)
+        precision = match[1].upper() if match else None
+        result.append((name, precision, members))
+    return result
+
+
+def make_variants(info, checkpoint, source, retrieved, config=None):
+    ident, rev = info['id'], info['sha']
+    files = [file_record(f, ident, rev) for f in info.get('siblings', [])]
+    groups = [('GGUF', name, precision, members) for name, precision, members in group_gguf(files)]
+    # Root weights only: nested directories can hold different precisions or unrelated encoders.
+    safes = [f for f in files if f['path'].endswith('.safetensors') and '/' not in f['path'] and 'adapter' not in f['path'].lower()]
+    if safes:
+        qconfig = (config or {}).get('quantization_config') or {}
+        method = qconfig.get('quant_method')
+        if not method and 'exl2' in info.get('tags', []):
+            method = 'exl2'
+        if not method and 'mlx' in info.get('tags', []):
+            method = 'mlx'
+        fmt = {'awq': 'AWQ', 'gptq': 'GPTQ', 'exl2': 'EXL2', 'mlx': 'MLX'}.get(method, 'Safetensors')
+        # Use tensor inventory dtype, not a possibly stale config torch_dtype.
+        dtypes = list((info.get('safetensors') or {}).get('parameters', {}).keys())
+        precision = '/'.join(dtypes) if dtypes else None
+        if method and qconfig.get('bits'):
+            precision = str(qconfig['bits']) + '-bit'
+        if ident == checkpoint or method:
+            groups.append((fmt, 'weights', precision, safes))
+    companions = [f for f in files if not f['path'].endswith(('.safetensors', '.gguf', '.bin', '.pth', '.pt', '.py', '.ipynb'))]
+    projectors = [f for f in files if f['path'].endswith('.gguf') and re.search(r'mmproj|projector|vision', f['path'], re.I)]
+    variants = []
+    for fmt, name, precision, members in groups:
+        size = sum(f['size_bytes'] for f in members) if all(f['size_bytes'] is not None for f in members) else None
+        variants.append({'id': ident + ':' + name, 'checkpoint_id': checkpoint, 'repository': ident,
+            'revision': rev, 'format': fmt, 'precision': fact(precision, source), 'files': members,
+            'weight_size_bytes': fact(size, source), 'companion_files': companions,
+            'optional_projector_files': projectors, 'runtime_support': fact(),
+            'lineage_source': source, 'lineage_status': 'publisher-claimed',
+            'gated': info.get('gated'), 'license': (info.get('cardData') or {}).get('license'),
+            'retrieved_at': retrieved, 'link_validation': 'repository-file-inventory'})
+    return variants
+
+
+def materialize(review, snapshot):
+    info, card, config = snapshot['info'], snapshot['card'], snapshot['config']
+    if info['sha'] != review['revision']:
+        raise ValueError('Review does not match source revision')
+    if review['evidence_anchor'] not in card['text']:
+        raise ValueError('Reviewed evidence anchor absent')
+    ident = info['id']
+    api = f'https://huggingface.co/api/models/{ident}/revision/{info["sha"]}'
+    config_url = f'https://huggingface.co/{ident}/blob/{info["sha"]}/config.json'
+    card_url = f'https://huggingface.co/{ident}/blob/{info["sha"]}/README.md'
+    cfg = config.get('text_config', config)
+    cdata = info.get('cardData') or {}
+    params = (info.get('safetensors') or {}).get('total')
+    f = lambda val, source=config_url: fact(val, source)
+    languages = cdata.get('language')
+    if isinstance(languages, str):
+        languages = [languages]
+    dims = {k: cfg.get(k) for k in ['num_hidden_layers', 'num_attention_heads', 'num_key_value_heads', 'head_dim', 'hidden_size', 'sliding_window', 'num_experts', 'num_experts_per_tok']}
+    model = {'schema_version': 1, 'id': ident, 'name': ident.split('/')[1], 'publisher': ident.split('/')[0],
+        'base_model': review['base_model'], 'family': f(config.get('model_type')),
+        'architecture': f(config.get('architectures')), 'model_type': f(review['model_type'], card_url),
+        'parameter_count': f(params, api), 'active_parameters': fact(),
+        'density': f('moe' if cfg.get('num_experts', 0) else 'dense') if cfg else fact(),
+        'published_at': info.get('createdAt'), 'last_modified': info.get('lastModified'),
+        'license': f(cdata.get('license'), api), 'license_url': cdata.get('license_link'),
+        'gated': info.get('gated'), 'source_url': f'https://huggingface.co/{ident}', 'revision': info['sha'],
+        'abliteration': {'status': review['status'], 'method': review['method'], 'evidence_url': card_url,
+            'summary': review['summary'], 'evidence_anchor': review['evidence_anchor'],
+            'reviewed_at': review['reviewed_at'], 'independent_verification': None},
+        'capabilities': review['capabilities'], 'languages': f(languages, card_url),
+        'input_modalities': f(review['input_modalities'], card_url), 'output_modalities': f(['text'], card_url),
+        'context_length': f(cfg.get('max_position_embeddings')), 'dimensions': f(dims),
+        'reasoning': fact(), 'tool_calling': fact(), 'structured_output': fact(),
+        'runtime_support': fact(), 'os_support': fact(), 'cpu_support': fact(), 'gpu_support': fact(),
+        'memory': {k: fact() for k in ['minimum_ram_bytes', 'recommended_ram_bytes', 'minimum_vram_bytes', 'recommended_vram_bytes', 'runtime_bytes', 'kv_cache_bytes', 'encoder_bytes']},
+        'offloading': fact(), 'unified_memory': fact(), 'multi_gpu': fact(),
+        'benchmarks': [], 'statistics': statistics(info, card['retrieved_at']),
+        'metadata_retrieved_at': card['retrieved_at'], 'notes': review.get('notes', [])}
+    variants = make_variants(info, ident, api, card['retrieved_at'], config)
+    if not variants:
+        raise ValueError('No downloadable complete supported weight inventory')
+    return model, variants
+
+
+def statistics(info, timestamp):
+    return {'downloads_30d': info.get('downloads'), 'downloads_all_time': None, 'likes': info.get('likes'),
+            'trending_score': info.get('trendingScore'), 'scope': 'repository',
+            'source': f'https://huggingface.co/api/models/{info["id"]}', 'retrieved_at': timestamp}
+
+
+def lineage_eligible(info, checkpoint, explicit=()):
+    if {'merge', 'mergekit', 'lora', 'peft'} & set(info.get('tags', [])):
+        return False
+    if info['id'] in explicit:
+        return True
+    base = (info.get('cardData') or {}).get('base_model', [])
+    if isinstance(base, str):
+        base = [base]
+    # A matching name is only a contradiction guard, never sufficient evidence.
+    # Renamed derivatives require a curated direct-source relationship.
+    return base == [checkpoint] and checkpoint.split('/')[1].casefold() in info['id'].split('/')[1].casefold()
+
+
+def collect():
+    hub = Hub()
+    models = {m['id']: m for m in read('data/models/catalogue.json', [])}
+    variants = {v['id']: v for v in read('data/quantizations/variants.json', [])}
+    errors = []
+    for review in read('data/sources/reviews.json', []):
+        ident, rev = review['id'], review['revision']
+        try:
+            # Immutable reviewed revision: future main-branch changes do not silently pass review.
+            info = hub.json(f'https://huggingface.co/api/models/{ident}/revision/{rev}?blobs=true')
+            card = hub.get(f'https://huggingface.co/{ident}/resolve/{rev}/README.md')
+            config = hub.json(f'https://huggingface.co/{ident}/resolve/{rev}/config.json')
+            model, found = materialize(review, {'info': info, 'card': card, 'config': config})
+            live = hub.get(f'https://huggingface.co/api/models/{ident}')
+            model['statistics'] = statistics(json.loads(live['text']), live['retrieved_at'])
+            models[ident] = model
+            for v in found:
+                variants[v['id']] = v
+            print('Collected', ident, flush=True)
+        except Exception as exc:
+            errors.append({'id': ident, 'error': str(exc)})
+    write('data/models/catalogue.json', sorted(models.values(), key=lambda x: x['id']))
+    write('data/quantizations/variants.json', sorted(variants.values(), key=lambda x: x['id']))
+    write('data/sources/collection-audit.json', {'at': now(), 'errors': errors})
+    save_statistics(models.values())
+    if errors:
+        raise SystemExit(json.dumps(errors))
+
+
+def save_statistics(models):
+    for m in models:
+        stats = m['statistics']
+        date = stats['retrieved_at'][:10]
+        path = f'data/statistics/{date}.json'
+        existing = read(path, {})
+        existing[m['id']] = stats
+        write(path, existing)
+
+
+def conversions():
+    hub = Hub()
+    reviews = read('data/sources/reviews.json', [])
+    models = {m['id']: m for m in read('data/models/catalogue.json', [])}
+    variants = {v['id']: v for v in read('data/quantizations/variants.json', [])}
+    audit = []
+    for review in reviews:
+        ident = review['id']
+        related = set(review.get('quantization_repositories', []))
+        for query in [{'search': ident.split('/')[1]}, {'filter': 'base_model:quantized:' + ident}]:
+            try:
+                for page, _ in hub.pages('https://huggingface.co/api/models?' + urlencode({**query, 'limit': 500})):
+                    related.update(m['id'] for m in page)
+            except Exception as exc:
+                audit.append({'checkpoint_id': ident, 'status': 'search-failed', 'error': str(exc)})
+        for candidate in sorted(related - {ident}):
+            try:
+                info_response = hub.get(f'https://huggingface.co/api/models/{candidate}?blobs=true')
+                info = json.loads(info_response['text'])
+                candidate = info['id']
+                if candidate == ident or candidate in models:
+                    continue
+                base = (info.get('cardData') or {}).get('base_model', [])
+                if isinstance(base, str):
+                    base = [base]
+                # Explicit review links or exact publisher metadata lineage only. No fuzzy name acceptance.
+                if not lineage_eligible(info, ident, review.get('quantization_repositories', [])):
+                    audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'needs-lineage-review'})
+                    continue
+                card_response = hub.get(f'https://huggingface.co/{candidate}/resolve/{info["sha"]}/README.md')
+                # Copied base_model metadata often describes an ancestor of a merge, not its direct source.
+                # Such derivatives need a separate checkpoint review, even if Hub tags say quantized.
+                card_text = card_response['text']
+                bad_tags = {'merge', 'mergekit', 'lora', 'peft'} & set(info.get('tags', []))
+                explicit_source = re.search(r'(?im)^\s*(?:[-*]\s*)?(?:\*\*)?(?:original|source|base)\s+model(?:\*\*)?\s*[:：]\s*(.*)$', card_text)
+                mismatch = explicit_source and ident not in explicit_source[1]
+                if bad_tags or mismatch:
+                    audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'needs-derivative-review'})
+                    continue
+                source = f'https://huggingface.co/{candidate}/blob/{info["sha"]}/README.md'
+                cfg = {}
+                if any(f['rfilename'] == 'config.json' for f in info.get('siblings', [])):
+                    cfg = hub.json(f'https://huggingface.co/{candidate}/resolve/{info["sha"]}/config.json')
+                found = make_variants(info, ident, source, info_response['retrieved_at'], cfg)
+                for v in found:
+                    if v['id'] in variants and variants[v['id']]['checkpoint_id'] != ident:
+                        raise ValueError('Conflicting checkpoint lineage')
+                    variants[v['id']] = v
+                audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'inventory-collected', 'variants': len(found), 'revision': info['sha']})
+                print('Conversion', candidate, len(found), flush=True)
+            except Exception as exc:
+                audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'failed', 'error': str(exc)})
+        write('data/quantizations/variants.json', sorted(variants.values(), key=lambda x: x['id']))
+        write('data/sources/conversion-audit.json', {'at': now(), 'entries': audit})
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('action', choices=['collect', 'conversions'])
+    args = parser.parse_args()
+    {'collect': collect, 'conversions': conversions}[args.action]()

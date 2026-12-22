@@ -1,0 +1,2705 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "schema_version",
+      "id",
+      "name",
+      "publisher",
+      "base_model",
+      "family",
+      "architecture",
+      "model_type",
+      "parameter_count",
+      "active_parameters",
+      "density",
+      "published_at",
+      "last_modified",
+      "license",
+      "license_url",
+      "gated",
+      "source_url",
+      "revision",
+      "abliteration",
+      "capabilities",
+      "languages",
+      "input_modalities",
+      "output_modalities",
+      "context_length",
+      "dimensions",
+      "reasoning",
+      "tool_calling",
+      "structured_output",
+      "runtime_support",
+      "os_support",
+      "cpu_support",
+      "gpu_support",
+      "memory",
+      "offloading",
+      "unified_memory",
+      "multi_gpu",
+      "benchmarks",
+      "statistics",
+      "metadata_retrieved_at",
+      "notes"
+    ],
+    "properties": {
+      "schema_version": {
+        "const": 1
+      },
+      "id": {
+        "type": "string",
+        "pattern": "^[\\w.-]+/[\\w.-]+$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "publisher": {
+        "type": "string",
+        "minLength": 1
+      },
+      "base_model": {
+        "type": "string",
+        "minLength": 1
+      },
+      "family": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "architecture": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "model_type": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "enum": [
+                  "language",
+                  "vision-language",
+                  "image",
+                  "audio",
+                  "video"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "parameter_count": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "active_parameters": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "density": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "enum": [
+                  "dense",
+                  "moe"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "published_at": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date-time"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "last_modified": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date-time"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "license": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "license_url": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "gated": {
+        "type": [
+          "boolean",
+          "string",
+          "null"
+        ]
+      },
+      "source_url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "revision": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{40}$"
+      },
+      "abliteration": {
+        "type": "object",
+        "required": [
+          "status",
+          "method",
+          "evidence_url",
+          "summary",
+          "evidence_anchor",
+          "reviewed_at",
+          "independent_verification"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "verified",
+              "publisher-claimed"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_anchor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "independent_verification": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "capabilities": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "category",
+            "subcategory",
+            "provenance",
+            "source",
+            "note"
+          ],
+          "properties": {
+            "category": {
+              "type": "string",
+              "minLength": 1
+            },
+            "subcategory": {
+              "type": "string",
+              "minLength": 1
+            },
+            "provenance": {
+              "enum": [
+                "publisher-reported",
+                "base-model-inherited",
+                "independently-measured"
+              ]
+            },
+            "source": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "languages": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "input_modalities": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "output_modalities": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "context_length": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "dimensions": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "num_hidden_layers",
+                  "num_attention_heads",
+                  "num_key_value_heads",
+                  "head_dim",
+                  "hidden_size",
+                  "sliding_window",
+                  "num_experts",
+                  "num_experts_per_tok"
+                ],
+                "properties": {
+                  "num_hidden_layers": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "num_attention_heads": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "num_key_value_heads": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "head_dim": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "hidden_size": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "sliding_window": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "num_experts": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "num_experts_per_tok": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "reasoning": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "tool_calling": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "structured_output": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "runtime_support": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "os_support": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "cpu_support": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "gpu_support": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "memory": {
+        "type": "object",
+        "required": [
+          "minimum_ram_bytes",
+          "recommended_ram_bytes",
+          "minimum_vram_bytes",
+          "recommended_vram_bytes",
+          "runtime_bytes",
+          "kv_cache_bytes",
+          "encoder_bytes"
+        ],
+        "properties": {
+          "minimum_ram_bytes": {
+            "type": "object",
+            "required": [
+              "value",
+              "provenance",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "enum": [
+                  "independently-measured",
+                  "publisher-reported",
+                  "base-model-inherited",
+                  "calculated-estimate",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "provenance": {
+                      "const": "unknown"
+                    },
+                    "source": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "provenance": {
+                      "not": {
+                        "const": "unknown"
+                      }
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "recommended_ram_bytes": {
+            "type": "object",
+            "required": [
+              "value",
+              "provenance",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "enum": [
+                  "independently-measured",
+                  "publisher-reported",
+                  "base-model-inherited",
+                  "calculated-estimate",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "provenance": {
+                      "const": "unknown"
+                    },
+                    "source": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "provenance": {
+                      "not": {
+                        "const": "unknown"
+                      }
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "minimum_vram_bytes": {
+            "type": "object",
+            "required": [
+              "value",
+              "provenance",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "enum": [
+                  "independently-measured",
+                  "publisher-reported",
+                  "base-model-inherited",
+                  "calculated-estimate",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "provenance": {
+                      "const": "unknown"
+                    },
+                    "source": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "provenance": {
+                      "not": {
+                        "const": "unknown"
+                      }
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "recommended_vram_bytes": {
+            "type": "object",
+            "required": [
+              "value",
+              "provenance",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "enum": [
+                  "independently-measured",
+                  "publisher-reported",
+                  "base-model-inherited",
+                  "calculated-estimate",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "provenance": {
+                      "const": "unknown"
+                    },
+                    "source": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "provenance": {
+                      "not": {
+                        "const": "unknown"
+                      }
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "runtime_bytes": {
+            "type": "object",
+            "required": [
+              "value",
+              "provenance",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "enum": [
+                  "independently-measured",
+                  "publisher-reported",
+                  "base-model-inherited",
+                  "calculated-estimate",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "provenance": {
+                      "const": "unknown"
+                    },
+                    "source": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "provenance": {
+                      "not": {
+                        "const": "unknown"
+                      }
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "kv_cache_bytes": {
+            "type": "object",
+            "required": [
+              "value",
+              "provenance",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "enum": [
+                  "independently-measured",
+                  "publisher-reported",
+                  "base-model-inherited",
+                  "calculated-estimate",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "provenance": {
+                      "const": "unknown"
+                    },
+                    "source": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "provenance": {
+                      "not": {
+                        "const": "unknown"
+                      }
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "encoder_bytes": {
+            "type": "object",
+            "required": [
+              "value",
+              "provenance",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "enum": [
+                  "independently-measured",
+                  "publisher-reported",
+                  "base-model-inherited",
+                  "calculated-estimate",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "provenance": {
+                      "const": "unknown"
+                    },
+                    "source": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "provenance": {
+                      "not": {
+                        "const": "unknown"
+                      }
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https://"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "offloading": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "unified_memory": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "multi_gpu": {
+        "type": "object",
+        "required": [
+          "value",
+          "provenance",
+          "source"
+        ],
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "independently-measured",
+              "publisher-reported",
+              "base-model-inherited",
+              "calculated-estimate",
+              "unknown"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "provenance": {
+                  "const": "unknown"
+                },
+                "source": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "provenance": {
+                  "not": {
+                    "const": "unknown"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "benchmarks": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "statistics": {
+        "type": "object",
+        "required": [
+          "downloads_30d",
+          "downloads_all_time",
+          "likes",
+          "trending_score",
+          "scope",
+          "source",
+          "retrieved_at"
+        ],
+        "properties": {
+          "downloads_30d": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "downloads_all_time": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "likes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "trending_score": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scope": {
+            "const": "repository"
+          },
+          "source": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "metadata_retrieved_at": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "notes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "additionalProperties": false
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

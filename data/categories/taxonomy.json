@@ -1,0 +1,580 @@
+[
+  {
+    "id": "general-ai",
+    "name": "General AI",
+    "subcategories": [
+      {
+        "id": "general-conversation",
+        "name": "General conversation"
+      },
+      {
+        "id": "question-answering",
+        "name": "Question answering"
+      },
+      {
+        "id": "instruction-following",
+        "name": "Instruction following"
+      },
+      {
+        "id": "multilingual-conversation",
+        "name": "Multilingual conversation"
+      },
+      {
+        "id": "translation",
+        "name": "Translation"
+      },
+      {
+        "id": "summarization",
+        "name": "Summarization"
+      },
+      {
+        "id": "information-extraction",
+        "name": "Information extraction"
+      },
+      {
+        "id": "knowledge-assistance",
+        "name": "Knowledge assistance"
+      }
+    ]
+  },
+  {
+    "id": "coding",
+    "name": "Coding",
+    "subcategories": [
+      {
+        "id": "code-understanding",
+        "name": "Code understanding"
+      },
+      {
+        "id": "code-writing",
+        "name": "Code writing"
+      },
+      {
+        "id": "code-generation",
+        "name": "Code generation"
+      },
+      {
+        "id": "command-generation",
+        "name": "Command generation"
+      },
+      {
+        "id": "code-auditing",
+        "name": "Code auditing"
+      },
+      {
+        "id": "code-review",
+        "name": "Code review"
+      },
+      {
+        "id": "code-explanation",
+        "name": "Code explanation"
+      },
+      {
+        "id": "code-completion",
+        "name": "Code completion"
+      },
+      {
+        "id": "debugging",
+        "name": "Debugging"
+      },
+      {
+        "id": "refactoring",
+        "name": "Refactoring"
+      },
+      {
+        "id": "unit-testing",
+        "name": "Unit testing"
+      },
+      {
+        "id": "documentation-generation",
+        "name": "Documentation generation"
+      },
+      {
+        "id": "algorithm-development",
+        "name": "Algorithm development"
+      },
+      {
+        "id": "frontend-development",
+        "name": "Frontend development"
+      },
+      {
+        "id": "backend-development",
+        "name": "Backend development"
+      },
+      {
+        "id": "full-stack-development",
+        "name": "Full-stack development"
+      },
+      {
+        "id": "database-development",
+        "name": "Database development"
+      },
+      {
+        "id": "sql",
+        "name": "SQL"
+      },
+      {
+        "id": "language-specific-programming",
+        "name": "Language-specific programming"
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "subcategories": [
+      {
+        "id": "defensive-cybersecurity",
+        "name": "Defensive cybersecurity"
+      },
+      {
+        "id": "secure-code-review",
+        "name": "Secure code review"
+      },
+      {
+        "id": "security-auditing",
+        "name": "Security auditing"
+      },
+      {
+        "id": "authorized-vulnerability-assessment",
+        "name": "Authorized vulnerability assessment"
+      },
+      {
+        "id": "malware-analysis",
+        "name": "Malware analysis"
+      },
+      {
+        "id": "reverse-engineering",
+        "name": "Reverse engineering"
+      },
+      {
+        "id": "digital-forensics",
+        "name": "Digital forensics"
+      },
+      {
+        "id": "network-analysis",
+        "name": "Network analysis"
+      },
+      {
+        "id": "log-analysis",
+        "name": "Log analysis"
+      },
+      {
+        "id": "incident-response",
+        "name": "Incident response"
+      },
+      {
+        "id": "threat-intelligence",
+        "name": "Threat intelligence"
+      },
+      {
+        "id": "authorized-ctf-assistance",
+        "name": "Authorized CTF assistance"
+      },
+      {
+        "id": "defensive-security-scripting",
+        "name": "Defensive security scripting"
+      }
+    ]
+  },
+  {
+    "id": "image-ai",
+    "name": "Image AI",
+    "subcategories": [
+      {
+        "id": "image-generation",
+        "name": "Image generation"
+      },
+      {
+        "id": "image-understanding",
+        "name": "Image understanding"
+      },
+      {
+        "id": "image-editing",
+        "name": "Image editing"
+      },
+      {
+        "id": "text-to-image",
+        "name": "Text-to-image"
+      },
+      {
+        "id": "image-to-image",
+        "name": "Image-to-image"
+      },
+      {
+        "id": "image-captioning",
+        "name": "Image captioning"
+      },
+      {
+        "id": "image-classification",
+        "name": "Image classification"
+      },
+      {
+        "id": "object-recognition",
+        "name": "Object recognition"
+      },
+      {
+        "id": "ocr",
+        "name": "OCR"
+      },
+      {
+        "id": "visual-reasoning",
+        "name": "Visual reasoning"
+      },
+      {
+        "id": "document-image-understanding",
+        "name": "Document image understanding"
+      }
+    ]
+  },
+  {
+    "id": "video-ai",
+    "name": "Video AI",
+    "subcategories": [
+      {
+        "id": "video-generation",
+        "name": "Video generation"
+      },
+      {
+        "id": "video-editing",
+        "name": "Video editing"
+      },
+      {
+        "id": "text-to-video",
+        "name": "Text-to-video"
+      },
+      {
+        "id": "image-to-video",
+        "name": "Image-to-video"
+      },
+      {
+        "id": "video-understanding",
+        "name": "Video understanding"
+      },
+      {
+        "id": "video-captioning",
+        "name": "Video captioning"
+      },
+      {
+        "id": "video-summarization",
+        "name": "Video summarization"
+      },
+      {
+        "id": "temporal-reasoning",
+        "name": "Temporal reasoning"
+      }
+    ]
+  },
+  {
+    "id": "audio-ai",
+    "name": "Audio AI",
+    "subcategories": [
+      {
+        "id": "audio-generation",
+        "name": "Audio generation"
+      },
+      {
+        "id": "audio-understanding",
+        "name": "Audio understanding"
+      },
+      {
+        "id": "text-to-speech",
+        "name": "Text-to-speech"
+      },
+      {
+        "id": "speech-to-text",
+        "name": "Speech-to-text"
+      },
+      {
+        "id": "speech-translation",
+        "name": "Speech translation"
+      },
+      {
+        "id": "voice-generation",
+        "name": "Voice generation"
+      },
+      {
+        "id": "audio-classification",
+        "name": "Audio classification"
+      },
+      {
+        "id": "music-generation",
+        "name": "Music generation"
+      },
+      {
+        "id": "sound-generation",
+        "name": "Sound generation"
+      }
+    ]
+  },
+  {
+    "id": "reasoning",
+    "name": "Reasoning",
+    "subcategories": [
+      {
+        "id": "general-reasoning",
+        "name": "General reasoning"
+      },
+      {
+        "id": "deep-reasoning",
+        "name": "Deep reasoning"
+      },
+      {
+        "id": "logical-reasoning",
+        "name": "Logical reasoning"
+      },
+      {
+        "id": "mathematical-reasoning",
+        "name": "Mathematical reasoning"
+      },
+      {
+        "id": "abstract-reasoning",
+        "name": "Abstract reasoning"
+      },
+      {
+        "id": "multi-step-reasoning",
+        "name": "Multi-step reasoning"
+      },
+      {
+        "id": "planning",
+        "name": "Planning"
+      },
+      {
+        "id": "problem-solving",
+        "name": "Problem solving"
+      }
+    ]
+  },
+  {
+    "id": "research",
+    "name": "Research",
+    "subcategories": [
+      {
+        "id": "academic-research",
+        "name": "Academic research"
+      },
+      {
+        "id": "scientific-research",
+        "name": "Scientific research"
+      },
+      {
+        "id": "technical-research",
+        "name": "Technical research"
+      },
+      {
+        "id": "document-analysis",
+        "name": "Document analysis"
+      },
+      {
+        "id": "long-context-understanding",
+        "name": "Long-context understanding"
+      },
+      {
+        "id": "information-extraction",
+        "name": "Information extraction"
+      },
+      {
+        "id": "knowledge-retrieval",
+        "name": "Knowledge retrieval"
+      },
+      {
+        "id": "retrieval-augmented-generation",
+        "name": "Retrieval-augmented generation"
+      }
+    ]
+  },
+  {
+    "id": "creative-ai",
+    "name": "Creative AI",
+    "subcategories": [
+      {
+        "id": "creative-writing",
+        "name": "Creative writing"
+      },
+      {
+        "id": "storytelling",
+        "name": "Storytelling"
+      },
+      {
+        "id": "fiction",
+        "name": "Fiction"
+      },
+      {
+        "id": "poetry",
+        "name": "Poetry"
+      },
+      {
+        "id": "scriptwriting",
+        "name": "Scriptwriting"
+      },
+      {
+        "id": "character-development",
+        "name": "Character development"
+      },
+      {
+        "id": "roleplay",
+        "name": "Roleplay"
+      },
+      {
+        "id": "brainstorming",
+        "name": "Brainstorming"
+      },
+      {
+        "id": "worldbuilding",
+        "name": "Worldbuilding"
+      }
+    ]
+  },
+  {
+    "id": "agentic-ai",
+    "name": "Agentic AI",
+    "subcategories": [
+      {
+        "id": "tool-calling",
+        "name": "Tool calling"
+      },
+      {
+        "id": "function-calling",
+        "name": "Function calling"
+      },
+      {
+        "id": "structured-output",
+        "name": "Structured output"
+      },
+      {
+        "id": "workflow-automation",
+        "name": "Workflow automation"
+      },
+      {
+        "id": "task-planning",
+        "name": "Task planning"
+      },
+      {
+        "id": "browser-assistance",
+        "name": "Browser assistance"
+      },
+      {
+        "id": "computer-use-assistance",
+        "name": "Computer-use assistance"
+      },
+      {
+        "id": "multi-agent-workflows",
+        "name": "Multi-agent workflows"
+      }
+    ]
+  },
+  {
+    "id": "mathematics-and-science",
+    "name": "Mathematics and Science",
+    "subcategories": [
+      {
+        "id": "basic-mathematics",
+        "name": "Basic mathematics"
+      },
+      {
+        "id": "advanced-mathematics",
+        "name": "Advanced mathematics"
+      },
+      {
+        "id": "statistics",
+        "name": "Statistics"
+      },
+      {
+        "id": "physics",
+        "name": "Physics"
+      },
+      {
+        "id": "chemistry",
+        "name": "Chemistry"
+      },
+      {
+        "id": "biology",
+        "name": "Biology"
+      },
+      {
+        "id": "scientific-computing",
+        "name": "Scientific computing"
+      },
+      {
+        "id": "engineering",
+        "name": "Engineering"
+      }
+    ]
+  },
+  {
+    "id": "data-and-business",
+    "name": "Data and Business",
+    "subcategories": [
+      {
+        "id": "data-analysis",
+        "name": "Data analysis"
+      },
+      {
+        "id": "sql-generation",
+        "name": "SQL generation"
+      },
+      {
+        "id": "spreadsheet-understanding",
+        "name": "Spreadsheet understanding"
+      },
+      {
+        "id": "structured-data-extraction",
+        "name": "Structured data extraction"
+      },
+      {
+        "id": "financial-analysis",
+        "name": "Financial analysis"
+      },
+      {
+        "id": "business-intelligence",
+        "name": "Business intelligence"
+      },
+      {
+        "id": "legal-document-analysis",
+        "name": "Legal document analysis"
+      }
+    ]
+  },
+  {
+    "id": "other-ai-tasks",
+    "name": "Other AI tasks",
+    "subcategories": [
+      {
+        "id": "embeddings",
+        "name": "Embeddings"
+      },
+      {
+        "id": "semantic-search",
+        "name": "Semantic search"
+      },
+      {
+        "id": "reranking",
+        "name": "Reranking"
+      },
+      {
+        "id": "classification",
+        "name": "Classification"
+      },
+      {
+        "id": "recommendation-models",
+        "name": "Recommendation models"
+      },
+      {
+        "id": "multimodal-understanding",
+        "name": "Multimodal understanding"
+      },
+      {
+        "id": "educational-assistance",
+        "name": "Educational assistance"
+      },
+      {
+        "id": "medical-research",
+        "name": "Medical research"
+      },
+      {
+        "id": "other-documented-capabilities",
+        "name": "Other documented capabilities"
+      }
+    ]
+  }
+]

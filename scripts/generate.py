@@ -1,0 +1,85 @@
+"""Generate GitHub documentation from validated JSON. No network calls."""
+import html
+from pathlib import Path
+from scripts.hub import ROOT, read, write
+from scripts.validate import main as validate
+
+
+def escape(text):
+    return html.escape(str(text)).replace('|', '&#124;').replace('\n', ' ').replace('[', '&#91;').replace(']', '&#93;').replace('`', '&#96;')
+
+
+def render_table(models, variants):
+    rows = ['| Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |',
+            '|---|---:|---|---|---:|---:|---:|']
+    for m in models:
+        choices = [v for v in variants if v['checkpoint_id'] == m['id']]
+        sizes = [v['weight_size_bytes']['value'] for v in choices if v['weight_size_bytes']['value'] is not None]
+        p = m['parameter_count']['value']
+        params = f'{p / 1e9:.2f}B' if p is not None else 'Unknown'
+        weight = f'{min(sizes) / 1024**3:.2f}–{max(sizes) / 1024**3:.2f} GiB' if sizes else 'Unknown'
+        stats = m['statistics']
+        rows.append(f'| [{escape(m["id"])}]({m["source_url"]}) | {params} | [{m["abliteration"]["status"]}]({m["abliteration"]["evidence_url"]}) | {", ".join(sorted({v["format"] for v in choices}))} | {weight} | {stats["downloads_30d"] if stats["downloads_30d"] is not None else "Unknown"} | {stats["likes"] if stats["likes"] is not None else "Unknown"} |')
+    return '\n'.join(rows)
+
+
+def generate():
+    validate()
+    models = read('data/models/catalogue.json')
+    variants = read('data/quantizations/variants.json')
+    categories = read('data/categories/taxonomy.json')
+    coverage = read('data/sources/discovery-coverage.json', {})
+    counts = {'candidates': coverage.get('unique_candidates', 0), 'checkpoints': len(models),
+              'independently_verified': sum(m['abliteration']['status'] == 'verified' for m in models),
+              'publisher_claimed': sum(m['abliteration']['status'] == 'publisher-claimed' for m in models),
+              'variants': len(variants), 'conversion_repositories': len({v['repository'] for v in variants if v['repository'] not in {m['id'] for m in models}}),
+              'download_files': len({f['url'] for v in variants for f in v['files']}),
+              'categories_populated': len({cap['category'] for m in models for cap in m['capabilities']}),
+              'categories_total': len(categories), 'snapshot_at': max(m['statistics']['retrieved_at'] for m in models)}
+    write('data/statistics/summary.json', counts)
+    lines = ['![Abliterated Forge](assets/abliterated-forge.svg)', '', '# Abliterated Forge', '', '**Discover. Compare. Run.**', '',
+        'An evidence-led catalogue of locally downloadable, weight-abliterated AI checkpoints and their published conversions.', '',
+        '**Creator and maintainer: Ayush Vij ([@notcoderhuman](https://github.com/notcoderhuman)).**', '',
+        '> Initial research catalogue. Hardware recommendations and the website are under development. Publisher claims are not independent verification.', '',
+        f'**{counts["candidates"]:,} candidates discovered · {counts["checkpoints"]} reviewed checkpoints · {counts["variants"]} available weight configurations · {counts["categories_populated"]}/{len(categories)} categories populated**', '',
+        f'Independent verification: **{counts["independently_verified"]}**. Publisher-claimed: **{counts["publisher_claimed"]}**. Statistics snapshot: `{counts["snapshot_at"]}`.', '',
+        '## Contents', '', '[Inclusion policy](#inclusion-policy) · [Catalogue](#catalogue) · [Categories](#categories) · [Most downloaded](#most-downloaded) · [Recently added](#recently-added) · [Hardware](#hardware) · [Contribute](#contribute)', '',
+        '## Inclusion policy', '',
+        'Only checkpoints with reviewed documentation of weight-space abliteration are listed. Ordinary uncensored fine-tunes, prompt jailbreaks, runtime-only suppression and unsupported marketing claims are excluded. Quantizations remain linked to their parent checkpoint and do not inflate checkpoint counts.', '',
+        '- **Verified:** independent checkpoint-specific evidence supports the modification.',
+        '- **Publisher-claimed:** the publisher documents weight modification; independent confirmation is unavailable.',
+        '- **Unverified:** insufficient evidence; retained only in the candidate queue.', '',
+        'See [verification methodology](docs/methodology.md), [coverage and limitations](docs/coverage.md), and the [review ledger](data/sources/reviews.json). No weights were executed or physically benchmarked.', '',
+        '## Catalogue', '', render_table(models, variants), '',
+        '¹ Weight-file size is **not** required RAM or VRAM. Runtime buffers, context-dependent KV cache and encoders require additional memory. Statistics are repository-level observations, not per-file download counts.', '',
+        'Complete revision-pinned files and sizes: [variant database](data/quantizations/variants.json). Detailed evidence and capabilities: [model records](data/models/catalogue.json).', '',
+        '## Categories', '']
+    for cat in categories:
+        members = [m for m in models if any(c['category'] == cat['id'] for c in m['capabilities'])]
+        lines.append(f'- [{cat["name"]}](docs/categories/{cat["id"]}.md) — {len(members)} reviewed checkpoints')
+        page = [f'# {cat["name"]}', '', '[Back to catalogue](../../README.md)', '',
+                'Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.', '']
+        if not members:
+            page += ['No qualifying checkpoints have been accepted into this category in the current review. This is a coverage gap, not proof that none exist.', '']
+        for sub in cat['subcategories']:
+            matches = [m for m in members if any(c['category'] == cat['id'] and c['subcategory'] == sub['id'] for c in m['capabilities'])]
+            page += [f'## {sub["name"]}', '', render_table(matches, variants) if matches else 'No reviewed qualifying checkpoint currently recorded.', '']
+        target = ROOT / f'docs/categories/{cat["id"]}.md'
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text('\n'.join(page), encoding='utf-8')
+    lines += ['', '## Most downloaded', '', 'Repository download counts are a popularity signal, not a capability ranking.', '',
+        render_table(sorted(models, key=lambda m: (-(m['statistics']['downloads_30d'] or 0), m['id']))[:10], variants), '',
+        '## Recently added', '', 'Ordered by catalogue review time; source publication dates are preserved separately.', '',
+        render_table(sorted(models, key=lambda m: (m['abliteration']['reviewed_at'], m['id']), reverse=True)[:10], variants), '',
+        '## Hardware', '', 'Memory recommendations remain unknown until the architecture-aware engine is validated. Do not infer fit from parameter count or combine multiple GPUs’ VRAM without backend evidence.', '',
+        '## Reproduce', '', 'Python 3.11+ is required for catalogue tooling.', '',
+        '```sh\npython -m pip install -r requirements.txt\npython -m scripts.validate\npython -m unittest discover -s tests -v\npython -m scripts.generate\n```', '',
+        'Discovery: `python -m scripts.discover`. Accepted metadata: `python -m scripts.catalogue collect`. Conversion inventories: `python -m scripts.catalogue conversions`. All remote input is treated as untrusted metadata. No paid API is required.', '',
+        '## Contribute', '', '[Contribution guide](CONTRIBUTING.md) · [Data dictionary](docs/data-dictionary.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Implementation progress](IMPLEMENTATION_PLAN.md)', '',
+        'Code is MIT licensed. Model weights and third-party metadata remain subject to their respective licenses and access terms. Check the source license before use.', '']
+    (ROOT / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
+    print('Generated README and', len(categories), 'category pages.')
+
+
+if __name__ == '__main__':
+    generate()

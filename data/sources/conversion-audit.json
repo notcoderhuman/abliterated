@@ -1,0 +1,4324 @@
+{
+  "at": "2026-12-22T13:41:00.020915Z",
+  "entries": [
+    {
+      "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "26643as/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "AISafety-Student/Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Akatsuki030/llama_3-1_8b_instruct_abliterated-q8-safetensors",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Akatsuki030/llama_3-1_8b_instruct_abliterated-q_d_8-safetensors",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Al3xG/Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "AmareshHebbar/Llama-3.1-8B-Instruct-Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ApolloRaines/Llama-3.1-8B-Instruct-Abliterated-Anti-Hallucination",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ApolloRaines/Llama-3.1-8B-Instruct-Abliterated-Detoxified",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ApolloRaines/Llama-3.1-8B-Instruct-Abliterated-No-Hedging",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ApolloRaines/Llama-3.1-8B-Instruct-Abliterated-No-Servility-Concise",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ApolloRaines/Llama-3.1-8B-Instruct-Abliterated-Truthful-Concise",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ApolloRaines/Llama-3.1-8B-Instruct_Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Aratron1811/llama-3.1-8B-Instruct-abliterated-comrade",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Babsie/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Bleking/Meta-Llama-3.1-8B-Instruct-goose-abliterated-pre",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Bluerosesbutterfly/Meta-Llama-3.1-8B-Instruct-abliterated.Q4_K_M",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "C-Nocturnum/Meta-Llama-3-8B-Instruct-cyber-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ChrisChung/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "DIvAndrey/Llama-3-Instruct-8B-SPPO-Iter3-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "DatadudeDev/llama-3-8b-Instruct-abliterated-racist",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Eric1227/Llama-3.2-8X4B-MOE-V2-Dark-Champion-Instruct-uncensored-abliterated-21B_MLX_8bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Eskandalo332377/Meta-Llama-3-8B-Instruct-abliterated-v3-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Frantic66/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Georgsius/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Greytechai/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Iambackup/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Iambackup/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Iambackup/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "IsakNordgren/Llama-3-8B-instruct-x-NeuralDaredevil-8B-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "IsakNordgren/NeuralDaredevil-8B-abliterated-x-Llama-3-8B-instruct",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Jaja2027/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Justbackup/Llama-3.3-8B-Instruct-128K_Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Kin120300/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Kita258/Meta-Llama-3.1-8B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Ksgk-fy/Llama-3-8B-Instruct-abliterated_gptq_prompt",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LaniakeaPH/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LaniakeaPH/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Locutusque/Llama-3.1-8B-Instruct-abliterated-bnb-4bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Meatfucker/Llama3-8B-Instruct-abliterated-v2-bnb-nf4",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Metin/LLaMA-3-8B-Instruct-Abliterated-TR",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NINI26454/Llama-3.1-8B-Instruct-Abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NINI26454/Llama-3.1-8B-Instruct-abliterated-4bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NINI26454/Meta-Llama-3.1-8B-Instruct-abliterated-4bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NaniDAO/Meta-Llama-3-8B-Instruct-abliterated-v3-q4f16_1-MLC",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NikolayKozloff/Aura-Llama-Abliterated-Q8_0-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NikolayKozloff/Llama-3.1-8B-Instruct-abliterated_via_adapter-Q8_0-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Nitral-Archive/nvidia_Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Otakadelic/Meta-Llama-3.1-8B-Instruct-abliterated-Q6_K-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "PocketWeights/Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Llama-3.1-8B-Instruct-abliterated_via_adapter-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuixiAI/Llama-3-8B-Instruct-abliterated-v2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuixiAI/Llama-3-8B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Ravindudil5han/llama-3-8b-instruct-abliterated-Orthogonalized",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Recouper/Llama-3.1-8B-Instruct-abliterated-obliteratus-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/Devarui379_-_VersatiLlama-Llama-3.2-3B-Instruct-Abliterated-8bits",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/IsakNordgren_-_Llama-3-8B-instruct-x-NeuralDaredevil-8B-abliterated-8bits",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/IsakNordgren_-_Llama-3-8B-instruct-x-NeuralDaredevil-8B-abliterated-awq",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/brianmatzelle_-_llama3.1-8b-instruct-hasanpiker-abliterated-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/cognitivecomputations_-_Llama-3-8B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Llama-3-8B-Instruct-abliterated-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-8bits",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-awq",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/grimjim_-_Llama-3.1-8B-Instruct-abliterated_via_adapter-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-8bits",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Meta-Llama-3.1-8B-Instruct-abliterated-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/letuan_-_Meta-Llama-3.1-8B-Instruct-abliterated-companionv4-20240927_v4c-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-8bits",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-awq",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-8bits",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-awq",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Rrrah/Llama-3-8B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "SicariusSicariiStuff/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "SicariusSicariiStuff/Llama-3.3-8B-Instruct-128K_Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "SicariusSicariiStuff/Llama-3.3-8B-Instruct-128K_Abliterated_ARM",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "SicariusSicariiStuff/Llama-3.3-8B-Instruct-128K_Abliterated_GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "SkyNotion/Meta-Llama-3-8B-Instruct-abliterated-v3-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "SourPineapple/Llama-3-8B-Instruct-abliterated-Q5_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Sriexe/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Trisert/Meta-Llama-3.1-8B-Instruct-abliterated-IQ4_NL-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "YorkieOH10/Llama-3-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "YorkieOH10/Meta-Llama-3.1-8B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ZeroWw/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ZeroWw/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ZeroWw/Meta-Llama-3.1-8B-Instruct-abliterated-SILLY",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-2_2bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-2_5bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-3_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-3_5bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-3_75bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-4_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-4_25bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-5_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-6_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-6_5bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/TheSkullery_Aura-Llama-Abliterated-8_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-2_2bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-2_5bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-3_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-3_5bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-3_75bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-4_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-4_25bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-5_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-6_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-6_5bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/mlabonne_Llama-3-8B-Instruct-abliterated-dpomix-8_0bpw_exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zubair2019/Llama-3-8B-Instruct-Custom-Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "aitorrent/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF-torrent",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "akhbar/Meta-Llama-3.1-8B-Instruct-abliterated-GPTQ",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-mlx-8Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.3-8B-Instruct-128K_Abliterated-mlx-2Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.3-8B-Instruct-128K_Abliterated-mlx-3Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.3-8B-Instruct-128K_Abliterated-mlx-4Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.3-8B-Instruct-128K_Abliterated-mlx-5Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.3-8B-Instruct-128K_Abliterated-mlx-6Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.3-8B-Instruct-128K_Abliterated-mlx-8Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexgusevski/Llama-3.3-8B-Instruct-128K_Abliterated-mlx-fp16",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bal723/Llama-3.2-3B-Instruct-abliterated-OpenVINO-8bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Meta-Llama-3-8B-Instruct-abliterated-v3-exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/SicariusSicariiStuff_Llama-3.3-8B-Instruct-128K_Abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "brianmatzelle/llama3.1-8b-instruct-hasanpiker-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "brianmatzelle/llama3.1-8b-instruct-hasanpiker-abliterated-gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "carrazen/Llama-3-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ccharnkij/Llama-3.1-8B-Instruct-Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Meta-Llama-3.1-8B-Instruct-abliterated-chem-claude-5-comp3-sort-pat",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Meta-Llama-3.1-8B-Instruct-abliterated-chem-claude-5-comp3-sort-pat-self",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Meta-Llama-3.1-8B-Instruct-abliterated-chem-textbook",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "chplushsieh/Meta-Llama-3-8B-Instruct-abliterated-v3-GPTQ-4bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "darkmaniac7/Meta-Llama-3.1-8B-Instruct-abliterated-MNN",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "dirac34/Meta-Llama-3.1-8B-Instruct-abliterated-test",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "divinetribe/Llama-3.3-70B-Instruct-abliterated-8bit-mlx",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Llama-3-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 3,
+      "revision": "4f06f70744dfeb1226dd03bafc668204b771aa00"
+    },
+    {
+      "id": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "fairy322/Llama-3-8B-Instruct-abliterated-dpomix-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/cognitivecomputations-Llama-3-8B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/failspy-Llama-3-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "a8a2bde39d9d5133d88af2f351992c630a4c82a2"
+    },
+    {
+      "id": "featherless-ai-quants/failspy-Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/grimjim-Llama-3.1-8B-Instruct-abliterated_via_adapter-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/huihui-ai-Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/mlabonne-Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/mylesgoose-Meta-Llama-3-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "flyfishstudio/meta-llama-3.1-8b-instruct-abliterated-Q4_0_4_4.gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "flyfishstudio/meta-llama-3.1-8b-instruct-abliterated-Q4_0_4_8.gguf",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "fol222jk/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "freakyXO/meta-llama-3.1-8b-instruct-abliterated-Arm-AArch64-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "grimjim/Llama-3.1-8B-Instruct-abliterated_via_adapter",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "grimjim/Llama-3.1-8B-Instruct-abliterated_via_adapter-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "grimjim/Llama-3.1-Instruct-abliterated-Nephilim_v3_via_adapter-8B",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "grimjim/Llama-3.1-Supernova-Lite-Instruct-merge-abliterated-8B",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "hakks660/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "hrm-labs/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "huggingkot/Llama-3-8B-Instruct-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "huggingkot/Llama-3-8B-Instruct-abliterated-v2-bnb-4bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "huggingkot/Llama-3-8B-Instruct-abliterated-v2-q4f16_1-MLC",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ikarius/Meta-Llama-3.1-8B-Instruct-Abliterated-NF4",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "informatiker/Llama-3-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "informatiker/Llama-3-8B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "informatiker/Llama-3-8B-Instruct-abliterated-Q8",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "informatiker/Llama-3-8B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "introvoyz041/Meta-Llama-3.1-8B-Instruct-abliterated-mlx-8Bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "jinmrong/Llama-3.1-8B-Instruct-abliterated_via_adapter",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "jinmrong/Llama-3.1-8B-Instruct-abliterated_via_adapter-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "jinmrong/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lactroiii/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lbxrb1221/Llama-3-Taiwan-8B-Instruct-abliterated-v1",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "legraphista/Meta-Llama-3-8B-Instruct-abliterated-v3-IMat-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "legraphista/Meta-Llama-3.1-8B-Instruct-abliterated-IMat-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "leonsarmiento/Llama-3.3-8B-Instruct-128K_Abliterated-8bit-mlx",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "letuan/Meta-Llama-3.1-8B-Instruct-abliterated-companionv4-20240927_v4c",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "liodon-ai/Meta-Llama-3-8B-Instruct-abliterated-v3-FP8",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "liodon-ai/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "liodon-ai/Meta-Llama-3-8B-Instruct-abliterated-v3-ONNX",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "liodon-ai/Meta-Llama-3-8B-Instruct-abliterated-v3-imatrix-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mallxx/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "matrixportalx/LLaMA-3-8B-Instruct-Abliterated-TR-Q4_0-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "matrixportalx/LLaMA-3-8B-Instruct-Abliterated-TR-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mdcreativeagent/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mikaelback/Llama-3.2-3B-Instruct-abliterated-openvino-8bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "miloserdev/Llama-3.1-8B-Instruct-abliterated-numallama",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlabonne/Llama-3-8B-Instruct-abliterated-dpomix-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-2bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-4bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-8bit",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-Q4-MLX",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-bfloat16",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/LLaMA-3-8B-Instruct-Abliterated-TR-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/LLaMA-3-8B-Instruct-Abliterated-TR-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-8B-Instruct-RR-Abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-8B-Instruct-RR-Abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 15,
+      "revision": "a01dac5309c65dd988a510e517ef96e04ee2c5be"
+    },
+    {
+      "id": "mradermacher/Llama-3-8B-Instruct-abliterated-dpomix-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-8B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 21,
+      "revision": "de63869c6ca9b05871bad456628599ba1592d7cb"
+    },
+    {
+      "id": "mradermacher/Llama-3-8B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-8B-Instruct-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-Taiwan-8B-Instruct-abliterated-v1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-8B-Instruct-abliterated-bf16-public-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-8B-Instruct-abliterated-bf16-public-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-8B-Instruct-abliterated-obliteratus-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-8B-Instruct-abliterated-obliteratus-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-8B-Instruct-abliterated_via_adapter-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Supernova-Lite-Instruct-merge-abliterated-8B-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Supernova-Lite-Instruct-merge-abliterated-8B-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-8B-Instruct-128K_Abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-8B-Instruct-128K_Abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3-8B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3-8B-Instruct-abliterated-v3-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/NeuralDaredevil-8B-abliterated-x-Llama-3-8B-instruct-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/NeuralDaredevil-8B-abliterated-x-Llama-3-8B-instruct-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/llama-3-8b-instruct-abliterated-Orthogonalized-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/llama-3-8b-instruct-abliterated-Orthogonalized-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/llama3.1-8b-instruct-hasanpiker-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/llama3.1-8b-instruct-hasanpiker-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/nvidia_Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/nvidia_Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mudler/Aura-Llama-Abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mxli417/Llama3-DiscoLeo-Instruct-8B-v0.1-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Llama-3.1-8B-Instruct-goose-abliterated-reflection",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-abliterated-reflection-BF16",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-abliterated-reflection-F16",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated-pre-llava",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated-pre-llava-reflection",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated-reflection-one-vision-pretrain",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat-Lora",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth-Lora",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "noctrex/Llama-3.3-8B-Instruct-128k-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Meta-Llama-3-8B-Instruct-abliterated-v3-w3a16g40sym",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Meta-Llama-3-8B-Instruct-abliterated-v3-w4a16g128asym",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Meta-Llama-3.1-8B-Instruct-abliterated-w3a16g40sym",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Meta-Llama-3.1-8B-Instruct-abliterated-w4a16g128asym",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nytopop/Llama-3.1-8B-Instruct-abliterated.w8a8",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "otherhalf-dev/Llama-3.1-8B-Instruct-abliterated-fp16-trt-0.18-L4",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "patryczek/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "pegasus912/Llama-3.1-Instruct-abliterated-Nephilim_v3_via_adapter-8B-Q6_K-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "peteblank/C-Nocturnum_Meta-Llama-3-8B-Instruct-cyber-abliterated-guff",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "richardyoung/Llama-3.1-8B-Instruct-abliterated-obliteratus",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "skilledu/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "solidrust/Llama-3-8B-Instruct-abliterated-v2-AWQ",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "solidrust/Meta-Llama-3-8B-Instruct-abliterated-v3-AWQ",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "solidrust/Meta-Llama-3.1-8B-Instruct-abliterated-AWQ",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "stokemctoke/Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "szrun2234/Llama-3.3-8B-Instruct-128K_Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Llama-3-8B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Llama-3.1-8B-Instruct-abliterated_via_adapter-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.1-8B-Instruct-abliterated-AWQ",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.1-8B-Instruct-abliterated-FP8-Dynamic",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "venkycs/Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "venkycs/Llama-3.1-8B-Instruct-abliterated-v2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "venkycs/Llama-3.1-8B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "wangzhang/Llama-3-8B-Instruct-RR-Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "zaq-hack/Meta-Llama-3-8B-Instruct-abliterated-v3-8bpw-exl2",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "AntraxSS/Llama-3.1-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Azerty76/Llama-3.3-70B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "BigHuggyD/failspy_Llama-3-70B-Instruct-abliterated-v3-8.0bpw-h8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Blackroot/llama-3-70B-Instruct-abliterated-exl-3.3bpw8h",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "CarsonC04/Meta-Llama-3-70B-Instruct-abliterated-v3.5-AWQ",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "DevQuasar-5/huihui-ai.Llama-3.3-70B-Instruct-abliterated-finetuned-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "FuturisticVibes/Llama-3-70B-Instruct-abliterated-v3-8.0bpw-h8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "FuturisticVibes/Meta-Llama-3-70B-Instruct-abliterated-v3.5-4.0bpw-h8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "FuturisticVibes/Meta-Llama-3-70B-Instruct-abliterated-v3.5-6.0bpw-h8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "FuturisticVibes/Meta-Llama-3-70B-Instruct-abliterated-v3.5-8.0bpw-h8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Greytechai/Llama-3-70B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Greytechai/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Iambackup/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Iambackup/Meta-Llama-3-70B-Instruct-abliterated-v3.5-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Jellon/Llama-3.1-Nemotron-70B-Instruct-HF-abliterated-exl2-3bpw",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Juju-sxkxi/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Justbackup/Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Justbackup/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Justbackup/Llama-3.3-70B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Kasi215/llama-3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "KnutJaegersberg/llama-3-70B-Instruct-abliterated-bnb-4bit",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LoneStriker/llama-3-70B-Instruct-abliterated-2.4bpw-h6-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LoneStriker/llama-3-70B-Instruct-abliterated-3.5bpw-h6-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LoneStriker/llama-3-70B-Instruct-abliterated-4.0bpw-h6-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LoneStriker/llama-3-70B-Instruct-abliterated-4.65bpw-h6-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LoneStriker/llama-3-70B-Instruct-abliterated-5.0bpw-h6-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LoneStriker/llama-3-70B-Instruct-abliterated-6.0bpw-h6-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "MarsupialAI/llama-3-70B-Instruct-abliterated_iMatrix_GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Mauro222/llama-3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NexesMess/Llama-3.3-Nemotron-70B-Instruct-Abliterated-TA_v0.10",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NexesQuants/Llama-3.3-Nemotron-70B-Instruct-Abliterated-TA_v0.10-iMat-CQ-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NexesQuants/huihui-ai_Llama-3.3-70B-Instruct-abliterated-bf16-iMat-CQ-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NexesQuants/huihui-ai_Llama-3.3-70B-Instruct-abliterated-finetuned-bf16-iMat-CQ-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NexesQuants/llama-3-70B-Instruct-abliterated-CQ-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Orion-zhen/llama-3.3-70b-instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Orion-zhen/llama-3.3-70b-instruct-abliterated-bnb-4bit",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Llama-3-70B-Instruct-abliterated-v3-gguf",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Meta-Llama-3-70B-Instruct-abliterated-v3.5-gguf",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Smaug-Llama-3-70B-Instruct-abliterated-v3-gguf",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_llama-3-70B-Instruct-abliterated-gguf",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Llama-3.1-70B-Instruct-abliterated-gguf",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Shifusen/Llama-3.3-70B-Instruct-abliterated-NVFP4-llmcompressor",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Shifusen/Llama-3.3-70B-Instruct-abliterated-NVFP4-modelopt",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Thaurock-z/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Xy2509413/Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-2_2bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-2_5bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-3_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-3_5bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-3_75bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-4_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-4_25bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-5_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-6_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-6_5bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5-8_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-2_2bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-2_5bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-3_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-3_5bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-3_75bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-4_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-4_25bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-5_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-6_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-6_5bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Zoyd/failspy_Smaug-Llama-3-70B-Instruct-abliterated-v3-8_0bpw_exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "aitorrent/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF-torrent",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "askmyteapot/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IQ4_XS",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Llama-3.1-Nemotron-70B-Instruct-HF-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/llama-3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "blockblockblock/Llama-3-70B-Instruct-abliterated-v3-bpw4-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "blockblockblock/Llama-3-70B-Instruct-abliterated-v3-bpw5-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "blockblockblock/llama-3-70B-Instruct-abliterated-bpw2.25-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "blockblockblock/llama-3-70B-Instruct-abliterated-bpw4.4-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "blockblockblock/llama-3-70B-Instruct-abliterated-bpw4.8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-1-comp0-sort-comp",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-1-comp0-sort-pat",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-1-comp0-sort-pat-5001c",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-1-comp0-sort-rand",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-1-comp3-sort-comp",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-1-comp3-sort-pat",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-1-comp3-sort-rand",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp0-sort-comp",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp0-sort-comp-6136c",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp0-sort-pat",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp0-sort-rand",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-comp",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pat",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-100",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-1000",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-10000",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-250",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-2500",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-50",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-500",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-5000",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-750",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-pate-8000",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-claude-5-comp3-sort-rand",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chem-org-synth",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-5000",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-5000-e1",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-5000-e4",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-70B-outputs",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-best-clean-lr0.00008",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-ccs-diverse-4e",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-ccs-mixed-4e",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-clean-very-benign",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-diverse",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-diverse-ochem",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-gemini",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-o4",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-o4-v2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-r1",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Llama-3.3-70B-Instruct-abliterated-finetuned-chemistry-textbooks",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cnfusion/Llama-3.3-70B-Instruct-abliterated-Q2-mlx",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "divinetribe/Llama-3.3-70B-Instruct-abliterated-8bit-mlx",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "erreursyntax/llama-3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Llama-3-70B-Instruct-abliterated-GGUF-fixed",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Llama-3-70B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/llama-3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 8,
+      "revision": "3a585736de33ea8ed7f37b942ba4c43bcdc43d0a"
+    },
+    {
+      "id": "featherless-ai-quants/failspy-Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/failspy-Smaug-Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/failspy-llama-3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "62aeac018daef925f52e349ddb56b93c853c7f35"
+    },
+    {
+      "id": "featherless-ai-quants/huihui-ai-Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "frscrcc/Llama-3.3-70B-Instruct-abliterated-mlx-4Bit",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ggml-org/LoRA-llama-3-70B-Instruct-abliterated-F16-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "jiangchengchengNLP/llama3.3-70B-instruct-abliterated-awq",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lactroiii/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "legraphista/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IMat-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "loom-draft/bartowski-Llama-3.3-70B-Instruct-abliterated-loom",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lxj285/Llama-3.1-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "m8than/huihui-ai-Llama-3.3-70B-Instruct-abliterated-FP8",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "matatonic/Llama-3.1-Nemotron-70B-Instruct-HF-abliterated-6.5bpw-h8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "matatonic/Llama-3.3-70B-Instruct-abliterated-finetuned-6.5bpw-h8-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlabonne/Llama-3-70B-Instruct-abliterated-LORA",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3-70B-Instruct-abliterated-v3-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Nemotron-70B-Instruct-HF-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Nemotron-70B-Instruct-HF-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Spellbound-Storywriter-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.1-Spellbound-Storywriter-70B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-70B-Instruct-abliterated-finetuned-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-70B-Instruct-abliterated-finetuned-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-70B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-70B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Llama-3.3-70B-Instruct-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3-70B-Instruct-abliterated-v3.5-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Smaug-Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Smaug-Llama-3-70B-Instruct-abliterated-v3-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/llama-3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "7e1e07d92f882c903d48c0796d737fe9fd079a6d"
+    },
+    {
+      "id": "mradermacher/llama-3-70B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 20,
+      "revision": "ff98197855c4bf9dca3f34d122164f68a1e46963"
+    },
+    {
+      "id": "mylesgoose/Llama-3.1-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nguyenthilaitrieulong/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nguyenthilaitrieulong/llama-3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ngxson/LoRA-llama-3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Llama-3.3-70B-Instruct-abliterated-w3a16g40sym",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Llama-3.3-70B-Instruct-abliterated-w4a16g128sym",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Smaug-Llama-3-70B-Instruct-abliterated-v3-w3a16g40sym",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Smaug-Llama-3-70B-Instruct-abliterated-v3-w4a16g128asym",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "otherhalf-dev/Llama-3.3-70B-Instruct-abliterated-fp8",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "otherhalf-dev/Llama-3.3-70B-Instruct-abliterated-fp8-trt",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "otherhalf-dev/Llama-3.3-70B-Instruct-abliterated-fp8-trt-0.18",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "otherhalf-dev/Llama-3.3-70B-Instruct-abliterated-fp8-trt-0.18-a100",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ozcur/Meta-Llama-3.1-70B-Instruct-abliterated_via_adapter-FP8",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "rAIfle/llama-3-70B-Instruct-abliterated-exl2",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "rainerwinkler123456789/Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "seowookim/Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "sonicrules1234/huihui-ai-Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "stepenZEN/Llama-3.1-Nemotron-70B-Instruct-HF-abliterated-bnb-4bit",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "surelio/Llama-3.3-70B-Instruct-abliterated-v1.1.1",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tachyphylaxis/Llama-3.1-Spellbound-Storywriter-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tachyphylaxis/Llama-3.1-Spellbound-Storywriter-70B-Instruct-abliterated-FP8-Dynamic",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Smaug-Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/huihui-ai_Llama-3.3-70B-Instruct-abliterated-finetuned-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.1-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.1-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.3-70B-Instruct-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.3-70B-Instruct-abliterated-FP8-Dynamic",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "thisnick/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "vprilepskii/Llama-3.3-70B-Instruct-biprojected-norm-preserving-abliterated",
+      "checkpoint_id": "failspy/llama-3-70B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Apel-sin/codestral-22B-v0.1-abliterated-v3-exl2",
+      "checkpoint_id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "FuturisticVibes/Codestral-22B-v0.1-abliterated-v3-8.0bpw-h8-exl2",
+      "checkpoint_id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Codestral-22B-v0.1-abliterated-v3-gguf",
+      "checkpoint_id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Codestral-22B-v0.1-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "failspy/Codestral-22B-v0.1-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Codestral-22B-v0.1-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 14,
+      "revision": "d6a4b0d18bb55198061e9d0dc3303273ba330312"
+    },
+    {
+      "id": "mradermacher/Codestral-22B-v0.1-abliterated-v3-i1-GGUF",
+      "checkpoint_id": "failspy/Codestral-22B-v0.1-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 21,
+      "revision": "453ad06bc08493af005412e5d202c832d0caa17d"
+    },
+    {
+      "id": "Chaliece/Phi-3-mini-128k-instruct-abliterated-v3-Q5_K_S-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "dbbc35625e19605d7a6668f4cb93cf5f6f996e97"
+    },
+    {
+      "id": "Gapsar/Phi-3-mini-128k-instruct-abliterated-v3-Q4_K_M-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "facdc78cb5572983fd199e9ca6d29b81cdc1bf06"
+    },
+    {
+      "id": "Iambackup/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 15,
+      "revision": "d0dc431b49d5d8517b1d5ff16f08c8b091ad5022"
+    },
+    {
+      "id": "NaniDAO/Phi-3-mini-128k-instruct-abliterated-v3-q0f32-MLC",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NaniDAO/Phi-3-mini-128k-instruct-abliterated-v3-q4f16_1-MLC",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-4bits",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-8bits",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-gguf",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ZeroWw/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "aifeifei799/Phi-3-mini-128k-instruct-abliterated-v3-Q5_K_M-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "c4582596e8ca623fb03852b59565d20a955f99aa"
+    },
+    {
+      "id": "aifeifei799/Phi-3-mini-128k-instruct-abliterated-v3-Q8_0-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "21ce31ee85b5962c7c71a0c32e29f68e296b95cb"
+    },
+    {
+      "id": "aitorrent/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "confusion8760/Phi-3-mini-128k-instruct-abliterated-v3-Q4_K_S-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "11b6105223fafc61dae495f7a69d9303742de029"
+    },
+    {
+      "id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 15,
+      "revision": "7d5b9531ebd98638e6f64f68a317c065c4683e46"
+    },
+    {
+      "id": "rcebot/Phi-3-mini-128k-instruct-abliterated-v3",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "b2e4ec5932b6a33f5202f4adf20ec7218eaeb25f"
+    },
+    {
+      "id": "vaclavkosar/Phi-3-mini-128k-instruct-abliterated-v3-AWQ",
+      "checkpoint_id": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "eb5a3cc481107f62e7a76ae98cacb3f714b1c10e"
+    },
+    {
+      "id": "Apel-sin/llama-3.1-8B-abliterated-exl2",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "751d67f1297f57b3830c48a5ab48f37cf85caef8"
+    },
+    {
+      "id": "Bleking/Meta-Llama-3.1-8B-Instruct-goose-abliterated-pre",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Bluerosesbutterfly/Meta-Llama-3.1-8B-Instruct-abliterated.Q4_K_M",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ChrisChung/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Frantic66/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Georgsius/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Iambackup/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Kin120300/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Kita258/Meta-Llama-3.1-8B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LaniakeaPH/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "LaniakeaPH/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NINI26454/Meta-Llama-3.1-8B-Instruct-abliterated-4bit",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Otakadelic/Meta-Llama-3.1-8B-Instruct-abliterated-Q6_K-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Llama3.1-Allades-8B-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Thespis-Llama-3.1-8B-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/llama3.1-cc-8B-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Meta-Llama-3.1-8B-Instruct-abliterated-gguf",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/letuan_-_Meta-Llama-3.1-8B-Instruct-abliterated-companionv4-20240927_v4c-gguf",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-8bits",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-awq",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-gguf",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Sriexe/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Trisert/Meta-Llama-3.1-8B-Instruct-abliterated-IQ4_NL-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "19193bd6fa94dd4abe1b3cdf56cffa7034c38498"
+    },
+    {
+      "id": "YorkieOH10/Meta-Llama-3.1-8B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "9203acc2b56588663ddbaea8a0433c3f455bf75c"
+    },
+    {
+      "id": "ZeroWw/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 5,
+      "revision": "1c74a8b7bc036c1fbf1422a8890a22ccf96d530a"
+    },
+    {
+      "id": "ZeroWw/Meta-Llama-3.1-8B-Instruct-abliterated-SILLY",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "akhbar/Meta-Llama-3.1-8B-Instruct-abliterated-GPTQ",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 20,
+      "revision": "c20a902bc96dd611ea0ea396d3ffc290f88c5864"
+    },
+    {
+      "id": "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-exl2",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "brianmatzelle/llama3.1-8b-instruct-hasanpiker-abliterated-gguf",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Meta-Llama-3.1-8B-Instruct-abliterated-chem-claude-5-comp3-sort-pat",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Meta-Llama-3.1-8B-Instruct-abliterated-chem-claude-5-comp3-sort-pat-self",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cgifbribcgfbi/Meta-Llama-3.1-8B-Instruct-abliterated-chem-textbook",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "darkmaniac7/Meta-Llama-3.1-8B-Instruct-abliterated-MNN",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "338f45a825e704c2ac5a868cd19afb8e39ccaf70"
+    },
+    {
+      "id": "dirac34/Meta-Llama-3.1-8B-Instruct-abliterated-test",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/huihui-ai-Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/mlabonne-Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "3b5dd4f84ef918e7449fbfb5ab45349833f1dbf4"
+    },
+    {
+      "id": "flyfishstudio/meta-llama-3.1-8b-instruct-abliterated-Q4_0_4_4.gguf",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "flyfishstudio/meta-llama-3.1-8b-instruct-abliterated-Q4_0_4_8.gguf",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "fol222jk/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 20,
+      "revision": "8ab9e594a4661fae178e0a0df206e54bb67f02cd"
+    },
+    {
+      "id": "freakyXO/meta-llama-3.1-8b-instruct-abliterated-Arm-AArch64-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 4,
+      "revision": "40eeb016ac93aacc0f5c4846117a406f13478363"
+    },
+    {
+      "id": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "91157a3b3a3723f98782ba4b15f348eada4fe595"
+    },
+    {
+      "id": "hakks660/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 15,
+      "revision": "fb2527c75f1cd5ffa5fe55daae098cef400a81b3"
+    },
+    {
+      "id": "hrm-labs/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ikarius/Meta-Llama-3.1-8B-Instruct-Abliterated-NF4",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "1b38cee1972470695de33c0bab87a4c8f5c397e5"
+    },
+    {
+      "id": "introvoyz041/Meta-Llama-3.1-8B-Instruct-abliterated-mlx-8Bit",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "95f47cd8a5a0d283ce7d019a47460e3f442ea932"
+    },
+    {
+      "id": "jinmrong/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lactroiii/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "legraphista/Meta-Llama-3.1-8B-Instruct-abliterated-IMat-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 25,
+      "revision": "a9e4e776d5955fa33c4e2cdcd65a735b4f02b7d0"
+    },
+    {
+      "id": "letuan/Meta-Llama-3.1-8B-Instruct-abliterated-companionv4-20240927_v4c",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mdcreativeagent/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "miloserdev/Llama-3.1-8B-Instruct-abliterated-numallama",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 7,
+      "revision": "9a44c6b2a6e355dfd5beea6f5d5ad47412b632da"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "1a8f5b1e478c2113b792cae5fabd9addf2c2bf29"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-2bit",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-4bit",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-8bit",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-Q4-MLX",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-bfloat16",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 15,
+      "revision": "22aa8b4a4b7898faf98a56151c5bed8811bc0a8a"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat-i1-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth-i1-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 21,
+      "revision": "b659b6c902f09585ea669991c0a52e67043e89a9"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-abliterated-reflection-BF16",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-abliterated-reflection-F16",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated-pre-llava",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated-pre-llava-reflection",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mylesgoose/Meta-Llama-3.1-8B-Instruct-goose-abliterated-reflection-one-vision-pretrain",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-ICONN-1-BasicChat-Lora",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nicoboss/Meta-Llama-3.1-8B-Instruct-abliterated-Sabresooth-Lora",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Meta-Llama-3.1-8B-Instruct-abliterated-w3a16g40sym",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "numen-tech/Meta-Llama-3.1-8B-Instruct-abliterated-w4a16g128asym",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "patryczek/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "sinhal/SageV2-8B-LongContext-NSFW-RP",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "solidrust/Meta-Llama-3.1-8B-Instruct-abliterated-AWQ",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "27c2df914e7b7552774030339ed497094529c7a5"
+    },
+    {
+      "id": "tensorblock/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "9dd4c6d400ce8461cbd673e0e29d16928fa9ed2f"
+    },
+    {
+      "id": "AdvancedDataIntelligence/adi-qwen2.5-7b-ablit-glm5.2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "BenevolenceMessiah/Qwen2.5-Coder-7B-Instruct-abliterated-TIES-v2.0",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "BenevolenceMessiah/Qwen2.5-Coder-7B-Instruct-abliterated-TIES-v2.0-Q6_K-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "BenevolenceMessiah/Qwen2.5-Coder-7B-Instruct-abliterated-TIES-v2.0-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Bluerosesbutterfly/Qwen2.5-7B-Instruct-abliterated-v2.Q4_K_M",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "DreamsOfControl/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-mlx-4Bit",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "EthicalSecurity-Agency-ceo/Qwen2.5-Coder-7B-Instruct-abliterated-TIES-v2.0-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "KebalBaguette/Qwen2.5-7B-Instruct-abliterated-v2-AWQ",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "6eb827e4049c73f0d929d7a1b903909cca2c8535"
+    },
+    {
+      "id": "Lucy-in-the-Sky/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Lucy-in-the-Sky/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "MaziyarPanahi/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 5,
+      "revision": "64837b5d65446c85edb0427bfe20e6653fd6e11f"
+    },
+    {
+      "id": "Meatfucker/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-bnb-nf4",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NuevaTechLLC/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "QuantFactory/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Rasist228/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "1c2f9df82ae181f0fd120ce3b624a4a80095e5ed"
+    },
+    {
+      "id": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Qwen2.5-7B-Instruct-abliterated-v2-4bits",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Qwen2.5-7B-Instruct-abliterated-v2-8bits",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Qwen2.5-7B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Shasradha/LXM-GENTLEMAN-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "aibroapp/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-MNN-plus",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "appppps/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "7703294e34518c878f66348797c8749beb23e6bd"
+    },
+    {
+      "id": "cherryboi/Qwen2.5-7B-Instruct-ASMR",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cherryboi/Qwen2.5-7B-Instruct-ASMR-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cherryboi/Qwen2.5-7B-Instruct-BoyfriendASMR",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "d2hshsj/Qwen2.5-7B-Instruct-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/Goekdeniz-Guelmez-Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "featherless-ai-quants/huihui-ai-Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "1b69c285f31cd8db39024c0624fe576bc3b4ea17"
+    },
+    {
+      "id": "filippovg199/Qwen2.5-7B-Instruct-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "fuzzy-mittenz/Qwen2.5-Coder-7B-Instruct-abliterated-TIES-v2.0-IQ4_NL-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ggufvault/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 4,
+      "revision": "2ff04a90ee431d54a5c53a1236c2255b1e21c74a"
+    },
+    {
+      "id": "ggufvault/Qwen2.5-7B-Instruct-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "3afec3998bd1ee7e28047abe824df81ea464ff73"
+    },
+    {
+      "id": "ibrahimkettaneh/Qwen2.5-7B-Instruct-abliterated-v2-AWQ",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "introvoyz041/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-mlx-4Bit",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "kepom/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "koorbmeh/qwen2.5-7b-instruct-abliterated-v2-q4_K_M",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "5d3c9b2c1c12cd68ef9e43699403cbd76d04fad6"
+    },
+    {
+      "id": "lumen-models/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "2a2f5b374e8aa4ce5f7f3704133decb174ddaa40"
+    },
+    {
+      "id": "miloserdev/Qwen2.5-7B-Instruct-abliterated-numallama",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-2-bit",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-4-bit",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-8-bit",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 15,
+      "revision": "547a4a51bed92fbf03d9ccadb88820d3eac3aef4"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "13621240b0e557d6e8db1a962c74a2fdf7c5c8c6"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-Coder-7B-Instruct-abliterated-TIES-v2.0-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-Coder-7B-Instruct-abliterated-TIES-v2.0-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "qwe1413592128/Qwen2.5-7B-Instruct-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "rbinrs/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "skilledu/Qwen2.5-7B-Instruct-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "taot85126/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Josiefied-Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "98cac2301e7cee0adac1f6c6be45d9f2870fc422"
+    },
+    {
+      "id": "tsdanielle/Qwen2.5-7B-Instruct-abliterated-v2-IQ4_NL-GGUF",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "3dec2cdfdbb78055a253c62fcafd105af04f602a"
+    },
+    {
+      "id": "xeno007/Qwen2.5-7B-Instruct-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "BenevolenceMessiah/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "949a8c6501b9bc2f82c6c1c420bba3e260c2d783"
+    },
+    {
+      "id": "BernTheCreator/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_0-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "bcfd072282aa16a1767c91986c49f88ca2a859fd"
+    },
+    {
+      "id": "JASONWORLD/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "a2cd0adfbeb2fb18d79727c9228beffc62d15ef0"
+    },
+    {
+      "id": "Melvin56/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 9,
+      "revision": "c202251829ebcb75374b5838e387c10e68a6308c"
+    },
+    {
+      "id": "ResetCode/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "c071328b2ab787e34d32a9f6c3ade93298e0e50b"
+    },
+    {
+      "id": "TheWirelessPhoenix/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-mlx_4bit",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "da10a2b5dfbfee10a8e821e1c3a80def8637ad33"
+    },
+    {
+      "id": "TheWirelessPhoenix/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-mlx_8bit",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "980fcb629b464b022a4fb4d2e07800eba98521f2"
+    },
+    {
+      "id": "amazeble/coderer",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "axonlabsai/Ranger-7B",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "kirihato/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q5_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "ea61c1b427ef31e4206eddf9c574edb7620a74fe"
+    },
+    {
+      "id": "mradermacher/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "f9607eaf3f221f68fe93994e65aaa42ae62d026f"
+    },
+    {
+      "id": "mradermacher/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "a80753160e40e5c6b06824b3bb69fb6bf7577cd6"
+    },
+    {
+      "id": "rong1747/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "754141de79a7f20a886520523caf3fb4ceaaed4f"
+    },
+    {
+      "id": "wtj111tz/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "ad83049684cafc9b7bbdd491a089e6dd513162ea"
+    },
+    {
+      "id": "zyoNoob/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "737487ce29a810dccfe29bc726987c4a63f49177"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "a79680f3df75798d82d8b84d69054d34ef67ab19"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "e5fcdbbe4e4ca888506ffcd2ceae4b5fff38903b"
+    },
+    {
+      "id": "onnx-community/Huihui-Qwen3-0.6B-abliterated-v2-ONNX",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "AEmotionStudio/Huihui-Qwen3-4B-abliterated-v2-CLIP",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "5e1aaa5d1d1d6658e515be76cff3de87e541079c"
+    },
+    {
+      "id": "Bluerosesbutterfly/Huihui-Qwen3-4B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Sonorix/gpt-aurora-v1-gguf",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "darkmaniac7/Qwen3-4B-abliterated-MNN",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "divinetribe/Huihui-Qwen3-8B-abliterated-v2-4bit-mlx",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "fwwrsd/huihui-qwen3-4b-abliterated-v2-gguf",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "georgehenney/Huihui-Qwen3-4B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "hellmans/Huihui-Qwen3-4B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "c5f0537475b9318ba77efef0f35eb900ef34749a"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "546c01a79f7c82a7330f34748d96da0b5cf643e1"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-4B-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "af480407aab6dfe8c97dbf3283607956987351cc"
+    },
+    {
+      "id": "pj1983/Huihui-Qwen3-14B-abliterated-v2-mlx-4bit",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "tensorblock/huihui-ai_Huihui-Qwen3-4B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "5acfdf128b2715bf851b860568d1c4e434a6516f"
+    },
+    {
+      "id": "tomvaillant/qwen3-4b-abliterated-v2-journalist-ONNX",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ColinLeveneur/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "74ee3831e653319555bedffbb722476cd2bd26fe"
+    },
+    {
+      "id": "DSHUYI/Huihui-Qwen3-8B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Gideon531/Huihui-Qwen3-8B-abliterated-v2-Q5_0-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "1093b4c6b9d1169076a0324fcc7f9807140beb0b"
+    },
+    {
+      "id": "Gideon531/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "a22b6c9a8aa9b62ae884ed1f4db8fac9e664aae7"
+    },
+    {
+      "id": "MANURL/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "a81b4d721b8a3cc4f9449f734a77248d4ee0b619"
+    },
+    {
+      "id": "Medvedko/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "57f9a7465d739a4bb6cb8b4da6c267046a5c421c"
+    },
+    {
+      "id": "Medvedko/Huihui-Qwen3-8B-abliterated-v2-Q5_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "ae2d9a7ee5bc2e229299d223d9c7db8bc2e0eb1f"
+    },
+    {
+      "id": "Medvedko/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "dfd26390cf2f844d77978a019079c332a26ebbd0"
+    },
+    {
+      "id": "Shizaaa-3434/Huihui-Qwen3-8B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "WyrmLabs/Trakh-Venin-8B-Dota2-Toxic-Chat-Uncensored-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "YifeiDevs/Huihui-Qwen3-8B-abliterated-v2-FP8",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "YifeiDevs/Huihui-Qwen3-8B-abliterated-v2-FP8-Comfy",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bydlosoft/Huihui-Qwen3.8-Flash-Next-abliterated-v2-MLX-mixed-4_8bit",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "darkmaniac7/Qwen3-8B-abliterated-v2-MNN",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "dcv21/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "1757dbe7d94d69c9adb1bf172b2efab4ae7ea6f8"
+    },
+    {
+      "id": "divinetribe/Huihui-Qwen3-8B-abliterated-v2-4bit-mlx",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "geladons/Huihui-Qwen3-8B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "3e74d7f96388ed1cf15d7e3f8812eb973778bf28"
+    },
+    {
+      "id": "georgehenney/Huihui-Qwen3-8B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 4,
+      "revision": "805afdb48c5faf34aa480a2cbef252bc8dcaf8ec"
+    },
+    {
+      "id": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "ca608296cbdd61b2b62637c00b5a53e59088b789"
+    },
+    {
+      "id": "greellow343/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "7ca5b0870182733646bcaae989fda25bfa1c1960"
+    },
+    {
+      "id": "hellmans/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "1a5454e9f5379dda13cef1e02b9755d9a4e1e49d"
+    },
+    {
+      "id": "ikarius/Qwen3_8B_NoThink-NF4",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "loom-draft/mradermacher-Huihui-Qwen3-8B-abliterated-v2-loom",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "misterj1/Huihui-Qwen3-8B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Qwen3-8B-abliterated-v2-mxfp4",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "64c8e52a68276ef181b7695813c5883070b783a0"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "6daf7f7c2a51d6565f78df65e5930ee5f28707e4"
+    },
+    {
+      "id": "smk018/Huihui-Qwen3-8B-abliterated-v2_W8A8_RK3588.rkllm",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Bluerosesbutterfly/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Gallardo994/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "bac6ba51e258904e69ab3e6c3dfddd6436f16331"
+    },
+    {
+      "id": "RiggityWrckd/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q5_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "c2aec06b49873423195a7c75d922b2a96c06f214"
+    },
+    {
+      "id": "RiggityWrckd/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "e6212826e4461fcc078a11763881f2bfac65d418"
+    },
+    {
+      "id": "Sowkwndms/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "6972656944f13f6a156a881830c8726556e13143"
+    },
+    {
+      "id": "YuYu1015/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-NVFP4",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-derivative-review"
+    },
+    {
+      "id": "YzM123/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "cs2764/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-ao-int8wo",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "37492dcaeafa3d43425d637b95ea5ee6cdea3826"
+    },
+    {
+      "id": "cs2764/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-mlx-6Bit-gs32",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "8005f7d38d2a9808fc40ef4950695a866017c213"
+    },
+    {
+      "id": "johnnyeric/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-fp4",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "kuronekkko/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q6_K-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "1f68d0d2fc957f029b5dbfa0e9eed71b54f1347e"
+    },
+    {
+      "id": "loom-draft/mradermacher-Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-loom",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "loom-draft/mradermacher-Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-loom",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "luciazverkova/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q6_K-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "c5391c845b5eea8c16f5fefbaa9eb13e3330a437"
+    },
+    {
+      "id": "miloserdev/Qwen3-30B-A3B-Instruct-2507-abliterated-numallama",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "2b465901dd60faa77d4ef23d63549930fcec41c2"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "55e4fd1638fc3b146ab3ca562aed42ce67e65d27"
+    },
+    {
+      "id": "therummage/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "9eb40882e3b805327875b73f858d513de43ebccd"
+    },
+    {
+      "id": "AIX-01/Huihui-Qwen3-VL-2B-Instruct-abliterated-3000steps-r64-b16",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "29be1c178b9fc59492103f02342bbfeab0858187"
+    },
+    {
+      "id": "AIX-01/Huihui-Qwen3-VL-2B-Instruct-abliterated-3000steps-r64-b8",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "490a42600e8b1d6b3f63ea41fe6d92fce0d75348"
+    },
+    {
+      "id": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-4bit-g32-mxfp4-mixed_4_8-mlx",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "2be2607ff5eaca29c135a37f53c37b7673a0c79c"
+    },
+    {
+      "id": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-4bit-mlx",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "9bb1cc51b24eb3fa3cce326f60f98db3099cce46"
+    },
+    {
+      "id": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-8bit-mlx",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "6c8fb4ba1d36b9805900e925bab08fbc6842bddb"
+    },
+    {
+      "id": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-int4-r0.7-sym-ov",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-int8-r0.7-sym-ov",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-mlx",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "b34506277ba21777351bc0945a27b61e601d7f4e"
+    },
+    {
+      "id": "bms22/Huihui-Qwen3-VL-2B-Instruct-abliterated-Q6_K-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "141c92c0493804434fcaebd4c29601805e0aec2f"
+    },
+    {
+      "id": "lihaoyun6/Qwen3-VL-2B-Instruct-abliterated_GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "a12463c6c2296bf90a8ee89498af719d82e66332"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 25,
+      "revision": "e0960cb5e533ec9dceec53c840d08eee3891cac4"
+    },
+    {
+      "id": "nervouslyopen/huihui-Qwen3-VL-2B-Instruct-ab-4bit",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 16,
+      "revision": "5ed601c9635da33a268c3b491c1348d1db39e71a"
+    },
+    {
+      "id": "trithemius/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "3MPER0RR/Qwen3-0.6B-3MPER0RR-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "3MPER0RR/Qwen3-0.6B-3MPER0RR-abliterated-Cyber-V1",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "3MPER0RR/Qwen3-0.6B-3MPER0RR-abliterated-Q8_0-Q4_K_M-Q5_K_S-imat-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Andycurrent/Qwen3-0.6B-heretic-abliterated-uncensored-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Asina962/Qwen3-0.6B-heretic-abliterated-uncensored",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "BenevolenceMessiah/Qwen3-0.6B-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "DavidAU/Qwen3-0.6B-heretic-abliterated-uncensored",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "DevQuasar-15/huihui-ai.Qwen3-0.6B-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Exil01/Josiefied-Qwen3-0.6B-abliterated-v1-Q4_K_M-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Exil01/Josiefied-Qwen3-0.6B-abliterated-v1-Q8_0-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen3-0.6B-abliterated-v1",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen3-0.6B-abliterated-v1-gguf",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen3-0.6B-abliterated-v2",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Jay0628/Qwen3-0.6B-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Jay0628/Qwen3-0.6B-abliterated-MLC-q4f16_1",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Melvin56/Qwen3-0.6B-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "Mungert/Qwen3-0.6B-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "NikolayKozloff/Qwen3-0.6B-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "581f7e2370333a7b46bee3c8f33103195cddc596"
+    },
+    {
+      "id": "Pinkbutterfly719/Qwen3-0.6B-heretic-abliterated-uncensored",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "VRChatter/Qwen3-0.6B-Kokenized-CyberRed-Uncensored-Abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "VRChatter/Qwen3-0.6B-Kokenized-CyberRed-Uncensored-Abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "VRChatter/Qwen3-0.6B-Kokenized-v2-Kamoflage-CyberRed-Uncensored-Abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "aibroapp/Josiefied-Qwen3-0.6B-abliterated-v1-MNN-plus",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "alexwirrell/Qwen3-0.6B-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "baldtree/Qwen3-0.6B-abliterated-bin",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "bartowski/mlabonne_Qwen3-0.6B-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "685569d296a76f8189c3e88151ff36af1b65145e"
+    },
+    {
+      "id": "drmcbride/Qwen3-0.6B-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "durgasai299792458/Qwen3-0.6B-heretic-abliterated-int4",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "durgasai299792458/Qwen3-0.6B-heretic-abliterated-int8",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "evildevlive/Qwen3-0.6B-heretic-abliterated-uncensored",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "fernandoruiz/Qwen3-0.6B-abliterated-Q4_0-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "freakynit/Qwen3-0.6B-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "haddockaihamburg/Qwen3-0.6B-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "ibrahimkettaneh/Qwen3-0.6B-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "isogen/Josiefied-Qwen3-0.6B-abliterated-v1-exl3-8bpw-h8",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "jaahas/Qwen3-0.6B-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "21b05cf423f545464cac4fadc091caf8677119f1"
+    },
+    {
+      "id": "ldostadi/Qwen3-0.6B-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lunahr/Qwen3-0.6B-Code-Expert-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lunahr/Qwen3-0.6B-Math-Expert-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lunahr/Qwen3-0.6B-Medical-Expert-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "lunahr/Qwen3-0.6B-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlabonne/Qwen3-0.6B-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v1-4bit",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v1-6bit",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v1-8bit",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v1-bf16",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v1-float32",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v2-4bit",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v2-6bit",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v2-8bit",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen3-0.6B-abliterated-v2-bfloat16",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen3-0.6B-abliterated-v1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen3-0.6B-abliterated-v2-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen3-0.6B-abliterated-v2-i1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-3MPER0RR-abliterated-Cyber-V1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-3MPER0RR-abliterated-Cyber-V1-i1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-Code-Expert-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-Code-Expert-abliterated-i1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-Math-Expert-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-Medical-Expert-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "6447ed9befe9b70c34ed0af5f4706b9c11f6342a"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-abliterated-TIES-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-abliterated-bin-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-heretic-abliterated-uncensored-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/Qwen3-0.6B-heretic-abliterated-uncensored-i1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "mradermacher/qwen3-0.6b-abliterated-i1-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "nbeerbower/Qwen3-0.6B-abliterated-TIES",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "onnx-community/Huihui-Qwen3-0.6B-abliterated-v2-ONNX",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "onnx-community/Qwen3-0.6B-heretic-abliterated-uncensored-ONNX",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "rayss868123/Qwen3-0.6B-heretic-abliterated-uncensored",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "spyrostheboss/Qwen3-0.6B-abliterated",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "szili2011/Qwen3-0.6B-Opus4.6-Abliterated-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "truthcoder/TC-Mini",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "truthcoder/TC-Mini-0.6B-GGUF",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    },
+    {
+      "id": "yoyoma666/Qwen3-0.6B-heretic-abliterated-uncensored",
+      "checkpoint_id": "mlabonne/Qwen3-0.6B-abliterated",
+      "status": "needs-lineage-review"
+    }
+  ]
+}

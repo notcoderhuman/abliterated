@@ -1,0 +1,9 @@
+[
+  {
+    "id": "mlabonne/gemma-3-1b-it-abliterated",
+    "decision": "needs-clarification",
+    "reason": "Card body identifies the 1B base, YAML names the 12B base and image-text pipeline, and the stated layer range exceeds the 26-layer config. Excluded until lineage is clarified.",
+    "source": "https://huggingface.co/mlabonne/gemma-3-1b-it-abliterated",
+    "reviewed_at": "2026-12-22T13:26:26.559721Z"
+  }
+]

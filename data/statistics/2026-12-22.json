@@ -1,0 +1,119 @@
+{
+  "failspy/Llama-3-8B-Instruct-abliterated": {
+    "downloads_30d": 601,
+    "downloads_all_time": null,
+    "likes": 14,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Llama-3-8B-Instruct-abliterated",
+    "retrieved_at": "2026-12-22T13:26:28.114086Z"
+  },
+  "failspy/llama-3-70B-Instruct-abliterated": {
+    "downloads_30d": 9131,
+    "downloads_all_time": null,
+    "likes": 155,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/llama-3-70B-Instruct-abliterated",
+    "retrieved_at": "2026-12-22T13:26:29.037171Z"
+  },
+  "failspy/Codestral-22B-v0.1-abliterated-v3": {
+    "downloads_30d": 8981,
+    "downloads_all_time": null,
+    "likes": 14,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Codestral-22B-v0.1-abliterated-v3",
+    "retrieved_at": "2026-12-22T13:26:29.972968Z"
+  },
+  "failspy/Phi-3-mini-128k-instruct-abliterated-v3": {
+    "downloads_30d": 94,
+    "downloads_all_time": null,
+    "likes": 16,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+    "retrieved_at": "2026-12-22T13:26:30.848521Z"
+  },
+  "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated": {
+    "downloads_30d": 7579,
+    "downloads_all_time": null,
+    "likes": 230,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+    "retrieved_at": "2026-12-22T13:26:31.787986Z"
+  },
+  "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2": {
+    "downloads_30d": 6767,
+    "downloads_all_time": null,
+    "likes": 86,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+    "retrieved_at": "2026-12-22T13:26:32.650976Z"
+  },
+  "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2": {
+    "downloads_30d": 877,
+    "downloads_all_time": null,
+    "likes": 58,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
+    "retrieved_at": "2026-12-22T13:26:33.510240Z"
+  },
+  "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2": {
+    "downloads_30d": 953,
+    "downloads_all_time": null,
+    "likes": 15,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
+    "retrieved_at": "2026-12-22T13:26:34.407275Z"
+  },
+  "huihui-ai/Huihui-Qwen3-4B-abliterated-v2": {
+    "downloads_30d": 2479,
+    "downloads_all_time": null,
+    "likes": 70,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+    "retrieved_at": "2026-12-22T13:26:35.257177Z"
+  },
+  "huihui-ai/Huihui-Qwen3-8B-abliterated-v2": {
+    "downloads_30d": 19498,
+    "downloads_all_time": null,
+    "likes": 103,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+    "retrieved_at": "2026-12-22T13:26:36.135701Z"
+  },
+  "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated": {
+    "downloads_30d": 2584,
+    "downloads_all_time": null,
+    "likes": 42,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+    "retrieved_at": "2026-12-22T13:26:37.002475Z"
+  },
+  "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated": {
+    "downloads_30d": 618,
+    "downloads_all_time": null,
+    "likes": 24,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+    "retrieved_at": "2026-12-22T13:26:38.116029Z"
+  },
+  "mlabonne/Qwen3-0.6B-abliterated": {
+    "downloads_30d": 828,
+    "downloads_all_time": null,
+    "likes": 16,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/mlabonne/Qwen3-0.6B-abliterated",
+    "retrieved_at": "2026-12-22T13:26:39.012825Z"
+  }
+}
