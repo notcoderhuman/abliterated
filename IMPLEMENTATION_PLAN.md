@@ -6,7 +6,7 @@ Owner and maintainer: Ayush Vij (@notcoderhuman).
 
 - [x] Phase 1 initial catalogue foundation: versioned schemas, full taxonomy, paginated discovery, evidence review, model and quantization metadata, statistics, generated catalogue, maintenance workflows and validation. Continuing evidence review remains maintenance work; coverage gaps are documented.
 - [x] Phase 2 initial hardware foundation: 17 sourced component records, runtime constraints, explicit memory methodology and documented absence of physical measurements. Four hardware-data tests passed; coverage gaps remain explicit and manual configuration is required for unlisted components.
-- [ ] Phase 3: conservative compatibility and ranking engine with boundary tests.
+- [x] Phase 3 initial recommendation engine: pure TypeScript, conservative architecture-specific cache calculation, individual GPU allocation, unified/CPU/offload paths, real-variant ranking, dynamic categories and 17 passing boundary tests. Unmeasured speed and unsupported modalities remain Unknown. No Optimal status is emitted without physical evidence.
 - [ ] Phase 4: accessible responsive website consuming the validated dataset.
 - [ ] Phase 5: production build, GitHub publication, Vercel deployment and live verification.
 - [ ] Phase 6: scheduled maintenance and contributor review process.
