@@ -33,6 +33,8 @@ The workspace is an empty Git repository. Node and Python are available. No Git 
 - Phase 1 gate passed: 13 checkpoints, 773 weight configurations, 117 repository inventories checked without unresolved errors, 15 tests passing, schema/relationship validation and byte-reproducible documentation. Found 82 duplicate-content groups; kept alternative sources. No model weights downloaded and no independent verification claimed.
 - Created the public `notcoderhuman/abliterated` repository using the owner's signed-in account.
 - Phase 4 visual review caught three calibration importance-matrix GGUF files incorrectly included as weights. Removed them from the public inventory, preserved their records in `data/sources/excluded-artifacts.json`, and added a collector regression test. Corrected inventory: 770 configurations; discovery still 29,955 candidates and 13 reviewed checkpoints.
+- Phase 4 local gate: production export succeeds; 20 Python tests, 17 engine tests and 6 browser tests pass, including automated light/dark/mobile accessibility checks. Commit `eb04107` records this milestone under the owner's identity.
+- Phase 5 configuration is prepared in `vercel.json` and `docs/deployment.md`. Authenticated Vercel access is unavailable in this chat; production deployment and live verification remain pending. Phase 6 operational validation will follow Phase 5.
 
 ## Phase 4 design additions
 
