@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T13:41:00.020915Z",
+  "at": "2026-12-23T11:29:21.887873Z",
   "entries": [
     {
       "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -2800,14 +2800,14 @@
       "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
       "status": "inventory-collected",
       "variants": 4,
-      "revision": "40eeb016ac93aacc0f5c4846117a406f13478363"
+      "revision": "4d025af8e8bfd8c5dd9d6e50ded77462eba3a8cf"
     },
     {
       "id": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
       "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
       "status": "inventory-collected",
       "variants": 2,
-      "revision": "91157a3b3a3723f98782ba4b15f348eada4fe595"
+      "revision": "c7582741a37c56b05e0aa72260c7cf5652beb09f"
     },
     {
       "id": "hakks660/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
@@ -3204,14 +3204,14 @@
       "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
       "status": "inventory-collected",
       "variants": 4,
-      "revision": "2ff04a90ee431d54a5c53a1236c2255b1e21c74a"
+      "revision": "700e0b9aa1b7fe478a17b2bae922c0a81b144247"
     },
     {
       "id": "ggufvault/Qwen2.5-7B-Instruct-abliterated-v2-i1-GGUF",
       "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
       "status": "inventory-collected",
       "variants": 2,
-      "revision": "3afec3998bd1ee7e28047abe824df81ea464ff73"
+      "revision": "a22f75a7b64b9f3024378bfdb2da35926c42fa21"
     },
     {
       "id": "ibrahimkettaneh/Qwen2.5-7B-Instruct-abliterated-v2-AWQ",
@@ -3658,14 +3658,14 @@
       "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
       "status": "inventory-collected",
       "variants": 4,
-      "revision": "805afdb48c5faf34aa480a2cbef252bc8dcaf8ec"
+      "revision": "049384a71be309abb869ce9ae5cbf8addf3702ac"
     },
     {
       "id": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-i1-GGUF",
       "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
       "status": "inventory-collected",
       "variants": 2,
-      "revision": "ca608296cbdd61b2b62637c00b5a53e59088b789"
+      "revision": "626dd1d5144bd5c0de451cf34ca65d4c0fdb4a3d"
     },
     {
       "id": "greellow343/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF",
@@ -3822,7 +3822,7 @@
       "id": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
       "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
       "status": "inventory-collected",
-      "variants": 24,
+      "variants": 23,
       "revision": "55e4fd1638fc3b146ab3ca562aed42ce67e65d27"
     },
     {
@@ -3907,7 +3907,7 @@
       "id": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF",
       "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
       "status": "inventory-collected",
-      "variants": 25,
+      "variants": 24,
       "revision": "e0960cb5e533ec9dceec53c840d08eee3891cac4"
     },
     {
@@ -3919,7 +3919,7 @@
       "id": "noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF",
       "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
       "status": "inventory-collected",
-      "variants": 16,
+      "variants": 15,
       "revision": "5ed601c9635da33a268c3b491c1348d1db39e71a"
     },
     {
