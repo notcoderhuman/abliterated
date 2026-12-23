@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 from urllib.error import HTTPError
 from scripts.hub import Hub
 from scripts.catalogue import materialize
@@ -9,7 +9,28 @@ from scripts.catalogue import materialize
 
 class RefreshTests(unittest.TestCase):
     def test_retry_after_long_cooldown_is_not_ignored(self):
-        err = HTTPError('https://huggingface.co/api/models', 429, 'Limited', {'Retry-After': '300'}, None)
+        err = HTTPError('https://huggingface.co/api/models', 429, 'Limited', {'Retry-After': '177'}, None)
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.read.return_value = b'[]'
+        response.headers = {}
+        elapsed = []
+
+        def request(*args, **kwargs):
+            if not elapsed:
+                raise err
+            self.assertEqual(sum(elapsed), 177)
+            return response
+
+        with patch('scripts.hub.read', return_value=None), patch('scripts.hub.write'), \
+                patch('scripts.hub.urlopen', side_effect=request) as fetch, \
+                patch('scripts.hub.time.sleep', side_effect=lambda seconds: elapsed.append(seconds) if seconds else None):
+            self.assertEqual(Hub(delay=0).json('https://huggingface.co/api/models'), [])
+            self.assertEqual(fetch.call_count, 2)
+            self.assertTrue(all(seconds <= 30 for seconds in elapsed))
+
+    def test_excessive_cooldown_stops_without_early_retry(self):
+        err = HTTPError('https://huggingface.co/api/models', 429, 'Limited', {'Retry-After': '901'}, None)
         with patch('scripts.hub.read', return_value=None), patch('scripts.hub.urlopen', side_effect=err), patch('scripts.hub.time.sleep'):
             with self.assertRaisesRegex(RuntimeError, 'cooldown'):
                 Hub().get('https://huggingface.co/api/models')

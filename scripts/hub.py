@@ -75,9 +75,16 @@ class Hub:
                         pause = max(0, parsedate_to_datetime(retry).timestamp() - time.time())
                     except (ValueError, TypeError):
                         pass
-                if pause > 60:
+                if pause > 900:
                     raise RuntimeError(f'Server requested {pause:.0f}s cooldown; retry the job later without deleting prior data') from exc
-                time.sleep(pause)
+                # Respect Hub rate-limit windows without one long, silent sleep.
+                # A metadata refresh can exceed the anonymous request allowance.
+                while pause > 0:
+                    if pause > 30:
+                        print(f'Hub cooldown: {pause:.0f}s remaining before retry', flush=True)
+                    interval = min(pause, 30)
+                    time.sleep(interval)
+                    pause -= interval
 
     def json(self, url):
         return json.loads(self.get(url)['text'])
