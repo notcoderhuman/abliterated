@@ -14,10 +14,14 @@ Before proposing changes, the workflow runs the Python catalogue tests, TypeScri
 4. Confirm every refresh validation step passed. Keep unsupported performance and compatibility values Unknown.
 5. Approve and merge the reviewed PR manually, then verify the resulting Vercel deployment. See [deployment checks](deployment.md).
 
-Audit receipts, discovery coverage and available browser failure artifacts are retained for 14 days. A failed source request stops the proposal pipeline; existing production data is preserved. Fix the source or collector issue before rerunning. No model weights or repository-supplied executable code are fetched.
+Audit receipts, discovery coverage and available browser failure artifacts are retained for 14 days. The metadata client honors server cooldowns up to 15 minutes, reports progress in intervals of at most 30 seconds, and makes at most six attempts per request. A failed source request stops the proposal pipeline; existing production data is preserved. Fix the source or collector issue before rerunning. No model weights or repository-supplied executable code are fetched.
 
 ## GitHub configuration
 
-Default workflow-token permissions remain read-only. The refresh workflow explicitly requests contents and pull-request write permissions to publish its branch and draft. GitHub additionally requires the repository's bundled **Allow GitHub Actions to create and approve pull requests** setting for automated draft creation. This workflow contains no approval or merge operation.
+Default workflow-token permissions remain read-only. The refresh workflow explicitly requests contents and pull-request write permissions to publish its branch and draft. GitHub's bundled **Allow GitHub Actions to create and approve pull requests** setting was enabled with the owner's approval on 2026-12-23. This workflow contains no approval or merge operation.
 
-Operational validation status is tracked in [the implementation plan](../IMPLEMENTATION_PLAN.md).
+## Operational validation
+
+On 2026-12-23, [run 51319962515](https://github.com/notcoderhuman/abliterated/actions/runs/51319962515) completed successfully and created [draft PR #1](https://github.com/notcoderhuman/abliterated/pull/1). It confirmed all 117 repository inventories and passed 21 Python, 17 engine and 6 browser tests plus the production build. The client successfully waited through server-requested cooldowns, fixing the failure observed in the preceding run. The workflow was manually dispatched; the weekly cron is configured but its next scheduled execution has not yet occurred.
+
+The proposed refresh records 30,129 discovery candidates, 13 publisher-claimed checkpoints and 770 configurations. It remains unmerged for source review. See [the implementation plan](../IMPLEMENTATION_PLAN.md).

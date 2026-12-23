@@ -9,7 +9,7 @@ Owner and maintainer: Ayush Vij (@notcoderhuman).
 - [x] Phase 3 initial recommendation engine: pure TypeScript, conservative architecture-specific cache calculation, individual GPU allocation, unified/CPU/offload paths, real-variant ranking, dynamic categories and 17 passing boundary tests. Unmeasured speed and unsupported modalities remain Unknown. No Optimal status is emitted without physical evidence.
 - [x] Phase 4 initial website: 167 static pages, original branding, responsive light/dark UI, accessible Radix comparison dialog, local hardware analysis and real file inventories. Production build, browser behavior and automated WCAG A/AA checks pass. Chromium tested; physical inference and broader browser certification remain outside the current evidence.
 - [x] Phase 5: production build, GitHub publication, Vercel deployment and live verification. Public production domain: https://abliterated-forge.vercel.app/.
-- [ ] Phase 6: scheduled maintenance and contributor review process.
+- [x] Phase 6: weekly maintenance and contributor review process. Manual end-to-end execution of the scheduled workflow passed and opened draft PR #1; future scheduled executions remain subject to source availability.
 
 ## Decisions
 
@@ -35,6 +35,7 @@ The workspace is an empty Git repository. Node and Python are available. No Git 
 - Phase 4 visual review caught three calibration importance-matrix GGUF files incorrectly included as weights. Removed them from the public inventory, preserved their records in `data/sources/excluded-artifacts.json`, and added a collector regression test. Corrected inventory: 770 configurations; discovery still 29,955 candidates and 13 reviewed checkpoints.
 - Phase 4 local gate: production export succeeds; 20 Python tests, 17 engine tests and 6 browser tests pass, including automated light/dark/mobile accessibility checks. Commit `eb04107` records this milestone under the owner's identity.
 - Phase 5 gate passed on 2026-12-23: deployment `bf1b29f` reached Ready, all six live browser tests passed, and 168 route checks passed (166 content routes plus two expected 404 responses). The original SVG and full 770-configuration inventory match the repository. Cleared Vercel's persisted output-directory override through `vercel.json`; documented repeatable live checks.
+- Phase 6 gate passed on 2026-12-23: [refresh run 51319962515](https://github.com/notcoderhuman/abliterated/actions/runs/51319962515) honored Hugging Face cooldowns, confirmed 117 repository inventories with zero unresolved checks, passed 21 Python, 17 engine and 6 browser tests, and opened [draft PR #1](https://github.com/notcoderhuman/abliterated/pull/1). The proposal contains 30,129 candidates, 13 publisher-claimed checkpoints, 770 configurations and no independent-verification claims. It remains unmerged for source review. The owner's approved GitHub permission change enables draft creation; default token permissions remain read-only.
 
 ## Phase 4 design additions
 
