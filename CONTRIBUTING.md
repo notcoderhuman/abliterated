@@ -9,3 +9,5 @@ Candidate discovery never implies acceptance. A reviewer must inspect the eviden
 Run `python -m scripts.validate`, `python -m unittest discover -s tests -v`, and `python -m scripts.generate`. Generated README/category changes must accompany dataset changes. Include source refresh timestamps. Keep unknown values null. Do not commit weights, secrets, caches or remotely fetched executable code.
 
 To refresh discovery, run `python -m scripts.discover`. To refresh reviewed snapshots, run `python -m scripts.catalogue collect`; newly changed source revisions require new review. Run `python -m scripts.catalogue conversions` for conversion proposals. Review the audit, then validate and regenerate. Submit a pull request; automation does not approve evidence or merge changes.
+
+The weekly automation and review procedure are documented in [catalogue maintenance](docs/maintenance.md). Refresh proposals must pass catalogue, engine, production-build and browser checks before merge.
