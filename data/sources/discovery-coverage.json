@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-22T13:21:55.243460Z",
+  "started_at": "2026-12-23T11:23:14.213987Z",
   "queries": [
     {
       "query": {
         "search": "abliterated"
       },
       "pages": 22,
-      "observations": 10815,
+      "observations": 10866,
       "complete": true,
       "error": null
     },
@@ -24,7 +24,7 @@
         "search": "heretic"
       },
       "pages": 18,
-      "observations": 8924,
+      "observations": 8930,
       "complete": true,
       "error": null
     },
@@ -51,7 +51,7 @@
         "filter": "abliterated"
       },
       "pages": 35,
-      "observations": 17177,
+      "observations": 17284,
       "complete": true,
       "error": null
     },
@@ -60,7 +60,7 @@
         "filter": "abliteration"
       },
       "pages": 4,
-      "observations": 1895,
+      "observations": 1913,
       "complete": true,
       "error": null
     },
@@ -69,7 +69,7 @@
         "filter": "heretic"
       },
       "pages": 17,
-      "observations": 8387,
+      "observations": 8398,
       "complete": true,
       "error": null
     },
@@ -102,8 +102,9 @@
     }
   ],
   "scope": "Configured public Hub searches, tags and publishers; not exhaustive.",
-  "finished_at": "2026-12-22T13:24:52.206573Z",
-  "unique_candidates": 29955,
-  "observations": 50854,
-  "overlapping_observations": 20899
+  "finished_at": "2026-12-23T11:24:52.110840Z",
+  "unique_candidates": 30129,
+  "observations": 51047,
+  "unique_candidates_observed": 30090,
+  "overlapping_observations": 20957
 }

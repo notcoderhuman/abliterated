@@ -202,15 +202,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 8981,
+      "downloads_30d": 8956,
       "downloads_all_time": null,
       "likes": 14,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/Codestral-22B-v0.1-abliterated-v3",
-      "retrieved_at": "2026-12-22T13:26:29.972968Z"
+      "retrieved_at": "2026-12-23T11:24:54.434345Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:45.787760Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:54.096884Z",
     "notes": []
   },
   {
@@ -407,15 +407,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 601,
+      "downloads_30d": 606,
       "downloads_all_time": null,
       "likes": 14,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/Llama-3-8B-Instruct-abliterated",
-      "retrieved_at": "2026-12-22T13:26:28.114086Z"
+      "retrieved_at": "2026-12-23T11:24:53.002063Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:22:36.213455Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:52.657521Z",
     "notes": []
   },
   {
@@ -614,15 +614,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 94,
+      "downloads_30d": 96,
       "downloads_all_time": null,
       "likes": 16,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/Phi-3-mini-128k-instruct-abliterated-v3",
-      "retrieved_at": "2026-12-22T13:26:30.848521Z"
+      "retrieved_at": "2026-12-23T11:24:55.125758Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:47.709243Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:54.787968Z",
     "notes": []
   },
   {
@@ -819,15 +819,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 9131,
+      "downloads_30d": 9111,
       "downloads_all_time": null,
       "likes": 155,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/llama-3-70B-Instruct-abliterated",
-      "retrieved_at": "2026-12-22T13:26:29.037171Z"
+      "retrieved_at": "2026-12-23T11:24:53.749985Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:44.015129Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:53.400068Z",
     "notes": []
   },
   {
@@ -1024,15 +1024,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 877,
+      "downloads_30d": 873,
       "downloads_all_time": null,
       "likes": 58,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
-      "retrieved_at": "2026-12-22T13:26:33.510240Z"
+      "retrieved_at": "2026-12-23T11:24:57.222816Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:51.364994Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:56.891958Z",
     "notes": []
   },
   {
@@ -1229,15 +1229,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 953,
+      "downloads_30d": 915,
       "downloads_all_time": null,
       "likes": 15,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
-      "retrieved_at": "2026-12-22T13:26:34.407275Z"
+      "retrieved_at": "2026-12-23T11:24:57.920019Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:53.211810Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:57.577928Z",
     "notes": []
   },
   {
@@ -1436,15 +1436,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 2584,
+      "downloads_30d": 2558,
       "downloads_all_time": null,
       "likes": 42,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
-      "retrieved_at": "2026-12-22T13:26:37.002475Z"
+      "retrieved_at": "2026-12-23T11:24:59.969999Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:59.415186Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:59.626693Z",
     "notes": []
   },
   {
@@ -1641,15 +1641,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 2479,
+      "downloads_30d": 2373,
       "downloads_all_time": null,
-      "likes": 70,
+      "likes": 71,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
-      "retrieved_at": "2026-12-22T13:26:35.257177Z"
+      "retrieved_at": "2026-12-23T11:24:58.603852Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:54.979944Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:58.269965Z",
     "notes": []
   },
   {
@@ -1846,15 +1846,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 19498,
+      "downloads_30d": 19420,
       "downloads_all_time": null,
       "likes": 103,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
-      "retrieved_at": "2026-12-22T13:26:36.135701Z"
+      "retrieved_at": "2026-12-23T11:24:59.279709Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:56.762156Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:58.945206Z",
     "notes": []
   },
   {
@@ -2052,15 +2052,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 618,
+      "downloads_30d": 612,
       "downloads_all_time": null,
       "likes": 24,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
-      "retrieved_at": "2026-12-22T13:26:38.116029Z"
+      "retrieved_at": "2026-12-23T11:25:00.673934Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:24:01.195575Z",
+    "metadata_retrieved_at": "2026-12-23T11:25:00.329077Z",
     "notes": [
       "Only the text component was ablated; vision-component behavior was not independently evaluated."
     ]
@@ -2273,15 +2273,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 6767,
+      "downloads_30d": 6833,
       "downloads_all_time": null,
       "likes": 86,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
-      "retrieved_at": "2026-12-22T13:26:32.650976Z"
+      "retrieved_at": "2026-12-23T11:24:56.536838Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:23:49.523055Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:56.199170Z",
     "notes": []
   },
   {
@@ -2478,15 +2478,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 7579,
+      "downloads_30d": 6667,
       "downloads_all_time": null,
       "likes": 230,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
-      "retrieved_at": "2026-12-22T13:26:31.787986Z"
+      "retrieved_at": "2026-12-23T11:24:55.827462Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:22:38.464477Z",
+    "metadata_retrieved_at": "2026-12-23T11:24:55.491583Z",
     "notes": []
   },
   {
@@ -2683,15 +2683,15 @@
     },
     "benchmarks": [],
     "statistics": {
-      "downloads_30d": 828,
+      "downloads_30d": 814,
       "downloads_all_time": null,
       "likes": 16,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/mlabonne/Qwen3-0.6B-abliterated",
-      "retrieved_at": "2026-12-22T13:26:39.012825Z"
+      "retrieved_at": "2026-12-23T11:25:01.393157Z"
     },
-    "metadata_retrieved_at": "2026-12-22T13:24:04.847125Z",
+    "metadata_retrieved_at": "2026-12-23T11:25:01.040369Z",
     "notes": []
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T13:42:59.150428Z",
+  "at": "2026-12-23T11:32:46.638137Z",
   "method": "revision-pinned API inventory; no weight payload downloaded",
   "results": [
     {
@@ -368,42 +368,42 @@
     },
     {
       "repository": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-GGUF",
-      "revision": "805afdb48c5faf34aa480a2cbef252bc8dcaf8ec",
+      "revision": "049384a71be309abb869ce9ae5cbf8addf3702ac",
       "checked_files": 4,
       "status": "inventory-confirmed",
       "mismatches": []
     },
     {
       "repository": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-i1-GGUF",
-      "revision": "ca608296cbdd61b2b62637c00b5a53e59088b789",
+      "revision": "626dd1d5144bd5c0de451cf34ca65d4c0fdb4a3d",
       "checked_files": 2,
       "status": "inventory-confirmed",
       "mismatches": []
     },
     {
       "repository": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
-      "revision": "40eeb016ac93aacc0f5c4846117a406f13478363",
+      "revision": "4d025af8e8bfd8c5dd9d6e50ded77462eba3a8cf",
       "checked_files": 4,
       "status": "inventory-confirmed",
       "mismatches": []
     },
     {
       "repository": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
-      "revision": "91157a3b3a3723f98782ba4b15f348eada4fe595",
+      "revision": "c7582741a37c56b05e0aa72260c7cf5652beb09f",
       "checked_files": 2,
       "status": "inventory-confirmed",
       "mismatches": []
     },
     {
       "repository": "ggufvault/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
-      "revision": "2ff04a90ee431d54a5c53a1236c2255b1e21c74a",
+      "revision": "700e0b9aa1b7fe478a17b2bae922c0a81b144247",
       "checked_files": 4,
       "status": "inventory-confirmed",
       "mismatches": []
     },
     {
       "repository": "ggufvault/Qwen2.5-7B-Instruct-abliterated-v2-i1-GGUF",
-      "revision": "3afec3998bd1ee7e28047abe824df81ea464ff73",
+      "revision": "a22f75a7b64b9f3024378bfdb2da35926c42fa21",
       "checked_files": 2,
       "status": "inventory-confirmed",
       "mismatches": []
@@ -628,7 +628,7 @@
     {
       "repository": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
       "revision": "55e4fd1638fc3b146ab3ca562aed42ce67e65d27",
-      "checked_files": 24,
+      "checked_files": 23,
       "status": "inventory-confirmed",
       "mismatches": []
     },
@@ -670,7 +670,7 @@
     {
       "repository": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF",
       "revision": "e0960cb5e533ec9dceec53c840d08eee3891cac4",
-      "checked_files": 25,
+      "checked_files": 24,
       "status": "inventory-confirmed",
       "mismatches": []
     },
@@ -747,7 +747,7 @@
     {
       "repository": "noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF",
       "revision": "5ed601c9635da33a268c3b491c1348d1db39e71a",
-      "checked_files": 16,
+      "checked_files": 15,
       "status": "inventory-confirmed",
       "mismatches": []
     },
