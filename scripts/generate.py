@@ -40,7 +40,7 @@ def generate():
     lines = ['![Abliterated Forge](assets/abliterated-forge.svg)', '', '# Abliterated Forge', '', '**Discover. Compare. Run.**', '',
         'An evidence-led catalogue of locally downloadable, weight-abliterated AI checkpoints and their published conversions.', '',
         '**Creator and maintainer: Ayush Vij ([@notcoderhuman](https://github.com/notcoderhuman)).**', '',
-        '> Initial research catalogue with a static website and conservative, browser-local hardware estimates. Production deployment is pending. Publisher claims are not independent verification.', '',
+        '> [Explore Abliterated Forge](https://abliterated-forge.vercel.app/) — an initial research catalogue with conservative, browser-local hardware estimates. Publisher claims are not independent verification.', '',
         f'**{counts["candidates"]:,} candidates discovered · {counts["checkpoints"]} reviewed checkpoints · {counts["variants"]} available weight configurations · {counts["categories_populated"]}/{len(categories)} categories populated**', '',
         f'Independent verification: **{counts["independently_verified"]}**. Publisher-claimed: **{counts["publisher_claimed"]}**. Statistics snapshot: `{counts["snapshot_at"]}`.', '',
         '## Contents', '', '[Inclusion policy](#inclusion-policy) · [Catalogue](#catalogue) · [Categories](#categories) · [Most downloaded](#most-downloaded) · [Recently added](#recently-added) · [Hardware](#hardware) · [Contribute](#contribute)', '',

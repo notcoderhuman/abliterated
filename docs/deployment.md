@@ -1,23 +1,28 @@
 # Deployment
 
-## Prepared configuration
+Production: [Abliterated Forge](https://abliterated-forge.vercel.app/).
 
-Import the existing `notcoderhuman/abliterated` GitHub repository into the owner's Vercel account. Use project name `abliterated-forge`, root directory `.`, production branch `main`, Node.js 24, and the committed `vercel.json`. The project uses Next.js with `output: 'export'`; `npm run build` prepares catalogue assets and emits `out/`. No application secrets or paid AI APIs are required.
+The Vercel project `abliterated-forge` uses the `notcoderhuman/abliterated` GitHub repository, production branch `main`, root directory `.`, and Node.js 24. Git pushes to `main` deploy automatically. No application secrets or paid AI APIs are required.
 
-Use the Git integration so reviewed changes on `main` produce deployments. Keep catalogue refresh pull requests as drafts until source changes are reviewed and all validation jobs pass. Do not replace the canonical dataset with browser-generated outputs.
+The committed `vercel.json` selects Next.js and explicitly sets `outputDirectory` to `null`. This resets a persisted dashboard override: setting it to `out` prevents the Next.js adapter from finding its build manifests. Next.js detects `output: 'export'` and publishes the static export itself.
 
-## Live validation after account access
+## Production validation
 
-Record the assigned production URL and deployment commit, then verify:
+Commit `bf1b29f77a419640a17f4de2286da42265e477e0` reached Ready on 2026-12-23. All six browser tests passed against the public domain, covering search, comparison, pinned downloads, local hardware estimates, mobile behavior, themes, reduced motion, error feedback and automated WCAG A/AA checks. Hardware analysis sent no POST requests.
 
-1. Home, model details, nested categories, quantizations and methodology return successful responses, while unknown routes return 404.
-2. The original SVG and lazy `/data/` inventories load on the production domain.
-3. Search, comparison, mobile layout, theme persistence and local hardware estimates behave as in the production-export tests.
-4. Revision-pinned download links remain external Hugging Face links, and no hardware values are submitted to a backend.
-5. The Vercel project points to the intended GitHub repository and `main` branch. Update README and project links only after the production URL is verified.
+The route audit checks every locally exported page, expects 404 for the exported error page and an unknown route, and compares the deployed SVG and full variant inventory with the repository. The deployment contains 166 content routes and a 404 page, with 770 configurations. Publisher claims remain distinct from independent verification.
 
-## Current access blocker
+To repeat after a local production build:
 
-The production export and local tests pass, but deployment has not been attempted with an authenticated account. This chat's local browser reports access unavailable; no Vercel CLI login or deployment token was found in the standard CLI locations/environment. Connect Vercel or enable the owner's signed-in browser to complete Phase 5. Never commit credentials or paste tokens into project files.
+```powershell
+python -m scripts.check_deployment
+$env:FORGE_BASE_URL='https://abliterated-forge.vercel.app'
+npm run test:web
+Remove-Item Env:FORGE_BASE_URL
+```
 
-Phase 6 operational validation remains pending after deployment. A weekly refresh workflow and contributor process already exist, but a successful scheduled production refresh and draft-PR creation have not yet been observed. GitHub's repository setting must permit Actions to create pull requests for the existing workflow to finish its proposal step.
+Without `FORGE_BASE_URL`, browser tests start the local static server. These checks read public content and do not download model weights.
+
+## Maintenance
+
+Keep catalogue refresh pull requests as drafts until source changes are reviewed and all validation jobs pass. Automation does not approve new evidence or merge changes. Phase 6 operational validation is tracked in `IMPLEMENTATION_PLAN.md`.
