@@ -4,15 +4,15 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-No qualifying checkpoints have been accepted into this category in the current review. This is a coverage gap, not proof that none exist.
-
 ## Audio generation
 
 No reviewed qualifying checkpoint currently recorded.
 
 ## Audio understanding
 
-No reviewed qualifying checkpoint currently recorded.
+| Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
+|---|---:|---|---|---:|---:|---:|
+| [huihui-ai/Phi-4-multimodal-instruct-abliterated](https://huggingface.co/huihui-ai/Phi-4-multimodal-instruct-abliterated) | 5.57B | [publisher-claimed](https://huggingface.co/huihui-ai/Phi-4-multimodal-instruct-abliterated/blob/df976f2c7354ad9a7a1099a3655400c7662e7004/README.md) | Safetensors | 11.07–11.07 GiB | 108 | 31 |
 
 ## Text-to-speech
 
@@ -20,7 +20,9 @@ No reviewed qualifying checkpoint currently recorded.
 
 ## Speech-to-text
 
-No reviewed qualifying checkpoint currently recorded.
+| Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
+|---|---:|---|---|---:|---:|---:|
+| [huihui-ai/Phi-4-multimodal-instruct-abliterated](https://huggingface.co/huihui-ai/Phi-4-multimodal-instruct-abliterated) | 5.57B | [publisher-claimed](https://huggingface.co/huihui-ai/Phi-4-multimodal-instruct-abliterated/blob/df976f2c7354ad9a7a1099a3655400c7662e7004/README.md) | Safetensors | 11.07–11.07 GiB | 108 | 31 |
 
 ## Speech translation
 

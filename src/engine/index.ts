@@ -100,11 +100,7 @@ export type Profile = {
   gpuOffload?: "auto" | "never";
 };
 export type Status =
-  | "Optimal"
-  | "Good"
-  | "Workable"
-  | "Incompatible"
-  | "Unknown";
+  "Optimal" | "Good" | "Workable" | "Incompatible" | "Unknown";
 /** Explainable compatibility class, separate from (unmeasured) performance. */
 export type Fit =
   | "fits-gpu"
@@ -534,7 +530,9 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
     );
   out.ramGiB = host + p.osReserveGiB;
   const fraction =
-    rt.estimator === "preallocating-server" ? (rt.gpu_memory_fraction ?? 0.9) : 1;
+    rt.estimator === "preallocating-server"
+      ? (rt.gpu_memory_fraction ?? 0.9)
+      : 1;
   const capacities = p.gpus.map((g) =>
     Math.max(0, g.vramGiB * fraction - p.gpuReserveGiB),
   );
@@ -734,7 +732,8 @@ export function rank(
             (bits >= 4 && bits <= 6 ? 12 : 0) +
             Math.min(bits, 8) +
             headroom * 10 +
-            evidence) + native * 2;
+            evidence) +
+      native * 2;
     results.push({
       model,
       variant,

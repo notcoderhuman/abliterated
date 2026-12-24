@@ -21,11 +21,19 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: python -m pip install -r requirements.txt
+      - name: Restore immutable metadata cache
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: .cache
+          key: hub-metadata-${{ github.run_id }}
+          restore-keys: hub-metadata-
       - run: python -m scripts.discover
       - name: Resume candidate source inspection
-        run: python -m scripts.review_candidates --seconds 300
+        run: python -m scripts.review_candidates --seconds 2400 --workers 8
+      - name: Rule-assisted proposals (not applied automatically)
+        run: python -m scripts.propose_reviews
       - run: python -m scripts.catalogue collect
-      - run: python -m scripts.catalogue conversions
+      - run: python -m scripts.catalogue conversions --resume --snapshot
       - run: python -m scripts.duplicates
       - run: python -m scripts.audit_links
       - run: python -m scripts.validate
@@ -67,6 +75,7 @@ jobs:
             data/sources/*audit.json
             data/sources/discovery-coverage.json
             data/sources/candidate-progress.json
+            data/sources/review-proposals.json
             data/candidates/review-decisions.json
             test-results/
           retention-days: 14

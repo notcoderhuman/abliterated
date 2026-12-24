@@ -106,6 +106,46 @@ test("CPU recommendations run locally and unsupported runtime is honest", async 
   expect(outgoing).toEqual([]);
 });
 
+test("documented GPU analysis explains fit classes and runtime limits", async ({
+  page,
+}) => {
+  await page.goto("/hardware/");
+  const component = page.getByLabel("Find a documented component");
+  await expect(component).toBeEnabled();
+  await component.fill("GeForce RTX 4060 · 8 GB");
+  await expect(page.getByLabel("GPU 1 VRAM · GiB")).toHaveValue("8");
+  await expect(page.getByLabel("KV cache precision")).toBeVisible();
+  await expect(page.getByLabel("Concurrent sequences")).toHaveValue("1");
+  await page
+    .getByRole("checkbox", { name: /My runtime lists this backend/ })
+    .check();
+  await page
+    .getByRole("button", { name: "Find models for your hardware" })
+    .click();
+  await expect(
+    page.getByText("Analysis complete", { exact: false }),
+  ).toBeVisible();
+  await expect(
+    page
+      .locator(".model-table td small", {
+        hasText:
+          /Fits entirely on GPU|Fits with CPU offloading|Memory constrained/,
+      })
+      .first(),
+  ).toBeVisible();
+  await page.getByLabel("GPU offloading").selectOption("never");
+  await page.getByLabel("Inference runtime").selectOption("vllm");
+  await page
+    .getByRole("checkbox", { name: /My runtime lists this backend/ })
+    .check();
+  await page
+    .getByRole("button", { name: "Find models for your hardware" })
+    .click();
+  await expect(
+    page.locator(".model-table td small", { hasText: /GGUF ·/ }),
+  ).toHaveCount(0);
+});
+
 test("detail loads canonical inventory and revision pinned download links", async ({
   page,
 }) => {
@@ -154,7 +194,7 @@ test("mobile, reduced motion, saved setup and errors", async ({ page }) => {
   await expect(
     page.getByLabel("System RAM · GiB", { exact: true }),
   ).toHaveValue("24");
-  await page.route("**/data/variants.json", (r) =>
+  await page.route("**/data/variants-index.json", (r) =>
     r.fulfill({ status: 503, body: "unavailable" }),
   );
   await page

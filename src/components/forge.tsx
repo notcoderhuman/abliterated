@@ -2263,40 +2263,40 @@ function VariantTable({ items }: { items: Variant[] }) {
                       </a>
                     </small>
                   ) : (
-                  <details>
-                    <summary>
-                      <FlowNumber value={v.files.length} /> weight file
-                      {v.files.length === 1 ? "" : "s"} · exact links
-                    </summary>
-                    <ul>
-                      {v.files.map((f) => (
-                        <li key={f.url}>
-                          <a href={f.url}>{f.path}</a>
-                          <small>
-                            <FlowMemory
-                              value={
-                                f.size_bytes === null
-                                  ? null
-                                  : f.size_bytes / GiB
-                              }
-                            />
-                          </small>
-                        </li>
-                      ))}
-                    </ul>
-                    {v.companion_files.length > 0 && (
-                      <p>
-                        <FlowNumber value={v.companion_files.length} />{" "}
-                        companion files are listed in the pinned repository.
-                      </p>
-                    )}
-                    {v.optional_projector_files.length > 0 && (
-                      <p>
-                        Projector files also exist; choose the image-input
-                        workload in the hardware finder to include them.
-                      </p>
-                    )}
-                  </details>
+                    <details>
+                      <summary>
+                        <FlowNumber value={v.files.length} /> weight file
+                        {v.files.length === 1 ? "" : "s"} · exact links
+                      </summary>
+                      <ul>
+                        {v.files.map((f) => (
+                          <li key={f.url}>
+                            <a href={f.url}>{f.path}</a>
+                            <small>
+                              <FlowMemory
+                                value={
+                                  f.size_bytes === null
+                                    ? null
+                                    : f.size_bytes / GiB
+                                }
+                              />
+                            </small>
+                          </li>
+                        ))}
+                      </ul>
+                      {v.companion_files.length > 0 && (
+                        <p>
+                          <FlowNumber value={v.companion_files.length} />{" "}
+                          companion files are listed in the pinned repository.
+                        </p>
+                      )}
+                      {v.optional_projector_files.length > 0 && (
+                        <p>
+                          Projector files also exist; choose the image-input
+                          workload in the hardware finder to include them.
+                        </p>
+                      )}
+                    </details>
                   )}
                 </td>
                 <td>

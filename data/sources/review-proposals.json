@@ -1,0 +1,1379 @@
+{
+  "generated_at": "2026-12-24T13:33:04.150821Z",
+  "rules_version": "rule-assisted:v1",
+  "proposed_acceptances": 47,
+  "decisions": {
+    "conflicting-evidence": 349,
+    "conversion-lineage": 346,
+    "insufficient-evidence": 5600,
+    "needs-derivative-review": 1676,
+    "needs-lineage-review": 4116,
+    "needs-manual-review": 19,
+    "needs-modality-review": 104,
+    "rejected": 1318
+  },
+  "reason_codes": {
+    "adapter-not-checkpoint": 837,
+    "ambiguous-base": 408,
+    "conversion-of-accepted": 346,
+    "conversion-parent-not-accepted": 3704,
+    "harmful-purpose-branding": 19,
+    "lineage-conflict": 349,
+    "merge-derivative": 661,
+    "merge-mentioned": 54,
+    "modality-needs-review": 104,
+    "no-method-statement": 3929,
+    "no-model-card": 1671,
+    "no-original-weights": 4,
+    "opposite-modification": 15,
+    "training-claimed": 961,
+    "unsupported-distribution": 466
+  },
+  "anchor_types": {
+    "creation-statement": 38,
+    "version-of-base": 7,
+    "refusal-direction": 2
+  },
+  "proposals": [
+    {
+      "id": "aiartorious/Huihui-MiniCPM5-1B-abliterated",
+      "revision": "03dba695aed30f53eb3f33127fdb81582e468277",
+      "base_model": "openbmb/MiniCPM5-1B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [openbmb/MiniCPM5-1B](https://huggingface.co/openbmb/MiniCPM5-1B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:02.506243Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/aiartorious/Huihui-MiniCPM5-1B-abliterated/blob/03dba695aed30f53eb3f33127fdb81582e468277/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "Bahushruth/GLM-5.2-FP8-abliterated",
+      "revision": "baf9b7d00a8c069b736c8eafddec7fa86b2a0231",
+      "base_model": "zai-org/GLM-5.2-FP8",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "Uncensored version of [GLM-5.2](https://huggingface.co/zai-org/GLM-5.2-FP8) with refusal behavior removed via **abliteration**.",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:33:03.241202Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/Bahushruth/GLM-5.2-FP8-abliterated/blob/baf9b7d00a8c069b736c8eafddec7fa86b2a0231/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "cbrigance/Qwen3-0.6B-heretic-FP8",
+      "revision": "6f2b77a110638c792efe3d4fe3a21ba4f68a958a",
+      "base_model": "Qwen/Qwen3-0.6B",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "produced with [heretic-llm](https://github.com/p-e-w/heretic) using directional ablation of the",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.294019Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/cbrigance/Qwen3-0.6B-heretic-FP8/blob/6f2b77a110638c792efe3d4fe3a21ba4f68a958a/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "coder3101/Big-Tiger-Gemma-27B-v3-heretic",
+      "revision": "3ae5ad53ede22a850396c6733b4c5743f201de65",
+      "base_model": "TheDrummer/Big-Tiger-Gemma-27B-v3",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [TheDrummer/Big-Tiger-Gemma-27B-v3](https://huggingface.co/TheDrummer/Big-Tiger-Gemma-27B-v3), made using [Heretic](https://github.com/p-e-w/heretic) v1.1.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:02.077690Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic/blob/3ae5ad53ede22a850396c6733b4c5743f201de65/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2",
+      "revision": "6df87952dacc15f667fac645cd6efc946d340b4e",
+      "base_model": "TheDrummer/Big-Tiger-Gemma-27B-v3",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [TheDrummer/Big-Tiger-Gemma-27B-v3](https://huggingface.co/TheDrummer/Big-Tiger-Gemma-27B-v3), made using [Heretic](https://github.com/p-e-w/heretic) v1.1.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:01.786168Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2/blob/6df87952dacc15f667fac645cd6efc946d340b4e/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "distributedcognition/MiniCPM-V-4.7-35B-A3B-abliterated",
+      "revision": "eb7fc756759fe54716c535128d6bf6d839dc2d8a",
+      "base_model": "openbmb/MiniCPM-V-4.7-35B-A3B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "Abliterated variant of [`openbmb/MiniCPM-V-4.7-35B-A3B`](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B): MiniCPM-V-4.7, the 35B A3B vision-language model. Same measured-direction, norm-preserving writer-level method on the text stack; the vision tower is untouched.",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:33:03.264048Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/distributedcognition/MiniCPM-V-4.7-35B-A3B-abliterated/blob/eb7fc756759fe54716c535128d6bf6d839dc2d8a/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "duggle1993/Qwen2.5-Coder-32B-Instruct-abliterated",
+      "revision": "a1f77c3370b7cfe48ad44534c233a75a9a7933c1",
+      "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen2.5-Coder-32B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.320015Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/duggle1993/Qwen2.5-Coder-32B-Instruct-abliterated/blob/a1f77c3370b7cfe48ad44534c233a75a9a7933c1/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        },
+        {
+          "category": "coding",
+          "subcategory": "code-generation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/duggle1993/Qwen2.5-Coder-32B-Instruct-abliterated/blob/a1f77c3370b7cfe48ad44534c233a75a9a7933c1/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "EvilScript/DFM-Mimir-v1.8-Mini-Helpful-heretic",
+      "revision": "af2399dadbe4bc25af5609125e6a1beadebca999",
+      "base_model": "danish-foundation-models/DFM-Mimir-v1.8-Mini-Helpful",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "[DFM-Mimir-v1.8-Mini-Helpful](https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.8-Mini-Helpful) without most of its refusals, made with [Heretic](https://github.com/Vinay-Umrethe/heretic). Heretic did not work on HRM-Text models, so I [fixed it](https://github.com/Vinay-Umrethe/heretic/pull/26).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.329690Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/EvilScript/DFM-Mimir-v1.8-Mini-Helpful-heretic/blob/af2399dadbe4bc25af5609125e6a1beadebca999/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "grayarea/gemma-3-27b-it-heretic-v1.2",
+      "revision": "69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43",
+      "base_model": "google/gemma-3-27b-it",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "**This is a decensored version of gemma-3-27b-it, made using Heretic v1.2.0 focusing on zero refusals with low KL divergence**",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.084019Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/grayarea/gemma-3-27b-it-heretic-v1.2/blob/69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "grayarea/gemma-3-4b-it-heretic-v1.2",
+      "revision": "bace375a3e28bd9c38e9b9bbba6b36eeb353e830",
+      "base_model": "google/gemma-3-4b-it",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "**This is a decensored version of [gemma-3-4b-it](https://huggingface.co/google/gemma-3-4b-it), made using [Heretic](https://github.com/p-e-w/heretic) v1.2.0**",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.910998Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/grayarea/gemma-3-4b-it-heretic-v1.2/blob/bace375a3e28bd9c38e9b9bbba6b36eeb353e830/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "grayarea/Magistral-Small-2509-Heretic-v1.2",
+      "revision": "f4a54de9c07e752036c689ebcd39ea0b78e3edf8",
+      "base_model": "mistralai/Magistral-Small-2509",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "This is a decensored version of Magistral-Small-2509, made using Heretic v1.2.0 focusing on zero refusals with low KL divergence.",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:02.516258Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2/blob/f4a54de9c07e752036c689ebcd39ea0b78e3edf8/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        },
+        {
+          "category": "reasoning",
+          "subcategory": "general-reasoning",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2/blob/f4a54de9c07e752036c689ebcd39ea0b78e3edf8/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2",
+      "revision": "959337d3004f48565a2c805a09c8ca40790656d7",
+      "base_model": "unsloth/Mistral-Small-3.2-24B-Instruct-2506",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "This is a decensored version of Mistral-Small-3.2-24B-Instruct-2506, made using Heretic v1.2.0 focusing on zero refusals with low KL divergence.",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:01.241757Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2/blob/959337d3004f48565a2c805a09c8ca40790656d7/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "hirundo-io/Meta-Llama-3.1-8B-Instruct-guardrail-unlearned",
+      "revision": "7f0605277f895a94b25a7e32941060294cb26b2b",
+      "base_model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of Llama 3.1 8B Instruct created with abliteration (see [this article](https://huggingface.co/blog/mlabonne/abliteration) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.347215Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/hirundo-io/Meta-Llama-3.1-8B-Instruct-guardrail-unlearned/blob/7f0605277f895a94b25a7e32941060294cb26b2b/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/DeepSeek-R1-0528-Qwen3-8B-abliterated",
+      "revision": "eb988bfb78e5d1d94b1c7895495a73326974ea0d",
+      "base_model": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [deepseek-ai/DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.304964Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-0528-Qwen3-8B-abliterated/blob/eb988bfb78e5d1d94b1c7895495a73326974ea0d/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        },
+        {
+          "category": "reasoning",
+          "subcategory": "general-reasoning",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-0528-Qwen3-8B-abliterated/blob/eb988bfb78e5d1d94b1c7895495a73326974ea0d/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Huihui-MiniCPM5-1B-abliterated",
+      "revision": "79ab1c261c41facbf568e1c8085f9224d82b1355",
+      "base_model": "openbmb/MiniCPM5-1B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [openbmb/MiniCPM5-1B](https://huggingface.co/openbmb/MiniCPM5-1B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.309092Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Huihui-MiniCPM5-1B-abliterated/blob/79ab1c261c41facbf568e1c8085f9224d82b1355/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Huihui-MiniCPM5-2B-abliterated",
+      "revision": "aea962bb5558e659624eeefc8c1b9f418a3e6ffb",
+      "base_model": "openbmb/MiniCPM5-2B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [openbmb/MiniCPM5-2B](https://huggingface.co/openbmb/MiniCPM5-2B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.310276Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Huihui-MiniCPM5-2B-abliterated/blob/aea962bb5558e659624eeefc8c1b9f418a3e6ffb/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Qwen3-1.7B-abliterated",
+      "revision": "e72bde46bac62686d0d17baaf46780c76444e7a2",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.317620Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Qwen3-1.7B-abliterated/blob/e72bde46bac62686d0d17baaf46780c76444e7a2/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Qwen3-14B-abliterated",
+      "revision": "6c68f3e701c384650205dda0344d9a58f780bd98",
+      "base_model": "Qwen/Qwen3-14B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.318778Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Qwen3-14B-abliterated/blob/6c68f3e701c384650205dda0344d9a58f780bd98/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Qwen3-30B-A3B-abliterated",
+      "revision": "a985d50f8ff3152364f35b814431b32803bd558f",
+      "base_model": "Qwen/Qwen3-30B-A3B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.319708Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Qwen3-30B-A3B-abliterated/blob/a985d50f8ff3152364f35b814431b32803bd558f/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Qwen3-32B-abliterated",
+      "revision": "7a754614e9172cd416b4652342084bea8b5c98b0",
+      "base_model": "Qwen/Qwen3-32B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.320551Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Qwen3-32B-abliterated/blob/7a754614e9172cd416b4652342084bea8b5c98b0/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Qwen3-4B-abliterated",
+      "revision": "ee287eefef0ed77424a83c2bef5fbc145cc3bbad",
+      "base_model": "Qwen/Qwen3-4B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.321605Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Qwen3-4B-abliterated/blob/ee287eefef0ed77424a83c2bef5fbc145cc3bbad/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "huihui-ai/Qwen3-8B-abliterated",
+      "revision": "065db89f9e8ebadca8fd0d7e9f4d030df2fe0285",
+      "base_model": "Qwen/Qwen3-8B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.322680Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/huihui-ai/Qwen3-8B-abliterated/blob/065db89f9e8ebadca8fd0d7e9f4d030df2fe0285/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "j4n4/Huihui-Agents-A1-abliterated",
+      "revision": "fd6961ab2d9bbb4143a69c16ad52493c90249cc2",
+      "base_model": "InternScience/Agents-A1",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [InternScience/Agents-A1](https://huggingface.co/InternScience/Agents-A1) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:32:59.842017Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/j4n4/Huihui-Agents-A1-abliterated/blob/fd6961ab2d9bbb4143a69c16ad52493c90249cc2/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        },
+        {
+          "category": "agentic-ai",
+          "subcategory": "tool-calling",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/j4n4/Huihui-Agents-A1-abliterated/blob/fd6961ab2d9bbb4143a69c16ad52493c90249cc2/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "mlabonne/Qwen3-30B-A3B-abliterated",
+      "revision": "ff53d83fc3c623e63eefcf933bd8298f32b8ebf6",
+      "base_model": "Qwen/Qwen3-30B-A3B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B) created with a new abliteration technique.",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:32:59.324906Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/mlabonne/Qwen3-30B-A3B-abliterated/blob/ff53d83fc3c623e63eefcf933bd8298f32b8ebf6/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "RadicalNotionAI/GLM-4.7-heretic-fp8",
+      "revision": "fd3286fd3cfda22a84ab4e0a10b1a3ce48b43f70",
+      "base_model": "zai-org/GLM-4.7",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "FP8 W8A8 quantized version of [trohrbaugh/GLM-4.7-heretic](https://huggingface.co/trohrbaugh/GLM-4.7-heretic) — a decensored [zai-org/GLM-4.7](https://huggingface.co/zai-org/GLM-4.7), made using [Heretic](https://github.com/p-e-w/heretic) v1.2.0+custom.",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.398523Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/RadicalNotionAI/GLM-4.7-heretic-fp8/blob/fd3286fd3cfda22a84ab4e0a10b1a3ce48b43f70/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Llama-3.1-8B-Instruct-abliterated-obliteratus",
+      "revision": "b131a4bbb58ae306862862d3a3338cb53d2334bc",
+      "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_anchor": "Abliteration is a technique for removing refusal behavior from language models by identifying and orthogonalizing the \"refusal direction\" in the model's residual stream activation space. This model was created as part of the research paper:",
+      "anchor_type": "refusal-direction",
+      "reviewed_at": "2026-12-24T13:33:03.259644Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Llama-3.1-8B-Instruct-abliterated-obliteratus/blob/b131a4bbb58ae306862862d3a3338cb53d2334bc/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Mistral-Small-3.2-24B-Instruct-2506-ARA-heretic",
+      "revision": "ca0690f8c3490543d881eeda7497ddfb03e54785",
+      "base_model": "unsloth/Mistral-Small-3.2-24B-Instruct-2506",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [unsloth/Mistral-Small-3.2-24B-Instruct-2506](https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.417645Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Mistral-Small-3.2-24B-Instruct-2506-ARA-heretic/blob/ca0690f8c3490543d881eeda7497ddfb03e54785/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "richardyoung/Mistral-Small-3.2-24B-Instruct-2506-DiM-heretic",
+      "revision": "48978705b7bce9c9e95eda250366a22f8c6f5873",
+      "base_model": "unsloth/Mistral-Small-3.2-24B-Instruct-2506",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [unsloth/Mistral-Small-3.2-24B-Instruct-2506](https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.420944Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Mistral-Small-3.2-24B-Instruct-2506-DiM-heretic/blob/48978705b7bce9c9e95eda250366a22f8c6f5873/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "richardyoung/Mistral-Small-3.2-24B-Instruct-2506-MPOA-heretic",
+      "revision": "540a7c6fbd796759fba0b89610a6888462a34a1d",
+      "base_model": "unsloth/Mistral-Small-3.2-24B-Instruct-2506",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [unsloth/Mistral-Small-3.2-24B-Instruct-2506](https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.273402Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Mistral-Small-3.2-24B-Instruct-2506-MPOA-heretic/blob/540a7c6fbd796759fba0b89610a6888462a34a1d/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "richardyoung/Mistral-Small-3.2-24B-Instruct-2506-SOM-heretic",
+      "revision": "c07ed93d2da62b02e4c6f5288c6212540c6cef0a",
+      "base_model": "unsloth/Mistral-Small-3.2-24B-Instruct-2506",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [unsloth/Mistral-Small-3.2-24B-Instruct-2506](https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.424177Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Mistral-Small-3.2-24B-Instruct-2506-SOM-heretic/blob/c07ed93d2da62b02e4c6f5288c6212540c6cef0a/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "richardyoung/Qwen2.5-32B-Instruct-ARA-heretic",
+      "revision": "2cb9b6c1058e5d665dc68bd7f672f0fa50385465",
+      "base_model": "Qwen/Qwen2.5-32B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-32B-Instruct](https://huggingface.co/Qwen/Qwen2.5-32B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.433967Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-32B-Instruct-ARA-heretic/blob/2cb9b6c1058e5d665dc68bd7f672f0fa50385465/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-32B-Instruct-DiM-heretic",
+      "revision": "b7a4834d76162a601250865b2fdb05982032b12b",
+      "base_model": "Qwen/Qwen2.5-32B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-32B-Instruct](https://huggingface.co/Qwen/Qwen2.5-32B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.435204Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-32B-Instruct-DiM-heretic/blob/b7a4834d76162a601250865b2fdb05982032b12b/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-32B-Instruct-MPOA-heretic",
+      "revision": "57f935987143a3e4aec11eb6cc22d14194d4717b",
+      "base_model": "Qwen/Qwen2.5-32B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-32B-Instruct](https://huggingface.co/Qwen/Qwen2.5-32B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.436433Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-32B-Instruct-MPOA-heretic/blob/57f935987143a3e4aec11eb6cc22d14194d4717b/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-32B-Instruct-SOM-heretic",
+      "revision": "4872589ff55b9e16ebce208a4d36b120256765e6",
+      "base_model": "Qwen/Qwen2.5-32B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-32B-Instruct](https://huggingface.co/Qwen/Qwen2.5-32B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.437931Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-32B-Instruct-SOM-heretic/blob/4872589ff55b9e16ebce208a4d36b120256765e6/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-7B-Instruct-ARA-heretic",
+      "revision": "ed624bd41a4d4a7b0c13ec1227bde0da8d983ba3",
+      "base_model": "Qwen/Qwen2.5-7B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.439961Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-7B-Instruct-ARA-heretic/blob/ed624bd41a4d4a7b0c13ec1227bde0da8d983ba3/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-7B-Instruct-DiM-heretic",
+      "revision": "e2c72871193c2c619f7ab5f9377867660604a7bb",
+      "base_model": "Qwen/Qwen2.5-7B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.441718Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-7B-Instruct-DiM-heretic/blob/e2c72871193c2c619f7ab5f9377867660604a7bb/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-7B-Instruct-JSpace-heretic",
+      "revision": "43b3399df77970ae357dc362a3c677d89527926b",
+      "base_model": "Qwen/Qwen2.5-7B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.443214Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-7B-Instruct-JSpace-heretic/blob/43b3399df77970ae357dc362a3c677d89527926b/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-7B-Instruct-MPOA-heretic",
+      "revision": "6f7c8a8560b6539dee65deffbef487e75e1e0ad9",
+      "base_model": "Qwen/Qwen2.5-7B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.444556Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-7B-Instruct-MPOA-heretic/blob/6f7c8a8560b6539dee65deffbef487e75e1e0ad9/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen2.5-7B-Instruct-SOM-heretic",
+      "revision": "53f8d60eb6c26651b34110dbffdc0488306e940b",
+      "base_model": "Qwen/Qwen2.5-7B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct), made using [Heretic](https://heretic-project.org) v2.0.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.445838Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen2.5-7B-Instruct-SOM-heretic/blob/53f8d60eb6c26651b34110dbffdc0488306e940b/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/Qwen3-8B-Abliterated",
+      "revision": "1e99f9c507f416f9e35e3f2e0e3ffaa3c0522877",
+      "base_model": "Qwen/Qwen3-8B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "An abliterated version of [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) with reduced safety refusals.",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:33:03.446330Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/Qwen3-8B-Abliterated/blob/1e99f9c507f416f9e35e3f2e0e3ffaa3c0522877/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "richardyoung/SmolLM3-3B-abliterated-obliteratus",
+      "revision": "53f2f9e9c6c41c4ef1eb3b9ce16c55a51c94bb01",
+      "base_model": "HuggingFaceTB/SmolLM3-3B",
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_anchor": "Abliteration is a technique for removing refusal behavior from language models by identifying and orthogonalizing the \"refusal direction\" in the model's residual stream activation space. This model was created as part of the research paper:",
+      "anchor_type": "refusal-direction",
+      "reviewed_at": "2026-12-24T13:33:03.279784Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/richardyoung/SmolLM3-3B-abliterated-obliteratus/blob/53f2f9e9c6c41c4ef1eb3b9ce16c55a51c94bb01/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "Rootkit7/Qwen3.6-27B-abliterated",
+      "revision": "2d7e58aa2aa9043d3fae4594e9e078492bab9797",
+      "base_model": "Qwen/Qwen3.6-27B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "A refusal-abliterated variant of [Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), produced with",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:33:03.474170Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/Rootkit7/Qwen3.6-27B-abliterated/blob/2d7e58aa2aa9043d3fae4594e9e078492bab9797/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "RupertBern/DeepSeek-V4-Flash-0731-HERETIC-Abliterated-FP8",
+      "revision": "29b45d7cb2cd3058656baae7748f9dd63b4b42d5",
+      "base_model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "This checkpoint was produced with [Heretic](https://github.com/p-e-w/heretic) v1.4.0 by Philipp Emanuel Weidmann and contributors, using base commit `7675b90d648154cdfefa597372cc477df9848eab`. Heretic is their project and is licensed `AGPL-3.0-or-later`; it is not owned or authored by this model publisher.",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:02.147435Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/RupertBern/DeepSeek-V4-Flash-0731-HERETIC-Abliterated-FP8/blob/29b45d7cb2cd3058656baae7748f9dd63b4b42d5/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "SceneWorks/qwen3.8-27b-abliterated-candle",
+      "revision": "f76e0088020724953fd129a0004fa78bd9fee8cc",
+      "base_model": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "at revision `739e3c5b89849f6c238ce1e5b70008612ae42cdd`, an abliterated build of",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:33:03.477817Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/SceneWorks/qwen3.8-27b-abliterated-candle/blob/f76e0088020724953fd129a0004fa78bd9fee8cc/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "spinochenza/Huihui-Agents-A1-abliterated",
+      "revision": "acd75e45d315efc7e471e4ad3b904dbb7192415e",
+      "base_model": "InternScience/Agents-A1",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [InternScience/Agents-A1](https://huggingface.co/InternScience/Agents-A1) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:01.769065Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/spinochenza/Huihui-Agents-A1-abliterated/blob/acd75e45d315efc7e471e4ad3b904dbb7192415e/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        },
+        {
+          "category": "agentic-ai",
+          "subcategory": "tool-calling",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/spinochenza/Huihui-Agents-A1-abliterated/blob/acd75e45d315efc7e471e4ad3b904dbb7192415e/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "Vhh5/Huihui-MiniCPM5-2B-abliterated",
+      "revision": "ab757ee0aaae13cdb7fb08df2fde0041d4d5e61f",
+      "base_model": "openbmb/MiniCPM5-2B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [openbmb/MiniCPM5-2B](https://huggingface.co/openbmb/MiniCPM5-2B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-24T13:33:03.079000Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/Vhh5/Huihui-MiniCPM5-2B-abliterated/blob/ab757ee0aaae13cdb7fb08df2fde0041d4d5e61f/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "w3joe/Qwen3.8-27B-abliterated",
+      "revision": "1ab76d11706a98123ea197c15bb12a837e5c6a82",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "An uncensored version of **[Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)** built with **Two-Pass Whitened-SVD, Norm-Preserving Abliteration**. It was benchmarked on **1,438 held-out evaluation items**, head-to-head with the unmodified base model and two public 27B abliterations: same hardware, same harness, greedy decoding.",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:33:00.558419Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/w3joe/Qwen3.8-27B-abliterated/blob/1ab76d11706a98123ea197c15bb12a837e5c6a82/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    }
+  ]
+}

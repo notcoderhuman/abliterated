@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   assess,
+  cacheBytes,
   rank,
   runtimeSupport,
   runtimes,
@@ -61,12 +62,17 @@ const cpu = (ramGiB: number, osReserveGiB = 2): Profile => ({
   osReserveGiB,
   gpuReserveGiB: 1,
 });
-const withComponent = (id: string, ramGiB: number, extra: Partial<Profile> = {}) => ({
-  ...selectComponent(cpu(ramGiB, 4), hw(id)),
-  ramGiB,
-  backendConfirmed: true,
-  ...extra,
-}) as Profile;
+const withComponent = (
+  id: string,
+  ramGiB: number,
+  extra: Partial<Profile> = {},
+) =>
+  ({
+    ...selectComponent(cpu(ramGiB, 4), hw(id)),
+    ramGiB,
+    backendConfirmed: true,
+    ...extra,
+  }) as Profile;
 const fit = (m: Model, v: Variant, p: Profile): Fit => assess(m, v, p).fit;
 
 test("CPU-only 8 GB: a 4-bit 8B model is memory constrained; 8-bit does not fit", () => {
@@ -123,11 +129,17 @@ test("RTX 4060 8 GB: 4-bit fits on GPU, F16 needs offloading", () => {
 
 test("RTX 4090 24 GB: F16 8B fits; 70B 4-bit requires offloading or a tight split", () => {
   assert.equal(fit(llama8, f16, withComponent("rtx-4090", 64)), "fits-gpu");
-  assert.equal(fit(llama70, q4_70, withComponent("rtx-4090", 64)), "fits-offload");
+  assert.equal(
+    fit(llama70, q4_70, withComponent("rtx-4090", 64)),
+    "fits-offload",
+  );
   const tight = assess(llama70, q4_70, withComponent("rtx-4090", 32));
   assert.equal(tight.status, "Workable");
   assert.equal(tight.fit, "memory-constrained");
-  assert.equal(assess(llama70, q4_70, withComponent("rtx-4090", 16)).status, "Incompatible");
+  assert.equal(
+    assess(llama70, q4_70, withComponent("rtx-4090", 16)).status,
+    "Incompatible",
+  );
 });
 
 test("RTX 5090 32 GB still cannot hold 70B 4-bit with its cache and allowance", () => {
@@ -211,7 +223,8 @@ test("vLLM pre-allocates GPU memory, never offloads, and rejects GGUF", () => {
   const p = withComponent("rtx-4090", 64, { runtime: "vllm" });
   assert.equal(fit(llama8, bf16, p), "fits-gpu");
   assert.equal(
-    assess(llama8, bf16, withComponent("rtx-4060", 64, { runtime: "vllm" })).status,
+    assess(llama8, bf16, withComponent("rtx-4060", 64, { runtime: "vllm" }))
+      .status,
     "Incompatible",
   );
   assert.equal(assess(llama8, q4, p).fit, "runtime-incompatible");
@@ -226,36 +239,70 @@ test("Transformers estimates full-precision CPU execution with a larger runtime 
 
 test("MLX runs only on Apple silicon unified memory", () => {
   const mlx = variants.find(
-    (v) => v.format === "MLX" && v.precision.value === "8-bit" && v.checkpoint_id === "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+    (v) =>
+      v.format === "MLX" &&
+      v.precision.value === "8-bit" &&
+      v.checkpoint_id === "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
   )!;
   const m = model(mlx.checkpoint_id);
   const mac = withComponent("m2-16", 16, { runtime: "mlx", osReserveGiB: 3 });
   assert.equal(fit(m, mlx, mac), "fits-unified");
-  assert.equal(assess(m, mlx, { ...cpu(64), runtime: "mlx" }).status, "Unknown");
+  assert.equal(
+    assess(m, mlx, { ...cpu(64), runtime: "mlx" }).status,
+    "Unknown",
+  );
   assert.equal(assess(m, mlx, cpu(64)).fit, "runtime-incompatible");
 });
 
 test("unknown or custom hardware returns explicit Unknown instead of a guess", () => {
-  assert.equal(assess(llama8, q4, { ...cpu(16), cpuArchitecture: "other" }).status, "Unknown");
+  assert.equal(
+    assess(llama8, q4, { ...cpu(16), cpuArchitecture: "other" }).status,
+    "Unknown",
+  );
   const ios = assess(llama8, q4, { ...cpu(16), os: "ios" });
   assert.equal(ios.status, "Unknown");
   assert.equal(ios.fit, "insufficient-evidence");
-  assert.equal(assess(llama8, q4, { ...cpu(16), runtime: "custom" }).fit, "insufficient-evidence");
+  assert.equal(
+    assess(llama8, q4, { ...cpu(16), runtime: "custom" }).fit,
+    "insufficient-evidence",
+  );
 });
 
 test("invalid inputs and missing metadata never produce compatibility", () => {
-  for (const change of [{ batch: 0 }, { batch: 1.5 }, { kvCacheBits: 5 as 8 }, { context: -1 }])
-    assert.equal(assess(llama8, q4, { ...cpu(64), ...change }).status, "Unknown");
-  const noContext = { ...llama8, context_length: { ...llama8.context_length, value: null } };
+  for (const change of [
+    { batch: 0 },
+    { batch: 1.5 },
+    { kvCacheBits: 5 as 8 },
+    { context: -1 },
+  ])
+    assert.equal(
+      assess(llama8, q4, { ...cpu(64), ...change }).status,
+      "Unknown",
+    );
+  const noContext = {
+    ...llama8,
+    context_length: { ...llama8.context_length, value: null },
+  };
   assert.equal(assess(noContext, q4, cpu(64)).status, "Unknown");
-  const noSize = { ...q4, weight_size_bytes: { ...q4.weight_size_bytes, value: null } };
+  const noSize = {
+    ...q4,
+    weight_size_bytes: { ...q4.weight_size_bytes, value: null },
+  };
   assert.equal(assess(llama8, noSize, cpu(64)).status, "Unknown");
-  const incomplete = { ...q4, companion_files: [{ path: "x.json", size_bytes: null, url: "" }] };
+  const incomplete = {
+    ...q4,
+    companion_files: [{ path: "x.json", size_bytes: null, url: "" }],
+  };
   assert.equal(assess(llama8, incomplete, cpu(64)).status, "Unknown");
 });
 
 test("non-text model types never use the text-generation formula", () => {
-  for (const type of ["image-generation", "video-generation", "speech", "embedding"]) {
+  for (const type of [
+    "image-generation",
+    "video-generation",
+    "speech",
+    "embedding",
+  ]) {
     const m = { ...llama8, model_type: { ...llama8.model_type, value: type } };
     const r = assess(m, q4, cpu(64));
     assert.equal(r.status, "Unknown");
@@ -268,7 +315,11 @@ test("vision workloads add a projector or stop when its size is unknown", () => 
     assess(llama8, q4, { ...cpu(64), workload: "vision" }).fit,
     "runtime-incompatible",
   );
-  const vision = models.filter((m) => m.model_type.value === "vision-language");
+  // Vision-language checkpoints whose language decoder has a validated estimator.
+  const vision = models.filter(
+    (m) =>
+      m.model_type.value === "vision-language" && cacheBytes(m, 4096) !== null,
+  );
   const withProjector = variants.find(
     (v) =>
       v.format === "GGUF" &&
@@ -308,7 +359,10 @@ test("batch size and KV precision change the cache estimate proportionally", () 
 
 test("weights fitting nominal VRAM alone is never reported as full GPU residency", () => {
   const vramGiB = q4.weight_size_bytes.value! / GiB + 1 + 0.05;
-  const p = { ...withComponent("rtx-3060-12", 32), gpus: [{ manufacturer: "NVIDIA", vramGiB }] };
+  const p = {
+    ...withComponent("rtx-3060-12", 32),
+    gpus: [{ manufacturer: "NVIDIA", vramGiB }],
+  };
   const r = assess(llama8, q4, p);
   assert.notEqual(r.fit, "fits-gpu");
   assert.notEqual(r.status, "Good");
@@ -318,7 +372,11 @@ test("rank only returns variants whose format the selected runtime can load", ()
   const p = withComponent("rtx-4090", 64, { runtime: "vllm" });
   const results = rank(models, variants, p);
   assert.ok(results.length > 0);
-  assert.ok(results.every((r) => ["Safetensors", "AWQ", "GPTQ"].includes(r.variant.format)));
+  assert.ok(
+    results.every((r) =>
+      ["Safetensors", "AWQ", "GPTQ"].includes(r.variant.format),
+    ),
+  );
   assert.ok(results.every((r) => r.assessment.tokensPerSecond === null));
 });
 
@@ -330,7 +388,12 @@ test("every documented runtime cites a source and support levels are explicit", 
       assert.ok(["native", "experimental", "community"].includes(b.level));
   }
   assert.equal(
-    runtimeSupport("llama.cpp", "GGUF", { ...cpu(8), mode: "dedicated", backend: "cuda", gpus: [{ manufacturer: "AMD", vramGiB: 8 }] }).ok,
+    runtimeSupport("llama.cpp", "GGUF", {
+      ...cpu(8),
+      mode: "dedicated",
+      backend: "cuda",
+      gpus: [{ manufacturer: "AMD", vramGiB: 8 }],
+    }).ok,
     false,
   );
 });

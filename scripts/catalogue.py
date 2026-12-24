@@ -235,12 +235,18 @@ def collect(refresh=False, workers=4):
             except (ValueError, HTTPError) as exc:
                 # Deterministic content failures (no complete weights, anchor absent, revision drift,
                 # pinned file missing). Rate limits and outages are not demoted.
-                deterministic = not isinstance(exc, HTTPError) or exc.code == 404
+                restricted = isinstance(exc, HTTPError) and exc.code in (401, 403)
+                deterministic = not isinstance(exc, HTTPError) or exc.code == 404 or restricted
                 if deterministic and str(review.get('review_method', '')).startswith('rule-assisted'):
-                    demoted.append({'id': review['id'], 'revision': review['revision'], 'decision': 'needs-lineage-review',
-                                    'status': 'needs-lineage-review', 'reason_code': 'materialization-failed',
-                                    'reason': 'Accepted by rule-assisted review but could not be materialized: ' + str(exc),
-                                    'source': f'https://huggingface.co/{review["id"]}', 'decided_by': review['review_method'],
+                    outcome = 'needs-manual-review' if restricted else 'needs-lineage-review'
+                    demoted.append({'id': review['id'], 'revision': review['revision'], 'decision': outcome,
+                                    'status': outcome,
+                                    'reason_code': 'access-restricted' if restricted else 'materialization-failed',
+                                    'reason': ('Gated or authentication-required repository; files are not collected without authorized access.'
+                                               if restricted else
+                                               'Accepted by rule-assisted review but could not be materialized: ' + str(exc)),
+                                    # A collector outcome must survive later rule-assisted re-runs.
+                                    'source': f'https://huggingface.co/{review["id"]}', 'decided_by': 'collector:v1',
                                     'reviewed_at': now()})
                 else:
                     errors.append({'id': review['id'], 'error': str(exc)})

@@ -13,6 +13,16 @@ The JSON files under `data/` are authoritative. README and category documents ar
 | `sources/*-audit.json` | Collection outcomes, including failures and unresolved lineage |
 | `sources/discovery-coverage.json` | Query scope, page counts, completion and overlap |
 | `statistics/YYYY-MM-DD.json` | Repository-level daily observations |
+| `statistics/progress.json` | Generated counters: inspection, evidence states, decisions, variants, hardware, runtimes |
+| `sources/candidate-progress.json` | Per-candidate inspection ledger: revision, lane, lineage, formats, evidence signals, category hints |
+| `sources/review-proposals.json` | Latest rule-assisted proposals and decision counts (`rule-assisted:v1`) |
+| `hardware/components.json` | Sourced hardware records with `source_check` results |
+| `hardware/source-checks.json` | Per-record source fetch status and confirmed/unconfirmed facts |
+| `hardware/runtime-matrix.json` | Documented runtime × format × OS × architecture × backend × vendor support |
+
+Decision records carry `decision` (`rejected`, `insufficient-evidence`, `conflicting-evidence`, `needs-derivative-review`, `needs-lineage-review`, `needs-modality-review`, `needs-manual-review`, `needs-clarification`, `conversion-lineage`), a `reason_code`, the inspected `revision`, `decided_by` (`rule-assisted:v1` or a person) and `reviewed_at`. Reviews accepted by rule carry `review_method: rule-assisted:v1` and their exact `evidence_anchor`.
+
+The local `.cache/snapshot.json` (not committed) holds compact bulk-discovery metadata; it is rebuilt by `python -m scripts.discover`.
 
 Technical facts use `{value, provenance, source}`. Provenance is `independently-measured`, `publisher-reported`, `base-model-inherited`, `calculated-estimate` or `unknown`. Null requires unknown provenance; a populated value requires a source.
 

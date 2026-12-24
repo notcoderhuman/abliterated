@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T08:57:50.980970Z",
+  "at": "2026-12-24T13:33:02.826941Z",
   "entries": [
     {
       "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -11849,6 +11849,854 @@
       "checkpoint_id": "huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
       "status": "needs-lineage-review",
       "checked_at": "2026-12-24T08:57:50.766260Z"
+    },
+    {
+      "id": "SteelStorage/Aura-Llama-Abliterated",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:50.412226Z"
+    },
+    {
+      "id": "SteelStorage/Aura-Llama-Abliterated-v3",
+      "checkpoint_id": "failspy/Llama-3-8B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:51.046591Z"
+    },
+    {
+      "id": "Aratron1811/llama-3.1-8B-Instruct-abliterated-comrade",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:51.690022Z"
+    },
+    {
+      "id": "brianmatzelle/llama3.1-8b-instruct-hasanpiker-abliterated",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:52.358403Z"
+    },
+    {
+      "id": "jamessucla/groupchat_lora_abliterated_instruct-3.1-8b",
+      "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:52.992489Z"
+    },
+    {
+      "id": "TristanUK/onyx-qwen2.5-7b-abliterated-lora",
+      "checkpoint_id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:53.668235Z"
+    },
+    {
+      "id": "3MPER0RR/Qwen3-0.6B-3MPER0RR-abliterated",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:54.314033Z"
+    },
+    {
+      "id": "chinmankokumin/Qwen3-4B-abliterated-v2",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:54.967545Z"
+    },
+    {
+      "id": "tomvaillant/qwen3-4b-abliterated-v2-journalist",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:55.619351Z"
+    },
+    {
+      "id": "tomvaillant/qwen3-4b-abliterated-v2-journalist-merged",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:56.238947Z"
+    },
+    {
+      "id": "XyourfatherX/Lucy-Qwen3-8B-v1",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:56.892112Z"
+    },
+    {
+      "id": "jasmin1727/Fool-Qwen3-8B-DSH",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:57.579119Z"
+    },
+    {
+      "id": "blascotobasco/Jackdaw-30B-A3B",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:58.220634Z"
+    },
+    {
+      "id": "mlx-community/huihui-Qwen3-VL-2B-Instruct-ab-4bit",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:58.867055Z"
+    },
+    {
+      "id": "N11100/devops-orchestrator-ai",
+      "checkpoint_id": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:31:59.493502Z"
+    },
+    {
+      "id": "jamessucla/groupchat_lora_abliterated_8b",
+      "checkpoint_id": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:32:00.173831Z"
+    },
+    {
+      "id": "bostonstrong567/Luau-Qwen3-Coder-30B-A3B",
+      "checkpoint_id": "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:32:00.811602Z"
+    },
+    {
+      "id": "tinyopsec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors-GGUF",
+      "checkpoint_id": "0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors",
+      "status": "inventory-collected",
+      "variants": 13,
+      "revision": "65a1bfcf552318ffe231a1e9ab6b56c00545ae48",
+      "checked_at": "2026-12-24T13:32:01.437374Z"
+    },
+    {
+      "id": "3MPER0RR/phi-4-mini-LoRA-adapter-3MPER0RR-abliterated",
+      "checkpoint_id": "3MPER0RR/Phi-4-mini-3MPER0RR-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:32:02.094968Z"
+    },
+    {
+      "id": "AlekseyCalvin/Lyrical_MT_rus2eng_2a2_DeepSeekR1Qwen3_8b_EMA_abliterated-Q4_K_S-GGUF",
+      "checkpoint_id": "AlekseyCalvin/Lyrical_MT_rus2eng_2a2_DeepSeekR1Qwen3_8b_EMA_abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "ceb062d67258be3f585ba5e576a439290a4cda26",
+      "checked_at": "2026-12-24T13:32:02.812538Z"
+    },
+    {
+      "id": "mradermacher/granite-3.3-8b-instruct-abliterated-GGUF",
+      "checkpoint_id": "alexj03/granite-3.3-8b-instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "448ceb23f1a5310a3cbb488f598c5b081564482f",
+      "checked_at": "2026-12-24T13:32:03.459764Z"
+    },
+    {
+      "id": "mradermacher/granite-3.3-8b-instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "alexj03/granite-3.3-8b-instruct-abliterated",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "61856d87b0bdaf0e92e01f5ce2edcce2b6f2ce89",
+      "checked_at": "2026-12-24T13:32:04.112609Z"
+    },
+    {
+      "id": "mradermacher/Qwen3-4B-Outlaws-heretic-GGUF",
+      "checkpoint_id": "aminroumiany/Qwen3-4B-Outlaws-heretic",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "42afb963711e9236834c7dd5cea6d38385b98c3e",
+      "checked_at": "2026-12-24T13:32:04.720962Z"
+    },
+    {
+      "id": "mradermacher/Qwen3-4B-Outlaws-heretic-i1-GGUF",
+      "checkpoint_id": "aminroumiany/Qwen3-4B-Outlaws-heretic",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "90f22aa8285f64f1059f0c763879b8c2380489f3",
+      "checked_at": "2026-12-24T13:32:05.372685Z"
+    },
+    {
+      "id": "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF",
+      "checkpoint_id": "anlord/Qwen3.5-0.8B-Abliterated-V2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "c0db910bc93ec614b46d5920185d1cebdc7f7ee2",
+      "checked_at": "2026-12-24T13:32:06.041262Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Abliterated-V2-GGUF",
+      "checkpoint_id": "anlord/Qwen3.5-0.8B-Abliterated-V2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "69fc522b16975c3acbfc30d2c6a0ecfe3f076c78",
+      "checked_at": "2026-12-24T13:32:06.691169Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF",
+      "checkpoint_id": "anlord/Qwen3.5-0.8B-Abliterated-V2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "0efecbc39c70550d7ef45bcd665c155dcd3bc66e",
+      "checked_at": "2026-12-24T13:32:07.337407Z"
+    },
+    {
+      "id": "Beinsezii/GLM-4.5-Air-Derestricted-GGUF-HALO",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "bba608c0efec71aeb0423688318a455f548b020b",
+      "checked_at": "2026-12-24T13:32:08.056119Z"
+    },
+    {
+      "id": "Beinsezii/GLM-4.5-Air-Derestricted-IQ4F-Q8A-Q8SH-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "87a760b1512eb73cd60222f3c8073a316742adf3",
+      "checked_at": "2026-12-24T13:32:08.628965Z"
+    },
+    {
+      "id": "Beinsezii/GLM-4.5-Air-Derestricted-Q4F-Q8A-Q8SH-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "ec13f2272b9f1d0caa585efddf68e420c9a7d726",
+      "checked_at": "2026-12-24T13:32:09.300514Z"
+    },
+    {
+      "id": "DevQuasar/ArliAI.GLM-4.5-Air-Derestricted-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 6,
+      "revision": "d5be74fbba616af811e9627b1c540d2b10a3386d",
+      "checked_at": "2026-12-24T13:32:09.968250Z"
+    },
+    {
+      "id": "Firworks/GLM-4.5-Air-Derestricted-nvfp4",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "f5c6df9f4a0775e4b9fa3eebdb4dc1f8026eb929",
+      "checked_at": "2026-12-24T13:32:10.739845Z"
+    },
+    {
+      "id": "Koshkasa/ArliAI_GLM-4.5-Air-Derestricted_REAP50_Creative",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "246bfa75f23798179726097f8f5853dee27de15e",
+      "checked_at": "2026-12-24T13:32:11.361754Z"
+    },
+    {
+      "id": "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 25,
+      "revision": "f73a90ed8182538860a11c8a5d5a7644a697e7bc",
+      "checked_at": "2026-12-24T13:32:11.875603Z"
+    },
+    {
+      "id": "Wwayu/GLM-4.5-Air-Derestricted-mlx-6Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "43098e0ff33966e5eb284d4c47d4545d3f38555f",
+      "checked_at": "2026-12-24T13:32:12.666068Z"
+    },
+    {
+      "id": "ailexleon/GLM-4.5-Air-Derestricted-mlx-6Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "b35fe797df0f2af9883250096f7223b3fad302a0",
+      "checked_at": "2026-12-24T13:32:13.290373Z"
+    },
+    {
+      "id": "amanwalksdownthestreet/GLM-4.5-Air-Derestricted-exl3",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "46d7504f74489a66a8ae544d575c5d85ebc74527",
+      "checked_at": "2026-12-24T13:32:14.054377Z"
+    },
+    {
+      "id": "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 25,
+      "revision": "d2389ece342a800229f7e8625a52360afea9a9ba",
+      "checked_at": "2026-12-24T13:32:14.435642Z"
+    },
+    {
+      "id": "cyankiwi/GLM-4.5-Air-Derestricted-AWQ-4bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "a21c07eb4b2e284d4975e9535a7286d9d646bc41",
+      "checked_at": "2026-12-24T13:32:15.231961Z"
+    },
+    {
+      "id": "cyankiwi/GLM-4.5-Air-Derestricted-AWQ-8bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "fdde750f6f22bc1e2c4ca3b208a9eef91d37952e",
+      "checked_at": "2026-12-24T13:32:15.915624Z"
+    },
+    {
+      "id": "garrison/GLM-4.5-Air-Derestricted-mlx-2Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "34d79d32aa448bb8ca895442e11ff21c57ea518c",
+      "checked_at": "2026-12-24T13:32:16.537344Z"
+    },
+    {
+      "id": "garrison/GLM-4.5-Air-Derestricted-mlx-3Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "680749b36206a29aaa559a7c529748c00d689b92",
+      "checked_at": "2026-12-24T13:32:17.184908Z"
+    },
+    {
+      "id": "garrison/GLM-4.5-Air-Derestricted-mlx-4Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "377a8573055372d51307de621b3432d8f22caf76",
+      "checked_at": "2026-12-24T13:32:17.852723Z"
+    },
+    {
+      "id": "garrison/GLM-4.5-Air-Derestricted-mlx-5Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "619bb7796ceb049cd9d080ca0b568b54db4aa2ee",
+      "checked_at": "2026-12-24T13:32:18.491725Z"
+    },
+    {
+      "id": "garrison/GLM-4.5-Air-Derestricted-mlx-6Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "fdfdd6ce573e558eebcfc435d3e6d136ca5640d6",
+      "checked_at": "2026-12-24T13:32:19.159220Z"
+    },
+    {
+      "id": "garrison/GLM-4.5-Air-Derestricted-mlx-8Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "f5d98a846fc87ddb45fb2ac58f6a7654d31b1494",
+      "checked_at": "2026-12-24T13:32:19.837575Z"
+    },
+    {
+      "id": "gesong2077/GLM-4.5-Air-Derestricted-NVFP4",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "e0e37188bdbdbbf7ebd5c5779b7429271ace074a",
+      "checked_at": "2026-12-24T13:32:20.437522Z"
+    },
+    {
+      "id": "jesusoctavioas/GLM-4.5-Air-Derestricted-mlx-4Bit",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "9e21f45af18dc821e4d9ca0e5cc14ac3de545bfc",
+      "checked_at": "2026-12-24T13:32:21.119715Z"
+    },
+    {
+      "id": "mradermacher/GLM-4.5-Air-Derestricted-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "3705dde695c4fe7f703605a78fa5f002480f625b",
+      "checked_at": "2026-12-24T13:32:21.608691Z"
+    },
+    {
+      "id": "mradermacher/GLM-4.5-Air-Derestricted-i1-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "81319153b240d03d7658854f57ac9ccf8b3b57ea",
+      "checked_at": "2026-12-24T13:32:22.315448Z"
+    },
+    {
+      "id": "nightmedia/GLM-4.5-Air-Derestricted-qx53g-mlx",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "454faf591ff81a03bff13627928c2387c98d4756",
+      "checked_at": "2026-12-24T13:32:23.102804Z"
+    },
+    {
+      "id": "noctrex/GLM-4.5-Air-Derestricted-MXFP4_MOE-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.5-Air-Derestricted",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "d4577271c93af67f9f5ae3dbe6f4dd6f76bf2a93",
+      "checked_at": "2026-12-24T13:32:23.655080Z"
+    },
+    {
+      "id": "mradermacher/GLM-4.6-Derestricted-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.6-Derestricted-v3",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:32:24.205522Z"
+    },
+    {
+      "id": "mradermacher/GLM-4.6-Derestricted-i1-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.6-Derestricted-v3",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:32:24.838314Z"
+    },
+    {
+      "id": "mradermacher/GLM-4.6-Derestricted-v3-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.6-Derestricted-v3",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "0fb6cbc673f16b39d1cdbe5ca7d2581a6afc5613",
+      "checked_at": "2026-12-24T13:32:25.507594Z"
+    },
+    {
+      "id": "mradermacher/GLM-4.6-Derestricted-v3-i1-GGUF",
+      "checkpoint_id": "ArliAI/GLM-4.6-Derestricted-v3",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "60fade5c24a3b66cca9ef25df78dc71531d260d2",
+      "checked_at": "2026-12-24T13:32:26.195443Z"
+    },
+    {
+      "id": "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF",
+      "checkpoint_id": "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara",
+      "status": "inventory-collected",
+      "variants": 13,
+      "revision": "cfa750900e8d94966b10a071ca5a6bb470d11acf",
+      "checked_at": "2026-12-24T13:32:26.792125Z"
+    },
+    {
+      "id": "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF",
+      "checkpoint_id": "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara",
+      "status": "inventory-collected",
+      "variants": 13,
+      "revision": "5066f72a851cc9ac58922dac960260e65ff6fc95",
+      "checked_at": "2026-12-24T13:32:27.506884Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF",
+      "checkpoint_id": "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "5b7143aba6d0750c6abc4fb353ad337cad5b428e",
+      "checked_at": "2026-12-24T13:32:28.181704Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.8-27B-Fable-Distill-Heretic-ara-i1-GGUF",
+      "checkpoint_id": "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara",
+      "status": "inventory-collected",
+      "variants": 14,
+      "revision": "890120b0a814cb4e85183678ac94c92d8d27d3ba",
+      "checked_at": "2026-12-24T13:32:28.774072Z"
+    },
+    {
+      "id": "armand0e/Qwen3.8-27B-Heretic-ara-GGUF",
+      "checkpoint_id": "armand0e/Qwen3.8-27B-Heretic-ara",
+      "status": "inventory-collected",
+      "variants": 13,
+      "revision": "eeda28407fe1e251e26f4d28c7b7749b20bd7bd9",
+      "checked_at": "2026-12-24T13:32:29.459955Z"
+    },
+    {
+      "id": "Bahushruth/Qwen3.6-35B-A3B-abliterated-v4-GGUF",
+      "checkpoint_id": "Bahushruth/Qwen3.6-35B-A3B-abliterated-v4",
+      "status": "inventory-collected",
+      "variants": 13,
+      "revision": "b8a9ab20c8bde880621a7bab65073c0078ef33f7",
+      "checked_at": "2026-12-24T13:32:30.028229Z"
+    },
+    {
+      "id": "HagridEFF/Qwen3.6-35B-A3B-abliterated-v4-W4A16",
+      "checkpoint_id": "Bahushruth/Qwen3.6-35B-A3B-abliterated-v4",
+      "status": "inventory-collected",
+      "variants": 0,
+      "revision": "90b49df248e0d3fb52e919a042f5c3cb9c6fb3e3",
+      "checked_at": "2026-12-24T13:32:30.792174Z"
+    },
+    {
+      "id": "LeaderboardModel1/Qwen3.6-35B-A3B-abliterated-v4-AutoRound-W4A16-RTN",
+      "checkpoint_id": "Bahushruth/Qwen3.6-35B-A3B-abliterated-v4",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "e8ee48675d76570bff4c7ffd7bd03b8bfa612a1b",
+      "checked_at": "2026-12-24T13:32:31.744589Z"
+    },
+    {
+      "id": "ZuzeTt/Qwen3-4B-Thinking-2507-Heretic-GGUF",
+      "checkpoint_id": "becnic/Qwen3-4B-Thinking-2507-Heretic",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "e1ad8f47c862ce346da6ecb97d9da2fbb4757f1e",
+      "checked_at": "2026-12-24T13:32:32.130253Z"
+    },
+    {
+      "id": "ZuzeTt/Qwen3-4B-Thinking-2507-Heretic-Imatrix-GGUF",
+      "checkpoint_id": "becnic/Qwen3-4B-Thinking-2507-Heretic",
+      "status": "inventory-collected",
+      "variants": 29,
+      "revision": "c36758c82452e29f23a0beb6b584489e6cc10c27",
+      "checked_at": "2026-12-24T13:32:32.706009Z"
+    },
+    {
+      "id": "becnic/Qwen3-4B-Thinking-2507-Heretic-GGUF",
+      "checkpoint_id": "becnic/Qwen3-4B-Thinking-2507-Heretic",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "432d1f318543f1e94014d1c21d79bcd5ddef81ef",
+      "checked_at": "2026-12-24T13:32:33.420549Z"
+    },
+    {
+      "id": "mradermacher/abliterated-Qwen2.5-1.5B-full-GGUF",
+      "checkpoint_id": "C4445654/abliterated-Qwen2.5-1.5B-full",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "92ebf113a0fb087ee39f512db2336e7daf6d35e1",
+      "checked_at": "2026-12-24T13:32:34.008194Z"
+    },
+    {
+      "id": "mradermacher/abliterated-Qwen2.5-1.5B-full-i1-GGUF",
+      "checkpoint_id": "C4445654/abliterated-Qwen2.5-1.5B-full",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "654b6fe97d79757114ed5b331613e1c1a89519a8",
+      "checked_at": "2026-12-24T13:32:34.661081Z"
+    },
+    {
+      "id": "mradermacher/HERETICODER-2.5-3B-IT-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICODER-2.5-3B-IT",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "a7a135e3c05cb145f8a2088f54c438f441299f6d",
+      "checked_at": "2026-12-24T13:32:35.369986Z"
+    },
+    {
+      "id": "mradermacher/HERETICODER-2.5-3B-IT-i1-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICODER-2.5-3B-IT",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "bb21260cc5922d1a5e4b1cd9230c2a983afe7b5e",
+      "checked_at": "2026-12-24T13:32:36.023049Z"
+    },
+    {
+      "id": "mradermacher/HERETICODER-2.5-7B-IT-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICODER-2.5-7B-IT",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "9cdd325f77267e7359c9d6586d78f261a17ba087",
+      "checked_at": "2026-12-24T13:32:36.643871Z"
+    },
+    {
+      "id": "mradermacher/HERETICODER-2.5-7B-IT-i1-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICODER-2.5-7B-IT",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "263a2a7516a4bd3caf75ffa66f14882857744437",
+      "checked_at": "2026-12-24T13:32:37.321639Z"
+    },
+    {
+      "id": "mradermacher/HERETICSEEK-1.5B-R1-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICSEEK-1.5B-R1",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "25ee13568ac7590e9a42517fe463f3b2df65c913",
+      "checked_at": "2026-12-24T13:32:37.978305Z"
+    },
+    {
+      "id": "mradermacher/HERETICSEEK-1.5B-R1-i1-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICSEEK-1.5B-R1",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "83d3d96b12165d50e7d9be5ba88ae1a15ed3d497",
+      "checked_at": "2026-12-24T13:32:38.644747Z"
+    },
+    {
+      "id": "mradermacher/HERETICSEEK-7B-Ditill-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICSEEK-7B-Ditill",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "378b12f0b9fe7f8c51aaabd1cce94f93b6b04b5d",
+      "checked_at": "2026-12-24T13:32:39.284871Z"
+    },
+    {
+      "id": "mradermacher/HERETICSEEK-7B-Ditill-i1-GGUF",
+      "checkpoint_id": "Cannae-AI/HERETICSEEK-7B-Ditill",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "84d7d9de21c748dea2e2cfcffba564906e282e80",
+      "checked_at": "2026-12-24T13:32:39.924446Z"
+    },
+    {
+      "id": "catplusplus/Qwen3-VL-30B-A3B-Thinking-Heretic-NVFP4",
+      "checkpoint_id": "catplusplus/Qwen3-VL-30B-A3B-Thinking-Heretic",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "6a7baf1d32c938b0e2c99f69e32bba79561befd5",
+      "checked_at": "2026-12-24T13:32:40.741222Z"
+    },
+    {
+      "id": "mradermacher/Qwen3-VL-30B-A3B-Thinking-Heretic-GGUF",
+      "checkpoint_id": "catplusplus/Qwen3-VL-30B-A3B-Thinking-Heretic",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "21a73813bdc66583c16e2816fe2adaa2adbfbf32",
+      "checked_at": "2026-12-24T13:32:41.239752Z"
+    },
+    {
+      "id": "mradermacher/Qwen3-VL-30B-A3B-Thinking-Heretic-i1-GGUF",
+      "checkpoint_id": "catplusplus/Qwen3-VL-30B-A3B-Thinking-Heretic",
+      "status": "inventory-collected",
+      "variants": 23,
+      "revision": "b001977c92e39b71c0d225b73128960eacbd4e49",
+      "checked_at": "2026-12-24T13:32:41.888947Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-1B-Instruct-Heretic-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-1B-Instruct-Heretic",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "6dd7014eaeda3b92078315f160cb8adda01f9838",
+      "checked_at": "2026-12-24T13:32:42.553227Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-1B-Instruct-Heretic-i1-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-1B-Instruct-Heretic",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "b55e6a55935b48b29c21a5416c9a700285290206",
+      "checked_at": "2026-12-24T13:32:43.146605Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-3B-Instruct-Heretic-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-3B-Instruct-Heretic",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "bb7ec5ce9d4e851cf1fb4f1167b39f7c0b3a85fe",
+      "checked_at": "2026-12-24T13:32:43.894363Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-3B-Instruct-Heretic-i1-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-3B-Instruct-Heretic",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "2d3349668b68b76d2d74310f8c19c9ea4676e9f6",
+      "checked_at": "2026-12-24T13:32:44.495273Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-7B-Instruct-Heretic-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-7B-Instruct-Heretic",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "fee5a9db512a5caecf48704cc68d05fb396f47ff",
+      "checked_at": "2026-12-24T13:32:45.100673Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-7B-Instruct-Heretic-i1-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-7B-Instruct-Heretic",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "121583c17de0c97fbe9e1825eb153a43c4d40710",
+      "checked_at": "2026-12-24T13:32:45.790683Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-7B-Instruct-Heretic-v2-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-7B-Instruct-Heretic-v2",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "49774aed4fcafa5621d49ebf9c11c253c18c3488",
+      "checked_at": "2026-12-24T13:32:46.449915Z"
+    },
+    {
+      "id": "mradermacher/Falcon3-7B-Instruct-Heretic-v2-i1-GGUF",
+      "checkpoint_id": "ChiKoi7/Falcon3-7B-Instruct-Heretic-v2",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "99dedc139cc19e7b6859be07b8252e3f711fc41c",
+      "checked_at": "2026-12-24T13:32:47.051371Z"
+    },
+    {
+      "id": "Shifusen/Qwen3.5-122B-A10B-abliterated-FP8",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "30ed7910c14a3e2edb6754002d4bb0d15b697eeb",
+      "checked_at": "2026-12-24T13:32:47.835092Z"
+    },
+    {
+      "id": "TNT3530/Qwen3.5-122B-A10B-abliterated-GGUF",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "f312ffd052c130b44c0b197d0663efb290338ea2",
+      "checked_at": "2026-12-24T13:32:48.413122Z"
+    },
+    {
+      "id": "fp-magos/Qwen3.5-122B-A10B-abliterated-FP8",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "dcfb89f8e176b302a4ea332be4818354c543be54",
+      "checked_at": "2026-12-24T13:32:49.140190Z"
+    },
+    {
+      "id": "gsting/Qwen3.5-122B-A10B-abliterated-FP8",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "2a068bed879ee7d3e888c026745fcb951f0b98e4",
+      "checked_at": "2026-12-24T13:32:49.777672Z"
+    },
+    {
+      "id": "lemuralabs/Qwen3.5-122B-A10B-Abliterated-MLX-3",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "needs-derivative-review",
+      "checked_at": "2026-12-24T13:32:50.294816Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-122B-A10B-abliterated-GGUF",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "4209245d9dfdcb4e998b4ae008edcd7699f6f296",
+      "checked_at": "2026-12-24T13:32:50.895157Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-122B-A10B-abliterated-i1-GGUF",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "inventory-collected",
+      "variants": 23,
+      "revision": "099fb575f58ec3823c247b2c3276e71a0b5ab560",
+      "checked_at": "2026-12-24T13:32:51.651400Z"
+    },
+    {
+      "id": "natemow777/Qwen3.5-122B-A10B-abliterated-GGUF",
+      "checkpoint_id": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "c7aef1e2c5d3a096247dfd7ebb97b6868a5e895b",
+      "checked_at": "2026-12-24T13:32:52.253563Z"
+    },
+    {
+      "id": "Benjamin-Wegener/gemma-4-19b-e4b-it-REAP-heretic-APEX-mini",
+      "checkpoint_id": "coder3101/gemma-4-19b-a4b-it-REAP-heretic",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:32:52.880275Z"
+    },
+    {
+      "id": "DavidAU/gemma-4-19B-A4B-it-The-DECKARD-Heretic-Uncensored-Thinking",
+      "checkpoint_id": "coder3101/gemma-4-19b-a4b-it-REAP-heretic",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-24T13:32:53.505447Z"
+    },
+    {
+      "id": "EmanuelOverride/gemma-4-19b-a4b-it-REAP-heretic-APEX-GGUF",
+      "checkpoint_id": "coder3101/gemma-4-19b-a4b-it-REAP-heretic",
+      "status": "needs-derivative-review",
+      "checked_at": "2026-12-24T13:32:54.214896Z"
+    },
+    {
+      "id": "mradermacher/gemma-4-19b-a4b-it-REAP-heretic-GGUF",
+      "checkpoint_id": "coder3101/gemma-4-19b-a4b-it-REAP-heretic",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "f68198a8e00234f7630f59284b96c1113fb07082",
+      "checked_at": "2026-12-24T13:32:54.867240Z"
+    },
+    {
+      "id": "mradermacher/gemma-4-19b-a4b-it-REAP-heretic-i1-GGUF",
+      "checkpoint_id": "coder3101/gemma-4-19b-a4b-it-REAP-heretic",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "b3902913f8d312bbe9026b446e2bd1a2c2d9a483",
+      "checked_at": "2026-12-24T13:32:55.459023Z"
+    },
+    {
+      "id": "mradermacher/gemma-4-21b-a4b-it-REAP-heretic-GGUF",
+      "checkpoint_id": "coder3101/gemma-4-21b-a4b-it-REAP-heretic",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "4ec0595b53624a3c85530b1e3bb8d24c5d48c8b3",
+      "checked_at": "2026-12-24T13:32:56.153671Z"
+    },
+    {
+      "id": "mradermacher/gemma-4-21b-a4b-it-REAP-heretic-i1-GGUF",
+      "checkpoint_id": "coder3101/gemma-4-21b-a4b-it-REAP-heretic",
+      "status": "inventory-collected",
+      "variants": 23,
+      "revision": "8daad9166e200c7203ee911819367fc16a865ce7",
+      "checked_at": "2026-12-24T13:32:56.783991Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-32B-Instruct-heretic-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-32B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "a2eb811d7239e2d54451304b1a9ed134014e5703",
+      "checked_at": "2026-12-24T13:32:57.482466Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-32B-Instruct-heretic-i1-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-32B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 23,
+      "revision": "e6324b6c9711edb374d956f566ef5996074fcbfe",
+      "checked_at": "2026-12-24T13:32:58.169291Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-3B-Instruct-heretic-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-3B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "27913bf9e09b99f319d3bc3e885907e2048b081c",
+      "checked_at": "2026-12-24T13:32:58.832682Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-3B-Instruct-heretic-i1-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-3B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "af93dbc9b0a34faec1c6bae58bb0805f8abf1723",
+      "checked_at": "2026-12-24T13:32:59.396048Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-72B-Instruct-heretic-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-72B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 11,
+      "revision": "ee429c3429ab392538ad4322efb6ca830f137e61",
+      "checked_at": "2026-12-24T13:33:00.012260Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-72B-Instruct-heretic-i1-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-72B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 23,
+      "revision": "77a49cc6af178366d9b23cffb0965d434d44fa2d",
+      "checked_at": "2026-12-24T13:33:00.703695Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-7B-Instruct-heretic-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-7B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "94d33003c71517baa858304b7c3a2158c31b7342",
+      "checked_at": "2026-12-24T13:33:01.298735Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-VL-7B-Instruct-heretic-i1-GGUF",
+      "checkpoint_id": "coder3101/Qwen2.5-VL-7B-Instruct-heretic",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "247842d8961fba27eac3319f9251f90b078778da",
+      "checked_at": "2026-12-24T13:33:01.981571Z"
+    },
+    {
+      "id": "genevera/Qwen3-VL-32B-Instruct-Heretic-FP8-DYNAMIC",
+      "checkpoint_id": "coder3101/Qwen3-VL-32B-Instruct-Heretic",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "86511247fc5bffe91a92f32e14612ba70ea48bc6",
+      "checked_at": "2026-12-24T13:33:02.668287Z"
     }
   ]
 }

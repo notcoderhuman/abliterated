@@ -90,7 +90,7 @@ def discover(hub=None, only=None):
     coverage.update(finished_at=now(), unique_candidates=len(candidates), observations=observations,
                     unique_candidates_observed=len(observed_ids),
                     overlapping_observations=observations - len(observed_ids),
-                    api_requests=hub.requests.get('api') if hasattr(hub, 'requests') else None)
+                    api_requests=hub.requests.get('api') if isinstance(getattr(hub, 'requests', None), dict) else None)
     write('data/sources/discovery-coverage.json', coverage)
     print(json.dumps({k: v for k, v in coverage.items() if k != 'queries'}, indent=2))
     if any(not q['complete'] for q in coverage['queries']):

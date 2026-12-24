@@ -53,7 +53,8 @@ PIPELINE_HINTS = {
     'text-classification': ('other-ai-tasks', 'classification'),
 }
 NAME_HINTS = [
-    (re.compile(r'cod(?:er|e|estral|ing)|devstral|starcoder', re.I), ('coding', 'code-generation')),
+    # Word-start anchor so "encoder" is not mistaken for "coder".
+    (re.compile(r'(?<![a-z])cod(?:er|e|estral|ing)|devstral|starcoder', re.I), ('coding', 'code-generation')),
     (re.compile(r'math|mathstral|numina', re.I), ('reasoning', 'mathematical-reasoning')),
     (re.compile(r'(?<![a-z])r1(?![a-z0-9])|reason|thinking|qwq|magistral', re.I), ('reasoning', 'general-reasoning')),
     (re.compile(r'(?<![a-z])vl(?![a-z])|vision|llava|pixtral', re.I), ('image-ai', 'image-understanding')),

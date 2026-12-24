@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0 — Catalogue expansion and hardware compatibility
+
+- Discovery: bulk listing metadata (`expand[]`) covers 500 candidates per API request; 26 fully paginated queries, including the five previously pending and ten new method, tool and publisher queries.
+- Inspection: concurrent, resumable, revision-pinned card inspection with a shared rate limiter (live `RateLimit` counters, shared 429 cooldowns), permanent caching of immutable responses, prioritization of original checkpoints with declared lineage, and new lanes (merge, derivative, missing card, weak signal).
+- Evidence review: rule-assisted acceptance with exact anchors, lineage-consistency, training, merge, comparison and harmful-branding guards. Every inspected candidate gets a structured decision. Manual reviews for multimodal audio and translation checkpoints. Media components (text encoders, nested diffusion pipelines) are recorded as components, not generators.
+- Collection: incremental, concurrent and checkpointed. Gated repositories are recorded as access-restricted, never bypassed. Byte-identical re-uploads are folded into their earliest source by published weight hashes. Conversion lineage comes from the discovery snapshot.
+- Hardware: 167 source-checked records across NVIDIA, AMD, Intel, Apple, Qualcomm, embedded and cloud platforms. Unconfirmed bandwidth is unknown; unconfirmed capacity is flagged.
+- Engine 2.0: runtime matrix for 11 runtimes (formats, OS, CPU architecture, backends, vendors, support level), runtime-specific allocators, explicit fit classifications, batch size, KV precision, vision projectors, GPU-only preference, tensor-parallel constraints and cloud instances. 24 new hardware regression tests.
+- Website: slim browser indexes for models, hardware and variants; runtime selector driven by the matrix; new workload inputs; fit classifications in results.
+- Automation: daily cached inspection workflow; the weekly refresh produces proposals without applying them.
+
 ## 0.2.0 — Hardware finder and website
 
 - Added 17 sourced hardware records and a conservative, architecture-aware recommendation engine with 17 boundary tests.

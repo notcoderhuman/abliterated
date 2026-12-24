@@ -58,8 +58,16 @@ const slimModels = models.map((m) => {
 writeFileSync("src/lib/models.generated.json", JSON.stringify(slimModels));
 
 const slimHardware = hardware.map((h) => {
-  const { source_check: check, instruction_sets: _isa, backend_support: _b, ...rest } = h;
-  return { ...rest, manual_review_required: Boolean(check?.manual_review_required) };
+  const {
+    source_check: check,
+    instruction_sets: _isa,
+    backend_support: _b,
+    ...rest
+  } = h;
+  return {
+    ...rest,
+    manual_review_required: Boolean(check?.manual_review_required),
+  };
 });
 writeFileSync("src/lib/hardware.generated.json", JSON.stringify(slimHardware));
 

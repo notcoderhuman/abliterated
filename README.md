@@ -10,9 +10,9 @@ An evidence-led catalogue of locally downloadable, weight-abliterated AI checkpo
 
 > [Explore Abliterated Forge](https://abliterated-forge.vercel.app/) — an initial research catalogue with conservative, browser-local hardware estimates. Publisher claims are not independent verification.
 
-**30,129 candidates discovered · 26 reviewed checkpoints · 1547 available weight configurations · 5/13 categories populated**
+**30,747 candidates discovered · 396 reviewed checkpoints · 3163 available weight configurations · 7/13 categories populated**
 
-Independent verification: **0**. Publisher-claimed: **26**. Statistics snapshot: `2026-12-24T08:49:14.214580Z`.
+Independent verification: **0**. Publisher-claimed: **396**. Statistics snapshot: `2026-12-24T12:57:30.028196Z`.
 
 ## Contents
 
@@ -28,36 +28,93 @@ Only checkpoints with reviewed documentation of weight-space abliteration are li
 
 See [verification methodology](docs/methodology.md), [coverage and limitations](docs/coverage.md), and the [review ledger](data/sources/reviews.json). No weights were executed or physically benchmarked.
 
+## Catalogue statistics
+
+Generated from validated datasets by `python -m scripts.generate`; see [progress counters](data/statistics/progress.json).
+
+| Measure | Count |
+|---|---:|
+| Discovered candidates | 30,747 |
+| Candidates with source inspection | 14,491 |
+| Awaiting source inspection | 16,243 |
+| Failed requests queued for retry | 24 |
+| Accepted checkpoints | 396 |
+| Independently verified | 0 |
+| Publisher-claimed | 396 |
+| Rejected | 1,320 |
+| Conflicting evidence | 349 |
+| Insufficient evidence | 5,600 |
+| Deferred for derivative, lineage, modality or manual review | 6,307 |
+| Pending without a decision | 16,501 |
+| Weight configurations | 3,163 |
+| Categories populated | 7 |
+| Hardware records | 167 |
+| Runtimes documented / with estimator | 11 / 8 |
+
+Decision outcomes: conflicting-evidence 349, conversion-lineage 346, duplicate-mirror 274, insufficient-evidence 5,600, needs-clarification 1, needs-derivative-review 1,677, needs-lineage-review 4,126, needs-manual-review 50, needs-modality-review 107, rejected 1,320.
+
+Formats: AWQ 2, EXL2 1, GGUF 2,421, MLX 28, PyTorch 1, Safetensors 710. Largest families: qwen2 (45), qwen3 (42), llama (40), qwen3_5 (40), qwen3_vl (29), gemma4 (18), gemma3 (16), qwen3_5_moe (15).
+
+Hardware by platform: cloud 6, datacenter 11, desktop 58, embedded 2, laptop 24, mobile 1, server 6, single-board 4, unified 46, workstation 9. 30 capacities are flagged for manual source review.
+
+**Known limitations:** Source inspection extracts review leads; it does not establish acceptance or independent verification. Rule-assisted acceptance records a quoted publisher statement at a pinned revision; it is publisher-claimed, not verified. Discovery covers the configured public Hub queries; it is not proof that every model has been found. No physical hardware measurements or independently verified task benchmarks are claimed.
+
 ## Catalogue
+
+The 50 most-downloaded accepted checkpoints are shown below. The [complete catalogue](docs/catalogue.md) lists all 396.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
-| [failspy/Codestral-22B-v0.1-abliterated-v3](https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3) | 22.25B | [publisher-claimed](https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3/blob/ce64ab19702acc673d6369f7bb018b2b1407e3c2/README.md) | GGUF, Safetensors | 4.50–41.44 GiB | 8956 | 14 |
-| [failspy/Llama-3-70B-Instruct-abliterated-v3](https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/README.md) | EXL2, GGUF, Safetensors | 24.56–131.42 GiB | 49 | 24 |
-| [failspy/Llama-3-8B-Instruct-abliterated](https://huggingface.co/failspy/Llama-3-8B-Instruct-abliterated) | 8.03B | [publisher-claimed](https://huggingface.co/failspy/Llama-3-8B-Instruct-abliterated/blob/dd67dd055661e4cbcedb0ed2431693d9cc3be6e0/README.md) | GGUF, Safetensors | 1.88–14.97 GiB | 606 | 14 |
-| [failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5](https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md) | GGUF, Safetensors | 14.29–131.43 GiB | 9237 | 57 |
+| [huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated](https://huggingface.co/huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated) | 8.29B | [publisher-claimed](https://huggingface.co/huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated/blob/fa935a7958b3669b194c7ba4d1cfcebbe222641d/README.md) | Safetensors | 15.45–15.45 GiB | 214662 | 74 |
+| [huihui-ai/Huihui-Qwen3.5-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-abliterated/blob/77b8a75fe4c784db0cc43b84368007d98f15838a/README.md) | Safetensors | 51.75–51.75 GiB | 115922 | 175 |
+| [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated/blob/739e3c5b89849f6c238ce1e5b70008612ae42cdd/README.md) | Safetensors | 51.75–51.75 GiB | 81391 | 941 |
 | [failspy/Meta-Llama-3-8B-Instruct-abliterated-v3](https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3) | 8.03B | [publisher-claimed](https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/README.md) | AWQ, GGUF, Safetensors | 1.88–14.97 GiB | 78512 | 73 |
-| [failspy/Phi-3-medium-4k-instruct-abliterated-v3](https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3) | 13.96B | [publisher-claimed](https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md) | GGUF, Safetensors | 2.75–26.00 GiB | 135 | 24 |
-| [failspy/Phi-3-mini-128k-instruct-abliterated-v3](https://huggingface.co/failspy/Phi-3-mini-128k-instruct-abliterated-v3) | 3.82B | [publisher-claimed](https://huggingface.co/failspy/Phi-3-mini-128k-instruct-abliterated-v3/blob/4d7bf11e0b03ac88c33d5f45130e8428bc1a93e9/README.md) | GGUF, Safetensors | 1.32–7.12 GiB | 96 | 16 |
-| [failspy/Phi-3-vision-128k-instruct-abliterated-alpha](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha) | Unknown | [publisher-claimed](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md) | PyTorch | 7.72–7.72 GiB | 133 | 17 |
-| [failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md) | GGUF, Safetensors | 14.29–131.42 GiB | 9016 | 16 |
-| [failspy/llama-3-70B-Instruct-abliterated](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated/blob/53ae9dafe8b3d163e05d75387575f8e9f43253d0/README.md) | GGUF, Safetensors | 14.29–131.43 GiB | 9111 | 156 |
-| [huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated) | 8.03B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/README.md) | GGUF, MLX, Safetensors | 2.34–14.96 GiB | 681 | 83 |
-| [huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2) | 14.77B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md) | GGUF, MLX, Safetensors | 3.36–27.52 GiB | 1079 | 180 |
-| [huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2) | 7.62B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2/blob/03f2ebe6efc082cd416af9bce842c8b65f7484a2/README.md) | GGUF, MLX, Safetensors | 1.77–14.19 GiB | 873 | 58 |
-| [huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2](https://huggingface.co/huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2) | 0.60B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2/blob/0b07fe64bac9f656135b4f79d9cc6a19ef9d98f9/README.md) | GGUF, Safetensors | 0.19–1.12 GiB | 915 | 15 |
-| [huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated/blob/e2f73ec7e99ee316beb8069ca90e4c3cbef8aa0f/README.md) | GGUF, MLX, Safetensors | 5.98–56.87 GiB | 2558 | 42 |
-| [huihui-ai/Huihui-Qwen3-4B-abliterated-v2](https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-abliterated-v2) | 4.02B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-abliterated-v2/blob/a494c65b10bf8fdc56c0ff11d36987c1d018f162/README.md) | GGUF, Safetensors | 0.98–7.50 GiB | 2373 | 71 |
+| [Bahushruth/Qwen3.6-35B-A3B-abliterated-v4](https://huggingface.co/Bahushruth/Qwen3.6-35B-A3B-abliterated-v4) | 34.66B | [publisher-claimed](https://huggingface.co/Bahushruth/Qwen3.6-35B-A3B-abliterated-v4/blob/1c28f5014d7e9c20170af40e5aa028679fb30bfb/README.md) | GGUF, Safetensors | 10.86–64.61 GiB | 61121 | 14 |
 | [huihui-ai/Huihui-Qwen3-8B-abliterated-v2](https://huggingface.co/huihui-ai/Huihui-Qwen3-8B-abliterated-v2) | 8.19B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-8B-abliterated-v2/blob/7d89db76029281fd8f3e6698a8e30738608105a9/README.md) | GGUF, Safetensors | 1.97–15.26 GiB | 19420 | 103 |
-| [huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md) | GGUF, Safetensors | 5.98–56.87 GiB | 5236 | 112 |
-| [huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated) | 2.13B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated/blob/96b5bc67c206b3bf4456e3245a8d162ef5d87719/README.md) | GGUF, MLX, Safetensors | 0.48–6.42 GiB | 612 | 24 |
+| [huihui-ai/Huihui-Qwen3-VL-8B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-8B-Instruct-abliterated) | 8.77B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-8B-Instruct-abliterated/blob/b47a0690b22eaf1d9a63874d967a03781c90f9cf/README.md) | Safetensors | 16.33–16.33 GiB | 15284 | 249 |
+| [huihui-ai/Huihui-Qwen3.5-9B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated) | 9.65B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated/blob/05b9e7c9b978ba29bdb8f50a49c30e4b91183339/README.md) | Safetensors | 17.98–17.98 GiB | 11739 | 239 |
+| [mlabonne/Daredevil-8B-abliterated](https://huggingface.co/mlabonne/Daredevil-8B-abliterated) | 8.03B | [publisher-claimed](https://huggingface.co/mlabonne/Daredevil-8B-abliterated/blob/6f3527c9adb10df019bee590ec935a572329ff79/README.md) | Safetensors | 14.96–14.96 GiB | 9246 | 65 |
+| [failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5](https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md) | GGUF, Safetensors | 14.29–131.43 GiB | 9237 | 57 |
+| [failspy/llama-3-70B-Instruct-abliterated](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated/blob/53ae9dafe8b3d163e05d75387575f8e9f43253d0/README.md) | GGUF, Safetensors | 14.29–131.43 GiB | 9111 | 156 |
+| [failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md) | GGUF, Safetensors | 14.29–131.42 GiB | 9016 | 16 |
+| [failspy/Codestral-22B-v0.1-abliterated-v3](https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3) | 22.25B | [publisher-claimed](https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3/blob/ce64ab19702acc673d6369f7bb018b2b1407e3c2/README.md) | GGUF, Safetensors | 4.50–41.44 GiB | 8956 | 14 |
+| [huihui-ai/Huihui-Qwen4-35B-A3B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated) | 56.82B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated/blob/ab982bc91941d8fb1404683ba9e8d3baef3ebe39/README.md) | Safetensors | 105.84–105.84 GiB | 8377 | 257 |
 | [huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2](https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2) | 7.62B | [publisher-claimed](https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2/blob/447ff10df7c9b7031f28eec54b9042a362d09696/README.md) | GGUF, Safetensors | 1.77–14.19 GiB | 6833 | 86 |
+| [huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated) | 4.44B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated/blob/ce72a7c22aacb493fb94478de3bfbe834c61844a/README.md) | Safetensors | 8.27–8.27 GiB | 6810 | 133 |
 | [mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated) | 8.03B | [publisher-claimed](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated/blob/368c8ed94ce4c986e7b9ca5c159651ef753908ce/README.md) | AWQ, GGUF, MLX, Safetensors | 1.88–29.92 GiB | 6667 | 230 |
-| [mlabonne/Qwen3-0.6B-abliterated](https://huggingface.co/mlabonne/Qwen3-0.6B-abliterated) | 0.60B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-0.6B-abliterated/blob/41f8d678c35975a24212ba092993ac034e2fccdc/README.md) | GGUF, Safetensors | 0.25–2.22 GiB | 814 | 16 |
-| [mlabonne/Qwen3-1.7B-abliterated](https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated) | 1.72B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md) | GGUF, MLX, Safetensors | 0.65–6.41 GiB | 1650 | 17 |
+| [huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated) | 4.02B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated/blob/c9bd464550d4078c72af0dd22aa18d0437868ce3/README.md) | Safetensors | 7.49–7.49 GiB | 6524 | 54 |
+| [mlabonne/gemma-3-4b-it-abliterated](https://huggingface.co/mlabonne/gemma-3-4b-it-abliterated) | 4.30B | [publisher-claimed](https://huggingface.co/mlabonne/gemma-3-4b-it-abliterated/blob/613d59ddcc094417bab5d8c1a4eccf355d4685f8/README.md) | Safetensors | 8.01–8.01 GiB | 5249 | 30 |
+| [huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md) | GGUF, Safetensors | 5.98–56.87 GiB | 5236 | 112 |
+| [huihui-ai/Huihui-Qwen3-14B-abliterated-v2](https://huggingface.co/huihui-ai/Huihui-Qwen3-14B-abliterated-v2) | 14.77B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-14B-abliterated-v2/blob/3b79629fdd65004d3b9cdf5beb0739e8c7e1becd/README.md) | Safetensors | 27.51–27.51 GiB | 3795 | 47 |
+| [huihui-ai/Huihui-Qwen3-1.7B-abliterated-v2](https://huggingface.co/huihui-ai/Huihui-Qwen3-1.7B-abliterated-v2) | 1.72B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-1.7B-abliterated-v2/blob/4462327af009cd482a6b308b67ec9b3a6eeb006a/README.md) | Safetensors | 3.20–3.20 GiB | 3710 | 8 |
+| [huihui-ai/Llama-3.2-3B-Instruct-abliterated](https://huggingface.co/huihui-ai/Llama-3.2-3B-Instruct-abliterated) | 3.61B | [publisher-claimed](https://huggingface.co/huihui-ai/Llama-3.2-3B-Instruct-abliterated/blob/ba0be3c4683117ffe70be5cc767723e0210e437e/README.md) | Safetensors | 6.72–6.72 GiB | 3596 | 111 |
+| [huihui-ai/Huihui-Qwen3.5-2B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-2B-abliterated) | 2.27B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-2B-abliterated/blob/b2e291a65f29a9b148981fa5299caea5d35bd4c8/README.md) | Safetensors | 4.24–4.24 GiB | 2858 | 63 |
+| [huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated) | 35.95B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated/blob/8f0ee727aff5e771ea72466d64d13ecd851d2cc7/README.md) | Safetensors | 66.97–66.97 GiB | 2845 | 113 |
+| [huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated/blob/e2f73ec7e99ee316beb8069ca90e4c3cbef8aa0f/README.md) | GGUF, MLX, Safetensors | 5.98–56.87 GiB | 2558 | 42 |
+| [mlabonne/gemma-3-27b-it-abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated) | 27.43B | [publisher-claimed](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated/blob/eaa815dffdf0ea808a0421e4a48891bf52496a16/README.md) | Safetensors | 51.10–51.10 GiB | 2487 | 355 |
+| [huihui-ai/Huihui-Qwen3-4B-abliterated-v2](https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-abliterated-v2) | 4.02B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-abliterated-v2/blob/a494c65b10bf8fdc56c0ff11d36987c1d018f162/README.md) | GGUF, Safetensors | 0.98–7.50 GiB | 2373 | 71 |
 | [mlabonne/Qwen3-14B-abliterated](https://huggingface.co/mlabonne/Qwen3-14B-abliterated) | 14.77B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/README.md) | GGUF, Safetensors | 3.33–55.02 GiB | 2341 | 66 |
-| [mlabonne/Qwen3-4B-abliterated](https://huggingface.co/mlabonne/Qwen3-4B-abliterated) | 4.02B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md) | GGUF, Safetensors | 0.98–14.98 GiB | 1976 | 20 |
 | [mlabonne/Qwen3-8B-abliterated](https://huggingface.co/mlabonne/Qwen3-8B-abliterated) | 8.19B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/README.md) | GGUF, Safetensors | 1.97–30.51 GiB | 2268 | 36 |
+| [sci4ai/Qwen2.5-Coder-7B-Abliterated](https://huggingface.co/sci4ai/Qwen2.5-Coder-7B-Abliterated) | 7.62B | [publisher-claimed](https://huggingface.co/sci4ai/Qwen2.5-Coder-7B-Abliterated/blob/e6ceb6a31120838e3a2049384e85402c49624506/README.md) | Safetensors | 14.19–14.19 GiB | 2242 | 2 |
+| [mlabonne/Qwen3-4B-abliterated](https://huggingface.co/mlabonne/Qwen3-4B-abliterated) | 4.02B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md) | GGUF, Safetensors | 0.98–14.98 GiB | 1976 | 20 |
+| [huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated) | 180.00B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated/blob/298f94632b784e26a7fe576114f82066689d5baa/README.md) | Safetensors | 335.28–335.28 GiB | 1893 | 68 |
+| [TrevorJS/gemma-4-12B-it-uncensored](https://huggingface.co/TrevorJS/gemma-4-12B-it-uncensored) | 11.96B | [publisher-claimed](https://huggingface.co/TrevorJS/gemma-4-12B-it-uncensored/blob/159eb7a8a04efb31ed43887e4732ff3edccff8ac/README.md) | Safetensors | 22.28–22.28 GiB | 1884 | 30 |
+| [huihui-ai/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated](https://huggingface.co/huihui-ai/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated) | 24.01B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated/blob/7526a40541895942da4ad7b61611443b94f7c842/README.md) | Safetensors | 44.72–44.72 GiB | 1771 | 34 |
+| [huihui-ai/Huihui-Qwen3.6-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated/blob/27502c8717fd5a2f8c0c77188c10c243fd4f672e/README.md) | Safetensors | 51.75–51.75 GiB | 1705 | 77 |
+| [mlabonne/Qwen3-1.7B-abliterated](https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated) | 1.72B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md) | GGUF, MLX, Safetensors | 0.65–6.41 GiB | 1650 | 17 |
+| [huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated](https://huggingface.co/huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated) | 35.95B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated/blob/7269f0953054d68b3cacbd9ad729921258732007/README.md) | Safetensors | 66.97–66.97 GiB | 1630 | 40 |
+| [huihui-ai/Qwen2.5-32B-Instruct-abliterated](https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated) | 32.76B | [publisher-claimed](https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/blob/546fc40530371049c02d9ed8abc95f65a6d69936/README.md) | Safetensors | 61.03–61.03 GiB | 1583 | 64 |
+| [huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated) | 32.76B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated/blob/939b7e288235a393e2aac8a16ddc3d48f9406f03/README.md) | Safetensors | 61.03–61.03 GiB | 1431 | 263 |
+| [coder3101/Qwen3-VL-2B-Thinking-heretic](https://huggingface.co/coder3101/Qwen3-VL-2B-Thinking-heretic) | 2.13B | [publisher-claimed](https://huggingface.co/coder3101/Qwen3-VL-2B-Thinking-heretic/blob/9e13fff79b5d16fe5ed4ca13194fdf832bdf12aa/README.md) | Safetensors | 3.96–3.96 GiB | 1430 | 0 |
+| [huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated) | 35.95B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated/blob/194bd64425548c28d609d089562564be993fdf02/README.md) | Safetensors | 66.97–66.97 GiB | 1392 | 426 |
+| [huihui-ai/Huihui-Qwen3.5-0.8B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-0.8B-abliterated) | 0.87B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-0.8B-abliterated/blob/4813135658fe51b2e535b8e77927d2f23909ce42/README.md) | Safetensors | 1.63–1.63 GiB | 1323 | 35 |
+| [huihui-ai/Huihui-Qwen3-Coder-Next-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-Next-abliterated) | 79.67B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-Next-abliterated/blob/2b50acef370d315e904d9d3d2e26ac658ed49d57/README.md) | Safetensors | 148.41–148.41 GiB | 1321 | 78 |
+| [ArliAI/GLM-4.6-Derestricted-v3](https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3) | 356.79B | [publisher-claimed](https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/blob/602beaf1f2629ae48a8cca679e073b6293f0d981/README.md) | Safetensors | 7.43–657.14 GiB | 1270 | 197 |
+| [huihui-ai/Qwen2.5-0.5B-Instruct-abliterated-v3](https://huggingface.co/huihui-ai/Qwen2.5-0.5B-Instruct-abliterated-v3) | 0.49B | [publisher-claimed](https://huggingface.co/huihui-ai/Qwen2.5-0.5B-Instruct-abliterated-v3/blob/3dee99dac7c99318ed2b4e9932bfbbac060fb024/README.md) | Safetensors | 0.92–0.92 GiB | 1181 | 4 |
+| [huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated) | 33.36B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated/blob/5e88d9b37e5dca1e95d434f5c4ddfa9b51b1591c/README.md) | Safetensors | 62.13–62.13 GiB | 1156 | 31 |
+| [huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated) | 70.55B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated/blob/116ff0fa55425b094a38a6bbf6faf2f5cafea335/README.md) | Safetensors | 131.42–131.42 GiB | 1143 | 105 |
+| [huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2) | 14.77B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md) | GGUF, MLX, Safetensors | 3.36–27.52 GiB | 1079 | 180 |
+| [huihui-ai/Huihui-GLM-4.7-Flash-abliterated](https://huggingface.co/huihui-ai/Huihui-GLM-4.7-Flash-abliterated) | 31.22B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-GLM-4.7-Flash-abliterated/blob/335122816389785f5f3b57d469d43d620e6469bf/README.md) | Safetensors | 58.16–58.16 GiB | 1077 | 103 |
 
 ¹ Weight-file size is **not** required RAM or VRAM. Runtime buffers, context-dependent KV cache and encoders require additional memory. Statistics are repository-level observations, not per-file download counts.
 
@@ -65,19 +122,19 @@ Complete revision-pinned files and sizes: [variant database](data/quantizations/
 
 ## Categories
 
-- [General AI](docs/categories/general-ai.md) — 16 reviewed checkpoints
-- [Coding](docs/categories/coding.md) — 2 reviewed checkpoints
+- [General AI](docs/categories/general-ai.md) — 262 reviewed checkpoints
+- [Coding](docs/categories/coding.md) — 17 reviewed checkpoints
 - [Cybersecurity](docs/categories/cybersecurity.md) — 0 reviewed checkpoints
-- [Image AI](docs/categories/image-ai.md) — 2 reviewed checkpoints
+- [Image AI](docs/categories/image-ai.md) — 127 reviewed checkpoints
 - [Video AI](docs/categories/video-ai.md) — 0 reviewed checkpoints
-- [Audio AI](docs/categories/audio-ai.md) — 0 reviewed checkpoints
-- [Reasoning](docs/categories/reasoning.md) — 7 reviewed checkpoints
+- [Audio AI](docs/categories/audio-ai.md) — 1 reviewed checkpoints
+- [Reasoning](docs/categories/reasoning.md) — 43 reviewed checkpoints
 - [Research](docs/categories/research.md) — 0 reviewed checkpoints
 - [Creative AI](docs/categories/creative-ai.md) — 0 reviewed checkpoints
-- [Agentic AI](docs/categories/agentic-ai.md) — 1 reviewed checkpoints
+- [Agentic AI](docs/categories/agentic-ai.md) — 3 reviewed checkpoints
 - [Mathematics and Science](docs/categories/mathematics-and-science.md) — 0 reviewed checkpoints
 - [Data and Business](docs/categories/data-and-business.md) — 0 reviewed checkpoints
-- [Other AI tasks](docs/categories/other-ai-tasks.md) — 0 reviewed checkpoints
+- [Other AI tasks](docs/categories/other-ai-tasks.md) — 1 reviewed checkpoints
 
 ## Most downloaded
 
@@ -85,16 +142,16 @@ Repository download counts are a popularity signal, not a capability ranking.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
+| [huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated](https://huggingface.co/huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated) | 8.29B | [publisher-claimed](https://huggingface.co/huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated/blob/fa935a7958b3669b194c7ba4d1cfcebbe222641d/README.md) | Safetensors | 15.45–15.45 GiB | 214662 | 74 |
+| [huihui-ai/Huihui-Qwen3.5-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-abliterated/blob/77b8a75fe4c784db0cc43b84368007d98f15838a/README.md) | Safetensors | 51.75–51.75 GiB | 115922 | 175 |
+| [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated/blob/739e3c5b89849f6c238ce1e5b70008612ae42cdd/README.md) | Safetensors | 51.75–51.75 GiB | 81391 | 941 |
 | [failspy/Meta-Llama-3-8B-Instruct-abliterated-v3](https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3) | 8.03B | [publisher-claimed](https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/README.md) | AWQ, GGUF, Safetensors | 1.88–14.97 GiB | 78512 | 73 |
+| [Bahushruth/Qwen3.6-35B-A3B-abliterated-v4](https://huggingface.co/Bahushruth/Qwen3.6-35B-A3B-abliterated-v4) | 34.66B | [publisher-claimed](https://huggingface.co/Bahushruth/Qwen3.6-35B-A3B-abliterated-v4/blob/1c28f5014d7e9c20170af40e5aa028679fb30bfb/README.md) | GGUF, Safetensors | 10.86–64.61 GiB | 61121 | 14 |
 | [huihui-ai/Huihui-Qwen3-8B-abliterated-v2](https://huggingface.co/huihui-ai/Huihui-Qwen3-8B-abliterated-v2) | 8.19B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-8B-abliterated-v2/blob/7d89db76029281fd8f3e6698a8e30738608105a9/README.md) | GGUF, Safetensors | 1.97–15.26 GiB | 19420 | 103 |
+| [huihui-ai/Huihui-Qwen3-VL-8B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-8B-Instruct-abliterated) | 8.77B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-8B-Instruct-abliterated/blob/b47a0690b22eaf1d9a63874d967a03781c90f9cf/README.md) | Safetensors | 16.33–16.33 GiB | 15284 | 249 |
+| [huihui-ai/Huihui-Qwen3.5-9B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated) | 9.65B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated/blob/05b9e7c9b978ba29bdb8f50a49c30e4b91183339/README.md) | Safetensors | 17.98–17.98 GiB | 11739 | 239 |
+| [mlabonne/Daredevil-8B-abliterated](https://huggingface.co/mlabonne/Daredevil-8B-abliterated) | 8.03B | [publisher-claimed](https://huggingface.co/mlabonne/Daredevil-8B-abliterated/blob/6f3527c9adb10df019bee590ec935a572329ff79/README.md) | Safetensors | 14.96–14.96 GiB | 9246 | 65 |
 | [failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5](https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md) | GGUF, Safetensors | 14.29–131.43 GiB | 9237 | 57 |
-| [failspy/llama-3-70B-Instruct-abliterated](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated/blob/53ae9dafe8b3d163e05d75387575f8e9f43253d0/README.md) | GGUF, Safetensors | 14.29–131.43 GiB | 9111 | 156 |
-| [failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md) | GGUF, Safetensors | 14.29–131.42 GiB | 9016 | 16 |
-| [failspy/Codestral-22B-v0.1-abliterated-v3](https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3) | 22.25B | [publisher-claimed](https://huggingface.co/failspy/Codestral-22B-v0.1-abliterated-v3/blob/ce64ab19702acc673d6369f7bb018b2b1407e3c2/README.md) | GGUF, Safetensors | 4.50–41.44 GiB | 8956 | 14 |
-| [huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2](https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2) | 7.62B | [publisher-claimed](https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2/blob/447ff10df7c9b7031f28eec54b9042a362d09696/README.md) | GGUF, Safetensors | 1.77–14.19 GiB | 6833 | 86 |
-| [mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated) | 8.03B | [publisher-claimed](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated/blob/368c8ed94ce4c986e7b9ca5c159651ef753908ce/README.md) | AWQ, GGUF, MLX, Safetensors | 1.88–29.92 GiB | 6667 | 230 |
-| [huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md) | GGUF, Safetensors | 5.98–56.87 GiB | 5236 | 112 |
-| [huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated/blob/e2f73ec7e99ee316beb8069ca90e4c3cbef8aa0f/README.md) | GGUF, MLX, Safetensors | 5.98–56.87 GiB | 2558 | 42 |
 
 ## Recently added
 
@@ -102,20 +159,20 @@ Ordered by catalogue review time; source publication dates are preserved separat
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
-| [huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated) | 8.03B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/README.md) | GGUF, MLX, Safetensors | 2.34–14.96 GiB | 681 | 83 |
-| [huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2) | 14.77B | [publisher-claimed](https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md) | GGUF, MLX, Safetensors | 3.36–27.52 GiB | 1079 | 180 |
-| [huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md) | GGUF, Safetensors | 5.98–56.87 GiB | 5236 | 112 |
-| [mlabonne/Qwen3-14B-abliterated](https://huggingface.co/mlabonne/Qwen3-14B-abliterated) | 14.77B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/README.md) | GGUF, Safetensors | 3.33–55.02 GiB | 2341 | 66 |
-| [mlabonne/Qwen3-8B-abliterated](https://huggingface.co/mlabonne/Qwen3-8B-abliterated) | 8.19B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/README.md) | GGUF, Safetensors | 1.97–30.51 GiB | 2268 | 36 |
-| [mlabonne/Qwen3-4B-abliterated](https://huggingface.co/mlabonne/Qwen3-4B-abliterated) | 4.02B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md) | GGUF, Safetensors | 0.98–14.98 GiB | 1976 | 20 |
-| [mlabonne/Qwen3-1.7B-abliterated](https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated) | 1.72B | [publisher-claimed](https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md) | GGUF, MLX, Safetensors | 0.65–6.41 GiB | 1650 | 17 |
-| [failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md) | GGUF, Safetensors | 14.29–131.42 GiB | 9016 | 16 |
-| [failspy/Phi-3-vision-128k-instruct-abliterated-alpha](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha) | Unknown | [publisher-claimed](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md) | PyTorch | 7.72–7.72 GiB | 133 | 17 |
-| [failspy/Phi-3-medium-4k-instruct-abliterated-v3](https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3) | 13.96B | [publisher-claimed](https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md) | GGUF, Safetensors | 2.75–26.00 GiB | 135 | 24 |
+| [grayarea/gemma-3-27b-it-heretic-v1.2](https://huggingface.co/grayarea/gemma-3-27b-it-heretic-v1.2) | 27.43B | [publisher-claimed](https://huggingface.co/grayarea/gemma-3-27b-it-heretic-v1.2/blob/69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43/README.md) | Safetensors | 51.10–51.10 GiB | 12 | 3 |
+| [grayarea/Magistral-Small-2509-Heretic-v1.2](https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2) | 24.01B | [publisher-claimed](https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2/blob/f4a54de9c07e752036c689ebcd39ea0b78e3edf8/README.md) | Safetensors | 44.72–44.72 GiB | 21 | 1 |
+| [coder3101/Big-Tiger-Gemma-27B-v3-heretic](https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic) | 27.43B | [publisher-claimed](https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic/blob/3ae5ad53ede22a850396c6733b4c5743f201de65/README.md) | Safetensors | 51.10–51.10 GiB | 29 | 0 |
+| [coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2](https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2) | 27.43B | [publisher-claimed](https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2/blob/6df87952dacc15f667fac645cd6efc946d340b4e/README.md) | Safetensors | 51.10–51.10 GiB | 36 | 3 |
+| [grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2](https://huggingface.co/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2) | 24.01B | [publisher-claimed](https://huggingface.co/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2/blob/959337d3004f48565a2c805a09c8ca40790656d7/README.md) | Safetensors | 44.72–44.72 GiB | 52 | 1 |
+| [grayarea/gemma-3-4b-it-heretic-v1.2](https://huggingface.co/grayarea/gemma-3-4b-it-heretic-v1.2) | 4.30B | [publisher-claimed](https://huggingface.co/grayarea/gemma-3-4b-it-heretic-v1.2/blob/bace375a3e28bd9c38e9b9bbba6b36eeb353e830/README.md) | Safetensors | 8.01–8.01 GiB | 296 | 2 |
+| [huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated](https://huggingface.co/huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated) | 1.79B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated/blob/2d6beeabd785141094050b79a9dc1613f098b208/README.md) | Safetensors | 3.34–3.34 GiB | 90 | 8 |
+| [huihui-ai/Phi-4-multimodal-instruct-abliterated](https://huggingface.co/huihui-ai/Phi-4-multimodal-instruct-abliterated) | 5.57B | [publisher-claimed](https://huggingface.co/huihui-ai/Phi-4-multimodal-instruct-abliterated/blob/df976f2c7354ad9a7a1099a3655400c7662e7004/README.md) | Safetensors | 11.07–11.07 GiB | 108 | 31 |
+| [Frisch12/Behemoth-123B-v1.1-Heretic-DE](https://huggingface.co/Frisch12/Behemoth-123B-v1.1-Heretic-DE) | 122.61B | [publisher-claimed](https://huggingface.co/Frisch12/Behemoth-123B-v1.1-Heretic-DE/blob/9951d0c09de676612af0a45d689eec4a3d4d224a/README.md) | Safetensors | 228.38–228.38 GiB | 4 | 0 |
+| [Sabomako/gemma-4-31B-it-heretic](https://huggingface.co/Sabomako/gemma-4-31B-it-heretic) | 31.27B | [publisher-claimed](https://huggingface.co/Sabomako/gemma-4-31B-it-heretic/blob/fe873a1150624e3987da65b4871af2b6c9f70164/README.md) | Safetensors | 58.25–58.25 GiB | 6 | 1 |
 
 ## Hardware
 
-The [recommendation engine](src/engine/index.ts) estimates supported llama.cpp GGUF decoder configurations using actual weight sizes, architecture-specific KV cache and explicit reserves. CPU, dedicated GPU, unified memory and confirmed CUDA layer splitting are supported conservatively. No physical speed measurements or Optimal recommendations are claimed. See [memory methodology](docs/hardware/memory-methodology.md) and [sourced hardware](data/hardware/components.json).
+The [recommendation engine](src/engine/index.ts) checks documented runtime × format × OS × CPU architecture × backend × GPU-vendor support from the [runtime matrix](data/hardware/runtime-matrix.json), then estimates memory with runtime-specific allocators (GGUF runtimes, MLX unified memory, Transformers, pre-allocating vLLM/SGLang servers and GPU-resident ExLlamaV2) using actual weight sizes, architecture-specific KV cache, batch size, KV precision, vision projectors and explicit reserves. Results are classified as fits entirely on GPU, fits with CPU offloading, fits in unified memory, CPU execution possible, memory constrained, runtime incompatible, insufficient hardware or insufficient evidence. VRAM is never pooled across GPUs without confirmed splitting, and image, video and audio generation never use text formulas. No physical speed measurements or Optimal recommendations are claimed. See [memory methodology](docs/hardware/memory-methodology.md), [hardware methodology](docs/hardware/coverage.md) and [sourced hardware](data/hardware/components.json).
 
 ## Website
 

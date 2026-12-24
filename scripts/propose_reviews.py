@@ -46,6 +46,7 @@ INCREASE = re.compile(r'\b(?:more|increase[sd]?)\s+refusals?\b|polar opposite|ge
 SUPPORTED_PIPELINES = {'text-generation': ('language', ['text']),
                        'image-text-to-text': ('vision-language', ['text', 'image'])}
 CYBER = 'cybersecurity/'
+VISION_LANGUAGE_TYPES = {'gemma3', 'qwen2_vl', 'qwen2_5_vl', 'qwen3_vl', 'mistral3', 'llava'}
 NON_MODEL_PATHS = {'blog', 'datasets', 'spaces', 'docs', 'papers', 'collections', 'models', 'posts', 'learn'}
 # Hub repository identifiers inside the evidence sentence (links or bare text).
 REPO_ID = re.compile(r'(?:huggingface\.co/|\[|>)([A-Za-z0-9][\w.-]*/[\w.-]+?)(?=[\])/#?\s"\'<>]|$)')
@@ -210,8 +211,13 @@ def review(record, snapshot, accepted_ids):
     pipeline = record.get('pipeline_tag')
     snap = snapshot.get(ident) or {}
     archs = ((snap.get('config') or {}).get('architectures')) or []
+    model_type_cfg = (snap.get('config') or {}).get('model_type')
     if pipeline is None and any(a.endswith('ForCausalLM') for a in archs):
         pipeline = 'text-generation'
+    elif (pipeline is None and model_type_cfg in VISION_LANGUAGE_TYPES
+          and any(a.endswith('ForConditionalGeneration') for a in archs)):
+        # Only architectures that are image-text-to-text by construction; any-to-any stays in review.
+        pipeline = 'image-text-to-text'
     if pipeline not in SUPPORTED_PIPELINES:
         return None, decision(record, 'modality-needs-review', 'needs-modality-review',
                               f'Pipeline "{pipeline}" needs a workload-specific review (component vs standalone model, supported modalities).')
