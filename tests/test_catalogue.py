@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 from unittest.mock import patch
-from scripts.catalogue import fact, group_gguf, make_variants, materialize, lineage_eligible
+from scripts.catalogue import fact, group_gguf, make_variants, materialize, lineage_eligible, claims_further_training
 from scripts.hub import Hub, read, safe_url
 from scripts.validate import validate_data
 from scripts.generate import escape
@@ -45,6 +45,42 @@ class CatalogueTests(unittest.TestCase):
     def test_normal_finetune_not_treated_as_conversion(self):
         info = {'id': 'x/Original-finetune', 'sha': 'a'*40, 'siblings': [{'rfilename': 'model.safetensors', 'size': 10}]}
         self.assertEqual(make_variants(info, 'a/Original', 'https://huggingface.co', '2026-01-01T00:00:00Z'), [])
+
+    def test_quantized_finetune_card_overrides_automatic_hub_lineage_tags(self):
+        self.assertTrue(claims_further_training('A fine-tune of `Qwen3-8B-abliterated` that drives an agent.'))
+        self.assertTrue(claims_further_training('This model was fine-tuned for a new task.'))
+        self.assertFalse(claims_further_training('GGUF conversion of the original model.\nNo further training was performed.'))
+
+    def test_legacy_weights_require_complete_shards_and_exclude_training_state(self):
+        info = {'id': 'a/model', 'sha': 'a'*40, 'siblings': [
+            {'rfilename': 'pytorch_model-00001-of-00002.bin', 'size': 12},
+            {'rfilename': 'optimizer.bin', 'size': 90},
+        ]}
+        self.assertEqual(make_variants(info, 'a/model', 'https://huggingface.co', 't'), [])
+        info['siblings'].append({'rfilename': 'pytorch_model-00002-of-00002.bin', 'size': 8})
+        variants = make_variants(info, 'a/model', 'https://huggingface.co', 't')
+        self.assertEqual(len(variants), 1)
+        self.assertEqual(variants[0]['format'], 'PyTorch')
+        self.assertEqual(variants[0]['weight_size_bytes']['value'], 20)
+        self.assertIsNone(variants[0]['precision']['value'])
+        self.assertIsNone(variants[0]['runtime_support']['value'])
+
+    def test_incomplete_safetensors_are_not_downloadable(self):
+        info = {'id': 'a/model', 'sha': 'a'*40, 'siblings': [
+            {'rfilename': 'model-00001-of-00002.safetensors', 'size': 12},
+        ]}
+        self.assertEqual(make_variants(info, 'a/model', 'https://huggingface.co', 't'), [])
+
+    def test_monolithic_and_sharded_weights_are_alternative_downloads(self):
+        info = {'id': 'a/model', 'sha': 'a'*40, 'safetensors': {
+            'parameters': {'BF16': 10}, 'totalFileSize': 20}, 'siblings': [
+            {'rfilename': 'model.safetensors', 'size': 20},
+            {'rfilename': 'model-00001-of-00002.safetensors', 'size': 25},
+            {'rfilename': 'model-00002-of-00002.safetensors', 'size': 15},
+        ]}
+        variants = make_variants(info, 'a/model', 'https://huggingface.co', 't')
+        self.assertEqual([v['weight_size_bytes']['value'] for v in variants], [20, 40])
+        self.assertEqual([v['precision']['value'] for v in variants], ['BF16', None])
 
     def test_pagination_follows_all_pages_and_stops(self):
         hub = Hub()

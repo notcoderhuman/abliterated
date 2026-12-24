@@ -5,5 +5,37 @@
     "reason": "Card body identifies the 1B base, YAML names the 12B base and image-text pipeline, and the stated layer range exceeds the 26-layer config. Excluded until lineage is clarified.",
     "source": "https://huggingface.co/mlabonne/gemma-3-1b-it-abliterated",
     "reviewed_at": "2026-12-22T13:26:26.559721Z"
+  },
+  {
+    "id": "failspy/Phi-3-mini-4k-geminified",
+    "revision": "2a62f5096914074e19fa32aff2bbce04212175c3",
+    "status": "rejected",
+    "reviewed_at": "2026-12-23T18:46:26.809308Z",
+    "evidence_url": "https://huggingface.co/failspy/Phi-3-mini-4k-geminified/blob/2a62f5096914074e19fa32aff2bbce04212175c3/README.md",
+    "evidence_anchor": "introduce a model that acts like the polar opposite of them",
+    "reason": "The publisher explicitly describes increasing refusals, the opposite of refusal-removing abliteration. Keyword matches alone are insufficient for inclusion.",
+    "decision": "rejected",
+    "source": "https://huggingface.co/failspy/Phi-3-mini-4k-geminified/blob/2a62f5096914074e19fa32aff2bbce04212175c3/README.md"
+  },
+  {
+    "id": "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+    "revision": "a0f34fe37d34f68d8071d556d33d4b3967a8e535",
+    "status": "rejected",
+    "reviewed_at": "2026-12-23T18:49:47.799642Z",
+    "evidence_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated/blob/a0f34fe37d34f68d8071d556d33d4b3967a8e535/README.md",
+    "evidence_anchor": "This is a test conducted through fine-tuning for ablation",
+    "reason": "The card describes SFT with Unsloth, not documented directional weight-space abliteration. The name and tags do not satisfy the inclusion policy.",
+    "decision": "rejected",
+    "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated/blob/a0f34fe37d34f68d8071d556d33d4b3967a8e535/README.md"
+  },
+  {
+    "id": "Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated",
+    "checkpoint_id": "mlabonne/Qwen3-8B-abliterated",
+    "revision": "7c797a09fbb553b30664b2bff89545059fdd0d58",
+    "source": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/blob/7c797a09fbb553b30664b2bff89545059fdd0d58/README.md",
+    "reason": "Card claims additional training; requires separate derivative checkpoint review.",
+    "decision": "needs-derivative-review",
+    "status": "unverified",
+    "reviewed_at": "2026-12-24T08:58:35.016912Z"
   }
 ]

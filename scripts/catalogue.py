@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import re
+from datetime import datetime, timezone
 from collections import defaultdict
 from urllib.parse import quote, urlencode
 from scripts.hub import Hub, ROOT, now, read, write
@@ -22,8 +23,8 @@ def file_record(item, ident, revision):
 
 def group_gguf(files):
     groups = defaultdict(list)
-    for f in files:
-        name = f['path']
+    for file_entry in files:
+        name = file_entry['path']
         if not name.lower().endswith('.gguf') or re.search(r'mmproj|projector|vision', name, re.I):
             continue
         # Importance matrices are calibration data, even when serialized as GGUF.
@@ -31,10 +32,10 @@ def group_gguf(files):
         if re.search(r'(?:^|[./_-])(?:imatrix|importance[-_]matrix|calibration)\.gguf$', name, re.I):
             continue
         key = re.sub(r'-\d{5}-of-\d{5}(?=\.gguf$)', '', name, flags=re.I)
-        groups[key].append(f)
+        groups[key].append(file_entry)
     result = []
     for name, members in sorted(groups.items()):
-        parts = [re.search(r'-(\d{5})-of-(\d{5})\.gguf$', f['path'], re.I) for f in members]
+        parts = [re.search(r'-(\d{5})-of-(\d{5})\.gguf$', file_entry['path'], re.I) for file_entry in members]
         if any(parts):
             if not all(parts):
                 continue
@@ -47,13 +48,36 @@ def group_gguf(files):
     return result
 
 
+def complete_weight_shards(files):
+    """Require every numbered shard; never publish a partial weight set."""
+    shards = [re.search(r'-(\d{5})-of-(\d{5})\.(?:safetensors|bin)$', f['path']) for f in files]
+    if not any(shards):
+        return files
+    if not all(shards):
+        return []
+    total = int(shards[0][2])
+    prefixes = {re.sub(r'-\d{5}-of-\d{5}\.', '.', f['path']) for f in files}
+    if len(prefixes) != 1 or any(int(shard[2]) != total for shard in shards):
+        return []
+    return files if len(files) == total and {int(shard[1]) for shard in shards} == set(range(1, total + 1)) else []
+
+
 def make_variants(info, checkpoint, source, retrieved, config=None):
     ident, rev = info['id'], info['sha']
     files = [file_record(f, ident, rev) for f in info.get('siblings', [])]
     groups = [('GGUF', name, precision, members) for name, precision, members in group_gguf(files)]
     # Root weights only: nested directories can hold different precisions or unrelated encoders.
-    safes = [f for f in files if f['path'].endswith('.safetensors') and '/' not in f['path'] and 'adapter' not in f['path'].lower()]
-    if safes:
+    safe_files = [f for f in files if f['path'].endswith('.safetensors') and '/' not in f['path'] and 'adapter' not in f['path'].lower()]
+    # A repository may publish both a monolithic precision and a sharded one.
+    # They are alternative downloads, not one larger model configuration.
+    numbered = [f for f in safe_files if re.search(r'-\d{5}-of-\d{5}\.safetensors$', f['path'])]
+    single = [f for f in safe_files if f not in numbered]
+    safe_groups = [('weights', complete_weight_shards(single))] if single else []
+    if numbered:
+        safe_groups.append(('weights-sharded' if single else 'weights', complete_weight_shards(numbered)))
+    for group_name, safes in safe_groups:
+        if not safes:
+            continue
         qconfig = (config or {}).get('quantization_config') or {}
         method = qconfig.get('quant_method')
         if not method and 'exl2' in info.get('tags', []):
@@ -64,10 +88,20 @@ def make_variants(info, checkpoint, source, retrieved, config=None):
         # Use tensor inventory dtype, not a possibly stale config torch_dtype.
         dtypes = list((info.get('safetensors') or {}).get('parameters', {}).keys())
         precision = '/'.join(dtypes) if dtypes else None
+        if single and numbered:
+            inventory_size = (info.get('safetensors') or {}).get('totalFileSize')
+            sizes = [f['size_bytes'] for f in safes]
+            if inventory_size is None or any(size is None for size in sizes) or sum(sizes) != inventory_size:
+                precision = None
         if method and qconfig.get('bits'):
             precision = str(qconfig['bits']) + '-bit'
         if ident == checkpoint or method:
-            groups.append((fmt, 'weights', precision, safes))
+            groups.append((fmt, group_name, precision, safes))
+    # Inventory legacy Transformers weights without deserializing pickle or executing code.
+    # Do not mistake optimizer/training-state .bin files for downloadable model weights.
+    bins = complete_weight_shards([f for f in files if re.fullmatch(r'pytorch_model(?:-\d{5}-of-\d{5})?\.bin', f['path'])])
+    if bins and ident == checkpoint:
+        groups.append(('PyTorch', 'pytorch-weights', None, bins))
     companions = [f for f in files if not f['path'].endswith(('.safetensors', '.gguf', '.bin', '.pth', '.pt', '.py', '.ipynb'))]
     projectors = [f for f in files if f['path'].endswith('.gguf') and re.search(r'mmproj|projector|vision', f['path'], re.I)]
     variants = []
@@ -146,6 +180,15 @@ def lineage_eligible(info, checkpoint, explicit=()):
     return base == [checkpoint] and checkpoint.split('/')[1].casefold() in info['id'].split('/')[1].casefold()
 
 
+def claims_further_training(card):
+    """A quantized fine-tune is not a conversion of its unmodified parent."""
+    return bool(re.search(
+        r'(?im)^\s*(?:A\s+fine[- ]?tune\s+of\b|'
+        r'This\s+(?:model|checkpoint)\s+(?:is|was)\s+(?:a\s+)?(?:fine[- ]?tuned|trained)\b)',
+        card,
+    ))
+
+
 def collect():
     hub = Hub()
     models = {m['id']: m for m in read('data/models/catalogue.json', [])}
@@ -185,22 +228,55 @@ def save_statistics(models):
         write(path, existing)
 
 
-def conversions():
+def recent_conversion_receipt(receipt, fallback_time, variants):
+    checked_at = receipt.get('checked_at', fallback_time)
+    if not checked_at or receipt.get('status') in {None, 'failed', 'search-failed'}:
+        return False
+    try:
+        age = (datetime.now(timezone.utc) - datetime.fromisoformat(checked_at.replace('Z', '+00:00'))).total_seconds()
+    except (ValueError, TypeError):
+        return False
+    if not 0 <= age < 86400:
+        return False
+    if receipt['status'] == 'inventory-collected':
+        found = [v for v in variants if v['repository'] == receipt['id']
+                 and v['checkpoint_id'] == receipt['checkpoint_id'] and v['revision'] == receipt['revision']]
+        return len(found) == receipt['variants']
+    return True
+
+
+def conversions(checkpoints=None, resume=False):
     hub = Hub()
     reviews = read('data/sources/reviews.json', [])
     models = {m['id']: m for m in read('data/models/catalogue.json', [])}
     variants = {v['id']: v for v in read('data/quantizations/variants.json', [])}
-    audit = []
+    previous = read('data/sources/conversion-audit.json', {})
+    audit = {(entry['checkpoint_id'], entry.get('id', '@search')): entry
+             for entry in previous.get('entries', [])}
+    def record(entry):
+        entry['checked_at'] = now()
+        audit[(entry['checkpoint_id'], entry.get('id', '@search'))] = entry
+    def save():
+        write('data/quantizations/variants.json', sorted(variants.values(), key=lambda x: x['id']))
+        write('data/sources/conversion-audit.json', {'at': now(), 'entries': list(audit.values())})
     for review in reviews:
         ident = review['id']
+        if checkpoints and ident not in checkpoints:
+            continue
+        audit.pop((ident, '@search'), None)
         related = set(review.get('quantization_repositories', []))
         for query in [{'search': ident.split('/')[1]}, {'filter': 'base_model:quantized:' + ident}]:
             try:
                 for page, _ in hub.pages('https://huggingface.co/api/models?' + urlencode({**query, 'limit': 500})):
                     related.update(m['id'] for m in page)
             except Exception as exc:
-                audit.append({'checkpoint_id': ident, 'status': 'search-failed', 'error': str(exc)})
+                record({'checkpoint_id': ident, 'status': 'search-failed', 'error': str(exc)})
         for candidate in sorted(related - {ident}):
+            receipt = audit.get((ident, candidate), {})
+            # Resume only recent completed observations. Failed requests are retried.
+            # Legacy receipts use the enclosing audit time; new receipts keep per-source times.
+            if resume and recent_conversion_receipt(receipt, previous.get('at'), variants.values()):
+                continue
             try:
                 info_response = hub.get(f'https://huggingface.co/api/models/{candidate}?blobs=true')
                 info = json.loads(info_response['text'])
@@ -212,7 +288,7 @@ def conversions():
                     base = [base]
                 # Explicit review links or exact publisher metadata lineage only. No fuzzy name acceptance.
                 if not lineage_eligible(info, ident, review.get('quantization_repositories', [])):
-                    audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'needs-lineage-review'})
+                    record({'id': candidate, 'checkpoint_id': ident, 'status': 'needs-lineage-review'})
                     continue
                 card_response = hub.get(f'https://huggingface.co/{candidate}/resolve/{info["sha"]}/README.md')
                 # Copied base_model metadata often describes an ancestor of a merge, not its direct source.
@@ -221,8 +297,8 @@ def conversions():
                 bad_tags = {'merge', 'mergekit', 'lora', 'peft'} & set(info.get('tags', []))
                 explicit_source = re.search(r'(?im)^\s*(?:[-*]\s*)?(?:\*\*)?(?:original|source|base)\s+model(?:\*\*)?\s*[:：]\s*(.*)$', card_text)
                 mismatch = explicit_source and ident not in explicit_source[1]
-                if bad_tags or mismatch:
-                    audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'needs-derivative-review'})
+                if bad_tags or mismatch or claims_further_training(card_text):
+                    record({'id': candidate, 'checkpoint_id': ident, 'status': 'needs-derivative-review'})
                     continue
                 source = f'https://huggingface.co/{candidate}/blob/{info["sha"]}/README.md'
                 cfg = {}
@@ -233,16 +309,25 @@ def conversions():
                     if v['id'] in variants and variants[v['id']]['checkpoint_id'] != ident:
                         raise ValueError('Conflicting checkpoint lineage')
                     variants[v['id']] = v
-                audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'inventory-collected', 'variants': len(found), 'revision': info['sha']})
+                record({'id': candidate, 'checkpoint_id': ident, 'status': 'inventory-collected', 'variants': len(found), 'revision': info['sha']})
                 print('Conversion', candidate, len(found), flush=True)
             except Exception as exc:
-                audit.append({'id': candidate, 'checkpoint_id': ident, 'status': 'failed', 'error': str(exc)})
-        write('data/quantizations/variants.json', sorted(variants.values(), key=lambda x: x['id']))
-        write('data/sources/conversion-audit.json', {'at': now(), 'entries': audit})
+                record({'id': candidate, 'checkpoint_id': ident, 'status': 'failed', 'error': str(exc)})
+            finally:
+                save()
+        save()
+    failures = [entry for entry in audit.values() if entry['status'] in {'failed', 'search-failed'}]
+    if failures:
+        raise SystemExit(json.dumps(failures))
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('action', choices=['collect', 'conversions'])
+    parser.add_argument('--checkpoint', action='append', help='Refresh specific reviewed checkpoints; repeatable')
+    parser.add_argument('--resume', action='store_true', help='Reuse successful conversion observations less than 24 hours old')
     args = parser.parse_args()
-    {'collect': collect, 'conversions': conversions}[args.action]()
+    if args.action == 'collect':
+        collect()
+    else:
+        conversions(args.checkpoint, args.resume)

@@ -25,6 +25,8 @@ def render_table(models, variants):
 
 def generate():
     validate()
+    from scripts.progress import progress
+    progress()
     models = read('data/models/catalogue.json')
     variants = read('data/quantizations/variants.json')
     categories = read('data/categories/taxonomy.json')
@@ -78,7 +80,7 @@ def generate():
         '```sh\npython -m pip install -r requirements.txt\npython -m scripts.validate\npython -m unittest discover -s tests -v\npython -m scripts.generate\n```', '',
         'Discovery: `python -m scripts.discover`. Accepted metadata: `python -m scripts.catalogue collect`. Conversion inventories: `python -m scripts.catalogue conversions`. All remote input is treated as untrusted metadata. No paid API is required.', '',
         '## Contribute', '', '[Contribution guide](CONTRIBUTING.md) · [Data dictionary](docs/data-dictionary.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Implementation progress](IMPLEMENTATION_PLAN.md)', '',
-        'Code is MIT licensed. Model weights and third-party metadata remain subject to their respective licenses and access terms. Check the source license before use.', '']
+        'Original project code is MIT licensed. Adapted components and fonts retain their [third-party licenses and credits](THIRD_PARTY_NOTICES.md), including [Rare UI](https://rareui.com). Model weights and third-party metadata remain subject to their respective licenses and access terms. Check the source license before use.', '']
     (ROOT / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
     print('Generated README and', len(categories), 'category pages.')
 

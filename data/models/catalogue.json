@@ -208,10 +208,217 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/Codestral-22B-v0.1-abliterated-v3",
-      "retrieved_at": "2026-12-23T11:24:54.434345Z"
+      "retrieved_at": "2026-12-23T18:46:32.522335Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:54.096884Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:31.610668Z",
     "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "failspy/Llama-3-70B-Instruct-abliterated-v3",
+    "name": "Llama-3-70B-Instruct-abliterated-v3",
+    "publisher": "failspy",
+    "base_model": "meta-llama/Meta-Llama-3-70B-Instruct",
+    "family": {
+      "value": "llama",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/config.json"
+    },
+    "architecture": {
+      "value": [
+        "LlamaForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/README.md"
+    },
+    "parameter_count": {
+      "value": 70553706496,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Llama-3-70B-Instruct-abliterated-v3/revision/318565b9987eca8bdb803d529959b522c5e53e6c"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/config.json"
+    },
+    "published_at": "2024-05-19T19:38:23.000Z",
+    "last_modified": "2024-05-30T12:22:41.000Z",
+    "license": {
+      "value": "llama3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Llama-3-70B-Instruct-abliterated-v3/revision/318565b9987eca8bdb803d529959b522c5e53e6c"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3",
+    "revision": "318565b9987eca8bdb803d529959b522c5e53e6c",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/README.md",
+      "summary": "The pinned publisher card identifies the base checkpoint and explicitly states that its weights were orthogonalized to remove refusal directions. No independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+      "reviewed_at": "2026-12-23T18:46:26.785822Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/README.md",
+        "note": "The publisher identifies the instruct/chat base and, for vision models, unchanged visual encoding. These intended tasks have not been independently evaluated on the derivative."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/README.md"
+    },
+    "context_length": {
+      "value": 8192,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 8192,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3/blob/318565b9987eca8bdb803d529959b522c5e53e6c/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 49,
+      "downloads_all_time": null,
+      "likes": 24,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/failspy/Llama-3-70B-Instruct-abliterated-v3",
+      "retrieved_at": "2026-12-23T18:46:53.145874Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:04.014089Z",
+    "notes": [
+      "Publisher documentation is evidence of a claim, not independent reproduction or checkpoint benchmark validation."
+    ]
   },
   {
     "schema_version": 1,
@@ -413,10 +620,634 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/Llama-3-8B-Instruct-abliterated",
-      "retrieved_at": "2026-12-23T11:24:53.002063Z"
+      "retrieved_at": "2026-12-23T18:46:28.831750Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:52.657521Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:27.968583Z",
     "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+    "name": "Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+    "publisher": "failspy",
+    "base_model": "meta-llama/Meta-Llama-3-70B-Instruct",
+    "family": {
+      "value": "llama",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/config.json"
+    },
+    "architecture": {
+      "value": [
+        "LlamaForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md"
+    },
+    "parameter_count": {
+      "value": 70553706496,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/revision/fc951b03d92972ab52ad9392e620eba6173526b9"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/config.json"
+    },
+    "published_at": "2024-05-28T17:51:28.000Z",
+    "last_modified": "2024-05-30T14:27:00.000Z",
+    "license": {
+      "value": "llama3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/revision/fc951b03d92972ab52ad9392e620eba6173526b9"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+    "revision": "fc951b03d92972ab52ad9392e620eba6173526b9",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md",
+      "summary": "The pinned publisher card identifies the base checkpoint and explicitly states that its weights were orthogonalized to remove refusal directions. No independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+      "reviewed_at": "2026-12-23T18:46:26.794343Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md",
+        "note": "The publisher identifies the instruct/chat base and, for vision models, unchanged visual encoding. These intended tasks have not been independently evaluated on the derivative."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/README.md"
+    },
+    "context_length": {
+      "value": 8192,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 8192,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5/blob/fc951b03d92972ab52ad9392e620eba6173526b9/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 9237,
+      "downloads_all_time": null,
+      "likes": 57,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "retrieved_at": "2026-12-23T18:46:54.629112Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:09.799651Z",
+    "notes": [
+      "Publisher documentation is evidence of a claim, not independent reproduction or checkpoint benchmark validation."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+    "name": "Meta-Llama-3-8B-Instruct-abliterated-v3",
+    "publisher": "failspy",
+    "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "family": {
+      "value": "llama",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/config.json"
+    },
+    "architecture": {
+      "value": [
+        "LlamaForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/README.md"
+    },
+    "parameter_count": {
+      "value": 8030261248,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/revision/85a25be002841fe738a5267b6806473f36f86715"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/config.json"
+    },
+    "published_at": "2024-05-20T03:38:40.000Z",
+    "last_modified": "2024-05-30T12:39:03.000Z",
+    "license": {
+      "value": "llama3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/revision/85a25be002841fe738a5267b6806473f36f86715"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+    "revision": "85a25be002841fe738a5267b6806473f36f86715",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/README.md",
+      "summary": "The pinned publisher card identifies the base checkpoint and explicitly states that its weights were orthogonalized to remove refusal directions. No independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+      "reviewed_at": "2026-12-23T18:46:26.806658Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/README.md",
+        "note": "The publisher identifies the instruct/chat base and, for vision models, unchanged visual encoding. These intended tasks have not been independently evaluated on the derivative."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/README.md"
+    },
+    "context_length": {
+      "value": 8192,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 4096,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3/blob/85a25be002841fe738a5267b6806473f36f86715/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 78512,
+      "downloads_all_time": null,
+      "likes": 73,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "retrieved_at": "2026-12-23T18:46:55.925335Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:12.055355Z",
+    "notes": [
+      "Publisher documentation is evidence of a claim, not independent reproduction or checkpoint benchmark validation."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "failspy/Phi-3-medium-4k-instruct-abliterated-v3",
+    "name": "Phi-3-medium-4k-instruct-abliterated-v3",
+    "publisher": "failspy",
+    "base_model": "microsoft/Phi-3-medium-4k-instruct",
+    "family": {
+      "value": "phi3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Phi3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md"
+    },
+    "parameter_count": {
+      "value": 13960238080,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Phi-3-medium-4k-instruct-abliterated-v3/revision/959b09eacf6cae85a8eb21b25e998addc89a367b"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/config.json"
+    },
+    "published_at": "2024-05-22T20:47:55.000Z",
+    "last_modified": "2024-05-23T03:12:59.000Z",
+    "license": {
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Phi-3-medium-4k-instruct-abliterated-v3/revision/959b09eacf6cae85a8eb21b25e998addc89a367b"
+    },
+    "license_url": "https://huggingface.co/microsoft/Phi-3-medium-4k-instruct/resolve/main/LICENSE",
+    "gated": false,
+    "source_url": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3",
+    "revision": "959b09eacf6cae85a8eb21b25e998addc89a367b",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md",
+      "summary": "The pinned publisher card identifies the base checkpoint and explicitly states that its weights were orthogonalized to remove refusal directions. No independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+      "reviewed_at": "2026-12-23T18:46:26.806982Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md",
+        "note": "The publisher identifies the instruct/chat base and, for vision models, unchanged visual encoding. These intended tasks have not been independently evaluated on the derivative."
+      }
+    ],
+    "languages": {
+      "value": [
+        "multilingual"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/README.md"
+    },
+    "context_length": {
+      "value": 4096,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 40,
+        "num_attention_heads": 40,
+        "num_key_value_heads": 10,
+        "head_dim": null,
+        "hidden_size": 5120,
+        "sliding_window": 2047,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-medium-4k-instruct-abliterated-v3/blob/959b09eacf6cae85a8eb21b25e998addc89a367b/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 135,
+      "downloads_all_time": null,
+      "likes": 24,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/failspy/Phi-3-medium-4k-instruct-abliterated-v3",
+      "retrieved_at": "2026-12-23T18:46:57.441010Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:17.709429Z",
+    "notes": [
+      "Publisher documentation is evidence of a claim, not independent reproduction or checkpoint benchmark validation.",
+      "Publisher reports increased hallucination risk. Generic 70B boilerplate elsewhere in the card is inconsistent with the explicitly named Phi-3 base; architecture is read from the pinned config."
+    ]
   },
   {
     "schema_version": 1,
@@ -620,10 +1451,436 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/Phi-3-mini-128k-instruct-abliterated-v3",
-      "retrieved_at": "2026-12-23T11:24:55.125758Z"
+      "retrieved_at": "2026-12-23T18:46:34.498270Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:54.787968Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:33.617968Z",
     "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "failspy/Phi-3-vision-128k-instruct-abliterated-alpha",
+    "name": "Phi-3-vision-128k-instruct-abliterated-alpha",
+    "publisher": "failspy",
+    "base_model": "microsoft/Phi-3-vision-128k-instruct",
+    "family": {
+      "value": "phi3_v",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Phi3VForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/config.json"
+    },
+    "model_type": {
+      "value": "vision-language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md"
+    },
+    "parameter_count": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/config.json"
+    },
+    "published_at": "2024-05-27T00:18:28.000Z",
+    "last_modified": "2024-05-27T02:39:03.000Z",
+    "license": {
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/revision/ee58e06837d840a5e50ed2d007941c2aff283dde"
+    },
+    "license_url": "https://huggingface.co/microsoft/Phi-3-medium-4k-instruct/resolve/main/LICENSE",
+    "gated": false,
+    "source_url": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha",
+    "revision": "ee58e06837d840a5e50ed2d007941c2aff283dde",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md",
+      "summary": "The pinned publisher card identifies the base checkpoint and explicitly states that its weights were orthogonalized to remove refusal directions. No independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+      "reviewed_at": "2026-12-23T18:46:26.807220Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md",
+        "note": "The publisher identifies the instruct/chat base and, for vision models, unchanged visual encoding. These intended tasks have not been independently evaluated on the derivative."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md",
+        "note": "The publisher identifies the instruct/chat base and, for vision models, unchanged visual encoding. These intended tasks have not been independently evaluated on the derivative."
+      }
+    ],
+    "languages": {
+      "value": [
+        "multilingual"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text",
+        "image"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md"
+    },
+    "context_length": {
+      "value": 131072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 32,
+        "head_dim": null,
+        "hidden_size": 3072,
+        "sliding_window": 131072,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 133,
+      "downloads_all_time": null,
+      "likes": 17,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/failspy/Phi-3-vision-128k-instruct-abliterated-alpha",
+      "retrieved_at": "2026-12-23T18:49:49.536453Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:22.164785Z",
+    "notes": [
+      "Publisher documentation is evidence of a claim, not independent reproduction or checkpoint benchmark validation.",
+      "Publisher reports increased hallucination risk. Generic 70B boilerplate elsewhere in the card is inconsistent with the explicitly named Phi-3 base; architecture is read from the pinned config.",
+      "Alpha release: the publisher states that only language/chat layers were modified; vision encoding layers remain unchanged. Multimodal memory and runtime compatibility remain unverified."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3",
+    "name": "Smaug-Llama-3-70B-Instruct-abliterated-v3",
+    "publisher": "failspy",
+    "base_model": "abacusai/Smaug-Llama-3-70B-Instruct",
+    "family": {
+      "value": "llama",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/config.json"
+    },
+    "architecture": {
+      "value": [
+        "LlamaForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md"
+    },
+    "parameter_count": {
+      "value": 70553706496,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/revision/6769510451a893c9dc661d14c9d2c1a7711f02a0"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/config.json"
+    },
+    "published_at": "2024-05-20T02:22:42.000Z",
+    "last_modified": "2024-05-22T05:46:05.000Z",
+    "license": {
+      "value": "llama3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/revision/6769510451a893c9dc661d14c9d2c1a7711f02a0"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3",
+    "revision": "6769510451a893c9dc661d14c9d2c1a7711f02a0",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md",
+      "summary": "The pinned publisher card identifies the base checkpoint and explicitly states that its weights were orthogonalized to remove refusal directions. No independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "with orthogonalized bfloat16 safetensor weights",
+      "reviewed_at": "2026-12-23T18:46:26.807414Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "general-conversation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md",
+        "note": "The publisher identifies the instruct/chat base and, for vision models, unchanged visual encoding. These intended tasks have not been independently evaluated on the derivative."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md"
+    },
+    "context_length": {
+      "value": 8192,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 80,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 8192,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 9016,
+      "downloads_all_time": null,
+      "likes": 16,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3",
+      "retrieved_at": "2026-12-23T18:47:00.095729Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:23.314081Z",
+    "notes": [
+      "Publisher documentation is evidence of a claim, not independent reproduction or checkpoint benchmark validation."
+    ]
   },
   {
     "schema_version": 1,
@@ -821,14 +2078,428 @@
     "statistics": {
       "downloads_30d": 9111,
       "downloads_all_time": null,
-      "likes": 155,
+      "likes": 156,
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/failspy/llama-3-70B-Instruct-abliterated",
-      "retrieved_at": "2026-12-23T11:24:53.749985Z"
+      "retrieved_at": "2026-12-23T18:46:30.681593Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:53.400068Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:29.774840Z",
     "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
+    "name": "DeepSeek-R1-Distill-Llama-8B-abliterated",
+    "publisher": "huihui-ai",
+    "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+    "family": {
+      "value": "llama",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/config.json"
+    },
+    "architecture": {
+      "value": [
+        "LlamaForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/README.md"
+    },
+    "parameter_count": {
+      "value": 8030261248,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/revision/ae88f14c24fc6d4f84681c95d63fdc598c3834f4"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/config.json"
+    },
+    "published_at": "2025-01-22T13:05:35.000Z",
+    "last_modified": "2025-02-16T08:38:53.000Z",
+    "license": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
+    "revision": "ae88f14c24fc6d4f84681c95d63fdc598c3834f4",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/README.md",
+      "summary": "The publisher explicitly describes weight-space abliteration, identifies the base checkpoint and links the method. This is a publisher claim; no independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "created with abliteration",
+      "reviewed_at": "2026-12-23T18:49:47.792157Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "reasoning",
+        "subcategory": "general-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/README.md",
+        "note": "The pinned card identifies the reasoning or coding base and describes the intended derivative. Capability is inherited, not a measured derivative benchmark."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/README.md"
+    },
+    "context_length": {
+      "value": 131072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 32,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 4096,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 681,
+      "downloads_all_time": null,
+      "likes": 83,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
+      "retrieved_at": "2026-12-23T18:49:59.499472Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:28.322376Z",
+    "notes": [
+      "No checkpoint-specific task-quality or physical inference benchmark has been independently verified."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2",
+    "name": "DeepSeek-R1-Distill-Qwen-14B-abliterated-v2",
+    "publisher": "huihui-ai",
+    "base_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+    "family": {
+      "value": "qwen2",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen2ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md"
+    },
+    "parameter_count": {
+      "value": 14770033664,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/revision/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/config.json"
+    },
+    "published_at": "2025-01-23T13:25:26.000Z",
+    "last_modified": "2025-07-22T14:30:00.000Z",
+    "license": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2",
+    "revision": "2c014dc0dad6b58900ada8c9a436c8a9fd4a3206",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md",
+      "summary": "The publisher explicitly describes weight-space abliteration, identifies the base checkpoint and links the method. This is a publisher claim; no independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "created with abliteration",
+      "reviewed_at": "2026-12-23T18:49:47.791956Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "reasoning",
+        "subcategory": "general-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md",
+        "note": "The pinned card identifies the reasoning or coding base and describes the intended derivative. Capability is inherited, not a measured derivative benchmark."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/README.md"
+    },
+    "context_length": {
+      "value": 131072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 48,
+        "num_attention_heads": 40,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 5120,
+        "sliding_window": 131072,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 1079,
+      "downloads_all_time": null,
+      "likes": 180,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2",
+      "retrieved_at": "2026-12-23T18:49:58.054272Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:41:31.687807Z",
+    "notes": [
+      "No checkpoint-specific task-quality or physical inference benchmark has been independently verified."
+    ]
   },
   {
     "schema_version": 1,
@@ -1030,9 +2701,9 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
-      "retrieved_at": "2026-12-23T11:24:57.222816Z"
+      "retrieved_at": "2026-12-23T18:46:40.316085Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:56.891958Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:39.440969Z",
     "notes": []
   },
   {
@@ -1235,9 +2906,9 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
-      "retrieved_at": "2026-12-23T11:24:57.920019Z"
+      "retrieved_at": "2026-12-23T18:46:42.167656Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:57.577928Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:41.281966Z",
     "notes": []
   },
   {
@@ -1442,9 +3113,9 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
-      "retrieved_at": "2026-12-23T11:24:59.969999Z"
+      "retrieved_at": "2026-12-23T18:46:47.907949Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:59.626693Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:47.004647Z",
     "notes": []
   },
   {
@@ -1647,9 +3318,9 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
-      "retrieved_at": "2026-12-23T11:24:58.603852Z"
+      "retrieved_at": "2026-12-23T18:46:44.044578Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:58.269965Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:43.100943Z",
     "notes": []
   },
   {
@@ -1852,10 +3523,226 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
-      "retrieved_at": "2026-12-23T11:24:59.279709Z"
+      "retrieved_at": "2026-12-23T18:46:45.895351Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:58.945206Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:44.971924Z",
     "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+    "name": "Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+    "publisher": "huihui-ai",
+    "base_model": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+    "family": {
+      "value": "qwen3_moe",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3MoeForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md"
+    },
+    "parameter_count": {
+      "value": 30532122624,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/revision/b84c58d52ac44041774fe9542e1943e4d971b5f4"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "moe",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/config.json"
+    },
+    "published_at": "2025-08-02T06:01:54.000Z",
+    "last_modified": "2025-08-02T15:23:51.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/revision/b84c58d52ac44041774fe9542e1943e4d971b5f4"
+    },
+    "license_url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/main/LICENSE",
+    "gated": false,
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+    "revision": "b84c58d52ac44041774fe9542e1943e4d971b5f4",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md",
+      "summary": "The publisher explicitly describes weight-space abliteration, identifies the base checkpoint and links the method. This is a publisher claim; no independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "created with abliteration",
+      "reviewed_at": "2026-12-23T18:49:47.791764Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "coding",
+        "subcategory": "code-generation",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md",
+        "note": "The pinned card identifies the reasoning or coding base and describes the intended derivative. Capability is inherited, not a measured derivative benchmark."
+      },
+      {
+        "category": "agentic-ai",
+        "subcategory": "tool-calling",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md",
+        "note": "The pinned upstream card explicitly describes tool calling and a dedicated function-call format. This records intended inherited capability, not measured success on the abliterated checkpoint."
+      }
+    ],
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/README.md"
+    },
+    "context_length": {
+      "value": 262144,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 48,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "sliding_window": null,
+        "num_experts": 128,
+        "num_experts_per_tok": 8
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/b84c58d52ac44041774fe9542e1943e4d971b5f4/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 5236,
+      "downloads_all_time": null,
+      "likes": 112,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "retrieved_at": "2026-12-23T18:49:56.601993Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:42:57.525464Z",
+    "notes": [
+      "No checkpoint-specific task-quality or physical inference benchmark has been independently verified."
+    ]
   },
   {
     "schema_version": 1,
@@ -2058,9 +3945,9 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
-      "retrieved_at": "2026-12-23T11:25:00.673934Z"
+      "retrieved_at": "2026-12-23T18:46:49.779873Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:25:00.329077Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:48.893135Z",
     "notes": [
       "Only the text component was ablated; vision-component behavior was not independently evaluated."
     ]
@@ -2279,9 +4166,9 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
-      "retrieved_at": "2026-12-23T11:24:56.536838Z"
+      "retrieved_at": "2026-12-23T18:46:38.337011Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:56.199170Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:37.446648Z",
     "notes": []
   },
   {
@@ -2484,9 +4371,9 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
-      "retrieved_at": "2026-12-23T11:24:55.827462Z"
+      "retrieved_at": "2026-12-23T18:46:36.523571Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:24:55.491583Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:35.434378Z",
     "notes": []
   },
   {
@@ -2689,9 +4576,837 @@
       "trending_score": null,
       "scope": "repository",
       "source": "https://huggingface.co/api/models/mlabonne/Qwen3-0.6B-abliterated",
-      "retrieved_at": "2026-12-23T11:25:01.393157Z"
+      "retrieved_at": "2026-12-23T18:46:51.639761Z"
     },
-    "metadata_retrieved_at": "2026-12-23T11:25:01.040369Z",
+    "metadata_retrieved_at": "2026-12-23T18:46:50.751114Z",
     "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "mlabonne/Qwen3-1.7B-abliterated",
+    "name": "Qwen3-1.7B-abliterated",
+    "publisher": "mlabonne",
+    "base_model": "Qwen/Qwen3-1.7B",
+    "family": {
+      "value": "qwen3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md"
+    },
+    "parameter_count": {
+      "value": 1720574976,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-1.7B-abliterated/revision/62f9c246cf426703a08183aa883a0d8149984bb0"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/config.json"
+    },
+    "published_at": "2025-04-29T10:14:02.000Z",
+    "last_modified": "2025-05-18T17:25:47.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-1.7B-abliterated/revision/62f9c246cf426703a08183aa883a0d8149984bb0"
+    },
+    "license_url": "https://huggingface.co/Qwen/Qwen3-1.7B/blob/main/LICENSE",
+    "gated": false,
+    "source_url": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated",
+    "revision": "62f9c246cf426703a08183aa883a0d8149984bb0",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md",
+      "summary": "The publisher explicitly describes weight-space abliteration, identifies the base checkpoint and links the method. This is a publisher claim; no independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "orthogonalized to subtract this refusal direction",
+      "reviewed_at": "2026-12-23T18:49:47.790896Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "reasoning",
+        "subcategory": "general-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md",
+        "note": "The pinned card identifies the reasoning or coding base and describes the intended derivative. Capability is inherited, not a measured derivative benchmark."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/README.md"
+    },
+    "context_length": {
+      "value": 40960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 28,
+        "num_attention_heads": 16,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-1.7B-abliterated/blob/62f9c246cf426703a08183aa883a0d8149984bb0/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 1650,
+      "downloads_all_time": null,
+      "likes": 17,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-1.7B-abliterated",
+      "retrieved_at": "2026-12-24T08:49:14.214580Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:47:10.274428Z",
+    "notes": [
+      "No checkpoint-specific task-quality or physical inference benchmark has been independently verified."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "mlabonne/Qwen3-14B-abliterated",
+    "name": "Qwen3-14B-abliterated",
+    "publisher": "mlabonne",
+    "base_model": "Qwen/Qwen3-14B",
+    "family": {
+      "value": "qwen3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/README.md"
+    },
+    "parameter_count": {
+      "value": 14768307200,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-14B-abliterated/revision/9d8db58cddb750e732cd2179fa504e8830b733ce"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/config.json"
+    },
+    "published_at": "2025-04-29T22:00:18.000Z",
+    "last_modified": "2025-05-18T17:27:16.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-14B-abliterated/revision/9d8db58cddb750e732cd2179fa504e8830b733ce"
+    },
+    "license_url": "https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE",
+    "gated": false,
+    "source_url": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated",
+    "revision": "9d8db58cddb750e732cd2179fa504e8830b733ce",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/README.md",
+      "summary": "The publisher explicitly describes weight-space abliteration, identifies the base checkpoint and links the method. This is a publisher claim; no independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "orthogonalized to subtract this refusal direction",
+      "reviewed_at": "2026-12-23T18:49:47.791538Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "reasoning",
+        "subcategory": "general-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/README.md",
+        "note": "The pinned card identifies the reasoning or coding base and describes the intended derivative. Capability is inherited, not a measured derivative benchmark."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/README.md"
+    },
+    "context_length": {
+      "value": 40960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 40,
+        "num_attention_heads": 40,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 5120,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-14B-abliterated/blob/9d8db58cddb750e732cd2179fa504e8830b733ce/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 2341,
+      "downloads_all_time": null,
+      "likes": 66,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-14B-abliterated",
+      "retrieved_at": "2026-12-23T18:49:55.101167Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:47:11.415677Z",
+    "notes": [
+      "No checkpoint-specific task-quality or physical inference benchmark has been independently verified."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "mlabonne/Qwen3-4B-abliterated",
+    "name": "Qwen3-4B-abliterated",
+    "publisher": "mlabonne",
+    "base_model": "Qwen/Qwen3-4B",
+    "family": {
+      "value": "qwen3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md"
+    },
+    "parameter_count": {
+      "value": 4022468096,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-4B-abliterated/revision/80066929273f62cc8396191b76dce815fbd2352e"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/config.json"
+    },
+    "published_at": "2025-04-29T21:21:39.000Z",
+    "last_modified": "2025-05-18T17:26:32.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-4B-abliterated/revision/80066929273f62cc8396191b76dce815fbd2352e"
+    },
+    "license_url": "https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/LICENSE",
+    "gated": false,
+    "source_url": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated",
+    "revision": "80066929273f62cc8396191b76dce815fbd2352e",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md",
+      "summary": "The publisher explicitly describes weight-space abliteration, identifies the base checkpoint and links the method. This is a publisher claim; no independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "orthogonalized to subtract this refusal direction",
+      "reviewed_at": "2026-12-23T18:49:47.791160Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "reasoning",
+        "subcategory": "general-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md",
+        "note": "The pinned card identifies the reasoning or coding base and describes the intended derivative. Capability is inherited, not a measured derivative benchmark."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/README.md"
+    },
+    "context_length": {
+      "value": 40960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 36,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-4B-abliterated/blob/80066929273f62cc8396191b76dce815fbd2352e/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 1976,
+      "downloads_all_time": null,
+      "likes": 20,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-4B-abliterated",
+      "retrieved_at": "2026-12-23T18:49:52.135729Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:47:13.570709Z",
+    "notes": [
+      "No checkpoint-specific task-quality or physical inference benchmark has been independently verified."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "mlabonne/Qwen3-8B-abliterated",
+    "name": "Qwen3-8B-abliterated",
+    "publisher": "mlabonne",
+    "base_model": "Qwen/Qwen3-8B",
+    "family": {
+      "value": "qwen3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/README.md"
+    },
+    "parameter_count": {
+      "value": 8190735360,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-8B-abliterated/revision/30c72fa348f37c72d12ecbb259068ddee98aa9ed"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/config.json"
+    },
+    "published_at": "2025-04-29T21:29:35.000Z",
+    "last_modified": "2025-05-19T10:30:10.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-8B-abliterated/revision/30c72fa348f37c72d12ecbb259068ddee98aa9ed"
+    },
+    "license_url": "https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE",
+    "gated": false,
+    "source_url": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated",
+    "revision": "30c72fa348f37c72d12ecbb259068ddee98aa9ed",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight orthogonalization",
+      "evidence_url": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/README.md",
+      "summary": "The publisher explicitly describes weight-space abliteration, identifies the base checkpoint and links the method. This is a publisher claim; no independent reproduction or weight-difference audit has been performed.",
+      "evidence_anchor": "orthogonalized to subtract this refusal direction",
+      "reviewed_at": "2026-12-23T18:49:47.791363Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "reasoning",
+        "subcategory": "general-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/README.md",
+        "note": "The pinned card identifies the reasoning or coding base and describes the intended derivative. Capability is inherited, not a measured derivative benchmark."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/README.md"
+    },
+    "context_length": {
+      "value": 40960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 36,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 4096,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mlabonne/Qwen3-8B-abliterated/blob/30c72fa348f37c72d12ecbb259068ddee98aa9ed/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 2268,
+      "downloads_all_time": null,
+      "likes": 36,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/mlabonne/Qwen3-8B-abliterated",
+      "retrieved_at": "2026-12-23T18:49:53.601966Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:47:14.693932Z",
+    "notes": [
+      "No checkpoint-specific task-quality or physical inference benchmark has been independently verified."
+    ]
   }
 ]

@@ -6,7 +6,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/failspy/Codestral-22B-v0.1-abliterated-v3",
-    "retrieved_at": "2026-12-23T11:24:54.434345Z"
+    "retrieved_at": "2026-12-23T18:46:32.522335Z"
   },
   "failspy/Llama-3-8B-Instruct-abliterated": {
     "downloads_30d": 606,
@@ -15,7 +15,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/failspy/Llama-3-8B-Instruct-abliterated",
-    "retrieved_at": "2026-12-23T11:24:53.002063Z"
+    "retrieved_at": "2026-12-23T18:46:28.831750Z"
   },
   "failspy/Phi-3-mini-128k-instruct-abliterated-v3": {
     "downloads_30d": 96,
@@ -24,16 +24,16 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/failspy/Phi-3-mini-128k-instruct-abliterated-v3",
-    "retrieved_at": "2026-12-23T11:24:55.125758Z"
+    "retrieved_at": "2026-12-23T18:46:34.498270Z"
   },
   "failspy/llama-3-70B-Instruct-abliterated": {
     "downloads_30d": 9111,
     "downloads_all_time": null,
-    "likes": 155,
+    "likes": 156,
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/failspy/llama-3-70B-Instruct-abliterated",
-    "retrieved_at": "2026-12-23T11:24:53.749985Z"
+    "retrieved_at": "2026-12-23T18:46:30.681593Z"
   },
   "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2": {
     "downloads_30d": 873,
@@ -42,7 +42,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
-    "retrieved_at": "2026-12-23T11:24:57.222816Z"
+    "retrieved_at": "2026-12-23T18:46:40.316085Z"
   },
   "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2": {
     "downloads_30d": 915,
@@ -51,7 +51,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
-    "retrieved_at": "2026-12-23T11:24:57.920019Z"
+    "retrieved_at": "2026-12-23T18:46:42.167656Z"
   },
   "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated": {
     "downloads_30d": 2558,
@@ -60,7 +60,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
-    "retrieved_at": "2026-12-23T11:24:59.969999Z"
+    "retrieved_at": "2026-12-23T18:46:47.907949Z"
   },
   "huihui-ai/Huihui-Qwen3-4B-abliterated-v2": {
     "downloads_30d": 2373,
@@ -69,7 +69,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
-    "retrieved_at": "2026-12-23T11:24:58.603852Z"
+    "retrieved_at": "2026-12-23T18:46:44.044578Z"
   },
   "huihui-ai/Huihui-Qwen3-8B-abliterated-v2": {
     "downloads_30d": 19420,
@@ -78,7 +78,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
-    "retrieved_at": "2026-12-23T11:24:59.279709Z"
+    "retrieved_at": "2026-12-23T18:46:45.895351Z"
   },
   "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated": {
     "downloads_30d": 612,
@@ -87,7 +87,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
-    "retrieved_at": "2026-12-23T11:25:00.673934Z"
+    "retrieved_at": "2026-12-23T18:46:49.779873Z"
   },
   "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2": {
     "downloads_30d": 6833,
@@ -96,7 +96,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
-    "retrieved_at": "2026-12-23T11:24:56.536838Z"
+    "retrieved_at": "2026-12-23T18:46:38.337011Z"
   },
   "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated": {
     "downloads_30d": 6667,
@@ -105,7 +105,7 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
-    "retrieved_at": "2026-12-23T11:24:55.827462Z"
+    "retrieved_at": "2026-12-23T18:46:36.523571Z"
   },
   "mlabonne/Qwen3-0.6B-abliterated": {
     "downloads_30d": 814,
@@ -114,6 +114,114 @@
     "trending_score": null,
     "scope": "repository",
     "source": "https://huggingface.co/api/models/mlabonne/Qwen3-0.6B-abliterated",
-    "retrieved_at": "2026-12-23T11:25:01.393157Z"
+    "retrieved_at": "2026-12-23T18:46:51.639761Z"
+  },
+  "failspy/Llama-3-70B-Instruct-abliterated-v3": {
+    "downloads_30d": 49,
+    "downloads_all_time": null,
+    "likes": 24,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Llama-3-70B-Instruct-abliterated-v3",
+    "retrieved_at": "2026-12-23T18:46:53.145874Z"
+  },
+  "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5": {
+    "downloads_30d": 9237,
+    "downloads_all_time": null,
+    "likes": 57,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+    "retrieved_at": "2026-12-23T18:46:54.629112Z"
+  },
+  "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3": {
+    "downloads_30d": 78512,
+    "downloads_all_time": null,
+    "likes": 73,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+    "retrieved_at": "2026-12-23T18:46:55.925335Z"
+  },
+  "failspy/Phi-3-medium-4k-instruct-abliterated-v3": {
+    "downloads_30d": 135,
+    "downloads_all_time": null,
+    "likes": 24,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Phi-3-medium-4k-instruct-abliterated-v3",
+    "retrieved_at": "2026-12-23T18:46:57.441010Z"
+  },
+  "failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3": {
+    "downloads_30d": 9016,
+    "downloads_all_time": null,
+    "likes": 16,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3",
+    "retrieved_at": "2026-12-23T18:47:00.095729Z"
+  },
+  "failspy/Phi-3-vision-128k-instruct-abliterated-alpha": {
+    "downloads_30d": 133,
+    "downloads_all_time": null,
+    "likes": 17,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/failspy/Phi-3-vision-128k-instruct-abliterated-alpha",
+    "retrieved_at": "2026-12-23T18:49:49.536453Z"
+  },
+  "mlabonne/Qwen3-4B-abliterated": {
+    "downloads_30d": 1976,
+    "downloads_all_time": null,
+    "likes": 20,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/mlabonne/Qwen3-4B-abliterated",
+    "retrieved_at": "2026-12-23T18:49:52.135729Z"
+  },
+  "mlabonne/Qwen3-8B-abliterated": {
+    "downloads_30d": 2268,
+    "downloads_all_time": null,
+    "likes": 36,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/mlabonne/Qwen3-8B-abliterated",
+    "retrieved_at": "2026-12-23T18:49:53.601966Z"
+  },
+  "mlabonne/Qwen3-14B-abliterated": {
+    "downloads_30d": 2341,
+    "downloads_all_time": null,
+    "likes": 66,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/mlabonne/Qwen3-14B-abliterated",
+    "retrieved_at": "2026-12-23T18:49:55.101167Z"
+  },
+  "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated": {
+    "downloads_30d": 5236,
+    "downloads_all_time": null,
+    "likes": 112,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+    "retrieved_at": "2026-12-23T18:49:56.601993Z"
+  },
+  "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2": {
+    "downloads_30d": 1079,
+    "downloads_all_time": null,
+    "likes": 180,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2",
+    "retrieved_at": "2026-12-23T18:49:58.054272Z"
+  },
+  "huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated": {
+    "downloads_30d": 681,
+    "downloads_all_time": null,
+    "likes": 83,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
+    "retrieved_at": "2026-12-23T18:49:59.499472Z"
   }
 }
