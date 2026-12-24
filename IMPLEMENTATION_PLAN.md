@@ -2,6 +2,40 @@
 
 Owner and maintainer: Ayush Vij (@notcoderhuman).
 
+## Current continuation checkpoint — 24 December 2026
+
+Branch: `codex/stabilize-and-expand`, based on merged PR #1 (`fb46421`). The
+historical phase notes below describe initial delivery and do not imply that
+the expanded audit is complete. Existing saved UI improvements were backed up
+and preserved; no stale editor buffer was applied.
+
+- Catalogue: 30,129 discovered candidates; 1,013 successfully source-inspected;
+  26 accepted publisher-claimed checkpoints; zero independently verified;
+  1,547 configurations; five populated categories and six subcategories.
+- Backlog: 29,103 pending source inspection; 30,101 pending final decisions;
+  two rejected candidates; 45 requests need retry. Inspection is not acceptance.
+- Hardware: 30 sourced components, explicit GB/s bandwidth units and upper-bound
+  qualifiers. CPU/GPU identities persist; changing device/runtime inputs or
+  restoring a setup invalidates prior backend confirmation.
+- Fixed complete weight-shard handling, alternative monolithic/sharded groups,
+  legacy PyTorch inventory, further-trained conversion exclusion, Windows atomic
+  write retries, resumable processing and false-success conversion errors.
+- Preserved approved design; added readiness guards and deterministic hydration
+  coverage. Fonts are hosted locally with licenses; upstream UI notices retained.
+- Local evidence: 34 Python tests, 20 engine tests and 27 browser tests passed
+  with normal three-worker parallelism before the final publication pass.
+  All 242 revision-pinned repository inventories passed with zero unresolved.
+- See [validation evidence](docs/continuation-validation.md),
+  [coverage gaps](docs/coverage.md), and [generated counters](data/statistics/progress.json).
+
+Remaining: full backlog and new-query processing, media/component lineage,
+broader runtime estimators, architecture-specific MoE/active-parameter evidence,
+checkpoint-specific benchmarks, additional hardware and full route/device
+coverage. Continue behavior-preserving decomposition only where useful; the
+shared Forge component is still large. No performance improvement is claimed
+without profiling. Next delivery step: final diff/checks, owner-authored milestone
+commits, GitHub CI/PR merge, then verify the resulting Vercel production build.
+
 ## Delivery gates
 
 - [x] Phase 1 initial catalogue foundation: versioned schemas, full taxonomy, paginated discovery, evidence review, model and quantization metadata, statistics, generated catalogue, maintenance workflows and validation. Continuing evidence review remains maintenance work; coverage gaps are documented.
@@ -39,8 +73,9 @@ The workspace is an empty Git repository. Node and Python are available. No Git 
 
 ## Phase 4 design additions
 
-Approved foundations: shadcn/ui, Base UI, Radix UI. Choose one primitive system for overlapping components.
-Approved specialist resources: Sonner, Vaul, cmdk, NumberFlow; Beautiful UI, RareUI, Magic UI, Aceternity UI and 21st.dev may be used selectively.
+Use [shadcn/ui](https://ui.shadcn.com/) as the primary component system. Choose compatible [Base UI](https://base-ui.com/) or [Radix UI](https://www.radix-ui.com/) primitives where appropriate; avoid mixing them unnecessarily for identical components. The existing comparison dialog uses Radix, so preserve that choice for overlapping dialog primitives.
+Approved specialist libraries: [Sonner](https://sonner.emilkowal.ski/), [Vaul](https://vaul.emilkowal.ski/), [cmdk](https://cmdk.paco.me/), and [NumberFlow](https://number-flow.barvian.me/).
+Approved advanced UI and animation resources: [Beautiful UI](https://beautiful-ui.com/), [RareUI](https://rareui.com/), [Magic UI](https://magicui.design/), [Aceternity UI](https://ui.aceternity.com/), and [21st.dev](https://21st.dev/). Use these selectively to enhance the website's visual quality and interactions.
 Use meaningful micro-interactions, animated statistics and responsive feedback, while preserving accessibility, reduced-motion preferences, light/dark themes and performance. Avoid unnecessary dependencies. Follow existing Abliterated Forge branding and SVG logo; locate the existing logo before designing a replacement.
 
 Finalized logo: https://chatgpt.com/library?file_id=libfile_20fb97583f0481919ccaf2091289901d&account_id=e3da1b2c-aba1-4cd9-ba95-4e1183dacf44. Retrieve without redesign to `assets/abliterated-forge.svg`; use in README and website.

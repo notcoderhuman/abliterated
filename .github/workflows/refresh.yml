@@ -22,6 +22,8 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt
       - run: python -m scripts.discover
+      - name: Resume candidate source inspection
+        run: python -m scripts.review_candidates --seconds 300
       - run: python -m scripts.catalogue collect
       - run: python -m scripts.catalogue conversions
       - run: python -m scripts.duplicates
@@ -34,8 +36,10 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+      - run: npm run format:check
       - run: npm run test:engine
       - run: npm run build
+      - run: npm run typecheck
       - run: npx playwright install --with-deps chromium
       - run: npm run test:web
       - name: Propose reviewed data changes
@@ -62,5 +66,7 @@ jobs:
           path: |
             data/sources/*audit.json
             data/sources/discovery-coverage.json
+            data/sources/candidate-progress.json
+            data/candidates/review-decisions.json
             test-results/
           retention-days: 14
