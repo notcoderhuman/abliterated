@@ -61,3 +61,15 @@ were confirmed with zero unresolved checks.
 Current counters are generated in [the progress report](../data/statistics/progress.json).
 Final publication and live checks must be recorded separately; local tests are
 not evidence of deployment.
+
+## Publication CI follow-up
+
+PR #2's first pull-request run passed catalogue and engine checks but found
+light-theme contrast failures (26/27 browser tests), while its parallel branch
+run passed. The evidence note used #6e6e73 on #e8e8ed (4.15:1), and the disabled
+search group's opacity also faded its explanatory result count (2.02:1).
+Light secondary text now uses #65656a and the group no longer fades all children;
+the input remains disabled until initialization. The slow-hydration regression
+now runs the full WCAG A/AA scan while scripts remain blocked, deterministically
+covering this initial state. The rebuilt full suite passed 27/27 with three
+workers in 17.3 seconds. No accessibility rules were disabled.

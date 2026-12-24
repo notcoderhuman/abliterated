@@ -462,6 +462,7 @@ test("comparison chooser works by keyboard on mobile", async ({ page }) => {
 test("slow hydration preserves URL initialization before accepting filter input", async ({
   page,
 }) => {
+  await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
   let releaseScripts!: () => void;
   const scriptsHeld = new Promise<void>((resolve) => {
     releaseScripts = resolve;
@@ -479,6 +480,11 @@ test("slow hydration preserves URL initialization before accepting filter input"
     await expect(search).toBeDisabled();
     await expect(page.getByLabel("Evidence status")).toBeDisabled();
     await expect(page.getByLabel("Sort models")).toBeDisabled();
+    // Static explanatory text must retain contrast while controls are disabled.
+    const accessibility = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+      .analyze();
+    expect(accessibility.violations).toEqual([]);
     releaseScripts();
     await expect(search).toBeEnabled();
     await expect(search).toHaveValue("Phi");
