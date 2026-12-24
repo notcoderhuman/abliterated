@@ -36,6 +36,8 @@ import {
   bestPerModel,
   compatibleCategories,
   GiB,
+  FIT_LABELS,
+  runtimes,
 } from "../engine/index";
 import type {
   Model,
@@ -255,7 +257,7 @@ export default function Forge({ route }: { route: string[] }) {
     fetch(
       selectedModel
         ? "/data/models/" + selectedModel.id.replaceAll("/", "--") + ".json"
-        : "/data/variants.json",
+        : "/data/variants-index.json",
       { signal: controller.signal },
     )
       .then((r) => {
@@ -294,7 +296,7 @@ export default function Forge({ route }: { route: string[] }) {
     setBusy(true);
     setError("");
     try {
-      const response = await fetch("/data/variants.json");
+      const response = await fetch("/data/variants-index.json");
       if (!response.ok)
         throw new Error(
           "Unable to load the published inventory. Please retry.",
@@ -413,7 +415,8 @@ export default function Forge({ route }: { route: string[] }) {
         (!publisher || m.publisher === publisher) &&
         (!license || m.license.value === license) &&
         (!evidence || m.abliteration.status === evidence) &&
-        (!maxMemory || summaries[m.id].minWeight / GiB <= Number(maxMemory)) &&
+        (!maxMemory ||
+          (summaries[m.id].minWeight ?? Infinity) / GiB <= Number(maxMemory)) &&
         (!results || resultMap.has(m.id))
       );
     });
@@ -426,7 +429,8 @@ export default function Forge({ route }: { route: string[] }) {
         : sort === "likes"
           ? (b.statistics.likes ?? -1) - (a.statistics.likes ?? -1)
           : sort === "memory"
-            ? summaries[a.id].minWeight - summaries[b.id].minWeight
+            ? (summaries[a.id].minWeight ?? Infinity) -
+                (summaries[b.id].minWeight ?? Infinity) || 0
             : sort === "parameters"
               ? (b.parameter_count.value ?? 0) - (a.parameter_count.value ?? 0)
               : sort === "recent"
@@ -516,7 +520,15 @@ export default function Forge({ route }: { route: string[] }) {
               />
               <FactCell
                 label="Smallest weight group"
-                value={<FlowMemory value={summaries[m.id].minWeight / GiB} />}
+                value={
+                  <FlowMemory
+                    value={
+                      summaries[m.id].minWeight === null
+                        ? null
+                        : summaries[m.id].minWeight! / GiB
+                    }
+                  />
+                }
               />
               <FactCell
                 label="RAM / VRAM / speed"
@@ -625,15 +637,22 @@ export default function Forge({ route }: { route: string[] }) {
                     {r ? (
                       <>
                         <Status value={r.assessment.status} />
+                        <small>{FIT_LABELS[r.assessment.fit]}</small>
                         <small>
-                          {r.variant.precision.value} ·{" "}
+                          {r.variant.format} · {r.variant.precision.value} ·{" "}
                           <FlowMemory value={r.assessment.weightGiB} /> weights
                         </small>
                       </>
                     ) : (
                       <>
                         <span className="mono">
-                          <FlowMemory value={summaries[m.id].minWeight / GiB} />
+                          <FlowMemory
+                            value={
+                              summaries[m.id].minWeight === null
+                                ? null
+                                : summaries[m.id].minWeight! / GiB
+                            }
+                          />
                         </span>
                         <small>File size, not RAM</small>
                       </>
@@ -907,6 +926,12 @@ export default function Forge({ route }: { route: string[] }) {
                 <summary>
                   {r.model.name} · {r.variant.precision.value}
                 </summary>
+                <p>
+                  <strong>{FIT_LABELS[r.assessment.fit]}</strong>
+                  {r.assessment.supportLevel &&
+                    r.assessment.supportLevel !== "native" &&
+                    ` · ${r.assessment.supportLevel} runtime support`}
+                </p>
                 <p>{r.rankingExplanation}</p>
                 <p>{r.assessment.reasons.join(" ")}</p>
                 <div className="fact-grid">
@@ -1076,12 +1101,12 @@ export default function Forge({ route }: { route: string[] }) {
                 value={profile.runtime}
                 onChange={(e) => update("runtime", e.target.value)}
               >
-                <option value="llama.cpp">llama.cpp · GGUF estimator</option>
-                <option value="mlx">MLX · estimator unavailable</option>
-                <option value="transformers">
-                  Transformers · estimator unavailable
-                </option>
-                <option value="ollama">Ollama · estimator unavailable</option>
+                {runtimes.map((rt) => (
+                  <option key={rt.id} value={rt.id}>
+                    {rt.name} · {rt.formats.join(", ")}
+                    {rt.estimator ? "" : " · no estimator"}
+                  </option>
+                ))}
               </select>
             </Field>
           )}
@@ -1188,6 +1213,66 @@ export default function Forge({ route }: { route: string[] }) {
             />
           </Field>
         </div>
+        {!basic && (
+          <div className="form-grid">
+            <Field label="Workload">
+              <select
+                disabled={!filtersReady}
+                value={profile.workload ?? "text"}
+                onChange={(e) =>
+                  update("workload", e.target.value as Profile["workload"])
+                }
+              >
+                <option value="text">Text chat / generation</option>
+                <option value="vision">Image input · adds projector</option>
+              </select>
+            </Field>
+            <Field label="Concurrent sequences">
+              <input
+                disabled={!filtersReady}
+                type="number"
+                min="1"
+                max="256"
+                step="1"
+                value={profile.batch ?? 1}
+                onChange={(e) => update("batch", Number(e.target.value))}
+              />
+            </Field>
+            <Field label="KV cache precision">
+              <select
+                disabled={!filtersReady}
+                value={profile.kvCacheBits ?? 16}
+                onChange={(e) =>
+                  update(
+                    "kvCacheBits",
+                    Number(e.target.value) as Profile["kvCacheBits"],
+                  )
+                }
+              >
+                <option value="16">F16 · default</option>
+                <option value="8">8-bit · GGUF runtimes</option>
+                <option value="4">4-bit · GGUF runtimes</option>
+              </select>
+            </Field>
+            {profile.mode === "dedicated" && (
+              <Field label="GPU offloading">
+                <select
+                  disabled={!filtersReady}
+                  value={profile.gpuOffload ?? "auto"}
+                  onChange={(e) =>
+                    update(
+                      "gpuOffload",
+                      e.target.value as Profile["gpuOffload"],
+                    )
+                  }
+                >
+                  <option value="auto">Allow CPU offloading</option>
+                  <option value="never">GPU only</option>
+                </select>
+              </Field>
+            )}
+          </div>
+        )}
         {!basic && profile.mode !== "cpu" && (
           <>
             <Field label="Accelerator backend">
@@ -1200,8 +1285,11 @@ export default function Forge({ route }: { route: string[] }) {
                 }}
               >
                 <option value="cuda">CUDA · NVIDIA</option>
+                <option value="rocm">ROCm / HIP · AMD</option>
                 <option value="vulkan">Vulkan</option>
+                <option value="sycl">SYCL · Intel</option>
                 <option value="metal">Metal · Apple</option>
+                <option value="mps">PyTorch MPS · Apple</option>
               </select>
             </Field>
             <label className="check-label">
@@ -1225,7 +1313,8 @@ export default function Forge({ route }: { route: string[] }) {
                     update("multiGpuConfirmed", e.target.checked)
                   }
                 />
-                I have confirmed CUDA layer-split support for these GPUs.
+                I have confirmed my runtime splits the model across these GPUs
+                (layer split or tensor parallel).
               </label>
             )}
           </>
@@ -2165,6 +2254,15 @@ function VariantTable({ items }: { items: Variant[] }) {
                   >
                     {v.repository} ↗
                   </a>
+                  {v.files.length === 0 && v.file_count ? (
+                    <small>
+                      <FlowNumber value={v.file_count} /> weight file
+                      {v.file_count === 1 ? "" : "s"} ·{" "}
+                      <a href={"/models/" + v.checkpoint_id + "/"}>
+                        exact links on the checkpoint page
+                      </a>
+                    </small>
+                  ) : (
                   <details>
                     <summary>
                       <FlowNumber value={v.files.length} /> weight file
@@ -2194,11 +2292,12 @@ function VariantTable({ items }: { items: Variant[] }) {
                     )}
                     {v.optional_projector_files.length > 0 && (
                       <p>
-                        Projector files also exist; multimodal memory is not
-                        estimated.
+                        Projector files also exist; choose the image-input
+                        workload in the hardware finder to include them.
                       </p>
                     )}
                   </details>
+                  )}
                 </td>
                 <td>
                   {v.gated ? "Gated access" : "Public inventory"}

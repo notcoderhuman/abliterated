@@ -5,6 +5,7 @@ import json
 import re
 from datetime import datetime, timezone
 from collections import defaultdict
+from urllib.error import HTTPError
 from urllib.parse import quote, urlencode
 from scripts.hub import Hub, ROOT, now, read, write
 
@@ -189,31 +190,74 @@ def claims_further_training(card):
     ))
 
 
-def collect():
+def collect_one(review, hub, snapshot):
+    ident, rev = review['id'], review['revision']
+    # Immutable reviewed revision: future main-branch changes do not silently pass review.
+    info = hub.json(f'https://huggingface.co/api/models/{ident}/revision/{rev}?blobs=true')
+    card = hub.get(f'https://huggingface.co/{ident}/resolve/{rev}/README.md')
+    config = hub.json(f'https://huggingface.co/{ident}/resolve/{rev}/config.json')
+    model, found = materialize(review, {'info': info, 'card': card, 'config': config})
+    observed = snapshot.get(ident)
+    if observed and observed.get('observed_at'):
+        # The discovery listing already returned current popularity for this repository.
+        model['statistics'] = {**statistics({'id': ident, 'downloads': observed.get('downloads_30d'),
+                                             'likes': observed.get('likes')}, observed['observed_at'])}
+    else:
+        live = hub.get(f'https://huggingface.co/api/models/{ident}')
+        model['statistics'] = statistics(json.loads(live['text']), live['retrieved_at'])
+    return model, found
+
+
+def collect(refresh=False, workers=4):
+    from concurrent.futures import ThreadPoolExecutor, as_completed
     hub = Hub()
+    snapshot = read('.cache/snapshot.json', {}) or {}
     models = {m['id']: m for m in read('data/models/catalogue.json', [])}
     variants = {v['id']: v for v in read('data/quantizations/variants.json', [])}
-    errors = []
-    for review in read('data/sources/reviews.json', []):
-        ident, rev = review['id'], review['revision']
-        try:
-            # Immutable reviewed revision: future main-branch changes do not silently pass review.
-            info = hub.json(f'https://huggingface.co/api/models/{ident}/revision/{rev}?blobs=true')
-            card = hub.get(f'https://huggingface.co/{ident}/resolve/{rev}/README.md')
-            config = hub.json(f'https://huggingface.co/{ident}/resolve/{rev}/config.json')
-            model, found = materialize(review, {'info': info, 'card': card, 'config': config})
-            live = hub.get(f'https://huggingface.co/api/models/{ident}')
-            model['statistics'] = statistics(json.loads(live['text']), live['retrieved_at'])
-            models[ident] = model
-            for v in found:
-                variants[v['id']] = v
-            print('Collected', ident, flush=True)
-        except Exception as exc:
-            errors.append({'id': ident, 'error': str(exc)})
-    write('data/models/catalogue.json', sorted(models.values(), key=lambda x: x['id']))
-    write('data/quantizations/variants.json', sorted(variants.values(), key=lambda x: x['id']))
-    write('data/sources/collection-audit.json', {'at': now(), 'errors': errors})
+    reviews = read('data/sources/reviews.json', [])
+    pending = [r for r in reviews if refresh or models.get(r['id'], {}).get('revision') != r['revision']]
+    errors, demoted = [], []
+
+    def save():
+        write('data/models/catalogue.json', sorted(models.values(), key=lambda x: x['id']))
+        write('data/quantizations/variants.json', sorted(variants.values(), key=lambda x: x['id']))
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {pool.submit(collect_one, review, hub, snapshot): review for review in pending}
+        for count, future in enumerate(as_completed(futures), 1):
+            review = futures[future]
+            try:
+                model, found = future.result()
+                models[review['id']] = model
+                for v in found:
+                    variants[v['id']] = v
+                print('Collected', review['id'], flush=True)
+            except (ValueError, HTTPError) as exc:
+                # Deterministic content failures (no complete weights, anchor absent, revision drift,
+                # pinned file missing). Rate limits and outages are not demoted.
+                deterministic = not isinstance(exc, HTTPError) or exc.code == 404
+                if deterministic and str(review.get('review_method', '')).startswith('rule-assisted'):
+                    demoted.append({'id': review['id'], 'revision': review['revision'], 'decision': 'needs-lineage-review',
+                                    'status': 'needs-lineage-review', 'reason_code': 'materialization-failed',
+                                    'reason': 'Accepted by rule-assisted review but could not be materialized: ' + str(exc),
+                                    'source': f'https://huggingface.co/{review["id"]}', 'decided_by': review['review_method'],
+                                    'reviewed_at': now()})
+                else:
+                    errors.append({'id': review['id'], 'error': str(exc)})
+            except Exception as exc:
+                errors.append({'id': review['id'], 'error': str(exc)})
+            if count % 25 == 0:
+                save()
+    if demoted:
+        gone = {d['id'] for d in demoted}
+        write('data/sources/reviews.json', [r for r in reviews if r['id'] not in gone])
+        write('data/candidates/review-decisions.json', read('data/candidates/review-decisions.json', []) + demoted)
+    save()
+    write('data/sources/collection-audit.json', {'at': now(), 'attempted': len(pending), 'errors': errors,
+                                                 'demoted': [d['id'] for d in demoted]})
     save_statistics(models.values())
+    print(json.dumps({'attempted': len(pending), 'errors': len(errors), 'demoted': len(demoted),
+                      'checkpoints': len(models)}), flush=True)
     if errors:
         raise SystemExit(json.dumps(errors))
 
@@ -245,8 +289,20 @@ def recent_conversion_receipt(receipt, fallback_time, variants):
     return True
 
 
-def conversions(checkpoints=None, resume=False):
+def snapshot_relations():
+    """Map accepted-checkpoint IDs to repositories whose card metadata declares them as base."""
+    related = defaultdict(set)
+    for ident, snap in (read('.cache/snapshot.json', {}) or {}).items():
+        base = (snap.get('card') or {}).get('base_model')
+        bases = [base] if isinstance(base, str) else [b for b in base or [] if isinstance(b, str)]
+        if len(bases) == 1:
+            related[bases[0].casefold()].add(ident)
+    return related
+
+
+def conversions(checkpoints=None, resume=False, snapshot_only=False):
     hub = Hub()
+    from_snapshot = snapshot_relations() if snapshot_only else None
     reviews = read('data/sources/reviews.json', [])
     models = {m['id']: m for m in read('data/models/catalogue.json', [])}
     variants = {v['id']: v for v in read('data/quantizations/variants.json', [])}
@@ -265,7 +321,11 @@ def conversions(checkpoints=None, resume=False):
             continue
         audit.pop((ident, '@search'), None)
         related = set(review.get('quantization_repositories', []))
-        for query in [{'search': ident.split('/')[1]}, {'filter': 'base_model:quantized:' + ident}]:
+        if from_snapshot is not None:
+            # Discovery already listed these repositories with card metadata; no extra searches.
+            related |= from_snapshot.get(ident.casefold(), set())
+        for query in ([] if from_snapshot is not None else
+                      [{'search': ident.split('/')[1]}, {'filter': 'base_model:quantized:' + ident}]):
             try:
                 for page, _ in hub.pages('https://huggingface.co/api/models?' + urlencode({**query, 'limit': 500})):
                     related.update(m['id'] for m in page)
@@ -326,8 +386,11 @@ if __name__ == '__main__':
     parser.add_argument('action', choices=['collect', 'conversions'])
     parser.add_argument('--checkpoint', action='append', help='Refresh specific reviewed checkpoints; repeatable')
     parser.add_argument('--resume', action='store_true', help='Reuse successful conversion observations less than 24 hours old')
+    parser.add_argument('--refresh', action='store_true', help='Re-collect checkpoints already materialized at their reviewed revision')
+    parser.add_argument('--workers', type=int, default=4, help='Bounded concurrent requests (shared rate limiter)')
+    parser.add_argument('--snapshot', action='store_true', help='Find conversions from the discovery snapshot instead of per-checkpoint searches')
     args = parser.parse_args()
     if args.action == 'collect':
-        collect()
+        collect(args.refresh, args.workers)
     else:
-        conversions(args.checkpoint, args.resume)
+        conversions(args.checkpoint, args.resume, args.snapshot)
