@@ -54,6 +54,10 @@ def validate_data(models, variants, categories):
             groups = group_gguf(v['files'])
             if len(groups) != 1 or len(groups[0][2]) != len(v['files']):
                 errors.append(f'{v["id"]}: incomplete GGUF shard group')
+        elif v['format'] in {'Safetensors', 'PyTorch', 'AWQ', 'GPTQ', 'MLX', 'EXL2'}:
+            from scripts.catalogue import complete_weight_shards
+            if not complete_weight_shards(v['files']):
+                errors.append(f'{v["id"]}: incomplete transformer weight shards')
     return errors
 
 
@@ -63,6 +67,9 @@ def main():
     cats = read('data/categories/taxonomy.json', [])
     errors = validate_data(models, variants, cats)
     reviews = {r['id']: r for r in read('data/sources/reviews.json', [])}
+    model_ids = {m['id'] for m in models}
+    for ident in reviews.keys() - model_ids:
+        errors.append(ident + ': accepted review has no materialized downloadable checkpoint')
     for m in models:
         review = reviews.get(m['id'])
         if not review or review['revision'] != m['revision'] or review['status'] != m['abliteration']['status']:

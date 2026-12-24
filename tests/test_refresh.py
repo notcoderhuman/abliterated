@@ -3,11 +3,49 @@ import unittest
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 from urllib.error import HTTPError
-from scripts.hub import Hub
-from scripts.catalogue import materialize
+from scripts.hub import Hub, now
+from scripts.catalogue import materialize, recent_conversion_receipt, conversions
+from scripts.audit_links import audit
 
 
 class RefreshTests(unittest.TestCase):
+    def test_link_audit_resume_is_bound_to_exact_file_inventory(self):
+        files = {'data/quantizations/variants.json': [{'repository': 'p/model', 'revision': 'a'*40,
+                 'files': [{'path': 'model.gguf', 'size_bytes': 20}]}]}
+        hub = MagicMock()
+        hub.json.return_value = {'siblings': [{'rfilename': 'model.gguf', 'size': 20}]}
+        with patch('scripts.audit_links.Hub', return_value=hub), \
+             patch('scripts.audit_links.read', side_effect=lambda path, default=None: files.get(path, default)), \
+             patch('scripts.audit_links.write', side_effect=lambda path, value: files.update({path: value})):
+            audit()
+            audit(resume=True)
+            self.assertEqual(hub.json.call_count, 1)
+            files['data/quantizations/variants.json'][0]['files'][0]['size_bytes'] = 30
+            with self.assertRaises(SystemExit):
+                audit(resume=True)
+            self.assertEqual(hub.json.call_count, 2)
+
+    def test_conversion_resume_requires_recent_persisted_inventory(self):
+        receipt = {'id': 'q/model', 'checkpoint_id': 'p/model', 'revision': 'a'*40,
+                   'status': 'inventory-collected', 'variants': 1, 'checked_at': now()}
+        variant = {'repository': 'q/model', 'checkpoint_id': 'p/model', 'revision': 'a'*40}
+        self.assertTrue(recent_conversion_receipt(receipt, None, [variant]))
+        self.assertFalse(recent_conversion_receipt(receipt, None, []))
+        self.assertFalse(recent_conversion_receipt({**receipt, 'checked_at': '2020-01-01T00:00:00Z'}, None, [variant]))
+        self.assertFalse(recent_conversion_receipt({**receipt, 'status': 'failed'}, None, [variant]))
+
+    def test_conversion_failure_preserves_receipt_and_fails_refresh(self):
+        files = {'data/sources/reviews.json': [{'id': 'p/model'}]}
+        hub = MagicMock()
+        hub.pages.return_value = [([{'id': 'q/model'}], 't')]
+        hub.get.side_effect = RuntimeError('API unavailable')
+        with patch('scripts.catalogue.Hub', return_value=hub), \
+             patch('scripts.catalogue.read', side_effect=lambda path, default=None: files.get(path, default)), \
+             patch('scripts.catalogue.write', side_effect=lambda path, value: files.update({path: value})):
+            with self.assertRaisesRegex(SystemExit, 'API unavailable'):
+                conversions()
+        self.assertEqual(files['data/sources/conversion-audit.json']['entries'][0]['status'], 'failed')
+
     def test_retry_after_long_cooldown_is_not_ignored(self):
         err = HTTPError('https://huggingface.co/api/models', 429, 'Limited', {'Retry-After': '177'}, None)
         response = MagicMock()

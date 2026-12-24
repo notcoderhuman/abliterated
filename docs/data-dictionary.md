@@ -23,3 +23,11 @@ Sizes are bytes; display GiB uses 2^30 bytes. Parameter counts are counts, not b
 Variant IDs retain case-sensitive repository file paths, even when filenames differ only by case. Content hashes can identify byte-identical files without discarding alternative download sources.
 
 The schemas are JSON Schema Draft 2020-12. Additional properties are rejected for public model and variant records. Cross-record validation enforces category membership, checkpoint lineage, review existence and safe pinned file URLs.
+# Hardware bandwidth units
+
+The legacy key `bandwidth_gbps` denotes decimal **gigabytes per second (GB/s)**,
+not gigabits per second (Gb/s). Its explicit `unit` is `GB/s`; divide a source
+expressed in Gb/s by eight before storing it. `qualifier` retains `up-to` or
+`peak-theoretical` where applicable. Unknown values and qualifiers remain null.
+This reference specification is not measured sustained bandwidth and is not
+converted into tokens-per-second estimates.

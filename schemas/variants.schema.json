@@ -47,7 +47,8 @@
           "AWQ",
           "MLX",
           "ONNX",
-          "EXL3"
+          "EXL3",
+          "PyTorch"
         ]
       },
       "precision": {

@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-24T08:58:34.882289Z",
+  "reason": "Further-trained checkpoints require separate review; they are not conversions of the reviewed original.",
+  "records": [
+    {
+      "id": "Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated:sierra_red_student_v4_1-Q4_K_M.gguf",
+      "checkpoint_id": "mlabonne/Qwen3-8B-abliterated",
+      "repository": "Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated",
+      "revision": "7c797a09fbb553b30664b2bff89545059fdd0d58",
+      "format": "GGUF",
+      "precision": {
+        "value": "Q4_K_M",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/blob/7c797a09fbb553b30664b2bff89545059fdd0d58/README.md"
+      },
+      "files": [
+        {
+          "path": "sierra_red_student_v4_1-Q4_K_M.gguf",
+          "size_bytes": 5027783680,
+          "url": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/resolve/7c797a09fbb553b30664b2bff89545059fdd0d58/sierra_red_student_v4_1-Q4_K_M.gguf",
+          "sha256": "73c08a1314548ddc3738fc5e0d1f55ce0462020c9b4b113154eacfe4ec748897"
+        }
+      ],
+      "weight_size_bytes": {
+        "value": 5027783680,
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/blob/7c797a09fbb553b30664b2bff89545059fdd0d58/README.md"
+      },
+      "companion_files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 1591,
+          "url": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/resolve/7c797a09fbb553b30664b2bff89545059fdd0d58/.gitattributes",
+          "sha256": null
+        },
+        {
+          "path": "Modelfile",
+          "size_bytes": 887,
+          "url": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/resolve/7c797a09fbb553b30664b2bff89545059fdd0d58/Modelfile",
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 3115,
+          "url": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/resolve/7c797a09fbb553b30664b2bff89545059fdd0d58/README.md",
+          "sha256": null
+        }
+      ],
+      "optional_projector_files": [],
+      "runtime_support": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "lineage_source": "https://huggingface.co/Skyfall922xtz/sierra-red-security-agent-qwen3-8b-abliterated/blob/7c797a09fbb553b30664b2bff89545059fdd0d58/README.md",
+      "lineage_status": "publisher-claimed",
+      "gated": false,
+      "license": "apache-2.0",
+      "retrieved_at": "2026-12-24T08:53:12.969960Z",
+      "link_validation": "repository-file-inventory"
+    }
+  ]
+}

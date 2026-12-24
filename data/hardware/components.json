@@ -24,7 +24,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -67,7 +69,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -110,7 +114,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -153,7 +159,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -196,7 +204,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -239,7 +249,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -280,9 +292,11 @@
     "unified_memory": false,
     "variant": "desktop",
     "bandwidth_gbps": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": 560,
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/229151/intel-arc-a770-graphics-16gb/specifications.html",
+      "unit": "GB/s",
+      "qualifier": "peak-theoretical"
     },
     "instruction_sets": {
       "value": null,
@@ -325,7 +339,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -368,7 +384,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -411,7 +429,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -452,9 +472,11 @@
     "unified_memory": true,
     "variant": "unified",
     "bandwidth_gbps": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": 400,
+      "provenance": "publisher-reported",
+      "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/",
+      "unit": "GB/s",
+      "qualifier": "up-to"
     },
     "instruction_sets": {
       "value": null,
@@ -467,9 +489,10 @@
       "source": null
     },
     "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/",
-    "checked_at": "2026-12-22",
+    "checked_at": "2026-12-23",
     "notes": [
-      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Apple specifies up to 400 GB/s memory bandwidth and support for up to 64 GB unified memory. This record represents the 64 GB configuration. Bandwidth is a manufacturer upper bound, not measured sustained throughput or inference speed."
     ]
   },
   {
@@ -497,7 +520,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -540,7 +565,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -583,7 +610,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -626,7 +655,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -669,7 +700,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -712,7 +745,9 @@
     "bandwidth_gbps": {
       "value": null,
       "provenance": "unknown",
-      "source": null
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
     },
     "instruction_sets": {
       "value": null,
@@ -728,6 +763,611 @@
     "checked_at": "2026-12-22",
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-a6000",
+    "name": "NVIDIA RTX A6000 · 48 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/products/workstations/rtx-a6000/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 48,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/products/workstations/rtx-a6000/"
+    },
+    "unified_memory": false,
+    "variant": "workstation",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/products/workstations/rtx-a6000/",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "48 GB per card; two-way NVLink capability does not automatically pool memory in an inference runtime. Confirm layer splitting and budget each device separately."
+    ]
+  },
+  {
+    "id": "mi300x",
+    "name": "AMD Instinct MI300X · 192 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "CDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 192,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html"
+    },
+    "unified_memory": false,
+    "variant": "server",
+    "bandwidth_gbps": {
+      "value": 5300,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
+      "unit": "GB/s",
+      "qualifier": "peak-theoretical"
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "OAM accelerator requiring a supported server platform, not a desktop PCIe graphics card. ROCm or other backend support must be checked against the installed runtime and OS. 5300 GB/s is peak theoretical bandwidth, not measured inference speed."
+    ]
+  },
+  {
+    "id": "radeon-pro-w7900",
+    "name": "AMD Radeon PRO W7900 · 48 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/workstations/radeon-pro/w7900.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 48,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/workstations/radeon-pro/w7900.html"
+    },
+    "unified_memory": false,
+    "variant": "workstation",
+    "bandwidth_gbps": {
+      "value": 864,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/workstations/radeon-pro/w7900.html",
+      "unit": "GB/s",
+      "qualifier": "peak-theoretical"
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.amd.com/en/products/graphics/workstations/radeon-pro/w7900.html",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Enter actual installed RAM and usable device memory. Manufacturer specifications do not confirm the installed runtime, operating system or driver backend. Peak bandwidth is not measured inference throughput."
+    ]
+  },
+  {
+    "id": "ryzen-7-7840u",
+    "name": "AMD Ryzen 7 7840U",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7840u.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": [
+        "AVX",
+        "AVX2",
+        "AVX512",
+        "FMA3"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7840u.html"
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7840u.html",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Enter actual installed RAM and usable device memory. Manufacturer specifications do not confirm the installed runtime, operating system or driver backend. Peak bandwidth is not measured inference throughput."
+    ]
+  },
+  {
+    "id": "core-i7-13700h",
+    "name": "Intel Core i7-13700H",
+    "kind": "cpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/232128/intel-core-i713700h-processor-24m-cache-up-to-5-00-ghz/specifications.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": [
+        "SSE4.1",
+        "SSE4.2",
+        "AVX2"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/232128/intel-core-i713700h-processor-24m-cache-up-to-5-00-ghz/specifications.html"
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/232128/intel-core-i713700h-processor-24m-cache-up-to-5-00-ghz/specifications.html",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Enter actual installed RAM and usable device memory. Manufacturer specifications do not confirm the installed runtime, operating system or driver backend. Peak bandwidth is not measured inference throughput."
+    ]
+  },
+  {
+    "id": "threadripper-pro-7995wx",
+    "name": "AMD Ryzen Threadripper PRO 7995WX",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper-pro/amd-ryzen-threadripper-pro-7000-wx-series/amd-ryzen-threadripper-pro-7995wx.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "workstation",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": [
+        "AVX",
+        "AVX2",
+        "AVX512",
+        "FMA3"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper-pro/amd-ryzen-threadripper-pro-7000-wx-series/amd-ryzen-threadripper-pro-7995wx.html"
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper-pro/amd-ryzen-threadripper-pro-7000-wx-series/amd-ryzen-threadripper-pro-7995wx.html",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Enter actual installed RAM and usable device memory. Manufacturer specifications do not confirm the installed runtime, operating system or driver backend. Peak bandwidth is not measured inference throughput."
+    ]
+  },
+  {
+    "id": "xeon-platinum-8480-plus",
+    "name": "Intel Xeon Platinum 8480+",
+    "kind": "cpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/231746/intel-xeon-platinum-8480-processor-105m-cache-2-00-ghz/specifications.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "server",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": [
+        "AMX",
+        "SSE4.2",
+        "AVX",
+        "AVX2",
+        "AVX-512"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/231746/intel-xeon-platinum-8480-processor-105m-cache-2-00-ghz/specifications.html"
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/231746/intel-xeon-platinum-8480-processor-105m-cache-2-00-ghz/specifications.html",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Enter actual installed RAM and usable device memory. Manufacturer specifications do not confirm the installed runtime, operating system or driver backend. Peak bandwidth is not measured inference throughput."
+    ]
+  },
+  {
+    "id": "rtx-4050-laptop",
+    "name": "GeForce RTX 4050 Laptop · 6 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ada Lovelace",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 6,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Laptop GPU, distinct from the same-numbered desktop model. OEM power limits, cooling and installed drivers vary. Nominal capacity is not fully usable VRAM; retain memory reserves."
+    ]
+  },
+  {
+    "id": "rtx-4060-laptop",
+    "name": "GeForce RTX 4060 Laptop · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ada Lovelace",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Laptop GPU, distinct from the same-numbered desktop model. OEM power limits, cooling and installed drivers vary. Nominal capacity is not fully usable VRAM; retain memory reserves."
+    ]
+  },
+  {
+    "id": "rtx-4070-laptop",
+    "name": "GeForce RTX 4070 Laptop · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ada Lovelace",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Laptop GPU, distinct from the same-numbered desktop model. OEM power limits, cooling and installed drivers vary. Nominal capacity is not fully usable VRAM; retain memory reserves."
+    ]
+  },
+  {
+    "id": "rtx-4080-laptop",
+    "name": "GeForce RTX 4080 Laptop · 12 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ada Lovelace",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 12,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "checked_at": "2026-12-23",
+    "notes": [
+      "Laptop GPU, distinct from the same-numbered desktop model. OEM power limits, cooling and installed drivers vary. Nominal capacity is not fully usable VRAM; retain memory reserves."
+    ]
+  },
+  {
+    "id": "m4-max-128",
+    "name": "Apple M4 Max · 40-core GPU · 128 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/"
+    },
+    "ram_gib": {
+      "value": 128,
+      "provenance": "publisher-reported",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": 546,
+      "provenance": "publisher-reported",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+      "unit": "GB/s",
+      "qualifier": "up-to"
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+    "checked_at": "2026-12-24",
+    "notes": [
+      "Apple specifies up to 128 GB unified memory and up to 546 GB/s bandwidth; this record represents the 40-core GPU / 128 GB configuration. The smaller 32-core GPU variant has different bandwidth. This is not measured inference performance."
+    ]
+  },
+  {
+    "id": "epyc-9654",
+    "name": "AMD EPYC 9654",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/content/dam/amd/en/documents/epyc-technical-docs/tuning-guides/58002_amd-epyc-9004-tg-hpc.pdf"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "server",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/epyc-technical-docs/tuning-guides/58002_amd-epyc-9004-tg-hpc.pdf",
+    "checked_at": "2026-12-24",
+    "notes": [
+      "Server CPU reference; enter actual installed system RAM. Maximum platform capacity and populated memory channels are not assumed. No physical inference benchmark is claimed."
     ]
   }
 ]

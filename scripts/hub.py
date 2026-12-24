@@ -27,7 +27,16 @@ def write(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_suffix(path.suffix + '.tmp')
     temp.write_text(json.dumps(value, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-    temp.replace(path)
+    # Windows readers/indexers can briefly hold the destination open. Keep the
+    # old complete file until replacement succeeds; never fall back to truncation.
+    for attempt in range(6):
+        try:
+            temp.replace(path)
+            break
+        except PermissionError:
+            if attempt == 5:
+                raise
+            time.sleep(0.05 * (attempt + 1))
 
 
 def safe_url(url):

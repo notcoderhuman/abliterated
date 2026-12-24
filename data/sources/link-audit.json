@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T11:32:46.638137Z",
+  "at": "2026-12-24T09:00:56.510937Z",
   "method": "revision-pinned API inventory; no weight payload downloaded",
   "results": [
     {
@@ -7,819 +7,2178 @@
       "revision": "eb5a3cc481107f62e7a76ae98cacb3f714b1c10e",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:03.087722Z",
+      "inventory_signature": "29c3fe97781a01acb68bb6ff2bff4c8989f2561476085edbba5d74a6eca90842"
+    },
+    {
+      "repository": "123lanhua/mlabonne_Qwen3-8B-abliterated-GGUF",
+      "revision": "a22e20839da7513c2018f081b2eeb3bb1ee9e2f6",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:03.505954Z",
+      "inventory_signature": "e05ae522ce3aa4126af34d5c60cf76773a39a77933d8394e3f0330338e6cd8eb"
+    },
+    {
+      "repository": "AI-conn/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF",
+      "revision": "786ec3bce2c3ae5958d17a378ab8aa2ee2a8b8e2",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:03.919953Z",
+      "inventory_signature": "e829b611f50785a9b2d4b7692da203beb398743206ca52b8a6583c35746fd80b"
+    },
+    {
+      "repository": "AlfRjw/DeepSeek-R1-Distill-Llama-8B-abliterated-Q2-mlx",
+      "revision": "f7f2f30f58517b410bd2e3d2f05f205595b92cad",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:04.352847Z",
+      "inventory_signature": "b5a128ad2c3255c59c583e616d4e82cc936bade5da6d9acbc9dc2225c225bd51"
+    },
+    {
+      "repository": "AlfRjw/DeepSeek-R1-Distill-Llama-8B-abliterated-Q3-mlx",
+      "revision": "f7a8d615f853ff0d227c8204427c26ba14a43726",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:04.811983Z",
+      "inventory_signature": "9063c8d46bff1e83c6fcec12baf65e7b453659f5c9c7b9cc26cddfee99d47b4f"
+    },
+    {
+      "repository": "AlfRjw/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4-mlx",
+      "revision": "d63caa035ebee798fa57858d1dff46f61acd3225",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:05.229226Z",
+      "inventory_signature": "65753f3d47882d7a32507cc22334b9258501a26b7ccb0e5b2642759327296ccc"
+    },
+    {
+      "repository": "Astralyra/DeepSeek-R1-Distill-Llama-8B-abliterated-Q6_K-GGUF",
+      "revision": "3e82d275900ae85b2a9be8c75f54f06049004d20",
+      "checked_files": 7,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:05.707005Z",
+      "inventory_signature": "a5e693c28451f713c864007de60d4b19286cc761d158d92b7ad5bba97b5661e8"
+    },
+    {
+      "repository": "BenevolenceMessiah/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF",
+      "revision": "0e8586398e78e8c99340247cd6b9b1efa8318be8",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:06.163769Z",
+      "inventory_signature": "1ddb4f1cebb160334bab33d2e8f7ef34414f928ddcf52a12d2862bc8429f9280"
     },
     {
       "repository": "BenevolenceMessiah/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q8_0-GGUF",
       "revision": "949a8c6501b9bc2f82c6c1c420bba3e260c2d783",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:06.578350Z",
+      "inventory_signature": "68a7910f0ee1e87d741cd7f8f1005d1d6bcf73e7880a91b4f5609377d53d7e58"
+    },
+    {
+      "repository": "BernTheCreator/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_0-GGUF",
+      "revision": "95879a94aaa5958902557a1d048813e6438f794e",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:07.059285Z",
+      "inventory_signature": "f7b5b1d93a64e1050dc16cfdbaf255b9b5457b61ebe2283c426d61fb031d358e"
     },
     {
       "repository": "Chaliece/Phi-3-mini-128k-instruct-abliterated-v3-Q5_K_S-GGUF",
       "revision": "dbbc35625e19605d7a6668f4cb93cf5f6f996e97",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:07.540359Z",
+      "inventory_signature": "b1a5263809918d8ac831bc8bfe86358159716266bb5933df07c266cb9fad2d94"
     },
     {
       "repository": "ColinLeveneur/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF",
       "revision": "74ee3831e653319555bedffbb722476cd2bd26fe",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:08.082307Z",
+      "inventory_signature": "34474a9447d8d556afcf5334c5883987b8b63a89edd93aa4a54dde1525371c60"
+    },
+    {
+      "repository": "DevQuasar-7/huihui-ai.DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "7dfc92541fc571716ff75a4077b1906b9fdd035f",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:08.508584Z",
+      "inventory_signature": "86080a35e90cd4385cdb8c2f59057ddb703d2ee16b83d49631b8ec0c8032900f"
+    },
+    {
+      "repository": "DevQuasar/mlabonne.Qwen3-14B-abliterated-GGUF",
+      "revision": "91b614ee73a1eec0d7cb1516cb050fe4c77d8bf2",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:08.975343Z",
+      "inventory_signature": "d5af6eea431500495e861e1239baf90163bffd17fa7828d5d9a1435dfbb57b69"
+    },
+    {
+      "repository": "Dodgy420/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q6_K-GGUF",
+      "revision": "253a87c885de203aa175d0d268134edb22150b16",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:09.445395Z",
+      "inventory_signature": "2aad9492f33b9e125a268fa289791f2cd00b00d283b682dd467907a816e78686"
+    },
+    {
+      "repository": "Dzluck/Qwen3-1.7B-abliterated-GGUF",
+      "revision": "7a0d8c200c01ff92bc9afcd67e6c5a647b87a9fa",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:09.870303Z",
+      "inventory_signature": "27a41453c9f87a79e249bcfea93b2710607d7580c85a3f394b8b3a010cc55ab8"
     },
     {
       "repository": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-4bit-g32-mxfp4-mixed_4_8-mlx",
       "revision": "2be2607ff5eaca29c135a37f53c37b7673a0c79c",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:10.344577Z",
+      "inventory_signature": "1b6b8f04f4ef82a9e7c4331ec4e6ed409f04b1b1069d044507db6efec39b7d93"
     },
     {
       "repository": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-4bit-mlx",
       "revision": "9bb1cc51b24eb3fa3cce326f60f98db3099cce46",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:10.782981Z",
+      "inventory_signature": "ca24c729384e13697db48b4b75ba12093548c6d5abd7e8eac5f842471e5100f6"
     },
     {
       "repository": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-8bit-mlx",
       "revision": "6c8fb4ba1d36b9805900e925bab08fbc6842bddb",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:11.230850Z",
+      "inventory_signature": "c4d740f96ff1f5a01dfa74d4b985ca33a51be553703e8fcb9ea0e387ce0eaae1"
     },
     {
       "repository": "EZCon/Huihui-Qwen3-VL-2B-Instruct-abliterated-mlx",
       "revision": "b34506277ba21777351bc0945a27b61e601d7f4e",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:11.715450Z",
+      "inventory_signature": "c8e262ca10b7a891d209e28b74cdf79f85e4a1e2e7cf65c0d9f1f0b16663aa22"
+    },
+    {
+      "repository": "Eskandalo332377/Meta-Llama-3-8B-Instruct-abliterated-v3-Q4_K_M-GGUF",
+      "revision": "acf52839be26ace9fd56b815b418188a433d1556",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:12.139517Z",
+      "inventory_signature": "70e7a2637fe74d24dbc4476b99516d5e86b6cc7695d19a4da09c2f5b79d636f3"
+    },
+    {
+      "repository": "FuturisticVibes/Llama-3-70B-Instruct-abliterated-v3-8.0bpw-h8-exl2",
+      "revision": "5a03f2b96d1cd159283eb7f78bc507d5460bd460",
+      "checked_files": 8,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:12.551235Z",
+      "inventory_signature": "48a298b355cc07afdadceb0e1b2216df9401cd5ba1fb85a9889029431efba257"
     },
     {
       "repository": "Gallardo994/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
       "revision": "bac6ba51e258904e69ab3e6c3dfddd6436f16331",
       "checked_files": 13,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:13.029618Z",
+      "inventory_signature": "63f6e956783ecb266657c2d52d10ec295fce55fa17c2dfec59f1bdbba3ec89b6"
     },
     {
       "repository": "Gapsar/Phi-3-mini-128k-instruct-abliterated-v3-Q4_K_M-GGUF",
       "revision": "facdc78cb5572983fd199e9ca6d29b81cdc1bf06",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:13.458410Z",
+      "inventory_signature": "9f3be805533d7b48862848a142a6461911c9421318482cebb18f026593c14076"
     },
     {
       "repository": "Gideon531/Huihui-Qwen3-8B-abliterated-v2-Q5_0-GGUF",
       "revision": "1093b4c6b9d1169076a0324fcc7f9807140beb0b",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:13.924454Z",
+      "inventory_signature": "10286d06305e635d8db6db04e4489bd2cc76ba396ecc012da7765c9790bcd915"
     },
     {
       "repository": "Gideon531/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF",
       "revision": "a22b6c9a8aa9b62ae884ed1f4db8fac9e664aae7",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:14.387677Z",
+      "inventory_signature": "3ae8231dd7e296c3855313254022b40050da5ae89812ef1e631c96d841ed3b4d"
+    },
+    {
+      "repository": "Human23/DeepSeek-R1-Distill-Llama-8B-abliterated-Q8_0-GGUF",
+      "revision": "7ba54b1f0358367c04a651c047028d5ac4e6807c",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:14.809627Z",
+      "inventory_signature": "94ff52831a21a87a0749309081e347842ec2a60484eeb45eb66d8a450144e021"
+    },
+    {
+      "repository": "Human23/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF",
+      "revision": "13d5b8bdd49722f5761ca51daf5b6962b7196be8",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:15.252335Z",
+      "inventory_signature": "1ddb4f1cebb160334bab33d2e8f7ef34414f928ddcf52a12d2862bc8429f9280"
+    },
+    {
+      "repository": "Iambackup/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "0850ce4aadcec538c898f278d59eb5247d4808fc",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:15.701621Z",
+      "inventory_signature": "c4dc1c1b63e6494c0303699e8df2db2a852c3a2854d915ecc866054d7d1b9cc5"
+    },
+    {
+      "repository": "Iambackup/Meta-Llama-3-70B-Instruct-abliterated-v3.5-i1-GGUF",
+      "revision": "b174cac07a563bf489e837baf4d17529e1e8b46f",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:16.139667Z",
+      "inventory_signature": "503c97732b5dd5540d6e5dd64bfa2103a9fe18c06e3abbc50703534bdda10cb0"
+    },
+    {
+      "repository": "Iambackup/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "revision": "fc87cc75b181f6a4e6ac5ce0f08d4b2e184c0556",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:16.568914Z",
+      "inventory_signature": "a86727d68a3640cf7998bf2aedfeef87d7d0cf4ad2a9be3497cc88745bdbd9bc"
+    },
+    {
+      "repository": "Iambackup/Phi-3-medium-4k-instruct-abliterated-v3-i1-GGUF",
+      "revision": "e647604eb3deb3ded94d03f3f391e332a749a382",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:16.996315Z",
+      "inventory_signature": "463595d93a70db21af636ab670961e8f695130019de27bab49db646c8647b0d9"
     },
     {
       "repository": "Iambackup/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
       "revision": "d0dc431b49d5d8517b1d5ff16f08c8b091ad5022",
       "checked_files": 15,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:17.445789Z",
+      "inventory_signature": "f14eb6d8d54828989b7e570cb3762eb4dee70a35ed9d685d2f128750a9c6e38e"
+    },
+    {
+      "repository": "IwakuraRein/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4_K_M-GGUF",
+      "revision": "1f62e1713cde4ba050b081c2864e0362b68251c6",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:17.883472Z",
+      "inventory_signature": "c7a1c05fa3e694e86e6cfbf979791cd16f616eaa3505a154bfbb832a1efdd9c6"
+    },
+    {
+      "repository": "JASONWORLD/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4_K_M-GGUF",
+      "revision": "ca0b4f9189bdb143a5d233c6fa69ceb96c8a646f",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:18.523893Z",
+      "inventory_signature": "49b98528d842c001f172059822006fad9cf887d54ebccf993858f7b4ff0e83e3"
+    },
+    {
+      "repository": "JASONWORLD/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF",
+      "revision": "cad93d15723e47cf3f9343e4cb23adddf74bb2dd",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:18.949342Z",
+      "inventory_signature": "1ddb4f1cebb160334bab33d2e8f7ef34414f928ddcf52a12d2862bc8429f9280"
     },
     {
       "repository": "JASONWORLD/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q8_0-GGUF",
       "revision": "a2cd0adfbeb2fb18d79727c9228beffc62d15ef0",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:19.398412Z",
+      "inventory_signature": "68a7910f0ee1e87d741cd7f8f1005d1d6bcf73e7880a91b4f5609377d53d7e58"
+    },
+    {
+      "repository": "John2202/Qwen3-1.7B-abliterated-Q4_K_M-GGUF",
+      "revision": "bdec625086d8b96770413eccbe1b62bcab092af1",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:19.834409Z",
+      "inventory_signature": "6e97860443b2b9f30548c9d404f6b472c3e4225999dd71c6a3254514ff3e2eaf"
     },
     {
       "repository": "KebalBaguette/Qwen2.5-7B-Instruct-abliterated-v2-AWQ",
       "revision": "6eb827e4049c73f0d929d7a1b903909cca2c8535",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:20.278608Z",
+      "inventory_signature": "3aecbb539859f7bbfd7f1eeec222fffc35363f1d74891a1bdf9f760975048087"
+    },
+    {
+      "repository": "Lucy-in-the-Sky/Qwen3-4B-abliterated-Q4_K_M-GGUF",
+      "revision": "8eb2264d55c52ded167293fa0289a3201546ace5",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:20.707765Z",
+      "inventory_signature": "c8b20d4aa2df0fff1c756b7b1b12c86e334e50a1df951562c19c4e2a4a618e53"
+    },
+    {
+      "repository": "Lucy-in-the-Sky/Qwen3-4B-abliterated-Q5_K_M-GGUF",
+      "revision": "87a776e75dc74ee244da45d729c5a38c638dc7ec",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:21.158030Z",
+      "inventory_signature": "81208013da1c80cad37e40a37cea1dd6e1f5d01e6cfc4d86667f9ebf5fbc1913"
+    },
+    {
+      "repository": "Lucy-in-the-Sky/Qwen3-4B-abliterated-Q6_K-GGUF",
+      "revision": "eaa5ecd8e7d3b16416854044956711e41121df9d",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:21.588644Z",
+      "inventory_signature": "c8822353bf21c209467d486cb92376f1be8c67692b7e355b8a67bf8b7d250bc3"
+    },
+    {
+      "repository": "Lucy-in-the-Sky/Qwen3-4B-abliterated-Q8_0-GGUF",
+      "revision": "fdf88b4ff1d3b032a7a11c0cb47bb6dfbc2a1e0a",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:22.019536Z",
+      "inventory_signature": "c2dbcc090e5957065eed182143d7634b5b358619d706999cc0ce591e3ef85e2e"
     },
     {
       "repository": "MANURL/Huihui-Qwen3-8B-abliterated-v2-GGUF",
       "revision": "a81b4d721b8a3cc4f9449f734a77248d4ee0b619",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:22.465023Z",
+      "inventory_signature": "5029663338ad66ae44aa12cd3baf4286f6ed368fac4960096c6a1dadedffa7fa"
     },
     {
       "repository": "MaziyarPanahi/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
       "revision": "64837b5d65446c85edb0427bfe20e6653fd6e11f",
       "checked_files": 5,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:22.906913Z",
+      "inventory_signature": "ff46c3d6a8ff3f5a0f7d186945e2dc32c7727e764ede8bb2485b8bdbe2d1e735"
     },
     {
       "repository": "Medvedko/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF",
       "revision": "57f9a7465d739a4bb6cb8b4da6c267046a5c421c",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:23.498364Z",
+      "inventory_signature": "34474a9447d8d556afcf5334c5883987b8b63a89edd93aa4a54dde1525371c60"
     },
     {
       "repository": "Medvedko/Huihui-Qwen3-8B-abliterated-v2-Q5_K_M-GGUF",
       "revision": "ae2d9a7ee5bc2e229299d223d9c7db8bc2e0eb1f",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:23.952915Z",
+      "inventory_signature": "79901c0a62870be81272affc5499a2ad04e6f64a4760be132df047193d659779"
     },
     {
       "repository": "Medvedko/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF",
       "revision": "dfd26390cf2f844d77978a019079c332a26ebbd0",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:24.396497Z",
+      "inventory_signature": "cdc826837b52f18a5a1beae94e0402fab241509ea3e818d96f632c244ed42dde"
     },
     {
       "repository": "Melvin56/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-GGUF",
       "revision": "c202251829ebcb75374b5838e387c10e68a6308c",
       "checked_files": 9,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:24.826100Z",
+      "inventory_signature": "788b473410ef81a78e8c698ec49a9ac6e1839919b3f60477b858e359556075e8"
     },
     {
       "repository": "NikolayKozloff/Qwen3-0.6B-abliterated-Q8_0-GGUF",
       "revision": "581f7e2370333a7b46bee3c8f33103195cddc596",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:25.252257Z",
+      "inventory_signature": "77af42b31ed70cc278730626682793f79a43aa776318305fbdc117e3dfc593f5"
+    },
+    {
+      "repository": "NikolayKozloff/Qwen3-1.7B-abliterated-Q8_0-GGUF",
+      "revision": "0e3908826f0dbfa530741178fc867d9ac30a7f34",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:25.672286Z",
+      "inventory_signature": "885d3da4f715d3f32e2e176a9e0d1d8e9939e432421974b5a52118996210abe3"
+    },
+    {
+      "repository": "PandaTrainer/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q5_K_S-GGUF",
+      "revision": "3b971c45cb17ca2547791b475ca443048f93bed3",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:26.091522Z",
+      "inventory_signature": "087e457678f8f68660cbe8ce77eb6745139b29fa1578f6c7d0315b3f9ea2af57"
+    },
+    {
+      "repository": "Pavelonia/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+      "revision": "4c48b16b310c373488fd2c9551a14061a922fe23",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:26.527581Z",
+      "inventory_signature": "4c26a3a1c6725569715f7edf723d4f92f9eb939c2a4cbe7b3f38f30cef6fd868"
+    },
+    {
+      "repository": "QuantFactory/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "revision": "b5dc0cd9345b525e3372a09f8d94dfe2d5f30a74",
+      "checked_files": 14,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:26.937687Z",
+      "inventory_signature": "c4421a42e3feed6caa69a54c5ed060f9499c8d8e340dfb42f539d0ca1313f2f3"
     },
     {
       "repository": "Rasist228/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF",
       "revision": "1c2f9df82ae181f0fd120ce3b624a4a80095e5ed",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:27.441527Z",
+      "inventory_signature": "8acc78cc86de28527978764090e3f7ffe720a96d22f8e3dbc65fc6945d429ce8"
     },
     {
       "repository": "ResetCode/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF",
       "revision": "c071328b2ab787e34d32a9f6c3ade93298e0e50b",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:27.860359Z",
+      "inventory_signature": "8cb9d31b4933a44d0749e66e5e64815f5ed0069b7982b13eecae470803abe12d"
     },
     {
       "repository": "RiggityWrckd/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q5_K_M-GGUF",
       "revision": "c2aec06b49873423195a7c75d922b2a96c06f214",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:28.333760Z",
+      "inventory_signature": "c26ed4a5d98d1adbb1b3ad8989fbb485a16c8b949a064484c7f9285c1f7c3ee9"
     },
     {
       "repository": "RiggityWrckd/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q8_0-GGUF",
       "revision": "e6212826e4461fcc078a11763881f2bfac65d418",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:28.800353Z",
+      "inventory_signature": "59db35f2eed7ff2d846258858a6edbd1b295b1920ffe6a9d4b53ae09d444bd26"
+    },
+    {
+      "repository": "SkyNotion/Meta-Llama-3-8B-Instruct-abliterated-v3-Q4_K_M-GGUF",
+      "revision": "8a0bb613dccfd4d1d8d6f72c7ed5945aca61efd7",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:29.230289Z",
+      "inventory_signature": "70e7a2637fe74d24dbc4476b99516d5e86b6cc7695d19a4da09c2f5b79d636f3"
     },
     {
       "repository": "Sowkwndms/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q4_K_M-GGUF",
       "revision": "6972656944f13f6a156a881830c8726556e13143",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:29.731503Z",
+      "inventory_signature": "4e9288e50c9ec14e725a0524d13c327ddcf9c0c7dafa60fb70af0c4957a4e974"
+    },
+    {
+      "repository": "Stark2008/Phi-3-medium-4k-instruct-abliterated-v3-Q3_K_M-GGUF",
+      "revision": "30de31e92d32b4e8b11562d6eb864a7fe33f1e0f",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:30.214065Z",
+      "inventory_signature": "048edb773eb7a9fb08157f5a71a77b5dcbe54da7e847f83cc8de072f2a8bd396"
+    },
+    {
+      "repository": "SubtleOne/Qwen3-14B-abliterated-Q8_0-GGUF",
+      "revision": "16470960b3f04426c890d219e69065023f02874d",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:30.653914Z",
+      "inventory_signature": "8a6bf8cf36e81dc2a43f24afe0152e26c41b2bfd7ced26f1a4d251099aaee7dc"
+    },
+    {
+      "repository": "TheWirelessPhoenix/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-mlx_4bit",
+      "revision": "82cef927fa42bb632509f6a065e873fa66434f32",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:31.091077Z",
+      "inventory_signature": "eb0abaea1e51a577ecb00257a0d43f3ecd2b054af2c55e48310581cb6c799195"
     },
     {
       "repository": "TheWirelessPhoenix/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-mlx_4bit",
       "revision": "da10a2b5dfbfee10a8e821e1c3a80def8637ad33",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:31.528577Z",
+      "inventory_signature": "ef8e5c694173f303e4227da092db3e0585f49fcf4240a4235159a2183f72ecf6"
     },
     {
       "repository": "TheWirelessPhoenix/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-mlx_8bit",
       "revision": "980fcb629b464b022a4fb4d2e07800eba98521f2",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:31.982379Z",
+      "inventory_signature": "735bfaf3393a9a50e09e8f4b71a9e0328d8a4c57821d5cb4c31850afafefbb1b"
     },
     {
       "repository": "Trisert/Meta-Llama-3.1-8B-Instruct-abliterated-IQ4_NL-GGUF",
       "revision": "19193bd6fa94dd4abe1b3cdf56cffa7034c38498",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:32.444821Z",
+      "inventory_signature": "08cd8de97f82b9a65b60e4c70e1c37b0dbb4fb59f4c2ad24273c33f2513f2362"
     },
     {
       "repository": "YorkieOH10/Meta-Llama-3.1-8B-Instruct-abliterated-Q8_0-GGUF",
       "revision": "9203acc2b56588663ddbaea8a0433c3f455bf75c",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:32.890066Z",
+      "inventory_signature": "ca722aa29487f7e28a13ebef872ab7ddca2cd5aef175229b542422ec3d0eff6d"
     },
     {
       "repository": "ZeroWw/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "1c74a8b7bc036c1fbf1422a8890a22ccf96d530a",
       "checked_files": 5,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:33.349564Z",
+      "inventory_signature": "76d140177f0480cb2773a7ad6819591db4472f78626ba48836a417f6c465d18c"
     },
     {
       "repository": "aifeifei799/Phi-3-mini-128k-instruct-abliterated-v3-Q5_K_M-GGUF",
       "revision": "c4582596e8ca623fb03852b59565d20a955f99aa",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:33.764582Z",
+      "inventory_signature": "7ae778f477fc178f4033b7d343e45edf10eab19ea42226d250faa57a663887ff"
     },
     {
       "repository": "aifeifei799/Phi-3-mini-128k-instruct-abliterated-v3-Q8_0-GGUF",
       "revision": "21ce31ee85b5962c7c71a0c32e29f68e296b95cb",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:34.216788Z",
+      "inventory_signature": "22e80c53938e0e2fa759d3164b127f1f9872c97997993c0b6fd3c638c438b168"
     },
     {
       "repository": "appppps/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF",
       "revision": "7703294e34518c878f66348797c8749beb23e6bd",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:34.665099Z",
+      "inventory_signature": "8acc78cc86de28527978764090e3f7ffe720a96d22f8e3dbc65fc6945d429ce8"
+    },
+    {
+      "repository": "asa123ss/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4_K_M-GGUF",
+      "revision": "4f4003315e0dcb61e68dd956f9914345c4dd140b",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:35.062406Z",
+      "inventory_signature": "49b98528d842c001f172059822006fad9cf887d54ebccf993858f7b4ff0e83e3"
+    },
+    {
+      "repository": "asherapolo/mlabonne_Qwen3-4B-abliterated-GGUF",
+      "revision": "b3e98e7f91acbd9eeeeb14476ea3d04804dcef8b",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:35.482868Z",
+      "inventory_signature": "54598548b4e7d505ed72232542c686a36ade8d9c92a1035de924857eff5c5d6f"
     },
     {
       "repository": "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "c20a902bc96dd611ea0ea396d3ffc290f88c5864",
       "checked_files": 20,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:35.921294Z",
+      "inventory_signature": "6151ea59a03bfc25ff78f19e5983beb1c7349daffcd680270c560715240003e8"
     },
     {
       "repository": "bartowski/mlabonne_Qwen3-0.6B-abliterated-GGUF",
       "revision": "685569d296a76f8189c3e88151ff36af1b65145e",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:36.388247Z",
+      "inventory_signature": "fcf14e242ba3531c8deedd047ff05a39074f652508491174afd4bf830407dc91"
+    },
+    {
+      "repository": "bartowski/mlabonne_Qwen3-1.7B-abliterated-GGUF",
+      "revision": "fb7311cea48018c704b343c2ccabaa0cbc13f4f3",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:36.917999Z",
+      "inventory_signature": "fd7621b9e69bf768360ffc6609e8a61b6819bfad022254bee2ce5a55f48c637b"
+    },
+    {
+      "repository": "bartowski/mlabonne_Qwen3-14B-abliterated-GGUF",
+      "revision": "e42ad8d737563dc9c98f4cadf69b076394cec802",
+      "checked_files": 25,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:37.368544Z",
+      "inventory_signature": "70618073db68ada3a5402b07eab0133f5b2e5456ae22204eb713de1c698b0f4c"
+    },
+    {
+      "repository": "bartowski/mlabonne_Qwen3-4B-abliterated-GGUF",
+      "revision": "22253b429533b604f50239136fc6b03300bd9ac6",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:37.797406Z",
+      "inventory_signature": "54598548b4e7d505ed72232542c686a36ade8d9c92a1035de924857eff5c5d6f"
+    },
+    {
+      "repository": "bartowski/mlabonne_Qwen3-8B-abliterated-GGUF",
+      "revision": "0e66e6f836c802246b69941780ec8ef32670dc09",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:38.216500Z",
+      "inventory_signature": "e05ae522ce3aa4126af34d5c60cf76773a39a77933d8394e3f0330338e6cd8eb"
+    },
+    {
+      "repository": "bigwinboy/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_K_M-GGUF",
+      "revision": "219512bff8dd0cc2835fa4e7b1b6f468a8a6d17b",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:38.633443Z",
+      "inventory_signature": "777a0e1a56d412f530360b0d556442cf17add2c3d92cc2e23088747cc9468ecf"
     },
     {
       "repository": "bms22/Huihui-Qwen3-VL-2B-Instruct-abliterated-Q6_K-GGUF",
       "revision": "141c92c0493804434fcaebd4c29601805e0aec2f",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:39.071727Z",
+      "inventory_signature": "de0a693d3d353fcee3141e320c2a602925f94c8554156cf75cc6711b293447da"
+    },
+    {
+      "repository": "cbwwww/mlabonne_Qwen3-8B-abliterated-GGUF",
+      "revision": "ff5477eb97334d74a894b3fa15d50cafd1e32bc8",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:39.488522Z",
+      "inventory_signature": "e05ae522ce3aa4126af34d5c60cf76773a39a77933d8394e3f0330338e6cd8eb"
     },
     {
       "repository": "confusion8760/Phi-3-mini-128k-instruct-abliterated-v3-Q4_K_S-GGUF",
       "revision": "11b6105223fafc61dae495f7a69d9303742de029",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:41.158609Z",
+      "inventory_signature": "b879b106b0dd235fca5b97a439c885205aff766fa50132ca54b2a84741bc9da1"
     },
     {
       "repository": "cs2764/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-mlx-6Bit-gs32",
       "revision": "8005f7d38d2a9808fc40ef4950695a866017c213",
       "checked_files": 6,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:41.621017Z",
+      "inventory_signature": "1a4aeca9f2eaa91a970d09991da6c7224134f864822b3710e17428dfeb044b1f"
+    },
+    {
+      "repository": "cstr/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_K_M-GGUF",
+      "revision": "537d029a9c298e8c10820bfa621ee9d4bee6db0a",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:42.067683Z",
+      "inventory_signature": "777a0e1a56d412f530360b0d556442cf17add2c3d92cc2e23088747cc9468ecf"
+    },
+    {
+      "repository": "dbgworld/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-Q4_K_M-GGUF",
+      "revision": "3e5e1d324167934eb48a04c78e9630301d8b49c0",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:42.488859Z",
+      "inventory_signature": "a93878a4ff0ce2b98074f404029ac1fe7ce6c9769bf1b195cf44b39b60a94fe2"
     },
     {
       "repository": "dcv21/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF",
       "revision": "1757dbe7d94d69c9adb1bf172b2efab4ae7ea6f8",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:42.902651Z",
+      "inventory_signature": "fa3efc253de50ce434cbb38e264a049ab317941a8ade69236bbb80827f3ae8d7"
+    },
+    {
+      "repository": "drmcbride/Qwen3-4B-abliterated-Q8_0-GGUF",
+      "revision": "2beeac1984afedfde1970fe9b2afa5ba8f612269",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:43.325956Z",
+      "inventory_signature": "c2dbcc090e5957065eed182143d7634b5b358619d706999cc0ce591e3ef85e2e"
     },
     {
       "repository": "failspy/Codestral-22B-v0.1-abliterated-v3",
       "revision": "ce64ab19702acc673d6369f7bb018b2b1407e3c2",
       "checked_files": 9,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:43.770505Z",
+      "inventory_signature": "2148c2ab56a09533e6dd7511be68e75f428b867439906facc298f29070221833"
+    },
+    {
+      "repository": "failspy/Llama-3-70B-Instruct-abliterated-v3",
+      "revision": "318565b9987eca8bdb803d529959b522c5e53e6c",
+      "checked_files": 30,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:44.192522Z",
+      "inventory_signature": "b89c9a0d673ef337a9bced4a481df66e14139fdfb5e73d2de3b9d4e2bc3595dd"
     },
     {
       "repository": "failspy/Llama-3-8B-Instruct-abliterated",
       "revision": "dd67dd055661e4cbcedb0ed2431693d9cc3be6e0",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:44.651680Z",
+      "inventory_signature": "acd4c0a47f63fb9322a7c22dde980f7218c559b88e19b6ebd8ee6b222b4cd4cc"
     },
     {
       "repository": "failspy/Llama-3-8B-Instruct-abliterated-GGUF",
       "revision": "4f06f70744dfeb1226dd03bafc668204b771aa00",
       "checked_files": 3,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:45.098472Z",
+      "inventory_signature": "d5278577b85aa9a6259411769eaf6a88f05f088adabef1e132a3e9d557b74dbe"
+    },
+    {
+      "repository": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "revision": "fc951b03d92972ab52ad9392e620eba6173526b9",
+      "checked_files": 30,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:45.567562Z",
+      "inventory_signature": "b89c9a0d673ef337a9bced4a481df66e14139fdfb5e73d2de3b9d4e2bc3595dd"
+    },
+    {
+      "repository": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+      "revision": "85a25be002841fe738a5267b6806473f36f86715",
+      "checked_files": 4,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:46.028235Z",
+      "inventory_signature": "acd4c0a47f63fb9322a7c22dde980f7218c559b88e19b6ebd8ee6b222b4cd4cc"
+    },
+    {
+      "repository": "failspy/Phi-3-medium-4k-instruct-abliterated-v3",
+      "revision": "959b09eacf6cae85a8eb21b25e998addc89a367b",
+      "checked_files": 6,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:46.489218Z",
+      "inventory_signature": "8d5c4acdabe91dd540a57f4d1ae7076eb08c3587c3c900061291f13d9cfbfd4c"
     },
     {
       "repository": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
       "revision": "4d7bf11e0b03ac88c33d5f45130e8428bc1a93e9",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:46.915952Z",
+      "inventory_signature": "299e6a6277e23878b874636afe2da1cdfb493f00f8bfe0e40df9a487fc418cb0"
+    },
+    {
+      "repository": "failspy/Phi-3-vision-128k-instruct-abliterated-alpha",
+      "revision": "ee58e06837d840a5e50ed2d007941c2aff283dde",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:47.364902Z",
+      "inventory_signature": "eb7ef5fadf5b0296205c36868ae86590c1e011a7caa9e61ad905a97291da65c1"
+    },
+    {
+      "repository": "failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3",
+      "revision": "6769510451a893c9dc661d14c9d2c1a7711f02a0",
+      "checked_files": 30,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:47.794182Z",
+      "inventory_signature": "b89c9a0d673ef337a9bced4a481df66e14139fdfb5e73d2de3b9d4e2bc3595dd"
     },
     {
       "repository": "failspy/llama-3-70B-Instruct-abliterated",
       "revision": "53ae9dafe8b3d163e05d75387575f8e9f43253d0",
       "checked_files": 30,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:48.274257Z",
+      "inventory_signature": "b89c9a0d673ef337a9bced4a481df66e14139fdfb5e73d2de3b9d4e2bc3595dd"
     },
     {
       "repository": "failspy/llama-3-70B-Instruct-abliterated-GGUF",
       "revision": "3a585736de33ea8ed7f37b942ba4c43bcdc43d0a",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:48.691426Z",
+      "inventory_signature": "eeb3965af858a16b79182e0dd09d7b6d39c0cb3968231ff6cb0206e71b18ff29"
     },
     {
       "repository": "featherless-ai-quants/failspy-Llama-3-8B-Instruct-abliterated-GGUF",
       "revision": "a8a2bde39d9d5133d88af2f351992c630a4c82a2",
       "checked_files": 11,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:49.139644Z",
+      "inventory_signature": "e1d4a88ea99226423945f4b155b53d3d17cee904674c66f44240113a46ffe608"
+    },
+    {
+      "repository": "featherless-ai-quants/failspy-Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+      "revision": "2de78cfed6ac3f3c5bf1540628b18249c5dedb47",
+      "checked_files": 103,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:49.606369Z",
+      "inventory_signature": "6688a2ae516185d360236e21ff0a9b284033bed284dab78d6f8cda6d02df8acb"
+    },
+    {
+      "repository": "featherless-ai-quants/failspy-Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "revision": "a3afa44794664b5e0888ca3022c559e516750606",
+      "checked_files": 23,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:50.052332Z",
+      "inventory_signature": "3ff64f450ae7f42464e96a98745dae3d45253853e6969e3a8100d863ed76f3b4"
+    },
+    {
+      "repository": "featherless-ai-quants/failspy-Smaug-Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "revision": "4694436dd3aec14ff596917be62904aba31580d9",
+      "checked_files": 103,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:50.513018Z",
+      "inventory_signature": "903b4c3857b2c761a621966a210fe2503048694502ec78f505cd2b965b905463"
     },
     {
       "repository": "featherless-ai-quants/failspy-llama-3-70B-Instruct-abliterated-GGUF",
       "revision": "62aeac018daef925f52e349ddb56b93c853c7f35",
       "checked_files": 103,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:50.997873Z",
+      "inventory_signature": "108a1d3c427ea81e8fe11c3a5122e590a16d69d7639058c81746d2d3f66c846d"
     },
     {
       "repository": "featherless-ai-quants/huihui-ai-Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
       "revision": "1b69c285f31cd8db39024c0624fe576bc3b4ea17",
       "checked_files": 11,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:51.446330Z",
+      "inventory_signature": "75eb5e5cdf6998eef1ca705e0f3e52765151e673c69c1ed573142acd65dd17a3"
     },
     {
       "repository": "featherless-ai-quants/mlabonne-Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "3b5dd4f84ef918e7449fbfb5ab45349833f1dbf4",
       "checked_files": 11,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:51.876555Z",
+      "inventory_signature": "f772dd796e3a38f735342167f9dd1500cae9f4d265a5805a9adc44d1088d91c9"
     },
     {
       "repository": "fol222jk/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "8ab9e594a4661fae178e0a0df206e54bb67f02cd",
       "checked_files": 20,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:52.315618Z",
+      "inventory_signature": "6151ea59a03bfc25ff78f19e5983beb1c7349daffcd680270c560715240003e8"
     },
     {
       "repository": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-GGUF",
-      "revision": "049384a71be309abb869ce9ae5cbf8addf3702ac",
+      "revision": "0593bad321c94dd4bbdde757d186ca1d010a245d",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:53.966624Z",
+      "inventory_signature": "3e28c02b1d7e6beaaeacd2de24b929c3c57322e70b9e1a26b862e602ee0f2a51"
     },
     {
       "repository": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-i1-GGUF",
-      "revision": "626dd1d5144bd5c0de451cf34ca65d4c0fdb4a3d",
+      "revision": "b8c379f9fd03670f8a9ad94a4791a0ee30473926",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:54.385615Z",
+      "inventory_signature": "2bcb43cc6f935f9b42c725d5e5eb06001dbe01108386c616e6bff5e06b11deb4"
     },
     {
       "repository": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
-      "revision": "4d025af8e8bfd8c5dd9d6e50ded77462eba3a8cf",
+      "revision": "b849710ac8eb2fd523c2f397cb7d4f4c730cffd9",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:54.851726Z",
+      "inventory_signature": "1454c4f23a10cb968e9b8de4fa50096969cb5968a644264a2e0b3250281ffb65"
     },
     {
       "repository": "ggufvault/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
-      "revision": "c7582741a37c56b05e0aa72260c7cf5652beb09f",
+      "revision": "0d79301f867d9c335b4de84eff0df06d05db10cf",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:55.281667Z",
+      "inventory_signature": "05c407d685c7c70e74d01874427df983b09d735e3bf9943bb42b83e4e714fcfe"
     },
     {
       "repository": "ggufvault/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
-      "revision": "700e0b9aa1b7fe478a17b2bae922c0a81b144247",
+      "revision": "d924b29a9887435b79f03bfad5df017795726539",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:55.739758Z",
+      "inventory_signature": "b60e8776c748bb17c6598103f7953431e820af62bb2edd0da6dae8c9faab3a4c"
     },
     {
       "repository": "ggufvault/Qwen2.5-7B-Instruct-abliterated-v2-i1-GGUF",
-      "revision": "a22f75a7b64b9f3024378bfdb2da35926c42fa21",
+      "revision": "a0f96fbb199d9a6d49e471d2e10d3f614dd37bac",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:56.203362Z",
+      "inventory_signature": "2d3c74b63b3a3e22edf55bab1d6ce2c4909e3c1690b7b5994dbe6dc6693ff0b4"
     },
     {
       "repository": "greellow343/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF",
       "revision": "7ca5b0870182733646bcaae989fda25bfa1c1960",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:56.694718Z",
+      "inventory_signature": "cdc826837b52f18a5a1beae94e0402fab241509ea3e818d96f632c244ed42dde"
     },
     {
       "repository": "hakks660/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "fb2527c75f1cd5ffa5fe55daae098cef400a81b3",
       "checked_files": 15,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:57.187131Z",
+      "inventory_signature": "f573617ff9a8cca144e41adc509df64ec5d4b794de087f27764c488db8b8e737"
     },
     {
       "repository": "hellmans/Huihui-Qwen3-4B-abliterated-v2-GGUF",
       "revision": "c5f0537475b9318ba77efef0f35eb900ef34749a",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:57.642882Z",
+      "inventory_signature": "6f4245353ce6c0400068d578572bbd54cde6d63e2817bddababf089d707d44be"
     },
     {
       "repository": "hellmans/Huihui-Qwen3-8B-abliterated-v2-GGUF",
       "revision": "1a5454e9f5379dda13cef1e02b9755d9a4e1e49d",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:58.097153Z",
+      "inventory_signature": "5029663338ad66ae44aa12cd3baf4286f6ed368fac4960096c6a1dadedffa7fa"
+    },
+    {
+      "repository": "hermeschen1116/Qwen3-1.7B-abliterated-6bit-mixed_4_6-mlx",
+      "revision": "be77400c4e86171687b454830ea576fb10b1f093",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:58.567770Z",
+      "inventory_signature": "fd26a867fac43988c1dac4695bbbf5b099c763886fb7d7c16f06211f2b732d7c"
+    },
+    {
+      "repository": "huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
+      "revision": "ae88f14c24fc6d4f84681c95d63fdc598c3834f4",
+      "checked_files": 4,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:59.008184Z",
+      "inventory_signature": "acd4c0a47f63fb9322a7c22dde980f7218c559b88e19b6ebd8ee6b222b4cd4cc"
+    },
+    {
+      "repository": "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2",
+      "revision": "2c014dc0dad6b58900ada8c9a436c8a9fd4a3206",
+      "checked_files": 6,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T08:59:59.454243Z",
+      "inventory_signature": "dbd1562b39375cdd0db92612940ef73a626d83c6f007ed4a37b1a29146069426"
     },
     {
       "repository": "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
       "revision": "03f2ebe6efc082cd416af9bce842c8b65f7484a2",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:00.091336Z",
+      "inventory_signature": "a49686c63ab02a7ee2b79d0e533353a42896ea4fe9f00ebbea145a1642cbc480"
     },
     {
       "repository": "huihui-ai/Huihui-Qwen3-0.6B-abliterated-v2",
       "revision": "0b07fe64bac9f656135b4f79d9cc6a19ef9d98f9",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:00.556448Z",
+      "inventory_signature": "cb2ee171c295ba50015d75991e0c09acb4575900281beee406bfb435f78a334f"
     },
     {
       "repository": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
       "revision": "e2f73ec7e99ee316beb8069ca90e4c3cbef8aa0f",
       "checked_files": 13,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:00.972553Z",
+      "inventory_signature": "95f3a76d94ad4298388db8106a3c128e5fc02243f66156b5c89cf154a3fa2fea"
     },
     {
       "repository": "huihui-ai/Huihui-Qwen3-4B-abliterated-v2",
       "revision": "a494c65b10bf8fdc56c0ff11d36987c1d018f162",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:01.387757Z",
+      "inventory_signature": "9dd06c73db2a2a8fe6c69c17ca45ae3f8b29f4ee4960067108e4dae79d1efab0"
     },
     {
       "repository": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
       "revision": "7d89db76029281fd8f3e6698a8e30738608105a9",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:01.826873Z",
+      "inventory_signature": "306d66b5a30bfbfc5f0ef5a771a30bc88616592bb11c63ec6566b4807644ce0a"
+    },
+    {
+      "repository": "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "revision": "b84c58d52ac44041774fe9542e1943e4d971b5f4",
+      "checked_files": 13,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:02.258687Z",
+      "inventory_signature": "95f3a76d94ad4298388db8106a3c128e5fc02243f66156b5c89cf154a3fa2fea"
     },
     {
       "repository": "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated",
       "revision": "96b5bc67c206b3bf4456e3245a8d162ef5d87719",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:02.716682Z",
+      "inventory_signature": "d9cac4f4a75dfe8aec4b839c3c6cc06e5a67755f36098c4d86ed38c3c0f2b9c8"
     },
     {
       "repository": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
       "revision": "447ff10df7c9b7031f28eec54b9042a362d09696",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:03.179095Z",
+      "inventory_signature": "a49686c63ab02a7ee2b79d0e533353a42896ea4fe9f00ebbea145a1642cbc480"
     },
     {
       "repository": "ikarius/Meta-Llama-3.1-8B-Instruct-Abliterated-NF4",
       "revision": "1b38cee1972470695de33c0bab87a4c8f5c397e5",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:03.634239Z",
+      "inventory_signature": "df7917bd1c57bd6ea946a62c644c5d78f470b73188f2ef86f4eb3d58396f75c8"
     },
     {
       "repository": "introvoyz041/Meta-Llama-3.1-8B-Instruct-abliterated-mlx-8Bit",
       "revision": "95f47cd8a5a0d283ce7d019a47460e3f442ea932",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:04.100360Z",
+      "inventory_signature": "f239665e91b9f6af66279d44d1d0bdc7154bbdabe94472b53ee4ea4733e4c794"
+    },
+    {
+      "repository": "isv2lf/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q6-mlx",
+      "revision": "eb19cf69d5c37d7eddaf55efb4f447af8f9a6f7a",
+      "checked_files": 3,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:04.546079Z",
+      "inventory_signature": "bca81e6f0a371eea8f46546c8d8db82db223f493d7c51ba7beccf4387417244d"
     },
     {
       "repository": "jaahas/Qwen3-0.6B-abliterated-Q4_K_M-GGUF",
       "revision": "21b05cf423f545464cac4fadc091caf8677119f1",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:04.983524Z",
+      "inventory_signature": "ff39ab236e3735f567d76bea6f17c2711d159ba69db5da76baae3dc92ebea975"
+    },
+    {
+      "repository": "jjmm/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "a00042c48fe1431e676b42c44e985c3e8e8dc155",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:05.415425Z",
+      "inventory_signature": "d4619fb1e0a2de0e791cf2504cbfe5f0ee317eb241548f02b4077200b0193ebb"
+    },
+    {
+      "repository": "jjmm/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-i1-GGUF",
+      "revision": "03b0be2fc2ea58456abf348a86fc23b4a6e9c54a",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:05.845910Z",
+      "inventory_signature": "4e81d0bc31ca3233b905c4b8f5c0e954ab44c9d973f44468eff8614269489cf8"
+    },
+    {
+      "repository": "kevinhh1111/Qwen3-14B-abliterated-Q4_K_M-GGUF",
+      "revision": "10a9e31396f18ac18b258bf014eb0b1dee21452f",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:06.276076Z",
+      "inventory_signature": "9b946dcd0b5705151e96dc23e98a48b212885373968522cbfbac0190fe8c069a"
+    },
+    {
+      "repository": "kirihato/DeepSeek-R1-Distill-Llama-8B-abliterated-Q5_K_M-GGUF",
+      "revision": "1d8de1e3a1bc2a6b470adb4f8c2033c7dc4986df",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:06.700111Z",
+      "inventory_signature": "887c47cc9884ca00d08301d17dc8a646da050b315168589d7ad4a75d8be4b8e6"
+    },
+    {
+      "repository": "kirihato/DeepSeek-R1-Distill-Llama-8B-abliterated-Q6_K-GGUF",
+      "revision": "8c490c2c6462778e5bea6f3a0fcc98e9eff5db62",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:07.115860Z",
+      "inventory_signature": "a0a00271361288a23c553b79369caf9110a0a5e24de68c410c7d77eeb4a79e5b"
     },
     {
       "repository": "kirihato/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q5_K_M-GGUF",
       "revision": "ea61c1b427ef31e4206eddf9c574edb7620a74fe",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:07.538203Z",
+      "inventory_signature": "1ec5be6b1f02c462bbeab02c75771a4c5ccf00c0cb89a67255fe0c672a9ae074"
     },
     {
       "repository": "koorbmeh/qwen2.5-7b-instruct-abliterated-v2-q4_K_M",
       "revision": "5d3c9b2c1c12cd68ef9e43699403cbd76d04fad6",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:08.007185Z",
+      "inventory_signature": "e414af26e6df388c9a901a3010e123881d5a15124ee220320f418dfaa8290271"
     },
     {
       "repository": "kuronekkko/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q6_K-GGUF",
       "revision": "1f68d0d2fc957f029b5dbfa0e9eed71b54f1347e",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:08.445619Z",
+      "inventory_signature": "18e4efcb04b90826ff039faa8d5ec36b807a8dab260402ddffa47c7c4d6f4a4d"
+    },
+    {
+      "repository": "lactroiii/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "ac69b5d46e84865e4e188638d30f55c4862e39f0",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:08.918972Z",
+      "inventory_signature": "c4dc1c1b63e6494c0303699e8df2db2a852c3a2854d915ecc866054d7d1b9cc5"
+    },
+    {
+      "repository": "lainlives/Qwen3-1.7B-abliterated-bnb-4bit",
+      "revision": "d930912ad8d1754aecdd78245e055a8fede2f52e",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:10.587146Z",
+      "inventory_signature": "4808c92fc14d540d60a25b9899a476875a1ace1893c21c71e4e60ad8b56f941e"
+    },
+    {
+      "repository": "legraphista/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IMat-GGUF",
+      "revision": "799805a56889a9cbaca5dab85403141660c2bff9",
+      "checked_files": 41,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:11.039554Z",
+      "inventory_signature": "d5cc5dee55150d18e2c98aba8959887872536f3222316f2a4a41a9c3094f776e"
+    },
+    {
+      "repository": "legraphista/Meta-Llama-3-8B-Instruct-abliterated-v3-IMat-GGUF",
+      "revision": "a5a8b76a56b13fa4fb3dfe49b4172476798ae55b",
+      "checked_files": 25,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:11.486240Z",
+      "inventory_signature": "e8c14d739890981ba1f44fc24efd3d87a57463f6155adceb9600f21d5bfce54a"
     },
     {
       "repository": "legraphista/Meta-Llama-3.1-8B-Instruct-abliterated-IMat-GGUF",
       "revision": "a9e4e776d5955fa33c4e2cdcd65a735b4f02b7d0",
       "checked_files": 25,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:11.911395Z",
+      "inventory_signature": "03f2e97f463ad8f423f0c45ae8e32d87ba0a5d5aca4718cf4fa3c54ac33b1c6e"
+    },
+    {
+      "repository": "lhca521/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "068cec1ca2b711081bc32a62160f44c49082f13b",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:12.336158Z",
+      "inventory_signature": "68230536ee43afa683ee84ff234d7814ca626d8a62dbb25eadfd430c6c96ce3a"
+    },
+    {
+      "repository": "liodon-ai/Meta-Llama-3-8B-Instruct-abliterated-v3-FP8",
+      "revision": "a8620671818e9e32a855a9e1dc8be3432b493b32",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:12.782954Z",
+      "inventory_signature": "a386ab2670ae4427edc1069188e3755447e3cb1de960e98b69f652243de44485"
+    },
+    {
+      "repository": "liodon-ai/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "revision": "1e803f8a26c203489408ffa23aaf5de4a59d7fa9",
+      "checked_files": 7,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:13.221382Z",
+      "inventory_signature": "a28f198ec003c60ee5ca21ca724c2a2962017b385a83e7482cbf463758323efa"
+    },
+    {
+      "repository": "liodon-ai/Meta-Llama-3-8B-Instruct-abliterated-v3-imatrix-GGUF",
+      "revision": "75d6afeaa470eecf94afcd6f99347494e23f2886",
+      "checked_files": 7,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:13.653611Z",
+      "inventory_signature": "39dc401615458660403c46e7beebcd73e0ba5c7a6e1b6d8b449daf5134636e63"
     },
     {
       "repository": "luciazverkova/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q6_K-GGUF",
       "revision": "c5391c845b5eea8c16f5fefbaa9eb13e3330a437",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:14.163557Z",
+      "inventory_signature": "18e4efcb04b90826ff039faa8d5ec36b807a8dab260402ddffa47c7c4d6f4a4d"
     },
     {
       "repository": "lumen-models/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF",
       "revision": "2a2f5b374e8aa4ce5f7f3704133decb174ddaa40",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:14.668087Z",
+      "inventory_signature": "8acc78cc86de28527978764090e3f7ffe720a96d22f8e3dbc65fc6945d429ce8"
+    },
+    {
+      "repository": "maicog/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_K_S-GGUF",
+      "revision": "948563a5ed4076374029564e8e47adcaa61ce2c1",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:15.163324Z",
+      "inventory_signature": "0a7002e2b148041803b8584dde9e0627cd85bc3e3a34a02d45d45df1c24adff7"
+    },
+    {
+      "repository": "marafx2007/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF",
+      "revision": "0c4cd9660e4ce3105e9a5756a9a8b715c74eca27",
+      "checked_files": 23,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:15.592289Z",
+      "inventory_signature": "a724d5d055cde7652f5c340217d9726f8a563553b02243a209aa6d85642113b1"
+    },
+    {
+      "repository": "mclovin/Qwen3-8B-abliterated-Q4_K_M-GGUF",
+      "revision": "8fd4636a2e153909af87ccd525e1e9f35148751b",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:16.039761Z",
+      "inventory_signature": "8a580f0b4d936db0d21cbbc49b8e888bc4af78503eae6134d8b4516fa1edad91"
     },
     {
       "repository": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
       "revision": "368c8ed94ce4c986e7b9ca5c159651ef753908ce",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:17.729132Z",
+      "inventory_signature": "acd4c0a47f63fb9322a7c22dde980f7218c559b88e19b6ebd8ee6b222b4cd4cc"
     },
     {
       "repository": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "9a44c6b2a6e355dfd5beea6f5d5ad47412b632da",
       "checked_files": 7,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:18.197896Z",
+      "inventory_signature": "c18380806c05d57f76e20482ce916690438eae5e0cdd4896a36321ed08d9b0e4"
     },
     {
       "repository": "mlabonne/Qwen3-0.6B-abliterated",
       "revision": "41f8d678c35975a24212ba092993ac034e2fccdc",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:18.615301Z",
+      "inventory_signature": "ceed0e656fc42756a1d42747644c425c2cfed745d90d88f93019837009505a77"
+    },
+    {
+      "repository": "mlabonne/Qwen3-1.7B-abliterated",
+      "revision": "62f9c246cf426703a08183aa883a0d8149984bb0",
+      "checked_files": 3,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:20.101611Z",
+      "inventory_signature": "659d717a1cdf1ceaf8096c39973123ff84a9aa3833ca22f85651b01ba0800dc5"
+    },
+    {
+      "repository": "mlabonne/Qwen3-14B-abliterated",
+      "revision": "9d8db58cddb750e732cd2179fa504e8830b733ce",
+      "checked_files": 13,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:20.567853Z",
+      "inventory_signature": "6b107559b2b3164783ffce4358f2b97cc8060e5f5f7d5a03e5a26856f8628fb2"
+    },
+    {
+      "repository": "mlabonne/Qwen3-4B-abliterated",
+      "revision": "80066929273f62cc8396191b76dce815fbd2352e",
+      "checked_files": 4,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:21.008027Z",
+      "inventory_signature": "1e3a6d5f07884306bac3a77cb544cc4b9805fb3c65fabba35c22700dbe3cf6b7"
+    },
+    {
+      "repository": "mlabonne/Qwen3-8B-abliterated",
+      "revision": "30c72fa348f37c72d12ecbb259068ddee98aa9ed",
+      "checked_files": 7,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:21.447078Z",
+      "inventory_signature": "819b24e1ebf3048fd140b583cd1314da705834f872f7852fe7bfdb5f6a1487bb"
+    },
+    {
+      "repository": "mlx-community/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4-mlx",
+      "revision": "eb001e541f1dd2cc47f246d3dfb752bf63ecf00f",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:21.907840Z",
+      "inventory_signature": "a292400d8f9e87aa1d2686871507636ff025f4bf8fdc555b71e8cf441d6db95e"
     },
     {
       "repository": "mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated",
       "revision": "1a8f5b1e478c2113b792cae5fabd9addf2c2bf29",
       "checked_files": 4,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:22.371427Z",
+      "inventory_signature": "7a76f5acad1484dc6b26631a248a49ceafa02f87e82fa6879138b31dd6bce4fd"
+    },
+    {
+      "repository": "mpkmkk/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4_K_M-GGUF",
+      "revision": "8c555bda375c6a30e26437aa31b6edcf43c2a06f",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:22.831947Z",
+      "inventory_signature": "49b98528d842c001f172059822006fad9cf887d54ebccf993858f7b4ff0e83e3"
+    },
+    {
+      "repository": "mpkmkk/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q6_K-GGUF",
+      "revision": "6b3a70ee7de51178caa0fb5a0c5eeb5d192160b5",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:23.277059Z",
+      "inventory_signature": "2aad9492f33b9e125a268fa289791f2cd00b00d283b682dd467907a816e78686"
     },
     {
       "repository": "mradermacher/Codestral-22B-v0.1-abliterated-v3-GGUF",
       "revision": "d6a4b0d18bb55198061e9d0dc3303273ba330312",
       "checked_files": 14,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:23.709253Z",
+      "inventory_signature": "01c855544c3a6225b04d00f0160a25bda097b981db1126f6a75e70321866b192"
     },
     {
       "repository": "mradermacher/Codestral-22B-v0.1-abliterated-v3-i1-GGUF",
       "revision": "453ad06bc08493af005412e5d202c832d0caa17d",
       "checked_files": 21,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:24.161520Z",
+      "inventory_signature": "7060b50b6061b8c7a14698185d6e4bd875c038a50413af9a2b0c1daea24da1d6"
+    },
+    {
+      "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "39e97fd1a97e3e4b5be8ba92d6640a95f2757d29",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:24.573423Z",
+      "inventory_signature": "68230536ee43afa683ee84ff234d7814ca626d8a62dbb25eadfd430c6c96ce3a"
+    },
+    {
+      "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-i1-GGUF",
+      "revision": "4b8f347ebaba39e36a78c4587e131a042bc7f1cc",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:25.000292Z",
+      "inventory_signature": "da9cdcd2bf77c832d1e4af3d227cdafc76e35ee913b0cfe7bcb976d60a1da109"
     },
     {
       "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-GGUF",
       "revision": "f9607eaf3f221f68fe93994e65aaa42ae62d026f",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:25.434005Z",
+      "inventory_signature": "9e9b9b6634db8ecb6b4e2cadfb5af3c33dac427768e73ded70a5d6f2c0d7c2a9"
     },
     {
       "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-i1-GGUF",
       "revision": "a80753160e40e5c6b06824b3bb69fb6bf7577cd6",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:25.878877Z",
+      "inventory_signature": "53e0418a969afb3671587a40d43f3d2bed158f1c0169c87a7f18e74ea2b5c967"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-GGUF",
       "revision": "a79680f3df75798d82d8b84d69054d34ef67ab19",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:26.293713Z",
+      "inventory_signature": "10b8ceb874328d72cd7d02b697a3da7b8e586df42c583fd2402c1d79b955bc47"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-i1-GGUF",
       "revision": "e5fcdbbe4e4ca888506ffcd2ceae4b5fff38903b",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:26.760545Z",
+      "inventory_signature": "512b7a738a62da4a813578216a0d40e568bb5739447465f77b870b53ebf24e54"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-GGUF",
       "revision": "2b465901dd60faa77d4ef23d63549930fcec41c2",
       "checked_files": 11,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:27.189837Z",
+      "inventory_signature": "a585407e89617ddb86ea5ab47f231939b7a6ba3eae530c7e65c2499bb1989db8"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
       "revision": "55e4fd1638fc3b146ab3ca562aed42ce67e65d27",
       "checked_files": 23,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:27.617190Z",
+      "inventory_signature": "41abd8f4eb824da104b201614d4f67a08ea88110267dbf018d9a6ae38af0cc4e"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF",
       "revision": "546c01a79f7c82a7330f34748d96da0b5cf643e1",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:28.035344Z",
+      "inventory_signature": "6f4245353ce6c0400068d578572bbd54cde6d63e2817bddababf089d707d44be"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-4B-abliterated-v2-i1-GGUF",
       "revision": "af480407aab6dfe8c97dbf3283607956987351cc",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:28.460837Z",
+      "inventory_signature": "53267233e5446197fe87d827a55f688653c311b0d37023f3e72c3e16f596cf22"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF",
       "revision": "64c8e52a68276ef181b7695813c5883070b783a0",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:28.904724Z",
+      "inventory_signature": "5029663338ad66ae44aa12cd3baf4286f6ed368fac4960096c6a1dadedffa7fa"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-i1-GGUF",
       "revision": "6daf7f7c2a51d6565f78df65e5930ee5f28707e4",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:29.382635Z",
+      "inventory_signature": "a32915ffb67262e670f8a005b4f3d6fdb7b3967e09d5403e570d3a3e86808abd"
+    },
+    {
+      "repository": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+      "revision": "d7da518983e85529d7e7de7c9ef3901bcf9d8f51",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:29.810498Z",
+      "inventory_signature": "4c26a3a1c6725569715f7edf723d4f92f9eb939c2a4cbe7b3f38f30cef6fd868"
+    },
+    {
+      "repository": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF",
+      "revision": "1fa96afc8a651d0ec8fa85087caa753cd0ab9556",
+      "checked_files": 23,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:30.256170Z",
+      "inventory_signature": "a724d5d055cde7652f5c340217d9726f8a563553b02243a209aa6d85642113b1"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF",
       "revision": "a12463c6c2296bf90a8ee89498af719d82e66332",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:30.700739Z",
+      "inventory_signature": "4a530ecb1ffeb3cc013d7a2898fc23244eca332a525e5bb7ae0942cb3e4d019e"
     },
     {
       "repository": "mradermacher/Huihui-Qwen3-VL-2B-Instruct-abliterated-i1-GGUF",
       "revision": "e0960cb5e533ec9dceec53c840d08eee3891cac4",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:31.157443Z",
+      "inventory_signature": "e535a0e548d88ff0d91a7f2e3a2030bc814784d604fa76107a28a165cf0a4b6b"
     },
     {
       "repository": "mradermacher/Llama-3-8B-Instruct-abliterated-GGUF",
       "revision": "a01dac5309c65dd988a510e517ef96e04ee2c5be",
       "checked_files": 15,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:31.585295Z",
+      "inventory_signature": "27f75a7f6d63a424f581f067c8926f7ace0433f7815e06ca18e250346ecd2f9e"
     },
     {
       "repository": "mradermacher/Llama-3-8B-Instruct-abliterated-i1-GGUF",
       "revision": "de63869c6ca9b05871bad456628599ba1592d7cb",
       "checked_files": 21,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:32.027355Z",
+      "inventory_signature": "1d83f182ccc3723c5e0fdfbdce175fd36a286367c1b3714df3e89f957c681627"
+    },
+    {
+      "repository": "mradermacher/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+      "revision": "5afdfd1ce2d80b2ae5736ed92f3610888af30d46",
+      "checked_files": 12,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:32.478999Z",
+      "inventory_signature": "2d793defd85bafb1e6ab3ed71d1c99e726cb587a2e23df1ab79a11bf219d6d84"
+    },
+    {
+      "repository": "mradermacher/Meta-Llama-3-70B-Instruct-abliterated-v3.5-i1-GGUF",
+      "revision": "cdf6a0344c6554fd3ba00b784b82ea3912c59383",
+      "checked_files": 20,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:32.906196Z",
+      "inventory_signature": "8e349c5ceecc7bfed301ca1e24df8359c07f93602a1735bddf305fd1c6ff80d5"
+    },
+    {
+      "repository": "mradermacher/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "revision": "c6b833833c7b51687d3e7a9000573856d648bb3a",
+      "checked_files": 15,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:33.312905Z",
+      "inventory_signature": "2e9565572bb9bbf4f95d7f44b961871052b93bb06baa4d1668c34eb6962a6127"
+    },
+    {
+      "repository": "mradermacher/Meta-Llama-3-8B-Instruct-abliterated-v3-i1-GGUF",
+      "revision": "1a7e6ba537dddcd884fdfe0c9f26a78def059787",
+      "checked_files": 21,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:33.763554Z",
+      "inventory_signature": "4152993a4e57b333021bda0ffee2f8274249d5441f5ccc57b53e71cccfe0ef93"
     },
     {
       "repository": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "22aa8b4a4b7898faf98a56151c5bed8811bc0a8a",
       "checked_files": 15,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:34.202131Z",
+      "inventory_signature": "f573617ff9a8cca144e41adc509df64ec5d4b794de087f27764c488db8b8e737"
     },
     {
       "repository": "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-i1-GGUF",
       "revision": "b659b6c902f09585ea669991c0a52e67043e89a9",
       "checked_files": 21,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:34.656340Z",
+      "inventory_signature": "15ec292b9147b8d416d6e58d7729e10c3c2ef95f653ca6dc6ea2dcf6f9aebc85"
+    },
+    {
+      "repository": "mradermacher/Phi-3-medium-4k-instruct-abliterated-v3-GGUF",
+      "revision": "e8a5437f8ad3a1f81a24ac7a7521b725bb18d9cf",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:35.087897Z",
+      "inventory_signature": "d48722128fdbc43005b1e0a163bf1ff1109060e183ca2c85c1d592528f8ca3cb"
+    },
+    {
+      "repository": "mradermacher/Phi-3-medium-4k-instruct-abliterated-v3-i1-GGUF",
+      "revision": "c03d474b22301ca8b748119405af6dbf1d005303",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:35.512842Z",
+      "inventory_signature": "eb66057b35c7accc5980effa42cd89139e76af4a8bee9c3f95e3054311c64512"
     },
     {
       "repository": "mradermacher/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
       "revision": "7d5b9531ebd98638e6f64f68a317c065c4683e46",
       "checked_files": 15,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:35.960255Z",
+      "inventory_signature": "f14eb6d8d54828989b7e570cb3762eb4dee70a35ed9d685d2f128750a9c6e38e"
     },
     {
       "repository": "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
       "revision": "547a4a51bed92fbf03d9ccadb88820d3eac3aef4",
       "checked_files": 15,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:36.445956Z",
+      "inventory_signature": "6831ce18ece06d9a876fe088f47e9c7607f4c44345e5af2da71c548a24f9eba7"
     },
     {
       "repository": "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-i1-GGUF",
       "revision": "13621240b0e557d6e8db1a962c74a2fdf7c5c8c6",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:36.923786Z",
+      "inventory_signature": "f577e4a625500914146ace07110de1c70f5319414cdbd6d943fc6c89fb859c6b"
     },
     {
       "repository": "mradermacher/Qwen3-0.6B-abliterated-GGUF",
       "revision": "6447ed9befe9b70c34ed0af5f4706b9c11f6342a",
       "checked_files": 24,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:37.351143Z",
+      "inventory_signature": "57cd074c290f2d0650f256043b7cdfd941938746807ff6c745a850985c4f4f6a"
+    },
+    {
+      "repository": "mradermacher/Qwen3-1.7B-abliterated-GGUF",
+      "revision": "b87b1df5ecc209db872fed3e8a3ca5e1fd76c02a",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:37.782309Z",
+      "inventory_signature": "ea32546abdbef7098fab396dc93a815da40da593b5783fede488ab75d42574e4"
+    },
+    {
+      "repository": "mradermacher/Qwen3-14B-abliterated-GGUF",
+      "revision": "53729450c82efabb1b3a00ea4637df10240b1719",
+      "checked_files": 11,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:38.205888Z",
+      "inventory_signature": "48090f4243b4e2013130476152b8b31d01e8966579c6cf129ac06f5106a0df05"
+    },
+    {
+      "repository": "mradermacher/Qwen3-14B-abliterated-i1-GGUF",
+      "revision": "3295eddc290194767895e1f9f527cdbe03c38c39",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:38.658275Z",
+      "inventory_signature": "2723a60075980250f533cd28f56de9c5510a90801e96d77967c2f8714922daf6"
+    },
+    {
+      "repository": "mradermacher/Qwen3-4B-abliterated-GGUF",
+      "revision": "464211e8512b484f43fa720b2c57b78544ccb199",
+      "checked_files": 12,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:39.095717Z",
+      "inventory_signature": "59975e7ea433a9709c036566918ced4e678f38f4197d8b081b4032b9fcaa53cd"
+    },
+    {
+      "repository": "mradermacher/Qwen3-4B-abliterated-i1-GGUF",
+      "revision": "0919f50ebe135a1b92abc8c6d82d74bf6e053d68",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:39.552646Z",
+      "inventory_signature": "6e3031a3069abc94ae5e0a069cbc5979e655319dd0899a9b8b99dfae4acc8fa0"
+    },
+    {
+      "repository": "mradermacher/Qwen3-8B-abliterated-GGUF",
+      "revision": "24198a3d288997af9fd7f09c54c84535396f7e77",
+      "checked_files": 12,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:39.997529Z",
+      "inventory_signature": "40e486e60e2978de3fd624fa904eaeeee7052baf6b0a807dab6c026bde0adc6f"
+    },
+    {
+      "repository": "mradermacher/Qwen3-8B-abliterated-i1-GGUF",
+      "revision": "8300f7c837dac653a05fe4df973f452569fe488a",
+      "checked_files": 24,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:40.453507Z",
+      "inventory_signature": "1355989e2bdc97f895550bc08a79ac87d56b23ed5b83c609afee3460587d49ed"
+    },
+    {
+      "repository": "mradermacher/Smaug-Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "revision": "e0c5bc1a81a07ceb72c697315df10d43fc72cf0c",
+      "checked_files": 12,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:40.889787Z",
+      "inventory_signature": "4d12864cfce4387cafc6db6f33a16c4c3e3e233d84fdda066cdcee40d81bb550"
+    },
+    {
+      "repository": "mradermacher/Smaug-Llama-3-70B-Instruct-abliterated-v3-i1-GGUF",
+      "revision": "d14a9b7fd00fa2086e33707f46da8a3c627cea3c",
+      "checked_files": 20,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:41.307905Z",
+      "inventory_signature": "9370f82d1d79be0bfa4a6b79fbf795e1a1a2a88eff3b39ba8d56c196d3f0c890"
     },
     {
       "repository": "mradermacher/llama-3-70B-Instruct-abliterated-GGUF",
       "revision": "7e1e07d92f882c903d48c0796d737fe9fd079a6d",
       "checked_files": 12,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:41.727793Z",
+      "inventory_signature": "d765c62b1cbdedeb4dade6a57d560364cee14623d9c1a9c601d111874c0a0b66"
     },
     {
       "repository": "mradermacher/llama-3-70B-Instruct-abliterated-i1-GGUF",
       "revision": "ff98197855c4bf9dca3f34d122164f68a1e46963",
       "checked_files": 20,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:42.148282Z",
+      "inventory_signature": "2be6831c7e02f1d06dac707a8baffb90298de24748e7646752abfd58f778caf3"
+    },
+    {
+      "repository": "nguyenthilaitrieulong/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "1c214e9d8eedf98d27ab161a079888a9f277ea27",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:42.586951Z",
+      "inventory_signature": "7e634320175f2482d3549abc46e761b6a26cea249dba897aab95a02c75edf6a6"
     },
     {
       "repository": "noctrex/Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF",
       "revision": "5ed601c9635da33a268c3b491c1348d1db39e71a",
       "checked_files": 15,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:43.020873Z",
+      "inventory_signature": "5abf8a74a015b786c9620a0092b1a0f84537d40eae01e677044f316ecc5496bd"
+    },
+    {
+      "repository": "nytopop/Qwen3-14B-abliterated.w8a8",
+      "revision": "11addf0bfb321ca4d57591216e9b2ae0c17c0c14",
+      "checked_files": 4,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:43.458279Z",
+      "inventory_signature": "32ebfd231f4cb2a48b5f4c370b19aab5b9fc8e91b3543f87aa5daf679ddca04d"
+    },
+    {
+      "repository": "nytopop/Qwen3-4B-abliterated.w8a8",
+      "revision": "ebafbe1fa7cf3913ca47d5396eafdab9f1a3a158",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:43.910280Z",
+      "inventory_signature": "78d674400abd9b9ffe5ba2092934efee34ed435ee8ef0fe4481781f449e76edd"
+    },
+    {
+      "repository": "nytopop/Qwen3-8B-abliterated.w8a8",
+      "revision": "f9580decbb620c52a25c8efaca737610e776bed2",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:44.356242Z",
+      "inventory_signature": "0df55c2a4c3d2f9a04c75c07d4d1e9c559fec2440e09fab1d79dd380d0aaa114"
+    },
+    {
+      "repository": "pranil00/ONIX-Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+      "revision": "aae1f36e08785bfb8cf10703a0879b0134797888",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:44.779685Z",
+      "inventory_signature": "c32533d436bcd3b3c4ece49df9bda93bcaefadcb2723d666398fa76957e6d040"
+    },
+    {
+      "repository": "ravenside/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF",
+      "revision": "14864c93c358077d0f4c631f3e2c3727519b3bd2",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:45.219155Z",
+      "inventory_signature": "1ddb4f1cebb160334bab33d2e8f7ef34414f928ddcf52a12d2862bc8429f9280"
+    },
+    {
+      "repository": "rottenorchid/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_K_M-GGUF",
+      "revision": "c8f5730771059d0b80a8036a5f6b4d34d1c1af4d",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:45.639100Z",
+      "inventory_signature": "064c19f5bf7c58b82dde45700b126c1899ffa54afcc2c5088237e72b9cd77d65"
+    },
+    {
+      "repository": "samwhra/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_K_M-GGUF",
+      "revision": "790661c91eef6c0f03fa2bbf919d97895601aceb",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:46.077732Z",
+      "inventory_signature": "1391b75196dca664399c27b2413302b6d48bdf61b7b1c91c863cd250f722d889"
+    },
+    {
+      "repository": "solidrust/Meta-Llama-3-8B-Instruct-abliterated-v3-AWQ",
+      "revision": "a8b63a7c09d169bcbdd5492dfe1fcf74325c94ab",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:46.518473Z",
+      "inventory_signature": "5cc5e60b837d53a331120b1411aa6771a1da79c113a6dc65cbcb2cef3bb1166d"
     },
     {
       "repository": "solidrust/Meta-Llama-3.1-8B-Instruct-abliterated-AWQ",
       "revision": "27c2df914e7b7552774030339ed497094529c7a5",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:46.944244Z",
+      "inventory_signature": "5cc5e60b837d53a331120b1411aa6771a1da79c113a6dc65cbcb2cef3bb1166d"
+    },
+    {
+      "repository": "swittk/Qwen3-1.7B-abliterated-Q4_K_M-GGUF",
+      "revision": "e24d83118259b4261d980a37b3a27121dd677842",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:47.367988Z",
+      "inventory_signature": "27a41453c9f87a79e249bcfea93b2710607d7580c85a3f394b8b3a010cc55ab8"
+    },
+    {
+      "repository": "tensorblock/DeepSeek-R1-Distill-Llama-8B-abliterated-GGUF",
+      "revision": "8754d54b8595c3cb8ce40c0b19ddbaa22e95860b",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:47.798037Z",
+      "inventory_signature": "f354855038b5997d93ffc3d39e6001ffedf618e2aef3fb7cb5bc8a9d13349e6b"
+    },
+    {
+      "repository": "tensorblock/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF",
+      "revision": "1ad30a5f3545a1469b258e91c3230e8dea038a72",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:48.240192Z",
+      "inventory_signature": "64d6489e16d152e3876fa7319efbee41ba0b75699b945dd52d7170034d957eb3"
     },
     {
       "repository": "tensorblock/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-GGUF",
       "revision": "754141de79a7f20a886520523caf3fb4ceaaed4f",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:48.680849Z",
+      "inventory_signature": "2cc575b43ef7448c64a82c132052435222e004da832a237db6e920e1dfbb7b03"
+    },
+    {
+      "repository": "tensorblock/Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "revision": "b2d7b0ce86ac4f6fb6b701880514004daac6de48",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:49.133478Z",
+      "inventory_signature": "06cfd0edba4fd0a00f2c4961abab5abc8d7a44f64f17ad66395c65f09c1b8e0e"
+    },
+    {
+      "repository": "tensorblock/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+      "revision": "8da79c84469945c55e3738c494cfa204a70dbb41",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:49.582526Z",
+      "inventory_signature": "686fda0e7b4ccd8e07c2c32ee87b7ffeda7591b1cdeaa5b4c8410155836543a7"
+    },
+    {
+      "repository": "tensorblock/Meta-Llama-3-8B-Instruct-abliterated-v3-GGUF",
+      "revision": "c6075cc674416be217914a05ce9d4744a2f1da58",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:50.000163Z",
+      "inventory_signature": "826d4da5ff9282b199150c97d344fe34f68562fa6390e4e5826c7a5e7987f7c7"
     },
     {
       "repository": "tensorblock/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
       "revision": "9dd4c6d400ce8461cbd673e0e29d16928fa9ed2f",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:50.463340Z",
+      "inventory_signature": "b2702388088eaadfc834db94bf523517b1cfac40fa78ad281b57e11f2759df63"
+    },
+    {
+      "repository": "tensorblock/Phi-3-medium-4k-instruct-abliterated-v3-GGUF",
+      "revision": "f020173978338308c5cd8614f35b5ad207cca6f7",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:50.887477Z",
+      "inventory_signature": "8735f75272dc1ed2e815027fb8983aad3372a57ef4c4e8327aeb8c508d9d8d3f"
     },
     {
       "repository": "tensorblock/Phi-3-mini-128k-instruct-abliterated-v3-GGUF",
       "revision": "b2e4ec5932b6a33f5202f4adf20ec7218eaeb25f",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:51.319736Z",
+      "inventory_signature": "f761953542e1ac4ec89049fe4f0d0e20cf5bc7d5a55b2e0931a71d825e57ea51"
     },
     {
       "repository": "tensorblock/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
       "revision": "98cac2301e7cee0adac1f6c6be45d9f2870fc422",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:51.744371Z",
+      "inventory_signature": "42c8555cda99ca933b2f2c7fa0436d5e11d8a87a53e1c882df79fbdb7926e9d5"
+    },
+    {
+      "repository": "tensorblock/Smaug-Llama-3-70B-Instruct-abliterated-v3-GGUF",
+      "revision": "ca9a4a53f48002611de46930df8f83867d5f1d8d",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:52.153474Z",
+      "inventory_signature": "dd8a35bdc23bd3b2cf8b90d00f4d9d482641d230dc8aa3b24371326fc9c4bcbe"
     },
     {
       "repository": "tensorblock/huihui-ai_Huihui-Qwen3-4B-abliterated-v2-GGUF",
       "revision": "5acfdf128b2715bf851b860568d1c4e434a6516f",
       "checked_files": 2,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:52.601778Z",
+      "inventory_signature": "db0598d440a9fe0d7e53d18e0562b9a935dcfcce937e051ae4a0b0e00c668c00"
+    },
+    {
+      "repository": "tensorblock/mlabonne_Qwen3-4B-abliterated-GGUF",
+      "revision": "fa3aaff4e6108d833b0b80907f13cbf7cf77e0f6",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:53.027338Z",
+      "inventory_signature": "3eb6446df0d5b6ab9ac12f7a9404085d83ba1a834a2365f304d1c9d2058602d0"
+    },
+    {
+      "repository": "tensorblock/mlabonne_Qwen3-8B-abliterated-GGUF",
+      "revision": "d8ec2b87e54b49944d6c63ba6a81278a86d14c78",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:53.454881Z",
+      "inventory_signature": "01deed68a5a75ff11f3ccf15733561eab7d2a4279698c136ff2cb0c7727a54f2"
     },
     {
       "repository": "therummage/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q8_0-GGUF",
       "revision": "9eb40882e3b805327875b73f858d513de43ebccd",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:53.905382Z",
+      "inventory_signature": "59db35f2eed7ff2d846258858a6edbd1b295b1920ffe6a9d4b53ae09d444bd26"
     },
     {
       "repository": "tsdanielle/Qwen2.5-7B-Instruct-abliterated-v2-IQ4_NL-GGUF",
       "revision": "3dec2cdfdbb78055a253c62fcafd105af04f602a",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:54.329141Z",
+      "inventory_signature": "9455124bbbdca48b7dc4bb6e818d3095d7aba416e9cd6f6e243653b1506e33b9"
+    },
+    {
+      "repository": "warshanks/Qwen3-1.7B-abliterated-AWQ",
+      "revision": "294766ce6212efb529dc30475c02f976a70e32ee",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:54.763823Z",
+      "inventory_signature": "f63e97c0751680e597cb20e6f4c1519e04df4bd043f1455ee9225e9080e6abe0"
+    },
+    {
+      "repository": "warshanks/Qwen3-4B-abliterated-AWQ",
+      "revision": "d71c73a8af31bc62a7d8f6340107baa6e82200ea",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:55.200491Z",
+      "inventory_signature": "0e83602f1f0c88664c18a0b7e0041dd47785be79e31e7b3d3a7299badad1fd2a"
+    },
+    {
+      "repository": "warshanks/Qwen3-8B-abliterated-AWQ",
+      "revision": "d27ad731cb299e9d99cbc5cb9877e515a64d19a2",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:55.627916Z",
+      "inventory_signature": "2c5cf0472e97558579b5e0c118acf21e6a08f26e93fa4e6f1a09cd6c22326354"
     },
     {
       "repository": "wtj111tz/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF",
       "revision": "ad83049684cafc9b7bbdd491a089e6dd513162ea",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:56.050019Z",
+      "inventory_signature": "8cb9d31b4933a44d0749e66e5e64815f5ed0069b7982b13eecae470803abe12d"
     },
     {
       "repository": "zyoNoob/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF",
       "revision": "737487ce29a810dccfe29bc726987c4a63f49177",
       "checked_files": 1,
       "status": "inventory-confirmed",
-      "mismatches": []
+      "mismatches": [],
+      "checked_at": "2026-12-24T09:00:56.507024Z",
+      "inventory_signature": "8cb9d31b4933a44d0749e66e5e64815f5ed0069b7982b13eecae470803abe12d"
     }
   ]
 }
