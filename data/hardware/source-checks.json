@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-24",
-  "records": 171,
-  "seeded": 141,
-  "manual_review_required": 34,
+  "records": 175,
+  "seeded": 145,
+  "manual_review_required": 38,
   "checks": [
     {
       "id": "gtx-1060-6",
@@ -1555,6 +1555,54 @@
     {
       "id": "aws-g5-16xlarge",
       "source": "https://aws.amazon.com/ec2/instance-types/g5/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g6-2xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g6/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g6-4xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g6/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g6-8xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g6/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g6-16xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g6/",
       "http_status": 200,
       "confirmed": [
         "vram_gib"
