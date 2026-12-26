@@ -154,6 +154,9 @@ APPLE_NOTE = ('Unified memory is shared by the CPU, GPU and operating system; RA
               'Bandwidth is the chip family upper bound, not measured inference throughput.')
 
 CLOUD = [
+    *[(f'aws-g5-{size}xlarge', f'AWS g5.{size}xlarge - 1x A10G', 'AWS', None, 1, 24, ram,
+       'https://aws.amazon.com/ec2/instance-types/g5/')
+      for size, ram in [(2, 32), (4, 64), (8, 128), (16, 256)]],
     # (id, name, provider, gpu id, gpu count, per-GPU GB, instance RAM GiB, source)
     ('aws-g4dn-xlarge', 'AWS g4dn.xlarge · 1× T4', 'AWS', 't4', 1, 16, 16, 'https://aws.amazon.com/ec2/instance-types/g4/'),
     ('aws-g5-xlarge', 'AWS g5.xlarge · 1× A10G', 'AWS', None, 1, 24, 16, 'https://aws.amazon.com/ec2/instance-types/g5/'),

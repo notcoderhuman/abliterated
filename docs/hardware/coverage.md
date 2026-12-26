@@ -32,3 +32,16 @@ Backend support depends on the installed runtime build, drivers and operating sy
 Hardware announced after the last source check, Apple configurations whose exact capacity is not stated on a newsroom page, phone RAM (not published by Apple for iPhones), and Intel specification pages that block automation need manual source review. Users can always enter any hardware manually; an absent record never imposes a model-size cutoff.
 
 Bandwidth is explicitly GB/s (decimal gigabytes per second), with manufacturer qualifiers (`up-to`, `more-than`, `approximately`) retained. It is not converted into tokens-per-second estimates.
+
+## December 26 update
+
+The [AWS G5 table](https://aws.amazon.com/ec2/instance-types/g5/) lists one A10G
+with 24 GB for g5.2xlarge, g5.4xlarge, g5.8xlarge and g5.16xlarge. Host RAM is
+32, 64, 128 and 256 GiB respectively. The automated checker flags the RAM values
+because the unit appears in a column heading. These are nominal provider
+capacities. Enter usable memory when it differs.
+
+[KoboldCpp](https://github.com/LostRuins/koboldcpp) documents CPU execution
+of GGUF language models. Only the Windows and Linux x86-64 CPU path is recorded.
+Its memory overhead remains uncalibrated, so fit remains Unknown. The matrix
+now lists 12 runtimes, eight with estimators.

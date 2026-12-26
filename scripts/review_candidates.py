@@ -186,7 +186,11 @@ def inspect(candidate, hub, snap=None):
 def priority(candidate, snap):
     """Credible lineage and original weights first; popularity breaks ties."""
     if not snap:
-        return (3, 0)
+        # A fresh checkout has no bulk snapshot. Queue tags still distinguish
+        # likely original weights from conversions, adapters and merges.
+        tags = set(candidate.get('tags') or [])
+        derived = bool(tags & (CONVERSION_TAGS | {'peft', 'lora', 'merge', 'mergekit'}))
+        return (2 if derived else 1, -(candidate.get('downloads_30d') or 0))
     card = snap.get('card') or {}
     tags = set(snap.get('tags', []))
     original = card.get('base_model_relation') not in {'quantized', 'adapter', 'merge'} and not (CONVERSION_TAGS & tags)

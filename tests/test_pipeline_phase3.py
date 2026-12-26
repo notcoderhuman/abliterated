@@ -192,6 +192,14 @@ class ReviewRuleTests(unittest.TestCase):
         self.assertFalse(any(c['category'] == 'cybersecurity' for c in caps))
 
 
+class InspectionPriorityTests(unittest.TestCase):
+    def test_queue_tags_prioritize_originals_without_a_snapshot(self):
+        original = {'tags': ['safetensors'], 'downloads_30d': 1}
+        for tag in ['gguf', 'lora', 'merge', 'mlx']:
+            derived = {'tags': [tag], 'downloads_30d': 5000}
+            self.assertLess(inspector.priority(original, None), inspector.priority(derived, None))
+
+
 class DuplicateTests(unittest.TestCase):
     def test_identical_checkpoints_fold_into_earliest_and_keep_downloads(self):
         from scripts import duplicates
