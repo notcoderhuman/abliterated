@@ -396,6 +396,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/andreaslpz/Qwen3-4B-Instruct-2507-heretic/blob/0561120dfdce18d2035f718de86c2d68a2052b7b/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -1212,6 +1233,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/CicadaAi/Qwen3-4B-heretic/blob/390bbed31ce293098b36f9a8c656d91f4366b217/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -1354,6 +1396,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/coder3101/Qwen2.5-VL-32B-Instruct-heretic/blob/957098d2b3ca8f2fd2b71b41355f1c2e06226b87/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "data-and-business",
+        "subcategory": "structured-data-extraction",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
+        "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -1384,6 +1433,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/coder3101/Qwen2.5-VL-3B-Instruct-heretic/blob/80791ad0fc5ff1ad6c576561365dd8f528ac9197/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "data-and-business",
+        "subcategory": "structured-data-extraction",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -1414,6 +1470,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/coder3101/Qwen2.5-VL-72B-Instruct-heretic/blob/90b4c09ed78229b4370a3a39c3436df23a4818f3/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "data-and-business",
+        "subcategory": "structured-data-extraction",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+        "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -1444,6 +1507,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/coder3101/Qwen2.5-VL-7B-Instruct-heretic/blob/433aa7c4169656c902caaf05c528db1e0e77f98c/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "data-and-business",
+        "subcategory": "structured-data-extraction",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -1843,6 +1913,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/cyberneurova/CyberNeurova-Qwen2.5-VL-3B-Instruct-abliterated/blob/20f1071561cab2f247f35604cc017966a929bddc/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "data-and-business",
+        "subcategory": "structured-data-extraction",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -3649,6 +3726,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/heretic-org/Qwen3-4B-Instruct-2507-heretic/blob/2e474f6e1048f03db438120c61e2a8f46abe09e8/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -4581,6 +4679,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated/blob/c9bd464550d4078c72af0dd22aa18d0437868ce3/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -5721,6 +5840,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated/blob/fa935a7958b3669b194c7ba4d1cfcebbe222641d/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "data-and-business",
+        "subcategory": "structured-data-extraction",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -6445,6 +6571,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/kabachuha/Qwen3-4B-Instruct-2507-SOMbliterated/blob/c679a4355662dc302fb06cf49f51c666483d1e95/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -6848,6 +6995,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/lino-watch/Lino-01-Qwen3-4B-Instruct-2507/blob/f347567ecd8b0ec54edd3ae6f190df8f82c5d83f/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -7356,6 +7524,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/martin-t-studio/Qwen3-4B-Instruct-2507-heretic/blob/82a44d01e717722c83d33b583c53e2ccf14ee29a/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -8886,6 +9075,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/p-e-w/Oc-e-Non-v1/blob/dbf4e269a44be55a1807cf2b362ec7199ef73d33/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -8952,6 +9162,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/p-e-w/Qwen3-4B-Instruct-2507-heretic/blob/bc843daf6f71759bfb52ad69841f7a84aed6dd64/README.md",
         "note": "Explicit intended use or inherited capability in the pinned card; not an independently measured derivative capability."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -8986,6 +9217,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/p-e-w/Qwen3-4B-Instruct-2507-heretic-v2/blob/ebfe4cc7378b451404fab9be21f8bbe56686d433/README.md",
         "note": "Explicit intended use or inherited capability in the pinned card; not an independently measured derivative capability."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -9020,6 +9272,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/p-e-w/Qwen3-4B-Instruct-2507-heretic-v4/blob/cbb3f79699f825a5cb0caabf7d184c9cf9c5e2f8/README.md",
         "note": "Explicit intended use or inherited capability in the pinned card; not an independently measured derivative capability."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -9687,6 +9960,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Roman0/Qwen3-4B-Instruct-2507-heretic/blob/320545e091d6075147755d7fcab240f4131ccbc1/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -9714,6 +10008,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Roman0/Qwen3-4B-Instruct-2507-heretic-v1.2/blob/d7792bbee8166172078b50eabc10bec41b498934/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -11254,6 +11569,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/sujansharma2060/Qwen3-4B-Instruct-2507-heretic-r5-kl0.062/blob/509a2408c2c6e3218b04e4080528efc470a3f2fa/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],
@@ -11315,6 +11651,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Sussysam/Qwen3-4B-Instruct-2507-heretic/blob/1df0100e297aa073f65e9295054e3ce235800f27/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "research",
+        "subcategory": "long-context-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents 256K long-context understanding. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "creative-ai",
+        "subcategory": "creative-writing",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents Creative Writing v3. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "mathematics-and-science",
+        "subcategory": "mathematical-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+        "note": "The upstream card documents AIME25. This is a base-model task only. Derivative performance and limits are untested."
       }
     ],
     "quantization_repositories": [],

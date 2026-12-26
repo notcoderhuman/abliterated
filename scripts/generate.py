@@ -65,8 +65,7 @@ def generate():
     models = read('data/models/catalogue.json')
     variants = read('data/quantizations/variants.json')
     categories = read('data/categories/taxonomy.json')
-    coverage = read('data/sources/discovery-coverage.json', {})
-    counts = {'candidates': coverage.get('unique_candidates', 0), 'checkpoints': len(models),
+    counts = {'candidates': report['discovered_candidates'], 'checkpoints': len(models),
               'independently_verified': sum(m['abliteration']['status'] == 'verified' for m in models),
               'publisher_claimed': sum(m['abliteration']['status'] == 'publisher-claimed' for m in models),
               'variants': len(variants), 'conversion_repositories': len({v['repository'] for v in variants if v['repository'] not in {m['id'] for m in models}}),
