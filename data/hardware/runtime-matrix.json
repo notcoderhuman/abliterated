@@ -4,6 +4,19 @@
   "note": "Documented support only. A listed combination means the runtime documents it, not that every model, driver or build works. 'native' = first-party maintained backend; 'experimental' = documented as experimental/preview; 'community' = maintained outside the core project.",
   "runtimes": [
     {
+      "id": "koboldcpp",
+      "name": "KoboldCpp",
+      "source": "https://github.com/LostRuins/koboldcpp",
+      "formats": ["GGUF"],
+      "estimator": null,
+      "cpu_offload": true,
+      "multi_gpu": "none",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": null }
+      ],
+      "limitations": ["Only the CPU text path is recorded here. GPU builds, architecture support and memory overhead require separate validation."]
+    },
+    {
       "id": "llama.cpp",
       "name": "llama.cpp",
       "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md",

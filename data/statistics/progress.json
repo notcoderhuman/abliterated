@@ -39,9 +39,9 @@
   "categories_populated": 9,
   "subcategories_populated": 17,
   "model_families": 60,
-  "hardware_components": 167,
+  "hardware_components": 171,
   "hardware_by_platform": {
-    "cloud": 6,
+    "cloud": 10,
     "datacenter": 11,
     "desktop": 58,
     "embedded": 2,
@@ -52,8 +52,8 @@
     "unified": 46,
     "workstation": 9
   },
-  "hardware_manual_review_required": 30,
-  "runtimes_documented": 11,
+  "hardware_manual_review_required": 34,
+  "runtimes_documented": 12,
   "runtimes_with_estimator": 8,
   "inspection_lanes": {
     "adapter-review": 881,

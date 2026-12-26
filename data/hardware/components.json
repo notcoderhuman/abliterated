@@ -61,6 +61,254 @@
     "provider": "AWS"
   },
   {
+    "id": "aws-g5-16xlarge",
+    "name": "AWS g5.16xlarge - 1x A10G",
+    "kind": "cloud",
+    "manufacturer": "AWS",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "ram_gib": {
+      "value": 256,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "vram_gib": {
+      "value": 24,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "unified_memory": false,
+    "variant": "cloud",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://aws.amazon.com/ec2/instance-types/g5/",
+    "checked_at": "2026-12-26",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "1 separate GPU memory pools; VRAM is not pooled unless the runtime splits the model across devices.",
+      "Instance memory and GPU counts come from the provider instance-type page. Pricing and availability vary by region.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ],
+    "gpu_count": 1,
+    "gpu_id": null,
+    "provider": "AWS"
+  },
+  {
+    "id": "aws-g5-2xlarge",
+    "name": "AWS g5.2xlarge - 1x A10G",
+    "kind": "cloud",
+    "manufacturer": "AWS",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "ram_gib": {
+      "value": 32,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "vram_gib": {
+      "value": 24,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "unified_memory": false,
+    "variant": "cloud",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://aws.amazon.com/ec2/instance-types/g5/",
+    "checked_at": "2026-12-26",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "1 separate GPU memory pools; VRAM is not pooled unless the runtime splits the model across devices.",
+      "Instance memory and GPU counts come from the provider instance-type page. Pricing and availability vary by region.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ],
+    "gpu_count": 1,
+    "gpu_id": null,
+    "provider": "AWS"
+  },
+  {
+    "id": "aws-g5-4xlarge",
+    "name": "AWS g5.4xlarge - 1x A10G",
+    "kind": "cloud",
+    "manufacturer": "AWS",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "ram_gib": {
+      "value": 64,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "vram_gib": {
+      "value": 24,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "unified_memory": false,
+    "variant": "cloud",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://aws.amazon.com/ec2/instance-types/g5/",
+    "checked_at": "2026-12-26",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "1 separate GPU memory pools; VRAM is not pooled unless the runtime splits the model across devices.",
+      "Instance memory and GPU counts come from the provider instance-type page. Pricing and availability vary by region.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ],
+    "gpu_count": 1,
+    "gpu_id": null,
+    "provider": "AWS"
+  },
+  {
+    "id": "aws-g5-8xlarge",
+    "name": "AWS g5.8xlarge - 1x A10G",
+    "kind": "cloud",
+    "manufacturer": "AWS",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "ram_gib": {
+      "value": 128,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "vram_gib": {
+      "value": 24,
+      "provenance": "publisher-reported",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/"
+    },
+    "unified_memory": false,
+    "variant": "cloud",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://aws.amazon.com/ec2/instance-types/g5/",
+    "checked_at": "2026-12-26",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "1 separate GPU memory pools; VRAM is not pooled unless the runtime splits the model across devices.",
+      "Instance memory and GPU counts come from the provider instance-type page. Pricing and availability vary by region.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ],
+    "gpu_count": 1,
+    "gpu_id": null,
+    "provider": "AWS"
+  },
+  {
     "id": "aws-g5-xlarge",
     "name": "AWS g5.xlarge · 1× A10G",
     "kind": "cloud",

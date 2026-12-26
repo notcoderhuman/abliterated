@@ -214,13 +214,25 @@ export function cacheBytes(model: Model, context: number): number | null {
   const d = model.dimensions.value;
   if (!d || !positive(d.num_hidden_layers) || !positive(d.num_key_value_heads))
     return null;
+  // A grouped-query decoder needs whole layers and equal query groups.
+  if (
+    !Number.isSafeInteger(d.num_hidden_layers) ||
+    !Number.isSafeInteger(d.num_key_value_heads) ||
+    (d.num_attention_heads != null &&
+      (!positive(d.num_attention_heads) ||
+        !Number.isSafeInteger(d.num_attention_heads) ||
+        d.num_attention_heads % d.num_key_value_heads !== 0))
+  )
+    return null;
   const head =
     d.head_dim ??
     (positive(d.hidden_size) && positive(d.num_attention_heads)
       ? d.hidden_size / d.num_attention_heads
       : null);
   if (!positive(head) || !Number.isInteger(head)) return null;
-  return 2 * d.num_hidden_layers * context * d.num_key_value_heads * head * 2;
+  const bytes =
+    4 * d.num_hidden_layers * context * d.num_key_value_heads * head;
+  return Number.isSafeInteger(bytes) ? bytes : null;
 }
 
 export type RuntimeCheck = {

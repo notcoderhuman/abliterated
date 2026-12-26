@@ -47,6 +47,22 @@ const base: Profile = {
 };
 test("GQA F16 KV formula has known 512 MiB result", () =>
   assert.equal(cacheBytes(model, 4096), 512 * 1024 ** 2));
+test("invalid GQA geometry and unsafe cache sizes stay unknown", () => {
+  const malformed = structuredClone(model);
+  malformed.dimensions.value!.num_key_value_heads = 3;
+  assert.equal(cacheBytes(malformed, 4096), null);
+  assert.equal(cacheBytes(model, Number.MAX_SAFE_INTEGER), null);
+});
+test("KoboldCpp leaves memory fit unknown without overhead evidence", () => {
+  const fit = assess(model, variant, {
+    ...base,
+    runtime: "koboldcpp",
+    mode: "cpu",
+    backend: "cpu",
+  });
+  assert.equal(fit.status, "Unknown");
+  assert.match(fit.reasons.join(" "), /estimator/);
+});
 test("explicit Qwen3 head dimension overrides hidden/head division", () => {
   const m = models.find((m) => m.family.value === "qwen3")!;
   const d = m.dimensions.value!;
