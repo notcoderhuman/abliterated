@@ -633,6 +633,211 @@
   },
   {
     "schema_version": 1,
+    "id": "7h3f4n/granite-4.1-8b-abliterated",
+    "name": "granite-4.1-8b-abliterated",
+    "publisher": "7h3f4n",
+    "base_model": "ibm-granite/granite-4.1-8b",
+    "family": {
+      "value": "granite",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/config.json"
+    },
+    "architecture": {
+      "value": [
+        "GraniteForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md"
+    },
+    "parameter_count": {
+      "value": 8380551168,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/7h3f4n/granite-4.1-8b-abliterated/revision/9bc68593ec2bcd2afb0e7d158825a153986ed907"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/config.json"
+    },
+    "published_at": "2026-12-06T04:19:59.000Z",
+    "last_modified": "2026-12-06T04:20:00.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/7h3f4n/granite-4.1-8b-abliterated/revision/9bc68593ec2bcd2afb0e7d158825a153986ed907"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated",
+    "revision": "9bc68593ec2bcd2afb0e7d158825a153986ed907",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md",
+      "summary": "Pinned card names the base checkpoint and reports a weight projection in its method description. No independent weight audit or behavioral verification.",
+      "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`ibm-granite/granite-4.1-8b`]",
+      "reviewed_at": "2026-12-26T11:53:04.232714Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md",
+        "note": "The pinned publisher card declares the text-generation pipeline."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md"
+    },
+    "context_length": {
+      "value": 131072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 40,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 4096,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 120,
+      "downloads_all_time": null,
+      "likes": 1,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/7h3f4n/granite-4.1-8b-abliterated",
+      "retrieved_at": "2026-12-26T11:53:08.546743Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:53:43.186407Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
     "id": "A459/Qwen2.5-7B-Instruct-abliterated",
     "name": "Qwen2.5-7B-Instruct-abliterated",
     "publisher": "A459",
@@ -848,6 +1053,211 @@
       "retrieved_at": "2026-12-24T12:56:40.571562Z"
     },
     "metadata_retrieved_at": "2026-12-24T13:01:44.734577Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "AblatedHuman/qwen-1.5b-abliterated",
+    "name": "qwen-1.5b-abliterated",
+    "publisher": "AblatedHuman",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "family": {
+      "value": "qwen2",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen2ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md"
+    },
+    "parameter_count": {
+      "value": 1543714304,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/AblatedHuman/qwen-1.5b-abliterated/revision/111d1398ae8ea438205c9f78f22dd772bf258ea2"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/config.json"
+    },
+    "published_at": "2026-12-07T09:27:51.000Z",
+    "last_modified": "2026-12-07T09:27:51.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/AblatedHuman/qwen-1.5b-abliterated/revision/111d1398ae8ea438205c9f78f22dd772bf258ea2"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated",
+    "revision": "111d1398ae8ea438205c9f78f22dd772bf258ea2",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md",
+      "summary": "Pinned card names the base checkpoint and reports a weight projection in its method description. No independent weight audit or behavioral verification.",
+      "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`Qwen/Qwen2.5-1.5B-Instruct`]",
+      "reviewed_at": "2026-12-26T11:53:04.233757Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md",
+        "note": "The pinned publisher card declares the text-generation pipeline."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md"
+    },
+    "context_length": {
+      "value": 32768,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 28,
+        "num_attention_heads": 12,
+        "num_key_value_heads": 2,
+        "head_dim": null,
+        "hidden_size": 1536,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 73,
+      "downloads_all_time": null,
+      "likes": 0,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/AblatedHuman/qwen-1.5b-abliterated",
+      "retrieved_at": "2026-12-26T11:53:09.201447Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:56:02.662199Z",
     "notes": []
   },
   {

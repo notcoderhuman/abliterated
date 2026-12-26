@@ -5191,17 +5191,6 @@
     "reviewed_at": "2026-12-24T13:32:59.389782Z"
   },
   {
-    "id": "7h3f4n/granite-4.1-8b-abliterated",
-    "revision": "9bc68593ec2bcd2afb0e7d158825a153986ed907",
-    "decision": "insufficient-evidence",
-    "status": "insufficient-evidence",
-    "reason_code": "no-method-statement",
-    "reason": "Method keywords appear only in titles, tags or links; no prose statement of a weight-level modification.",
-    "source": "https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md",
-    "decided_by": "rule-assisted:v1",
-    "reviewed_at": "2026-12-24T13:32:59.390264Z"
-  },
-  {
     "id": "7tianan/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
     "revision": "d13a2443fa407b5c684f45fbe10dea24b03123aa",
     "decision": "needs-lineage-review",
@@ -6256,17 +6245,6 @@
     "source": "https://huggingface.co/Abiray/supergemma4-e4b-abliterated-GGUF/blob/b9608dd7cba989dc3b1aebee4f0157cf83599a6c/README.md",
     "decided_by": "rule-assisted:v1",
     "reviewed_at": "2026-12-24T13:32:59.412115Z"
-  },
-  {
-    "id": "AblatedHuman/qwen-1.5b-abliterated",
-    "revision": "111d1398ae8ea438205c9f78f22dd772bf258ea2",
-    "decision": "insufficient-evidence",
-    "status": "insufficient-evidence",
-    "reason_code": "no-method-statement",
-    "reason": "Method keywords appear only in titles, tags or links; no prose statement of a weight-level modification.",
-    "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md",
-    "decided_by": "rule-assisted:v1",
-    "reviewed_at": "2026-12-24T13:32:59.412451Z"
   },
   {
     "id": "abliter8-ai/lfm3-1.7B-abliter8-gguf",

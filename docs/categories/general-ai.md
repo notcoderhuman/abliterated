@@ -320,4 +320,7 @@ No reviewed qualifying checkpoint currently recorded.
 
 ## Text generation
 
-No reviewed qualifying checkpoint currently recorded.
+| Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
+|---|---:|---|---|---:|---:|---:|
+| [7h3f4n/granite-4.1-8b-abliterated](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated) | 8.38B | [publisher-claimed](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md) | Safetensors | 15.61–15.61 GiB | 120 | 1 |
+| [AblatedHuman/qwen-1.5b-abliterated](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated) | 1.54B | [publisher-claimed](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md) | Safetensors | 2.88–2.88 GiB | 73 | 0 |

@@ -2,14 +2,16 @@
 
 [Back to README](../README.md)
 
-411 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
+413 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
 | [0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors](https://huggingface.co/0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors) | 2.52B | [publisher-claimed](https://huggingface.co/0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors/blob/b304860a6797f6be2f12189cbb5b0d1254aa4dd8/README.md) | GGUF, Safetensors | 0.97–4.69 GiB | 106 | 0 |
 | [3MPER0RR/Phi-4-mini-3MPER0RR-abliterated](https://huggingface.co/3MPER0RR/Phi-4-mini-3MPER0RR-abliterated) | 3.84B | [publisher-claimed](https://huggingface.co/3MPER0RR/Phi-4-mini-3MPER0RR-abliterated/blob/2b7de4ad6cccc0eaa8eab5962ef8c69331995705/README.md) | Safetensors | 7.15–7.15 GiB | 1049 | 0 |
 | [3uer/Qwen2.5-7B-Instruct-abliterated-v3](https://huggingface.co/3uer/Qwen2.5-7B-Instruct-abliterated-v3) | 7.62B | [publisher-claimed](https://huggingface.co/3uer/Qwen2.5-7B-Instruct-abliterated-v3/blob/7e2dd182c9d3308f429a95da69ad6ffca95c0832/README.md) | Safetensors | 14.19–14.19 GiB | 38 | 0 |
+| [7h3f4n/granite-4.1-8b-abliterated](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated) | 8.38B | [publisher-claimed](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md) | Safetensors | 15.61–15.61 GiB | 120 | 1 |
 | [A459/Qwen2.5-7B-Instruct-abliterated](https://huggingface.co/A459/Qwen2.5-7B-Instruct-abliterated) | 7.62B | [publisher-claimed](https://huggingface.co/A459/Qwen2.5-7B-Instruct-abliterated/blob/02c15f57402eb5051ff82bcc8540ccc0df500d24/README.md) | Safetensors | 14.19–14.19 GiB | 57 | 2 |
+| [AblatedHuman/qwen-1.5b-abliterated](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated) | 1.54B | [publisher-claimed](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md) | Safetensors | 2.88–2.88 GiB | 73 | 0 |
 | [Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated](https://huggingface.co/Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated) | 14.77B | [publisher-claimed](https://huggingface.co/Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated/blob/35f58cc6307d50b1a9cf56fb7ada934af30d3f0b/README.md) | Safetensors | 27.51–27.51 GiB | 138 | 0 |
 | [Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic](https://huggingface.co/Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic) | 14.77B | [publisher-claimed](https://huggingface.co/Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic/blob/72e995a8634e40d49a178d52d41b34373f8b9bda/README.md) | Safetensors | 27.51–27.51 GiB | 118 | 0 |
 | [AlekseyCalvin/LYRICAL_POET_Gemma4e2b_3_HalfScale](https://huggingface.co/AlekseyCalvin/LYRICAL_POET_Gemma4e2b_3_HalfScale) | 5.12B | [publisher-claimed](https://huggingface.co/AlekseyCalvin/LYRICAL_POET_Gemma4e2b_3_HalfScale/blob/f6dae626e0d701b1851061e4e3c0397bec9c3866/README.md) | Safetensors | 9.54–9.54 GiB | 12 | 0 |
