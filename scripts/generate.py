@@ -23,10 +23,45 @@ def render_table(models, variants):
     return '\n'.join(rows)
 
 
+def statistics_section(report, models):
+    families = {}
+    for m in models:
+        key = m['family']['value'] or 'unknown'
+        families[key] = families.get(key, 0) + 1
+    top_families = ', '.join(f'{k} ({v})' for k, v in sorted(families.items(), key=lambda kv: (-kv[1], kv[0]))[:8])
+    outcomes = report.get('decision_outcomes', {})
+    return [
+        '## Catalogue statistics', '',
+        'Generated from validated datasets by `python -m scripts.generate`; see [progress counters](data/statistics/progress.json).', '',
+        '| Measure | Count |', '|---|---:|',
+        f'| Discovered candidates | {report["discovered_candidates"]:,} |',
+        f'| Candidates with source inspection | {report["source_inspected_candidates"]:,} |',
+        f'| Awaiting source inspection | {report["remaining_source_inspection"]:,} |',
+        f'| Failed requests queued for retry | {report["failed_requests_pending_retry"]:,} |',
+        f'| Accepted checkpoints | {report["accepted_checkpoints"]:,} |',
+        f'| Independently verified | {report["independently_verified"]:,} |',
+        f'| Publisher-claimed | {report["publisher_claimed"]:,} |',
+        f'| Rejected | {report["rejected_candidates"]:,} |',
+        f'| Conflicting evidence | {report["conflicting_evidence"]:,} |',
+        f'| Insufficient evidence | {report["insufficient_evidence"]:,} |',
+        f'| Deferred for derivative, lineage, modality or manual review | {report["deferred_for_review"]:,} |',
+        f'| Pending without a decision | {report["pending_without_decision"]:,} |',
+        f'| Weight configurations | {report["weight_configurations"]:,} |',
+        f'| Categories populated | {report["categories_populated"]} |',
+        f'| Hardware records | {report["hardware_components"]} |',
+        f'| Runtimes documented / with estimator | {report["runtimes_documented"]} / {report["runtimes_with_estimator"]} |', '',
+        f'Decision outcomes: {", ".join(f"{k} {v:,}" for k, v in outcomes.items()) or "none"}.', '',
+        f'Formats: {", ".join(f"{k} {v:,}" for k, v in report.get("formats", {}).items())}. Largest families: {top_families}.', '',
+        f'Hardware by platform: {", ".join(f"{k} {v}" for k, v in report.get("hardware_by_platform", {}).items())}. '
+        f'{report["hardware_manual_review_required"]} capacities are flagged for manual source review.', '',
+        '**Known limitations:** ' + ' '.join(report['limitations']), '',
+    ]
+
+
 def generate():
     validate()
     from scripts.progress import progress
-    progress()
+    report = progress()
     models = read('data/models/catalogue.json')
     variants = read('data/quantizations/variants.json')
     categories = read('data/categories/taxonomy.json')
@@ -52,7 +87,10 @@ def generate():
         '- **Publisher-claimed:** the publisher documents weight modification; independent confirmation is unavailable.',
         '- **Unverified:** insufficient evidence; retained only in the candidate queue.', '',
         'See [verification methodology](docs/methodology.md), [coverage and limitations](docs/coverage.md), and the [review ledger](data/sources/reviews.json). No weights were executed or physically benchmarked.', '',
-        '## Catalogue', '', render_table(models, variants), '',
+        *statistics_section(report, models),
+        '## Catalogue', '',
+        f'The 50 most-downloaded accepted checkpoints are shown below. The [complete catalogue](docs/catalogue.md) lists all {len(models)}.', '',
+        render_table(sorted(models, key=lambda m: (-(m['statistics']['downloads_30d'] or 0), m['id']))[:50], variants), '',
         '¹ Weight-file size is **not** required RAM or VRAM. Runtime buffers, context-dependent KV cache and encoders require additional memory. Statistics are repository-level observations, not per-file download counts.', '',
         'Complete revision-pinned files and sizes: [variant database](data/quantizations/variants.json). Detailed evidence and capabilities: [model records](data/models/catalogue.json).', '',
         '## Categories', '']
@@ -73,7 +111,7 @@ def generate():
         render_table(sorted(models, key=lambda m: (-(m['statistics']['downloads_30d'] or 0), m['id']))[:10], variants), '',
         '## Recently added', '', 'Ordered by catalogue review time; source publication dates are preserved separately.', '',
         render_table(sorted(models, key=lambda m: (m['abliteration']['reviewed_at'], m['id']), reverse=True)[:10], variants), '',
-        '## Hardware', '', 'The [recommendation engine](src/engine/index.ts) estimates supported llama.cpp GGUF decoder configurations using actual weight sizes, architecture-specific KV cache and explicit reserves. CPU, dedicated GPU, unified memory and confirmed CUDA layer splitting are supported conservatively. No physical speed measurements or Optimal recommendations are claimed. See [memory methodology](docs/hardware/memory-methodology.md) and [sourced hardware](data/hardware/components.json).', '',
+        '## Hardware', '', 'The [recommendation engine](src/engine/index.ts) checks documented runtime × format × OS × CPU architecture × backend × GPU-vendor support from the [runtime matrix](data/hardware/runtime-matrix.json), then estimates memory with runtime-specific allocators (GGUF runtimes, MLX unified memory, Transformers, pre-allocating vLLM/SGLang servers and GPU-resident ExLlamaV2) using actual weight sizes, architecture-specific KV cache, batch size, KV precision, vision projectors and explicit reserves. Results are classified as fits entirely on GPU, fits with CPU offloading, fits in unified memory, CPU execution possible, memory constrained, runtime incompatible, insufficient hardware or insufficient evidence. VRAM is never pooled across GPUs without confirmed splitting, and image, video and audio generation never use text formulas. No physical speed measurements or Optimal recommendations are claimed. See [memory methodology](docs/hardware/memory-methodology.md), [hardware methodology](docs/hardware/coverage.md) and [sourced hardware](data/hardware/components.json).', '',
         '## Website', '', 'The Next.js static website includes model and category pages, search and filters, comparison, exact download links, popularity views, hardware references and a private hardware finder. The original SVG logo is preserved. Light/dark themes, keyboard-accessible dialogs and reduced motion are supported. See [website development](docs/website.md).', '',
         '```sh\nnpm ci\nnpm run dev\n# Production export:\nnpm run build\n# Engine and browser validation:\nnpm run test:engine\nnpx playwright install chromium\nnpm run test:web\n```', '',
         '## Reproduce', '', 'Python 3.11+ is required for catalogue tooling.', '',
@@ -82,6 +120,10 @@ def generate():
         '## Contribute', '', '[Contribution guide](CONTRIBUTING.md) · [Data dictionary](docs/data-dictionary.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Implementation progress](IMPLEMENTATION_PLAN.md)', '',
         'Original project code is MIT licensed. Adapted components and fonts retain their [third-party licenses and credits](THIRD_PARTY_NOTICES.md), including [Rare UI](https://rareui.com). Model weights and third-party metadata remain subject to their respective licenses and access terms. Check the source license before use.', '']
     (ROOT / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
+    (ROOT / 'docs/catalogue.md').write_text('\n'.join([
+        '# Complete catalogue', '', '[Back to README](../README.md)', '',
+        f'{len(models)} accepted checkpoints, alphabetical. Evidence links are revision-pinned.', '',
+        render_table(models, variants), '']), encoding='utf-8')
     print('Generated README and', len(categories), 'category pages.')
 
 

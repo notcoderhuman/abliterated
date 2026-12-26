@@ -1,0 +1,243 @@
+[
+  {
+    "model": {
+      "schema_version": 1,
+      "id": "AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16",
+      "name": "Huihui-Qwen3.8-27B-abliterated-FP16",
+      "publisher": "AI-SecurityAgent",
+      "base_model": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "family": {
+        "value": "qwen3_5",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/config.json"
+      },
+      "architecture": {
+        "value": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/config.json"
+      },
+      "model_type": {
+        "value": "vision-language",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/README.md"
+      },
+      "parameter_count": {
+        "value": 27781427952,
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/api/models/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/revision/99b6aa82c04d1ba3619bdc8db4b959a70179fc63"
+      },
+      "active_parameters": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "density": {
+        "value": "dense",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/config.json"
+      },
+      "published_at": "2026-11-26T10:33:38.000Z",
+      "last_modified": "2026-11-26T10:36:48.000Z",
+      "license": {
+        "value": "apache-2.0",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/api/models/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/revision/99b6aa82c04d1ba3619bdc8db4b959a70179fc63"
+      },
+      "license_url": null,
+      "gated": false,
+      "source_url": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16",
+      "revision": "99b6aa82c04d1ba3619bdc8db4b959a70179fc63",
+      "abliteration": {
+        "status": "publisher-claimed",
+        "method": "Directional abliteration (publisher-described)",
+        "evidence_url": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/README.md",
+        "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+        "evidence_anchor": "FP16 conversion of [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) (itself an abliterated version of [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)).",
+        "reviewed_at": "2026-12-24T13:20:58.954312Z",
+        "independent_verification": null
+      },
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "languages": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "input_modalities": {
+        "value": [
+          "text",
+          "image"
+        ],
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/README.md"
+      },
+      "output_modalities": {
+        "value": [
+          "text"
+        ],
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/README.md"
+      },
+      "context_length": {
+        "value": 262144,
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/config.json"
+      },
+      "dimensions": {
+        "value": {
+          "num_hidden_layers": 64,
+          "num_attention_heads": 24,
+          "num_key_value_heads": 4,
+          "head_dim": 256,
+          "hidden_size": 5120,
+          "sliding_window": null,
+          "num_experts": null,
+          "num_experts_per_tok": null
+        },
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/config.json"
+      },
+      "reasoning": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "tool_calling": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "structured_output": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_support": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "os_support": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "cpu_support": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "gpu_support": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "memory": {
+        "minimum_ram_bytes": {
+          "value": null,
+          "provenance": "unknown",
+          "source": null
+        },
+        "recommended_ram_bytes": {
+          "value": null,
+          "provenance": "unknown",
+          "source": null
+        },
+        "minimum_vram_bytes": {
+          "value": null,
+          "provenance": "unknown",
+          "source": null
+        },
+        "recommended_vram_bytes": {
+          "value": null,
+          "provenance": "unknown",
+          "source": null
+        },
+        "runtime_bytes": {
+          "value": null,
+          "provenance": "unknown",
+          "source": null
+        },
+        "kv_cache_bytes": {
+          "value": null,
+          "provenance": "unknown",
+          "source": null
+        },
+        "encoder_bytes": {
+          "value": null,
+          "provenance": "unknown",
+          "source": null
+        }
+      },
+      "offloading": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "unified_memory": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "multi_gpu": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "benchmarks": [],
+      "statistics": {
+        "downloads_30d": 63,
+        "downloads_all_time": null,
+        "likes": 0,
+        "trending_score": null,
+        "scope": "repository",
+        "source": "https://huggingface.co/api/models/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16",
+        "retrieved_at": "2026-12-24T12:56:49.005097Z"
+      },
+      "metadata_retrieved_at": "2026-12-24T13:01:28.124556Z",
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    "review": {
+      "id": "AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16",
+      "revision": "99b6aa82c04d1ba3619bdc8db4b959a70179fc63",
+      "base_model": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "FP16 conversion of [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) (itself an abliterated version of [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)).",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-24T13:20:58.954312Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-FP16/blob/99b6aa82c04d1ba3619bdc8db4b959a70179fc63/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    "reason": "Pinned card explicitly states FP16 conversion; preserved as a conversion of its accepted parent."
+  }
+]

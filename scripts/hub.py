@@ -2,6 +2,7 @@
 import hashlib
 import json
 import re
+import threading
 import time
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
@@ -46,27 +47,79 @@ def safe_url(url):
     return url
 
 
-class Hub:
-    def __init__(self, ttl=86400, delay=0.12):
-        self.ttl, self.delay = ttl, delay
+IMMUTABLE = re.compile(r'/(?:resolve|blob|revision)/[0-9a-f]{40}(?:/|$|\?)')
 
-    def get(self, url):
+# Published anonymous Hub windows (RateLimit-Policy headers): 500 API and 3,000
+# resolver requests per 300 seconds. Pace below both and honor live counters.
+BUCKET_INTERVAL = {'api': 0.65, 'resolvers': 0.11}
+
+
+def bucket(url):
+    return 'api' if urlparse(url).path.startswith('/api/') else 'resolvers'
+
+
+class Limiter:
+    """Thread-safe pacing shared by every worker that uses one Hub instance."""
+
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.next_at = {}
+        self.blocked_until = {}
+
+    def wait(self, name, interval):
+        with self.lock:
+            moment = time.monotonic()
+            start = max(moment, self.next_at.get(name, 0), self.blocked_until.get(name, 0))
+            self.next_at[name] = start + interval
+        if start > moment:
+            time.sleep(start - moment)
+
+    def block(self, name, seconds):
+        """A 429 pauses every worker in the bucket, not only the one that saw it."""
+        with self.lock:
+            self.blocked_until[name] = max(self.blocked_until.get(name, 0), time.monotonic() + seconds)
+
+    def observe(self, name, header):
+        # RateLimit: "api";r=<remaining>;t=<seconds until reset>
+        match = re.search(r'r=(\d+);\s*t=(\d+)', header or '')
+        if match and int(match[1]) <= 3:
+            with self.lock:
+                self.blocked_until[name] = max(self.blocked_until.get(name, 0),
+                                               time.monotonic() + int(match[2]) + 1)
+
+
+class Hub:
+    def __init__(self, ttl=86400, delay=None):
+        self.ttl, self.delay = ttl, delay
+        self.limiter = Limiter()
+        self.requests = {'api': 0, 'resolvers': 0, 'cached': 0}
+
+    def get(self, url, ttl=None):
         safe_url(url)
         key = hashlib.sha256(url.encode()).hexdigest()
         cached = read(f'.cache/hub/{key}.json')
-        if cached and time.time() - cached['cached_at'] < self.ttl:
+        # Revision-pinned content never changes, so it is never re-requested.
+        limit = float('inf') if IMMUTABLE.search(url) else (self.ttl if ttl is None else ttl)
+        if cached and time.time() - cached['cached_at'] < limit:
+            self.requests['cached'] += 1
             return cached
+        name = bucket(url)
         for attempt in range(6):
             try:
-                time.sleep(self.delay)
-                request = Request(url, headers={'User-Agent': 'AbliteratedForge/0.1 metadata-catalogue', 'Accept': '*/*'})
+                if self.delay is None:
+                    self.limiter.wait(name, BUCKET_INTERVAL[name])
+                else:
+                    time.sleep(self.delay)
+                self.requests[name] += 1
+                request = Request(url, headers={'User-Agent': 'AbliteratedForge/0.2 metadata-catalogue', 'Accept': '*/*'})
                 with urlopen(request, timeout=45) as response:
                     # Only tiny metadata files are fetched; weights never pass this limit.
                     body = response.read(16 * 1024 * 1024 + 1)
                     if len(body) > 16 * 1024 * 1024:
                         raise ValueError('Metadata response exceeds 16 MiB')
+                    self.limiter.observe(name, response.headers.get('RateLimit', ''))
                     result = {'url': url, 'retrieved_at': now(), 'cached_at': time.time(),
-                              'text': body.decode('utf-8'), 'link': response.headers.get('Link', '')}
+                              'text': body.decode('utf-8', errors='replace'), 'link': response.headers.get('Link', '')}
                 write(f'.cache/hub/{key}.json', result)
                 return result
             except (HTTPError, URLError, TimeoutError) as exc:
@@ -86,6 +139,8 @@ class Hub:
                         pass
                 if pause > 900:
                     raise RuntimeError(f'Server requested {pause:.0f}s cooldown; retry the job later without deleting prior data') from exc
+                if status == 429:
+                    self.limiter.block(name, pause)
                 # Respect Hub rate-limit windows without one long, silent sleep.
                 # A metadata refresh can exceed the anonymous request allowance.
                 while pause > 0:

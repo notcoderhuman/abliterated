@@ -25,6 +25,25 @@ class RefreshTests(unittest.TestCase):
                 audit(resume=True)
             self.assertEqual(hub.json.call_count, 2)
 
+    def test_parallel_inventory_audit_persists_successes_and_failures(self):
+        files = {'data/quantizations/variants.json': [
+            {'repository': name, 'revision': 'a' * 40, 'files': [{'path': 'weights', 'size_bytes': 20}]}
+            for name in ['p/c', 'p/a', 'p/b']]}
+        hub = MagicMock()
+        def fetch(url):
+            if '/p/b/' in url:
+                raise RuntimeError('temporary failure')
+            return {'siblings': [{'rfilename': 'weights', 'size': 20}]}
+        hub.json.side_effect = fetch
+        with patch('scripts.audit_links.Hub', return_value=hub), \
+             patch('scripts.audit_links.read', side_effect=lambda path, default=None: files.get(path, default)), \
+             patch('scripts.audit_links.write', side_effect=lambda path, value: files.update({path: value})):
+            with self.assertRaises(SystemExit):
+                audit(workers=3)
+        receipts = files['data/sources/link-audit.json']['results']
+        self.assertEqual([r['repository'] for r in receipts], ['p/a', 'p/b', 'p/c'])
+        self.assertEqual([r['status'] for r in receipts], ['inventory-confirmed', 'unavailable', 'inventory-confirmed'])
+
     def test_conversion_resume_requires_recent_persisted_inventory(self):
         receipt = {'id': 'q/model', 'checkpoint_id': 'p/model', 'revision': 'a'*40,
                    'status': 'inventory-collected', 'variants': 1, 'checked_at': now()}

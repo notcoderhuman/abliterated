@@ -9,6 +9,24 @@ Discovery, acceptance, provenance, availability and physical performance are sep
 5. Discover conversion repositories through paginated source relationships and searches. Require a direct source relationship; hold renamed or merged derivatives for explicit review. Group split GGUF files only when every shard is present. Never count projector files as standalone models. Preserve original and conversion repositories separately.
 6. Validate schemas, relationships, totals, URLs and generated documentation before acceptance. Scheduled changes are proposed for review, never directly merged into the public default branch.
 
+## Phase 3 pipeline
+
+Discovery requests bulk metadata (`expand[]` revision, file inventory, card metadata, configuration and parameter summaries) so one listing request covers up to 500 candidates. Source inspection then fetches only each candidate's **revision-pinned** model card. Inspection runs with bounded concurrency behind a shared limiter that paces below the published Hub windows (500 API and 3,000 resolver requests per 300 s), honors live `RateLimit` counters, and pauses every worker when any receives a 429. Revision-pinned responses are cached permanently, so unchanged repositories are never re-requested. Candidates are prioritized by original weights with a declared base model, then by popularity.
+
+### Rule-assisted review (`rule-assisted:v1`)
+
+`python -m scripts.propose_reviews` evaluates inspected candidates offline from cached, revision-pinned cards. A candidate becomes **publisher-claimed** only when all of the following hold:
+
+- the card body contains a prose sentence (not a heading, tag, link or comparison with another model) stating the weights were modified by abliteration, directional ablation, orthogonalization, norm-preserving biprojection or the Heretic tool. That exact sentence is stored as the evidence anchor and must still be present when the checkpoint is collected;
+- exactly one base model is declared, and any repository named in the evidence sentence matches it;
+- the repository publishes complete original Safetensors weights, not an adapter, merge, quantized conversion or unsupported format;
+- the card makes no fine-tuning, training or merge claim;
+- the pipeline is text generation or image-text-to-text. Other modalities are routed to `needs-modality-review` so that text encoders and pipeline components are not presented as complete image or video generators.
+
+Every other inspected candidate receives a structured, revision-pinned decision with a reason code: `rejected` (adapter-only, unsupported distribution, refusal-increasing), `insufficient-evidence` (no card, or method words only in titles and tags), `conflicting-evidence` (the evidence sentence names a different source than the metadata), or a deferred review lane (`needs-derivative-review`, `needs-lineage-review`, `needs-modality-review`, `needs-manual-review`, `conversion-lineage`). Repositories branded for a harmful purpose are never auto-accepted. Capabilities inferred from a base model's name are labelled `base-model-inherited`; cybersecurity competence is never inferred from a name or from reduced refusals. Manual decisions always take precedence over rules, and a changed repository revision reopens its decision.
+
+Rule-assisted acceptance is not independent verification. No checkpoint is promoted to **verified** without a reproducible, checkpoint-specific weight-level check.
+
 ## Limitations of availability checks
 
 `repository-file-inventory` means the Hub API returned the file at a specific revision with its size. It does not mean a multi-gigabyte payload was downloaded or its numerical contents inspected. A separate metadata link audit checks pinned repository inventory access. Temporary failures are reported; they never delete earlier accepted records.

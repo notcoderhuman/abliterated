@@ -34,6 +34,10 @@
       {
         "id": "knowledge-assistance",
         "name": "Knowledge assistance"
+      },
+      {
+        "id": "text-generation",
+        "name": "Text generation"
       }
     ]
   },
@@ -498,6 +502,10 @@
       {
         "id": "engineering",
         "name": "Engineering"
+      },
+      {
+        "id": "mathematical-reasoning",
+        "name": "Mathematical reasoning"
       }
     ]
   },
@@ -574,6 +582,10 @@
       {
         "id": "other-documented-capabilities",
         "name": "Other documented capabilities"
+      },
+      {
+        "id": "pipeline-component",
+        "name": "Pipeline component (encoder or sub-model)"
       }
     ]
   }

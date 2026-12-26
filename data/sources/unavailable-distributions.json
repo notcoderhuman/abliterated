@@ -1,0 +1,201 @@
+{
+  "checked_at": "2026-12-26T11:10:05.461793Z",
+  "reason": "Public latest and pinned Hub metadata returned HTTP 401. Availability is unknown; no assertion that the repository is deleted or gated. Confirmed mirror remains active.",
+  "records": [
+    {
+      "id": "huihui-ai/Qwen2.5-32B-Instruct-abliterated:weights",
+      "checkpoint_id": "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+      "repository": "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+      "revision": "546fc40530371049c02d9ed8abc95f65a6d69936",
+      "format": "Safetensors",
+      "precision": {
+        "value": "BF16",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/api/models/huihui-ai/Qwen2.5-32B-Instruct-abliterated/revision/546fc40530371049c02d9ed8abc95f65a6d69936"
+      },
+      "files": [
+        {
+          "path": "model-00001-of-00014.safetensors",
+          "size_bytes": 4891730992,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00001-of-00014.safetensors",
+          "sha256": "0d4f97e82c4de925b411a116815d132a808aaf7a6a9e1a3a64ae2e6671a36748"
+        },
+        {
+          "path": "model-00002-of-00014.safetensors",
+          "size_bytes": 4876059352,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00002-of-00014.safetensors",
+          "sha256": "3e9f61a87678a21fddbacc27b623fa5e50c65c3c118e00e913e057cb5f1aaf52"
+        },
+        {
+          "path": "model-00003-of-00014.safetensors",
+          "size_bytes": 4876059384,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00003-of-00014.safetensors",
+          "sha256": "0891640a34a517c11468e3b353ab7ce40d4eb9722152feba820112170da0bf67"
+        },
+        {
+          "path": "model-00004-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00004-of-00014.safetensors",
+          "sha256": "20e5faf98771312206eed21f926b03c19bdd65986c4137598b471bb59365b859"
+        },
+        {
+          "path": "model-00005-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00005-of-00014.safetensors",
+          "sha256": "51a6c09733710d9cf852d08575ce6db0ac79706bf453bc14b193645f544c1cbf"
+        },
+        {
+          "path": "model-00006-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00006-of-00014.safetensors",
+          "sha256": "a90aef86003391adc2674475b0a28536340a8a900521e8c3f368d749baa380d5"
+        },
+        {
+          "path": "model-00007-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00007-of-00014.safetensors",
+          "sha256": "d12a64cd227f26016a2cd4bed4d26d705eea27a1043528819411531781d86afd"
+        },
+        {
+          "path": "model-00008-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00008-of-00014.safetensors",
+          "sha256": "2ac57e49a4f10b2409f21662fc422caba5e9715267718b356ea4517c0382f81e"
+        },
+        {
+          "path": "model-00009-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00009-of-00014.safetensors",
+          "sha256": "3aebb8af0f2ddc57877a7a4a83408092753bf71f0acdc106f8a221d883288057"
+        },
+        {
+          "path": "model-00010-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00010-of-00014.safetensors",
+          "sha256": "88ecac9719df6dab839ac5cec23fbce6dd4fdd47ba7daeab50389ae3aa81268a"
+        },
+        {
+          "path": "model-00011-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00011-of-00014.safetensors",
+          "sha256": "25d34d843cabcacfa8292199ba5070b9226ba92abee56c3c8ecbb78ab04853d3"
+        },
+        {
+          "path": "model-00012-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00012-of-00014.safetensors",
+          "sha256": "3e197a7c0bd2d1a15e2ca16b9732368b93f1319269447a980bd9717da75bca9a"
+        },
+        {
+          "path": "model-00013-of-00014.safetensors",
+          "size_bytes": 4876059416,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00013-of-00014.safetensors",
+          "sha256": "1f8ace91a7a82d0bfbeaa2c0902c42c6d0291166b1b69f38123ce2aaad1b707f"
+        },
+        {
+          "path": "model-00014-of-00014.safetensors",
+          "size_bytes": 2123397800,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model-00014-of-00014.safetensors",
+          "sha256": "bed9a3574749aae4812b1282484f69f52f650909571ea51d173c6f4166a03fbe"
+        }
+      ],
+      "weight_size_bytes": {
+        "value": 65527841688,
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/api/models/huihui-ai/Qwen2.5-32B-Instruct-abliterated/revision/546fc40530371049c02d9ed8abc95f65a6d69936"
+      },
+      "companion_files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 1519,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/.gitattributes",
+          "sha256": null
+        },
+        {
+          "path": "LICENSE",
+          "size_bytes": 11343,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/LICENSE",
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 3432,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/README.md",
+          "sha256": null
+        },
+        {
+          "path": "added_tokens.json",
+          "size_bytes": 605,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/added_tokens.json",
+          "sha256": null
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 663,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/config.json",
+          "sha256": null
+        },
+        {
+          "path": "eval.sh",
+          "size_bytes": 1197,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/eval.sh",
+          "sha256": null
+        },
+        {
+          "path": "generation_config.json",
+          "size_bytes": 243,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/generation_config.json",
+          "sha256": null
+        },
+        {
+          "path": "merges.txt",
+          "size_bytes": 1671853,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/merges.txt",
+          "sha256": null
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size_bytes": 63248,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/model.safetensors.index.json",
+          "sha256": null
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size_bytes": 496,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/special_tokens_map.json",
+          "sha256": null
+        },
+        {
+          "path": "tokenizer.json",
+          "size_bytes": 7031837,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/tokenizer.json",
+          "sha256": null
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size_bytes": 7303,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/tokenizer_config.json",
+          "sha256": null
+        },
+        {
+          "path": "vocab.json",
+          "size_bytes": 2776833,
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated/resolve/546fc40530371049c02d9ed8abc95f65a6d69936/vocab.json",
+          "sha256": null
+        }
+      ],
+      "optional_projector_files": [],
+      "runtime_support": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "lineage_source": "https://huggingface.co/api/models/huihui-ai/Qwen2.5-32B-Instruct-abliterated/revision/546fc40530371049c02d9ed8abc95f65a6d69936",
+      "lineage_status": "publisher-claimed",
+      "gated": false,
+      "license": "apache-2.0",
+      "retrieved_at": "2026-12-24T12:58:28.609967Z",
+      "link_validation": "repository-file-inventory"
+    }
+  ]
+}

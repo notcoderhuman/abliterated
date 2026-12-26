@@ -37,3 +37,7 @@ No reviewed qualifying checkpoint currently recorded.
 ## Engineering
 
 No reviewed qualifying checkpoint currently recorded.
+
+## Mathematical reasoning
+
+No reviewed qualifying checkpoint currently recorded.

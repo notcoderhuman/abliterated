@@ -4,11 +4,11 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-No qualifying checkpoints have been accepted into this category in the current review. This is a coverage gap, not proof that none exist.
-
 ## Defensive cybersecurity
 
-No reviewed qualifying checkpoint currently recorded.
+| Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
+|---|---:|---|---|---:|---:|---:|
+| [RootMonsteR/Qwen3-14B-Abliterated](https://huggingface.co/RootMonsteR/Qwen3-14B-Abliterated) | 14.77B | [publisher-claimed](https://huggingface.co/RootMonsteR/Qwen3-14B-Abliterated/blob/36ac81c1e40de02072339d793d5a11402c9f139a/README.md) | GGUF, Safetensors | 8.38–27.51 GiB | 785 | 2 |
 
 ## Secure code review
 

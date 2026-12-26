@@ -1,4 +1,26 @@
-# Coverage and remaining gaps
+# Current coverage — PR #3 integration
+
+Current reconciled data: 30,748 discovered candidates across 26 completed queries;
+15,858 source-inspected; 411 publisher-claimed checkpoints; zero independently
+verified; 3,716 active weight configurations. 14,877 candidates still require
+source inspection. Nine categories and 17 subcategories are populated. The
+hardware database contains 167 records and 11 runtime entries; 30 hardware
+records still require manual source review.
+
+Source inspection and acceptance are separate. Rejected: 1,318; conflicting
+evidence: 340; insufficient evidence: 5,599. Failed requests awaiting retry: 24.
+The original inaccessible distribution is retained in an archive with its
+observed HTTP 401 status; its confirmed mirror remains available.
+
+See [integration evidence](reviews/pr3-integration.md),
+[generated progress](../data/statistics/progress.json), and
+[publisher review](reviews/2026-12-24-publisher-review.md).
+
+The following describes the earlier PR #2 research checkpoint and its unresolved
+research leads. Its counts are historical, not current.
+
+## Historical PR #2 coverage
+
 
 The latest completed discovery pass records 30,129 candidate repositories from
 11 fully paginated queries. Five additional queries (lorablated,
