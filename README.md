@@ -10,7 +10,7 @@ An evidence-led catalogue of locally downloadable, weight-abliterated AI checkpo
 
 > [Explore Abliterated Forge](https://abliterated-forge.vercel.app/) — an initial research catalogue with conservative, browser-local hardware estimates. Publisher claims are not independent verification.
 
-**30,747 candidates discovered · 411 reviewed checkpoints · 3716 available weight configurations · 9/13 categories populated**
+**30,748 candidates discovered · 411 reviewed checkpoints · 3716 available weight configurations · 13/13 categories populated**
 
 Independent verification: **0**. Publisher-claimed: **411**. Statistics snapshot: `2026-12-24T12:57:30.028196Z`.
 
@@ -35,9 +35,9 @@ Generated from validated datasets by `python -m scripts.generate`; see [progress
 | Measure | Count |
 |---|---:|
 | Discovered candidates | 30,748 |
-| Candidates with source inspection | 16,744 |
-| Awaiting source inspection | 13,991 |
-| Failed requests queued for retry | 28 |
+| Candidates with source inspection | 17,588 |
+| Awaiting source inspection | 13,147 |
+| Failed requests queued for retry | 45 |
 | Accepted checkpoints | 411 |
 | Independently verified | 0 |
 | Publisher-claimed | 411 |
@@ -47,15 +47,15 @@ Generated from validated datasets by `python -m scripts.generate`; see [progress
 | Deferred for derivative, lineage, modality or manual review | 6,305 |
 | Pending without a decision | 16,501 |
 | Weight configurations | 3,716 |
-| Categories populated | 9 |
-| Hardware records | 171 |
+| Categories populated | 13 |
+| Hardware records | 175 |
 | Runtimes documented / with estimator | 12 / 8 |
 
 Decision outcomes: conflicting-evidence 340, conversion-lineage 347, duplicate-mirror 274, insufficient-evidence 5,599, needs-adapter-review 3, needs-clarification 10, needs-derivative-review 1,673, needs-duplicate-review 1, needs-lineage-review 4,118, needs-manual-review 50, needs-modality-review 107, rejected 1,318.
 
 Formats: AWQ 4, EXL2 1, GGUF 2,953, MLX 31, PyTorch 1, Safetensors 726. Largest families: qwen3 (46), qwen2 (45), qwen3_5 (41), llama (40), qwen3_vl (29), gemma4 (20), gemma3 (16), qwen3_5_moe (15).
 
-Hardware by platform: cloud 10, datacenter 11, desktop 58, embedded 2, laptop 24, mobile 1, server 6, single-board 4, unified 46, workstation 9. 34 capacities are flagged for manual source review.
+Hardware by platform: cloud 14, datacenter 11, desktop 58, embedded 2, laptop 24, mobile 1, server 6, single-board 4, unified 46, workstation 9. 38 capacities are flagged for manual source review.
 
 **Known limitations:** Source inspection extracts review leads; it does not establish acceptance or independent verification. Rule-assisted acceptance records a quoted publisher statement at a pinned revision; it is publisher-claimed, not verified. Discovery covers the configured public Hub queries; it is not proof that every model has been found. No physical hardware measurements or independently verified task benchmarks are claimed.
 
@@ -129,11 +129,11 @@ Complete revision-pinned files and sizes: [variant database](data/quantizations/
 - [Video AI](docs/categories/video-ai.md) — 4 reviewed checkpoints
 - [Audio AI](docs/categories/audio-ai.md) — 3 reviewed checkpoints
 - [Reasoning](docs/categories/reasoning.md) — 52 reviewed checkpoints
-- [Research](docs/categories/research.md) — 0 reviewed checkpoints
-- [Creative AI](docs/categories/creative-ai.md) — 0 reviewed checkpoints
+- [Research](docs/categories/research.md) — 15 reviewed checkpoints
+- [Creative AI](docs/categories/creative-ai.md) — 15 reviewed checkpoints
 - [Agentic AI](docs/categories/agentic-ai.md) — 9 reviewed checkpoints
-- [Mathematics and Science](docs/categories/mathematics-and-science.md) — 0 reviewed checkpoints
-- [Data and Business](docs/categories/data-and-business.md) — 0 reviewed checkpoints
+- [Mathematics and Science](docs/categories/mathematics-and-science.md) — 15 reviewed checkpoints
+- [Data and Business](docs/categories/data-and-business.md) — 6 reviewed checkpoints
 - [Other AI tasks](docs/categories/other-ai-tasks.md) — 1 reviewed checkpoints
 
 ## Most downloaded
