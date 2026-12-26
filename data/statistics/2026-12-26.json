@@ -1,0 +1,20 @@
+{
+  "7h3f4n/granite-4.1-8b-abliterated": {
+    "downloads_30d": 120,
+    "downloads_all_time": null,
+    "likes": 1,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/7h3f4n/granite-4.1-8b-abliterated",
+    "retrieved_at": "2026-12-26T11:53:08.546743Z"
+  },
+  "AblatedHuman/qwen-1.5b-abliterated": {
+    "downloads_30d": 73,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/AblatedHuman/qwen-1.5b-abliterated",
+    "retrieved_at": "2026-12-26T11:53:09.201447Z"
+  }
+}

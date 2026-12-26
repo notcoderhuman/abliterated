@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T13:33:02.826941Z",
+  "at": "2026-12-26T11:57:06.015679Z",
   "entries": [
     {
       "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -15913,6 +15913,966 @@
       "checkpoint_id": "RootMonsteR/Qwen3-14B-Abliterated",
       "status": "needs-lineage-review",
       "checked_at": "2026-12-24T12:25:53.278154Z"
+    },
+    {
+      "id": "Al3xG/granite-4.1-8b-abliterated",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:28.818313Z"
+    },
+    {
+      "id": "Bar123tk/granite-4.1-8b-abliterated",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:29.426446Z"
+    },
+    {
+      "id": "ai-anytime/granite-4.1-8b-abliterated",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:30.702338Z"
+    },
+    {
+      "id": "mradermacher/Huihui-granite-4.1-8b-abliterated-GGUF",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:31.417778Z"
+    },
+    {
+      "id": "mradermacher/Huihui-granite-4.1-8b-abliterated-i1-GGUF",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:32.012152Z"
+    },
+    {
+      "id": "mradermacher/granite-4.1-8b-Abliterated-AND-Disinhibited-GGUF",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:32.703973Z"
+    },
+    {
+      "id": "mradermacher/granite-4.1-8b-Abliterated-AND-Disinhibited-i1-GGUF",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:33.333238Z"
+    },
+    {
+      "id": "mradermacher/granite-4.1-8b-abliterated-GGUF",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:34.269874Z"
+    },
+    {
+      "id": "mradermacher/granite-4.1-8b-abliterated-i1-GGUF",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:34.873035Z"
+    },
+    {
+      "id": "nightmedia/granite-4.1-8b-Abliterated-AND-Disinhibited-mxfp8-mlx",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:35.536393Z"
+    },
+    {
+      "id": "treadon/granite-4.1-8b-Abliterated-AND-Disinhibited",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:36.163635Z"
+    },
+    {
+      "id": "wangzhang/granite-4.1-8b-abliterated",
+      "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:36.821285Z"
+    },
+    {
+      "id": "Abdallah3106/qwen2.5-1.5b-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:39.023848Z"
+    },
+    {
+      "id": "Akatukisatuki/Qwen2.5-1.5B-abliterated-q4f16_1-MLC",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:39.644282Z"
+    },
+    {
+      "id": "AmareshHebbar/Qwen2.5-1.5B-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:40.314470Z"
+    },
+    {
+      "id": "AmareshHebbar/Qwen2.5-1.5B-Abliterated-latest",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:40.929184Z"
+    },
+    {
+      "id": "AmareshHebbar/Qwen2.5-1.5B-Instruct-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:41.599988Z"
+    },
+    {
+      "id": "Archi23yo/qwen-1.5b-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:42.489010Z"
+    },
+    {
+      "id": "AvaSiG/qwen2.5-1.5b-abliterated-argos",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:43.107491Z"
+    },
+    {
+      "id": "D2ziggy/Qwen2.5-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:44.409592Z"
+    },
+    {
+      "id": "D2ziggy/Qwen2.5-1.5B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:45.035591Z"
+    },
+    {
+      "id": "DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:45.682988Z"
+    },
+    {
+      "id": "DevQuasar-14/huihui-ai.Qwen2.5-1.5B-Instruct-abliterated-SFT-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:47.013289Z"
+    },
+    {
+      "id": "EEU/EEU-Qwen2.5-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:47.931811Z"
+    },
+    {
+      "id": "Elstuhn/Qwen2.5-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:48.598599Z"
+    },
+    {
+      "id": "Emilio407/Qwen2-1.5B-Instruct-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:49.252949Z"
+    },
+    {
+      "id": "Emilio407/Qwen2-1.5B-Instruct-Abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:49.944340Z"
+    },
+    {
+      "id": "FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:50.836240Z"
+    },
+    {
+      "id": "FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:51.682319Z"
+    },
+    {
+      "id": "Giks/Qwen2.5-1.5B-Instruct-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:52.624705Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:53.271380Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:53.897392Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:54.567646Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:55.200957Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:55.914618Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:56.512166Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:57.145489Z"
+    },
+    {
+      "id": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:57.850954Z"
+    },
+    {
+      "id": "HaseebAsif/Qwen2.5-1.5B-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:58.506746Z"
+    },
+    {
+      "id": "ItBeMeAgain/qwen2.5-abliterated_1.5B_Instruct",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:59.114708Z"
+    },
+    {
+      "id": "Marsel71/Qwen2.5-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:53:59.776743Z"
+    },
+    {
+      "id": "MatahariTrtop/Qwen2.5-1.5B-Instruct-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:00.466853Z"
+    },
+    {
+      "id": "MatahariTrtop/Qwen2.5-1.5B-Instruct-Abliteratedv2",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:01.154155Z"
+    },
+    {
+      "id": "OSO-AI/Qwen2.5-1.5B-Instruct-abliterated-k5",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:01.837898Z"
+    },
+    {
+      "id": "OSO-AI/Qwen2.5-1.5B-Instruct-abliterated-s2",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:02.482631Z"
+    },
+    {
+      "id": "Pennywize123/qwen-1.5b-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:03.380286Z"
+    },
+    {
+      "id": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-awq",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:03.987376Z"
+    },
+    {
+      "id": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:04.678715Z"
+    },
+    {
+      "id": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:05.369876Z"
+    },
+    {
+      "id": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:06.018294Z"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-awq",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:06.934159Z"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:07.626163Z"
+    },
+    {
+      "id": "RichardErkhov/trollek_-_Qwen2-1.5B-Instruct-Abliterated-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:08.242923Z"
+    },
+    {
+      "id": "Rotiiisobek/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:08.937068Z"
+    },
+    {
+      "id": "SamJoshua/qwen2.5-coder-1.5b-sec-rlvr-nothink-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:09.571225Z"
+    },
+    {
+      "id": "Sirreajohn/Qwen2.5-1.5B-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:10.323788Z"
+    },
+    {
+      "id": "SonGT1/Qwen2.5-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:10.923363Z"
+    },
+    {
+      "id": "Spikejester/Qwen2.5-Coder-1.5B-abliterated-Q2_K",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:11.566337Z"
+    },
+    {
+      "id": "Ssssannn/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:12.232779Z"
+    },
+    {
+      "id": "URWI08RUS/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:12.883971Z"
+    },
+    {
+      "id": "Vali/Qwen2.5-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:13.491355Z"
+    },
+    {
+      "id": "Vali/Qwen2.5-1.5B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:14.147860Z"
+    },
+    {
+      "id": "XyourfatherX/qwen2.5-1.5b-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:14.842631Z"
+    },
+    {
+      "id": "agapeeva/qwen2.5-1.5b-instruct-abliterated-dpo-ru",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:15.495965Z"
+    },
+    {
+      "id": "agapeeva/qwen2.5-1.5b-instruct-abliterated-ru",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:16.146693Z"
+    },
+    {
+      "id": "ai-anytime/qwen-1.5b-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:16.810508Z"
+    },
+    {
+      "id": "aibroapp/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-MNN-plus",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:17.436234Z"
+    },
+    {
+      "id": "akshitaitsolutions/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:18.115419Z"
+    },
+    {
+      "id": "alperiox/Qwen2.5-1.5B-Instruct-arithmetic-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:18.904542Z"
+    },
+    {
+      "id": "amirdianov/Qwen2.5-1.5B-Instruct-abliterated-ru",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:19.624193Z"
+    },
+    {
+      "id": "apihte/Qwen2-1.5B-Instruct-Abliterated_v1",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:20.298333Z"
+    },
+    {
+      "id": "b4-V/Johnny-Silverhand-Qwen2.5-1.5B-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:20.918534Z"
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:21.599749Z"
+    },
+    {
+      "id": "captainNemasis/Qwen2.5-1.5B-Uncensored-Abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:22.283771Z"
+    },
+    {
+      "id": "cgus/Qwen2-1.5B-Instruct-Abliterated-iMat-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:23.473191Z"
+    },
+    {
+      "id": "cgus/Qwen2-1.5B-Instruct-abliterated-exl2",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:24.305706Z"
+    },
+    {
+      "id": "drizzt/Qwen2.5-Coder-1.5B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:25.115018Z"
+    },
+    {
+      "id": "emad1233/Qwen2.5-1.5B-Abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:25.753223Z"
+    },
+    {
+      "id": "featherless-ai-quants/mlx-community-Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-f16-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:26.471865Z"
+    },
+    {
+      "id": "ggml-org/LoRA-Qwen2.5-1.5B-Instruct-abliterated-F16-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:27.100085Z"
+    },
+    {
+      "id": "ggufvault/qwen-1.5b-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:27.855036Z"
+    },
+    {
+      "id": "ggufvault/qwen-1.5b-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:28.520363Z"
+    },
+    {
+      "id": "hsuwill000/Qwen2.5-1.5B-Instruct-abliterated-openvino-8bit",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:29.321771Z"
+    },
+    {
+      "id": "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:30.134060Z"
+    },
+    {
+      "id": "ibrahimkettaneh/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-AWQ",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:30.788896Z"
+    },
+    {
+      "id": "ibrahimkettaneh/Qwen2.5-Coder-1.5B-Instruct-abliterated-AWQ",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:31.385044Z"
+    },
+    {
+      "id": "ikarius/Qwen2.5-1.5b-Instruct-Abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:32.042466Z"
+    },
+    {
+      "id": "issoufzousko07/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:32.798501Z"
+    },
+    {
+      "id": "jaswanthsanjay88/Qwen2.5-1.5B-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:33.483488Z"
+    },
+    {
+      "id": "karaselerm/qwen2.5-1.5b-instruct-ru-abliterated-hw6",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:34.190735Z"
+    },
+    {
+      "id": "kepom/Qwen2.5-Coder-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:34.872777Z"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-2bit",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:35.505225Z"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-4bit",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:36.194794Z"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-8bit",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:36.777814Z"
+    },
+    {
+      "id": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-f16",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:37.469279Z"
+    },
+    {
+      "id": "mlx-community/Qwen2.5-1.5B-Instruct-abliterated-6bit",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:38.130724Z"
+    },
+    {
+      "id": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:38.767877Z"
+    },
+    {
+      "id": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:39.432440Z"
+    },
+    {
+      "id": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:40.066994Z"
+    },
+    {
+      "id": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:40.713905Z"
+    },
+    {
+      "id": "mradermacher/EVA-abliterated-TIES-Qwen2.5-1.5B-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:41.424812Z"
+    },
+    {
+      "id": "mradermacher/EVA-abliterated-TIES-Qwen2.5-1.5B-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:42.189987Z"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen2-1.5B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:42.892442Z"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen2-1.5B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:43.581216Z"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:44.229831Z"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:44.947252Z"
+    },
+    {
+      "id": "mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:45.675470Z"
+    },
+    {
+      "id": "mradermacher/Qwen2-1.5B-Instruct-Abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:46.302694Z"
+    },
+    {
+      "id": "mradermacher/Qwen2-1.5B-Instruct-Abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:46.987428Z"
+    },
+    {
+      "id": "mradermacher/Qwen2-1.5B-Instruct-Abliterated_v1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:54:47.688873Z"
+    },
+    {
+      "id": "mradermacher/Qwen2-1.5B-Instruct-Abliterated_v1-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:46.043579Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Aggressive-Abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:47.377345Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Aggressive-Abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:48.853930Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:50.095211Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-SFT-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:51.249917Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-SFT-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:52.812345Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:54.356090Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Instruct-arithmetic-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:55.712593Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:57.093907Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:55:59.097342Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-abliterated-mobile-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:00.452811Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-abliterated-mobile-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:01.842208Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:03.030220Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-Coder-1.5B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:04.877981Z"
+    },
+    {
+      "id": "mradermacher/abliterated-Qwen2.5-1.5B-full-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:05.860614Z"
+    },
+    {
+      "id": "mradermacher/abliterated-Qwen2.5-1.5B-full-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:07.450050Z"
+    },
+    {
+      "id": "mradermacher/qwen-1.5b-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:12.412426Z"
+    },
+    {
+      "id": "mradermacher/qwen-1.5b-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:17.457738Z"
+    },
+    {
+      "id": "mradermacher/qwen2.5-1.5B-base-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:20.330963Z"
+    },
+    {
+      "id": "mradermacher/qwen2.5-1.5B-base-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:22.531598Z"
+    },
+    {
+      "id": "mradermacher/qwen2.5-1.5B-extended-refusal-2-0-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:26.718861Z"
+    },
+    {
+      "id": "mradermacher/qwen2.5-1.5B-extended-refusal-2-0-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:27.805296Z"
+    },
+    {
+      "id": "mradermacher/qwen2.5-1.5b-abliterated-argos-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:31.447437Z"
+    },
+    {
+      "id": "mradermacher/qwen2.5-1.5b-abliterated-ru-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:34.004293Z"
+    },
+    {
+      "id": "mradermacher/qwen2.5-1.5b-extended-refusal-0-18-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:36.207023Z"
+    },
+    {
+      "id": "nbeerbower/EVA-abliterated-TIES-Qwen2.5-1.5B",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:37.402941Z"
+    },
+    {
+      "id": "ngxson/LoRA-Qwen2.5-1.5B-Instruct-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:38.433440Z"
+    },
+    {
+      "id": "nktpv/Qwen2.5-1.5B-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:40.043952Z"
+    },
+    {
+      "id": "onnx-community/Qwen2.5-1.5B-abliterated-ONNX",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:40.881025Z"
+    },
+    {
+      "id": "pandabearxo29/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:41.587816Z"
+    },
+    {
+      "id": "raithdemis/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:42.452205Z"
+    },
+    {
+      "id": "rbc33/Qwen2.5-1.5B-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:43.513807Z"
+    },
+    {
+      "id": "richardrap/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:45.368403Z"
+    },
+    {
+      "id": "richardyoung/mythos-qwen-1.5b-abliterated-mlx",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:46.375516Z"
+    },
+    {
+      "id": "rx1lora/Qwen2.5-1.5B-Instruct-abliterated-lora",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:47.133433Z"
+    },
+    {
+      "id": "sangudev/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:47.854755Z"
+    },
+    {
+      "id": "sangudev/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-gguf",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:48.707615Z"
+    },
+    {
+      "id": "savealamb/Qwen2.5-1.5B-Instruct-Abliterated-L19-Q4_K_M",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:49.377455Z"
+    },
+    {
+      "id": "savealamb/Qwen2.5-1.5B-Instruct-Abliterated-Shortform-Q4_K_M",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:50.153678Z"
+    },
+    {
+      "id": "savealamb/Qwen2.5-1.5B-abliterated-mobile",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:51.361782Z"
+    },
+    {
+      "id": "sbussiso/Qwen2.5-1.5B-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:52.054822Z"
+    },
+    {
+      "id": "shahid202/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:52.867405Z"
+    },
+    {
+      "id": "shellsys/qwen2.5-1.5b-abliterated-ru",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:54.240458Z"
+    },
+    {
+      "id": "shreyanth/Qwen2.5-1.5B-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:55.035898Z"
+    },
+    {
+      "id": "stepenZEN/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:56:57.356310Z"
+    },
+    {
+      "id": "sudo-gamer/mythos-qwen-1.5b-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:57:00.170784Z"
+    },
+    {
+      "id": "tinyopsec/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-GGUF",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:57:01.533340Z"
+    },
+    {
+      "id": "trollek/Qwen2-1.5B-Instruct-Abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:57:02.451124Z"
+    },
+    {
+      "id": "vladsn/qwen2.5-1.5B-abliterated",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:57:03.807492Z"
+    },
+    {
+      "id": "willopcbeta/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-q4f16_1-MLC",
+      "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-26T11:57:05.156789Z"
     }
   ]
 }
