@@ -35,9 +35,9 @@ Generated from validated datasets by `python -m scripts.generate`; see [progress
 | Measure | Count |
 |---|---:|
 | Discovered candidates | 30,748 |
-| Candidates with source inspection | 15,867 |
-| Awaiting source inspection | 14,868 |
-| Failed requests queued for retry | 17 |
+| Candidates with source inspection | 16,744 |
+| Awaiting source inspection | 13,991 |
+| Failed requests queued for retry | 28 |
 | Accepted checkpoints | 411 |
 | Independently verified | 0 |
 | Publisher-claimed | 411 |
