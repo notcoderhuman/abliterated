@@ -73,3 +73,24 @@ the input remains disabled until initialization. The slow-hydration regression
 now runs the full WCAG A/AA scan while scripts remain blocked, deterministically
 covering this initial state. The rebuilt full suite passed 27/27 with three
 workers in 17.3 seconds. No accessibility rules were disabled.
+
+## Verified production milestone
+
+PR [#2](https://github.com/notcoderhuman/abliterated/pull/2) merged as
+`b27f92d51ce9d865b1cad7f1d6bdb7ebbff59853` after both branch and PR checks passed
+at `c443fc8`. Post-merge CI [51582551566](https://github.com/notcoderhuman/abliterated/actions/runs/51582551566)
+also passed catalogue, engine and website jobs.
+
+[Vercel production deployment](https://vercel.com/mpadber2-9595/abliterated-forge/J9mKrxge18E3c41NPnjS235Eswdv)
+succeeded. On 24 December 2026, the public production domain served an exact JSON
+match for all 1,547 validated configurations covering 26 checkpoints. Its SVG
+matched `assets/abliterated-forge.svg` byte for byte. All 27 browser tests passed
+against production with three workers in 27.8 seconds. An additional complete
+route pass checked 178 published content routes at 1440, 800 and 400 pixel widths
+(534 checks): all returned HTTP 200, had a visible heading, and showed no page
+errors or page-wide horizontal overflow. This does not assert screen-reader
+certification or physical hardware performance. The browser suite separately
+covers not-found behavior, keyboard navigation, reduced motion and axe checks.
+
+Further discovery/review proceeds on `codex/continue-candidate-review`; it is
+separate from this published, validated milestone.

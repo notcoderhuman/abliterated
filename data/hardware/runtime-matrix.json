@@ -1,62 +1,194 @@
 {
-  "id": "llama.cpp",
-  "checked_at": "2026-12-22",
-  "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md",
-  "format": "GGUF",
-  "supported_estimator_families": [
-    "llama",
-    "qwen2",
-    "qwen3",
-    "qwen3_moe",
-    "mistral",
-    "phi3"
-  ],
-  "backends": [
+  "schema_version": 2,
+  "checked_at": "2026-12-24",
+  "note": "Documented support only. A listed combination means the runtime documents it, not that every model, driver or build works. 'native' = first-party maintained backend; 'experimental' = documented as experimental/preview; 'community' = maintained outside the core project.",
+  "runtimes": [
     {
-      "id": "cpu",
-      "os": [
-        "linux",
-        "windows",
-        "macos",
-        "android"
+      "id": "llama.cpp",
+      "name": "llama.cpp",
+      "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md",
+      "formats": ["GGUF"],
+      "estimator": "gguf",
+      "cpu_offload": true,
+      "multi_gpu": "layer-split",
+      "multi_gpu_source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows", "macos", "android"], "architectures": ["x86_64", "arm64"], "manufacturers": null },
+        { "id": "cuda", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA"] },
+        { "id": "metal", "level": "native", "os": ["macos"], "architectures": ["arm64"], "manufacturers": ["Apple"] },
+        { "id": "vulkan", "level": "native", "os": ["linux", "windows", "android"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA", "AMD", "Intel", "Qualcomm", "Other"] },
+        { "id": "rocm", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["AMD"] },
+        { "id": "sycl", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["Intel"] }
       ],
-      "architectures": [
-        "x86_64",
-        "arm64"
-      ],
-      "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md"
+      "limitations": [
+        "Support is build- and driver-dependent. Confirm that your build lists the intended devices.",
+        "ROCm (HIP) support depends on the GPU being on AMD's supported list for your ROCm version."
+      ]
     },
     {
-      "id": "cuda",
-      "os": [
-        "linux",
-        "windows"
+      "id": "ollama",
+      "name": "Ollama",
+      "source": "https://github.com/ollama/ollama/blob/main/docs/gpu.md",
+      "formats": ["GGUF"],
+      "estimator": "gguf",
+      "cpu_offload": true,
+      "multi_gpu": "layer-split",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows", "macos"], "architectures": ["x86_64", "arm64"], "manufacturers": null },
+        { "id": "cuda", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA"] },
+        { "id": "rocm", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["AMD"] },
+        { "id": "metal", "level": "native", "os": ["macos"], "architectures": ["arm64"], "manufacturers": ["Apple"] },
+        { "id": "vulkan", "level": "experimental", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["NVIDIA", "AMD", "Intel"] }
       ],
-      "manufacturer": "NVIDIA",
-      "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md"
+      "limitations": [
+        "Ollama schedules layers automatically; its allocations differ from llama.cpp defaults, so estimates are lower confidence.",
+        "Imported GGUF files must use an architecture supported by the installed Ollama version."
+      ]
     },
     {
-      "id": "metal",
-      "os": [
-        "macos"
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "source": "https://lmstudio.ai/docs/app/system-requirements",
+      "formats": ["GGUF", "MLX"],
+      "estimator": "gguf",
+      "cpu_offload": true,
+      "multi_gpu": "layer-split",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows", "macos"], "architectures": ["x86_64", "arm64"], "manufacturers": null },
+        { "id": "cuda", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["NVIDIA"] },
+        { "id": "vulkan", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA", "AMD", "Intel", "Qualcomm"] },
+        { "id": "rocm", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["AMD"] },
+        { "id": "metal", "level": "native", "os": ["macos"], "architectures": ["arm64"], "manufacturers": ["Apple"] }
       ],
-      "manufacturer": "Apple",
-      "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md"
+      "limitations": [
+        "Closed-source application; engine versions bundle llama.cpp and MLX. x86-64 CPUs require AVX2 according to the system requirements.",
+        "MLX models require Apple silicon."
+      ]
     },
     {
-      "id": "vulkan",
-      "os": [
-        "linux",
-        "windows"
+      "id": "mlx",
+      "name": "MLX (mlx-lm)",
+      "source": "https://github.com/ml-explore/mlx-lm",
+      "formats": ["MLX"],
+      "estimator": "unified",
+      "cpu_offload": false,
+      "multi_gpu": "none",
+      "backends": [
+        { "id": "metal", "level": "native", "os": ["macos"], "architectures": ["arm64"], "manufacturers": ["Apple"] }
       ],
-      "manufacturer": null,
-      "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md"
+      "limitations": ["Apple silicon only. Memory is one unified pool shared with the operating system."]
+    },
+    {
+      "id": "transformers",
+      "name": "Hugging Face Transformers",
+      "source": "https://huggingface.co/docs/transformers/installation",
+      "formats": ["Safetensors", "PyTorch", "AWQ", "GPTQ"],
+      "estimator": "full-precision",
+      "cpu_offload": true,
+      "multi_gpu": "device-map",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows", "macos"], "architectures": ["x86_64", "arm64"], "manufacturers": null },
+        { "id": "cuda", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA"] },
+        { "id": "rocm", "level": "native", "os": ["linux"], "architectures": ["x86_64"], "manufacturers": ["AMD"] },
+        { "id": "mps", "level": "experimental", "os": ["macos"], "architectures": ["arm64"], "manufacturers": ["Apple"] }
+      ],
+      "limitations": [
+        "AWQ and GPTQ checkpoints need their quantization kernels, which are primarily CUDA builds.",
+        "Never enable trust_remote_code for an unreviewed repository."
+      ]
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM",
+      "source": "https://docs.vllm.ai/en/latest/getting_started/installation/",
+      "formats": ["Safetensors", "AWQ", "GPTQ"],
+      "estimator": "preallocating-server",
+      "gpu_memory_fraction": 0.9,
+      "cpu_offload": false,
+      "multi_gpu": "tensor-parallel",
+      "backends": [
+        { "id": "cuda", "level": "native", "os": ["linux"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA"] },
+        { "id": "rocm", "level": "native", "os": ["linux"], "architectures": ["x86_64"], "manufacturers": ["AMD"] },
+        { "id": "cpu", "level": "experimental", "os": ["linux"], "architectures": ["x86_64", "arm64"], "manufacturers": null }
+      ],
+      "limitations": [
+        "Pre-allocates a fixed fraction of each GPU (default 0.9) for weights, activations and KV cache.",
+        "Tensor parallelism needs the attention-head count to divide evenly across GPUs and is planned with equal per-GPU shares."
+      ]
+    },
+    {
+      "id": "sglang",
+      "name": "SGLang",
+      "source": "https://docs.sglang.ai/start/install.html",
+      "formats": ["Safetensors", "AWQ", "GPTQ"],
+      "estimator": "preallocating-server",
+      "gpu_memory_fraction": 0.88,
+      "cpu_offload": false,
+      "multi_gpu": "tensor-parallel",
+      "backends": [
+        { "id": "cuda", "level": "native", "os": ["linux"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA"] },
+        { "id": "rocm", "level": "native", "os": ["linux"], "architectures": ["x86_64"], "manufacturers": ["AMD"] }
+      ],
+      "limitations": ["Static memory fraction is planned at 0.88; actual defaults depend on version and GPU size."]
+    },
+    {
+      "id": "exllamav2",
+      "name": "ExLlamaV2",
+      "source": "https://github.com/turboderp-org/exllamav2",
+      "formats": ["EXL2", "GPTQ"],
+      "estimator": "gpu-resident",
+      "cpu_offload": false,
+      "multi_gpu": "manual-split",
+      "backends": [
+        { "id": "cuda", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["NVIDIA"] },
+        { "id": "rocm", "level": "community", "os": ["linux"], "architectures": ["x86_64"], "manufacturers": ["AMD"] }
+      ],
+      "limitations": ["GPU-only inference; weights and cache must be resident in VRAM."]
+    },
+    {
+      "id": "onnxruntime-genai",
+      "name": "ONNX Runtime GenAI",
+      "source": "https://onnxruntime.ai/docs/genai/",
+      "formats": ["ONNX"],
+      "estimator": null,
+      "cpu_offload": false,
+      "multi_gpu": "none",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows", "macos"], "architectures": ["x86_64", "arm64"], "manufacturers": null },
+        { "id": "cuda", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["NVIDIA"] },
+        { "id": "directml", "level": "native", "os": ["windows"], "architectures": ["x86_64", "arm64"], "manufacturers": ["NVIDIA", "AMD", "Intel", "Qualcomm"] }
+      ],
+      "limitations": ["No validated memory estimator; ONNX exports vary by graph and execution provider. Results are Insufficient evidence."]
+    },
+    {
+      "id": "openvino",
+      "name": "OpenVINO GenAI",
+      "source": "https://docs.openvino.ai/2025/openvino-workflow-generative.html",
+      "formats": ["OpenVINO"],
+      "estimator": null,
+      "cpu_offload": false,
+      "multi_gpu": "none",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": null },
+        { "id": "intel-gpu", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["Intel"] },
+        { "id": "npu", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["Intel"] }
+      ],
+      "limitations": ["Requires OpenVINO IR conversions. No validated memory estimator; results are Insufficient evidence."]
+    },
+    {
+      "id": "diffusers",
+      "name": "Diffusers",
+      "source": "https://huggingface.co/docs/diffusers/installation",
+      "formats": ["Safetensors"],
+      "estimator": null,
+      "cpu_offload": true,
+      "multi_gpu": "none",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["linux", "windows", "macos"], "architectures": ["x86_64", "arm64"], "manufacturers": null },
+        { "id": "cuda", "level": "native", "os": ["linux", "windows"], "architectures": ["x86_64"], "manufacturers": ["NVIDIA"] },
+        { "id": "mps", "level": "experimental", "os": ["macos"], "architectures": ["arm64"], "manufacturers": ["Apple"] }
+      ],
+      "limitations": ["Image and video pipelines need workload-specific estimators (resolution, steps, encoders). Text-generation formulas are never applied."]
     }
-  ],
-  "multi_gpu_source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md",
-  "limitations": [
-    "Support is build- and driver-dependent. Users must confirm that their backend lists the intended devices.",
-    "Estimator coverage is narrower than runtime architecture support. Unsupported model types return Unknown.",
-    "No measured tokens-per-second database is currently available."
   ]
 }

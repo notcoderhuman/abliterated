@@ -8,6 +8,8 @@ type Component = {
   ram_gib: { value: number | null };
   vram_gib: { value: number | null };
   unified_memory: boolean;
+  gpu_count?: number;
+  gpu_id?: string | null;
 };
 
 export function updateProfile<K extends keyof Profile>(
@@ -49,6 +51,29 @@ export function selectComponent(
     backendConfirmed: false,
     multiGpuConfirmed: false,
   };
+  if (component.kind === "cloud") {
+    const count = component.gpu_count ?? 0;
+    const vram = component.vram_gib.value;
+    const manufacturer = "NVIDIA";
+    return {
+      ...next,
+      cpuId: component.id,
+      os: "linux",
+      cpuArchitecture: "x86_64",
+      mode: "dedicated",
+      backend: "cuda",
+      ramGiB: component.ram_gib.value ?? profile.ramGiB,
+      // Each accelerator is a separate memory pool; never one summed device.
+      gpus:
+        vram === null || count < 1
+          ? []
+          : Array.from({ length: count }, () => ({
+              id: component.gpu_id ?? undefined,
+              manufacturer,
+              vramGiB: vram,
+            })),
+    };
+  }
   if (component.kind === "gpu") {
     return {
       ...next,

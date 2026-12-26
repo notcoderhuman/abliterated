@@ -8,7 +8,11 @@ class HardwareDataTests(unittest.TestCase):
         records = read('data/hardware/components.json')
         self.assertEqual(len({r['id'] for r in records}), len(records))
         for r in records:
-            self.assertIn(urlparse(r['source']).hostname, ['www.nvidia.com', 'docs.nvidia.com', 'www.amd.com', 'www.intel.com', 'www.apple.com', 'www.raspberrypi.com'])
+            self.assertIn(urlparse(r['source']).hostname, [
+                'www.nvidia.com', 'docs.nvidia.com', 'www.amd.com', 'www.intel.com', 'www.apple.com',
+                'www.raspberrypi.com', 'www.qualcomm.com', 'aws.amazon.com', 'cloud.google.com'])
+            self.assertRegex(r['checked_at'], r'^\d{4}-\d{2}-\d{2}$')
+            self.assertIn('source_check', r)
             for field in ['ram_gib', 'vram_gib']:
                 f = r[field]
                 if f['value'] is not None:
@@ -21,6 +25,45 @@ class HardwareDataTests(unittest.TestCase):
         self.assertEqual(hw['rtx-4090']['vram_gib']['value'], 24)
         self.assertEqual(hw['rtx-4090-laptop']['vram_gib']['value'], 16)
         self.assertNotEqual(hw['rtx-4090']['variant'], hw['rtx-4090-laptop']['variant'])
+
+    def test_published_bandwidth_was_found_on_its_source(self):
+        for r in read('data/hardware/components.json'):
+            check = r['source_check']
+            if r['bandwidth_gbps']['value'] is not None and check.get('http_status') is not None:
+                self.assertIn('bandwidth_gbps', check['confirmed'], r['id'])
+            if 'vram_gib' in check['unconfirmed'] or 'ram_gib' in check['unconfirmed']:
+                self.assertTrue(check['manual_review_required'], r['id'])
+
+    def test_laptop_variants_carry_no_shared_performance_numbers(self):
+        hw = {r['id']: r for r in read('data/hardware/components.json')}
+        for r in hw.values():
+            if r['variant'] == 'laptop' and r['kind'] == 'gpu':
+                self.assertIsNone(r['bandwidth_gbps']['value'], r['id'])
+                self.assertTrue(any('OEM' in n for n in r['notes']), r['id'])
+        self.assertEqual(hw['rtx-3050-laptop-6']['variant'], 'laptop')
+        self.assertEqual(hw['rtx-3050-8']['variant'], 'desktop')
+
+    def test_cloud_instances_keep_separate_accelerators(self):
+        for r in read('data/hardware/components.json'):
+            if r['kind'] == 'cloud':
+                self.assertGreaterEqual(r['gpu_count'], 1)
+                self.assertTrue(any('not pooled' in n for n in r['notes']))
+
+    def test_coverage_spans_required_platforms(self):
+        records = read('data/hardware/components.json')
+        makers = {r['manufacturer'] for r in records}
+        self.assertTrue({'NVIDIA', 'AMD', 'Intel', 'Apple', 'Qualcomm'} <= makers)
+        variants = {r['variant'] for r in records}
+        self.assertTrue({'desktop', 'laptop', 'workstation', 'datacenter', 'unified', 'cloud', 'mobile'} <= variants)
+
+    def test_runtime_matrix_is_sourced(self):
+        matrix = read('data/hardware/runtime-matrix.json')
+        ids = {r['id'] for r in matrix['runtimes']}
+        self.assertTrue({'llama.cpp', 'ollama', 'lm-studio', 'mlx', 'transformers', 'vllm', 'sglang', 'exllamav2'} <= ids)
+        for runtime in matrix['runtimes']:
+            self.assertTrue(runtime['source'].startswith('https://'))
+            for backend in runtime['backends']:
+                self.assertIn(backend['level'], {'native', 'experimental', 'community'})
 
     def test_unified_memory_is_not_dedicated_vram(self):
         for r in read('data/hardware/components.json'):

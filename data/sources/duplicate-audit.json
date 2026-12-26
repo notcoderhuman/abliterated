@@ -122,9 +122,192 @@
       "cbwwww/mlabonne_Qwen3-8B-abliterated-GGUF:mlabonne_Qwen3-8B-abliterated-bf16.gguf"
     ],
     [
+      "1aihk/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "91chenxs/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "AAlleexxaannddrr/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "Dorotheou/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "Kakelaka/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "KilomAkel/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "Leeresmoky/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "Lexusblack/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "Lysuichert/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "RostislavG/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "S7351CUN/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "STEYKHOLME/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "Tbdsf/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "Yuri87/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "bakosh/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "facelessghost1/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "gsting/Qwen3.5-35B-A3B-abliterated:weights",
+      "harimuliawan999/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "huskyauto/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "jefferyclements/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "karewink/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "khaduyen1993/qwen3.5-35B-full:weights",
+      "lhca521/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "poth7/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "qturtle/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "saldamen/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "vodkasn/Huihui-Qwen3.5-35B-A3B-abliterated:weights",
+      "votal-ai/Qwen3.5-35B-A3B-abliterated:weights"
+    ],
+    [
+      "9gwspitfire/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "Amariturner/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "Bagaee/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "Creat3/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "Daniil228hdchh/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "GENNKANN/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "Nezzzik/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "Sigma-digma/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "adie123/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "kepom/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "moksurky/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated_MOK:weights",
+      "rbinrs/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "tombev/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
+      "zihuiliu7737/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights"
+    ],
+    [
+      "A7J1-1BxH/Huihui-Qwen3.8-27B-abliterated:weights",
+      "Andronovo/Huihui-Qwen3.8-27B-abliterated:weights",
+      "Asger365/Huihui-Qwen3.8-27B-abliterated:weights",
+      "Fox12x/Huihui-Qwen3.8-27B-abliterated:weights",
+      "Huntfat/Huihui-Qwen3.8-27B-abliterated-huntfat:weights",
+      "JuggaHO/Huihui-Qwen3.8-27B-abliterated:weights",
+      "KAHATbEK/Huihui-Qwen3.8-27B-abliterated:weights",
+      "Rasist228/Huihui-Qwen3.8-27B-abliterated:weights",
+      "RyiahAzure/Huihui-Qwen3.8-27B-abliterated:weights",
+      "SSSSEEEEDDDD/Huihui-Qwen3.8-27B-abliterated:weights",
+      "SamtyBlunk/Huihui-Qwen3.8-27B-abliterated:weights",
+      "basti67/Huihui-Qwen3.8-27B-abliterated:weights",
+      "bluepeople/Huihui-Qwen3.8-27B-abliterated:weights",
+      "canelasl/Huihui-Qwen3.8-27B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.8-27B-abliterated:weights",
+      "jjmm/Qwen3.8-27B-abliterated:weights",
+      "mrnofilter718/Huihui-Qwen3.8-27B-abliterated:weights",
+      "rax4901/Huihui-Qwen3.8-27B-abliterated:weights",
+      "rudrabyai/Huihui-Qwen3.8-27B-abliterated:weights",
+      "skp24/qwen-38-27b-surgery-patient:weights",
+      "thehackersbrain/Qwen3.8-27B-abliterated:weights",
+      "tryit301236/Huihui-Qwen3.8-27B-abliterated:weights"
+    ],
+    [
       "AI-conn/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-Q4_K_M.gguf",
       "marafx2007/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-Q4_K_M.gguf",
       "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-Q4_K_M.gguf"
+    ],
+    [
+      "AIMONGER12/Huihui-Ornith-1.5-9B-abliterated:weights",
+      "huihui-ai/Huihui-Ornith-1.5-9B-abliterated:weights"
+    ],
+    [
+      "Abess/gemma-4-E2B-it-uncensored:weights",
+      "Ishowbackup/gemma-4-E2B-it-uncensored:weights",
+      "TrevorJS/gemma-4-E2B-it-uncensored:weights",
+      "benbird316/gemma-4-E2B-it-uncensored:weights",
+      "cyrilgiordano83/gemma-4-E2B-it-uncensored:weights",
+      "lessans/gemma-4-E2B-it-uncensored:weights"
+    ],
+    [
+      "Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated:weights",
+      "td-builder/Qwen2.5-Coder-14B-Instruct:weights"
+    ],
+    [
+      "AgentAnon/gemma-4-12B-it-uncensored:weights",
+      "Iambackup/gemma-4-12B-it-uncensored:weights",
+      "Ishowbackup/gemma-4-12B-it-uncensored:weights",
+      "Justbackup/gemma-4-12B-it-uncensored:weights",
+      "TrevorJS/gemma-4-12B-it-uncensored:weights",
+      "laladream/gemma-4-12B-it-uncensored:weights"
+    ],
+    [
+      "AgentAnon/gemma-4-E4B-it-uncensored:weights",
+      "Ishowbackup/gemma-4-E4B-it-uncensored:weights",
+      "TrevorJS/gemma-4-E4B-it-uncensored:weights",
+      "lessans/gemma-4-E4B-it-uncensored:weights",
+      "liham86/gemma-4-E4B-it-uncensored:weights",
+      "senjiangchen/gemma-4-E4B-it-uncensored:weights"
+    ],
+    [
+      "Akemi71/Huihui-Qwen3.5-27B-abliterated:weights",
+      "LonelyBoy7th/Huihui-Qwen3.5-27B-abliterated:weights",
+      "Shavkatbek0/Huihui-Qwen3.5-27B-abliterated:weights",
+      "Sjsvevdjsu/Huihui-Qwen3.5-27B-abliterated:weights",
+      "Spikejester/blitty:weights",
+      "bakosh/Huihui-Qwen3.5-27B-abliterated:weights",
+      "gsting/Qwen3.5-27B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.5-27B-abliterated:weights",
+      "jinghun/Huihui-Qwen3.5-27B-abliterated:weights",
+      "xannie1/Huihui-Qwen3.5-27B-abliterated:weights"
+    ],
+    [
+      "Allenye888/gemma-4-26B-A4B-it-uncensored:weights",
+      "FORNAX20/gemma-4-26B-A4B-it-uncensored:weights",
+      "Ishowbackup/gemma-4-26B-A4B-it-uncensored:weights",
+      "TrevorJS/gemma-4-26B-A4B-it-uncensored:weights",
+      "claymorecrystal/gemma-4-26B-A4B-it-uncensored:weights",
+      "erunda337/gemma-4-26B-A4B-it-uncensored:weights",
+      "lessans/gemma-4-26B-A4B-it-uncensored:weights",
+      "sitten1/gemma-4-26B-A4B-it-uncensored:weights"
+    ],
+    [
+      "Amariturner/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated:weights"
+    ],
+    [
+      "Andronovo/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
+      "HFCK99/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
+      "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
+      "liruilong/cyberstrike-offsec-35b-tooluse:weights"
+    ],
+    [
+      "Andronovo/Huihui-CyberStrike-OffSec-35B-abliterated:weights-sharded",
+      "HFCK99/Huihui-CyberStrike-OffSec-35B-abliterated:weights-sharded",
+      "TechnoBaptist/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
+      "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated:weights-sharded",
+      "liruilong/cyberstrike-offsec-35b-tooluse:weights-sharded"
+    ],
+    [
+      "ArliAI/GLM-4.6-Derestricted-v3:weights",
+      "ClonedGizzards/GLM-4.6-Derestricted-v3:weights",
+      "Cultxre/GLM-4.6-Derestricted-v3:weights",
+      "Fearthewookie/GLM-4.6-Derestricted-v3:weights",
+      "Ryan23433333333/GLM-4.6-Derestricted-v3:weights",
+      "c0lorless/GLM-4.6-Derestricted-v3:weights",
+      "pritz07/GLM-4.6-Derestricted-v3:weights",
+      "shloppenheimer/GLM-4.6-Derestricted-v3:weights",
+      "tactBagel/GLM-4.6-Derestricted-v3:weights",
+      "tiobrown59/GLM-4.6-Derestricted-v3:weights",
+      "tysmek459/GLM-4.6-Derestricted-v3:weights"
+    ],
+    [
+      "ArliAI/GLM-4.6-Derestricted-v3:weights-sharded",
+      "ClonedGizzards/GLM-4.6-Derestricted-v3:weights-sharded",
+      "Cultxre/GLM-4.6-Derestricted-v3:weights-sharded",
+      "Fearthewookie/GLM-4.6-Derestricted-v3:weights-sharded",
+      "Ryan23433333333/GLM-4.6-Derestricted-v3:weights-sharded",
+      "c0lorless/GLM-4.6-Derestricted-v3:weights-sharded",
+      "pritz07/GLM-4.6-Derestricted-v3:weights-sharded",
+      "shloppenheimer/GLM-4.6-Derestricted-v3:weights-sharded",
+      "tactBagel/GLM-4.6-Derestricted-v3:weights-sharded",
+      "tiobrown59/GLM-4.6-Derestricted-v3:weights-sharded",
+      "tysmek459/GLM-4.6-Derestricted-v3:weights-sharded"
+    ],
+    [
+      "AvaSiG/qwen35-9b-ablit:weights",
+      "KUN4A/Qwen3.5-9B:weights",
+      "envyvan/Huihui-Qwen3.5-9B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.5-9B-abliterated:weights",
+      "mythicalsnake/Huihui-Qwen3.5-9B-abliterated:weights",
+      "winnerbot20/Huihui-Qwen3.5-9B-abliterated:weights",
+      "ykf1997/Huihui-Qwen3.5-9B-abliterated:weights"
+    ],
+    [
+      "Babsie/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated:weights",
+      "SicariusSicariiStuff/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated:weights"
     ],
     [
       "BenevolenceMessiah/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q8_0.gguf",
@@ -137,12 +320,179 @@
       "JASONWORLD/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q8_0-GGUF:deepseek-r1-distill-qwen-7b-abliterated-v2-q8_0.gguf"
     ],
     [
+      "Benholl94/Llama-3.2-3B-Instruct-abliterated:weights",
+      "BlackHillsInformationSecurity/Llama-3.2-3B-Instruct-abliterated:weights",
+      "Just-S-Rod/Lumina:weights",
+      "OehmJoa/Llama-3.2-3B-Instruct-abliterated:weights",
+      "Xd-107221098/Llama-3.2-3B-Instruct-abliterated:weights",
+      "huihui-ai/Llama-3.2-3B-Instruct-abliterated:weights"
+    ],
+    [
+      "Bluerosesbutterfly/Huihui-Qwen3-4B-abliterated-v2:weights",
+      "huihui-ai/Huihui-Qwen3-4B-abliterated-v2:weights"
+    ],
+    [
+      "CCSSNE/Qwen3.6-35B-A3B-Abliterated-Heretic-BF16:weights",
+      "Youssofal/Qwen3.6-35B-A3B-Abliterated-Heretic-BF16:weights"
+    ],
+    [
+      "Chompa1422/Qwen3.5-122B-A10B-abliterated:weights",
+      "spinochenza/Qwen3.5-122B-A10B-abliterated:weights"
+    ],
+    [
       "ColinLeveneur/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF:huihui-qwen3-8b-abliterated-v2-q4_k_m.gguf",
       "Medvedko/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF:huihui-qwen3-8b-abliterated-v2-q4_k_m.gguf"
     ],
     [
+      "DJKXJH/Huihui-Qwen3-VL-8B-Instruct-abliterated:weights",
+      "DollasAndSpence/Huihui-Qwen3-VL-8B-Instruct-abliterated:weights",
+      "KLATY/Huihui-Qwen3-VL-8B-Instruct-abliterated:weights",
+      "ScottzillaSystems/Huihui-Qwen3-VL-8B-Instruct-abliterated:weights",
+      "Semdo/Huihui-Qwen3-VL-8B-Instruct-abliterated:weights",
+      "draganjankovic1975/Huihui-Qwen3-VL-8B-Instruct-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3-VL-8B-Instruct-abliterated:weights",
+      "numadream/Qwen3-VL-8B-Instruct-abliterated-vllm-fix:weights"
+    ],
+    [
+      "DSHUYI/Huihui-Qwen3-8B-abliterated-v2:weights",
+      "Shizaaa-3434/Huihui-Qwen3-8B-abliterated-v2:weights",
+      "huihui-ai/Huihui-Qwen3-8B-abliterated-v2:weights",
+      "misterj1/Huihui-Qwen3-8B-abliterated-v2:weights",
+      "mlgawd/qwen_2_abl_v2:weights",
+      "td-builder/Qwen3-8B:weights"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q5_1.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q5_1.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q5_1.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q5_1.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q5_1.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q8_0.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q8_0.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q8_0.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q8_0.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODE-DI-Uncensored-Q8_0.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-IQ4_NL.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-IQ4_NL.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-IQ4_NL.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-IQ4_NL.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-IQ4_NL.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-Q5_1.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-Q5_1.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-Q5_1.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-Q5_1.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus-Uncensored-Q5_1.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus16-Uncensored-IQ4_NL.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus16-Uncensored-IQ4_NL.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus16-Uncensored-IQ4_NL.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus16-Uncensored-IQ4_NL.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-CODEPlus16-Uncensored-IQ4_NL.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-5-TRI-Uncensored-Q8_0.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-5-TRI-Uncensored-Q8_0.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-5-TRI-Uncensored-Q8_0.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-5-TRI-Uncensored-Q8_0.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-5-TRI-Uncensored-Q8_0.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-IQ4_NL.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-IQ4_NL.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-IQ4_NL.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-IQ4_NL.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-IQ4_NL.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q5_1.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q5_1.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q5_1.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q5_1.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q5_1.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q8_0.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q8_0.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q8_0.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q8_0.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-CODE-TRI-Uncensored-Q8_0.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q5_1.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q5_1.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q5_1.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q5_1.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q5_1.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q8_0.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q8_0.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q8_0.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q8_0.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRR-DI-Uncensored-Q8_0.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRRPlus-Uncensored-IQ4_NL.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRRPlus-Uncensored-IQ4_NL.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRRPlus-Uncensored-IQ4_NL.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRRPlus-Uncensored-IQ4_NL.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-HRRPlus-Uncensored-IQ4_NL.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-IQ4_NL.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-IQ4_NL.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-IQ4_NL.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-IQ4_NL.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-IQ4_NL.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-Q5_1.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-Q5_1.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-Q5_1.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-Q5_1.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEO-Uncensored2-Q5_1.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-IQ4_NL.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-IQ4_NL.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-IQ4_NL.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-IQ4_NL.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-IQ4_NL.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q5_1.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q5_1.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q5_1.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q5_1.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q5_1.gguf"
+    ],
+    [
+      "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q8_0.gguf",
+      "DzikuPL/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q8_0.gguf",
+      "ManuelZnnmc/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q8_0.gguf",
+      "andyvoron/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q8_0.gguf",
+      "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q8_0.gguf"
+    ],
+    [
       "Dodgy420/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q6_K-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q6_k.gguf",
       "mpkmkk/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q6_K-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q6_k.gguf"
+    ],
+    [
+      "Dorotheou/Huihui-Qwen3.6-35B-A3B-abliterated:weights",
+      "GloriaWang23/h3-vlm-qwen36-35b-a3b-abl:weights",
+      "carroll0202/Huihui-Qwen3.6-35B-A3B-abliterated:weights",
+      "gsting/Qwen3.6-35B-A3B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated:weights",
+      "jjmm/Qwen3.6-35B-A3B-abliterated:weights",
+      "jpruiz114/Huihui-Qwen3.6-35B-A3B-abliterated:weights",
+      "spinochenza/Huihui-Qwen3.6-35B-A3B-abliterated:weights"
     ],
     [
       "Dzluck/Qwen3-1.7B-abliterated-GGUF:qwen3-1.7b-abliterated-q4_k_m.gguf",
@@ -151,6 +501,64 @@
     [
       "Eskandalo332377/Meta-Llama-3-8B-Instruct-abliterated-v3-Q4_K_M-GGUF:meta-llama-3-8b-instruct-abliterated-v3-q4_k_m.gguf",
       "SkyNotion/Meta-Llama-3-8B-Instruct-abliterated-v3-Q4_K_M-GGUF:meta-llama-3-8b-instruct-abliterated-v3-q4_k_m.gguf"
+    ],
+    [
+      "Floppydog/DeepSeek-R1-Distill-Qwen-14B-abliterated:weights",
+      "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated:weights"
+    ],
+    [
+      "GRC223/Qwen2.5-VL-7B-Instruct-heretic:weights",
+      "coder3101/Qwen2.5-VL-7B-Instruct-heretic:weights"
+    ],
+    [
+      "GabriellSaid/GLM-5-abliterated:weights",
+      "Trilogix1/GLM-5-abliterated:weights",
+      "kepom/GLM-5-abliterated:weights",
+      "lhca521/GLM-5-abliterated:weights",
+      "rbinrs/GLM-5-abliterated:weights",
+      "skyblanket/GLM-5-abliterated:weights"
+    ],
+    [
+      "Gregerious/Huihui-Qwen4-35B-A3B-abliterated:weights",
+      "Kakwhfhe/Huihui-Qwen4-35B-A3B-abliterated:weights",
+      "arapov/qwen4-35b-a3b-base:weights",
+      "bas1212/Huihui-Qwen4-35B-A3B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated:weights",
+      "jjmm/Qwen4-35B-A3B-abliterated:weights",
+      "pitcany/Huihui-Qwen4-35B-A3B-abliterated:weights"
+    ],
+    [
+      "Greytechai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2:weights",
+      "LiXiaoyi/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2:weights",
+      "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2:weights",
+      "jjmm/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2:weights"
+    ],
+    [
+      "Gustavogusto/Huihui-Qwen3-VL-4B-Instruct-abliterated:weights",
+      "PrpEndo/ablite:weights",
+      "Q1459299387/Huihui-Qwen3-VL-4B-Instruct-abliterated:weights",
+      "Yizusensei/Huihui-Qwen3-VL-4B-Instruct-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated:weights",
+      "lii1314520/Huihui-Qwen3-VL-4B-Instruct-abliterated:weights"
+    ],
+    [
+      "HFCK99/Huihui-Qwen3.8-27B-abliterated:weights",
+      "Liquid05/Huihui-Qwen3.8-27B-abliterated:weights",
+      "spinochenza/Huihui-Qwen3.8-27B-abliterated:weights",
+      "thehackersbrain/Huihui-Qwen3.8-27B-abliterated:weights"
+    ],
+    [
+      "Hatsunama/Huihui-Qwen3.6-27B-abliterated:weights",
+      "ScottzillaSystems/Huihui-Qwen3.6-27B-abliterated:weights",
+      "gsting/Qwen3.6-27B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.6-27B-abliterated:weights",
+      "spinochenza/Huihui-Qwen3.6-27B-abliterated:weights",
+      "xxfj25466/Huihui-Qwen3.6-27B-abliterated:weights"
+    ],
+    [
+      "HifiHu/Ministral-3-14B-abliterated:weights",
+      "jenerallee78/Ministral-3-14B-abliterated:weights",
+      "timfromhcs/Ministral-3-14B-abliterated:weights"
     ],
     [
       "Iambackup/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q6_K.gguf",
@@ -239,9 +647,156 @@
       "mradermacher/Phi-3-mini-128k-instruct-abliterated-v3-GGUF:Phi-3-mini-128k-instruct-abliterated-v3.f16.gguf"
     ],
     [
+      "Iambackup/QwQ-32B-abliterated:weights",
+      "huihui-ai/QwQ-32B-abliterated:weights"
+    ],
+    [
+      "Ishowbackup/gemma-4-31B-it-uncensored:weights",
+      "Justbackup/gemma-4-31B-it-uncensored:weights",
+      "TrevorJS/gemma-4-31B-it-uncensored:weights",
+      "lessans/gemma-4-31B-it-uncensored:weights",
+      "zebralines/gemma-4-31B-it-uncensored:weights"
+    ],
+    [
       "JASONWORLD/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4_K_M-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q4_k_m.gguf",
       "asa123ss/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4_K_M-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q4_k_m.gguf",
       "mpkmkk/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q4_K_M-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q4_k_m.gguf"
+    ],
+    [
+      "Justanotherdayhereintheworld/gemma-3-4b-it-abliterated-v2:weights",
+      "mlabonne/gemma-3-4b-it-abliterated-v2:weights"
+    ],
+    [
+      "Justbackup/Llama-3.3-8B-Instruct-128K_Abliterated:weights",
+      "SicariusSicariiStuff/Llama-3.3-8B-Instruct-128K_Abliterated:weights",
+      "szrun2234/Llama-3.3-8B-Instruct-128K_Abliterated:weights"
+    ],
+    [
+      "Justbackup/gemma-3-12b-it-abliterated:weights",
+      "fwwrsd/mlabonne-gemma-3-12b-abliterated:weights",
+      "mlabonne/gemma-3-12b-it-abliterated:weights"
+    ],
+    [
+      "Justbackup/gemma-3-4b-it-abliterated:weights",
+      "mlabonne/gemma-3-4b-it-abliterated:weights"
+    ],
+    [
+      "KKKKKK1508777/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
+      "MyRayy/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
+      "Newbieprompter1990/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
+      "estmo4/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
+      "ffygguuhg/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
+      "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights"
+    ],
+    [
+      "KimiRio/Huihui-Kimi-Linear-REAP-35B-A3B-Instruct-abliterated:weights",
+      "spinochenza/Huihui-Kimi-Linear-REAP-35B-A3B-Instruct-abliterated:weights"
+    ],
+    [
+      "LaniakeaPH/Meta-Llama-3.1-8B-Instruct-abliterated:weights",
+      "mdcreativeagent/Meta-Llama-3.1-8B-Instruct-abliterated:weights",
+      "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated:weights",
+      "patryczek/Meta-Llama-3.1-8B-Instruct-abliterated:weights"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ1_M.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ1_M.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ1_S.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ1_S.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_M.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_M.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_S.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_S.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_XS.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_XS.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_XXS.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ2_XXS.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_M.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_M.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_S.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_S.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_XS.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_XS.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_XXS.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ3_XXS.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ4_NL.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ4_NL.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ4_XS.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-IQ4_XS.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q2_K.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q2_K.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q2_K_S.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q2_K_S.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q3_K_L.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q3_K_L.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q3_K_M.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q3_K_M.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q3_K_S.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q3_K_S.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_0.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_0.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_1.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_1.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_K_M.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_K_M.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_K_S.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q4_K_S.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q5_K_M.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q5_K_M.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q5_K_S.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q5_K_S.gguf"
+    ],
+    [
+      "Lexum-J/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q6_K.gguf",
+      "mradermacher/Qwen3.5-0.8B-Abliterated-V2-i1-GGUF:Qwen3.5-0.8B-Abliterated-V2.i1-Q6_K.gguf"
+    ],
+    [
+      "LueCipherx13x/Qwen-3-VL-8B-Instruct-heretic:weights",
+      "heretic-org/Qwen-3-VL-8B-Instruct-heretic:weights"
     ],
     [
       "MANURL/Huihui-Qwen3-8B-abliterated-v2-GGUF:Huihui-Qwen3-8B-abliterated-v2.IQ4_XS.gguf",
@@ -308,6 +863,27 @@
       "greellow343/Huihui-Qwen3-8B-abliterated-v2-Q8_0-GGUF:huihui-qwen3-8b-abliterated-v2-q8_0.gguf"
     ],
     [
+      "Meta-muse/Muse-Glimmer-30B-uncensored:weights",
+      "TrevorJS/Muse-Glimmer-30B-uncensored:weights",
+      "mdcreativeagent/Muse-Glimmer-30B-uncensored:weights"
+    ],
+    [
+      "Mitroshenkov87/meais-huihui-qwen3-4b-instruct-2507-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated:weights"
+    ],
+    [
+      "Muhammadreza/alduin-4b-it-base:weights",
+      "mdamir97/alduin-4b-it-base:weights"
+    ],
+    [
+      "Oxte-Pech1/Daredevil-8B-abliterated:weights",
+      "mlabonne/Daredevil-8B-abliterated:weights"
+    ],
+    [
+      "PanditadaBonita/Qwen-3-VL-2B-Instruct-heretic:weights",
+      "heretic-org/Qwen-3-VL-2B-Instruct-heretic:weights"
+    ],
+    [
       "Pavelonia/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.IQ4_XS.gguf",
       "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.IQ4_XS.gguf"
     ],
@@ -352,9 +928,24 @@
       "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.Q8_0.gguf"
     ],
     [
+      "Petrony/Huihui-gemma-4-12B-agentic-fable5-abliterated:weights",
+      "huihui-ai/Huihui-gemma-4-12B-agentic-fable5-abliterated:weights",
+      "lLYryc/Huihui-gemma-4-12B-agentic-fable5-abliterated:weights"
+    ],
+    [
+      "Qwester1488228/Huihui-Qwen3.5-2B-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.5-2B-abliterated:weights",
+      "xy1-0/Huihui-Qwen3.5-2B-abliterated:weights",
+      "ziffir/Huihui-Qwen3.5-2B-abliterated:weights"
+    ],
+    [
       "Rasist228/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF:qwen2.5-7b-instruct-abliterated-v2-q4_k_m.gguf",
       "appppps/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF:qwen2.5-7b-instruct-abliterated-v2-q4_k_m.gguf",
       "lumen-models/Qwen2.5-7B-Instruct-abliterated-v2-Q4_K_M-GGUF:qwen2.5-7b-instruct-abliterated-v2-q4_k_m.gguf"
+    ],
+    [
+      "Rean1m/Huihui-gemma-3n-E4B-it-abliterated:weights",
+      "huihui-ai/Huihui-gemma-3n-E4B-it-abliterated:weights"
     ],
     [
       "ResetCode/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF:deepseek-r1-distill-qwen-7b-abliterated-v2-q4_k_m.gguf",
@@ -362,12 +953,249 @@
       "zyoNoob/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q4_K_M-GGUF:deepseek-r1-distill-qwen-7b-abliterated-v2-q4_k_m.gguf"
     ],
     [
+      "Riday123/Qwen3-4B-Instruct-2507-heretic:weights",
+      "daydreamwarrior/Qwen3-4B-Instruct-2507-heretic-Duplicate:weights",
+      "heretic-org/Qwen3-4B-Instruct-2507-heretic:weights",
+      "rayss868123/Qwen3-4B-Instruct-2507-heretic:weights"
+    ],
+    [
       "RiggityWrckd/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q8_0-GGUF:huihui-qwen3-30b-a3b-instruct-2507-abliterated-q8_0.gguf",
       "therummage/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q8_0-GGUF:huihui-qwen3-30b-a3b-instruct-2507-abliterated-q8_0.gguf"
     ],
     [
+      "RimeRS/Huihui-MiroThinker-v1.5-30B-abliterated:weights",
+      "spinochenza/Huihui-MiroThinker-v1.5-30B-abliterated:weights"
+    ],
+    [
+      "Sabomako/gemma-4-31B-it-heretic:weights",
+      "aoleg/gemma-4-31B-it-heretic-ORBA:weights"
+    ],
+    [
+      "ScottzillaSystems/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated:weights",
+      "lxstudio/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated:weights"
+    ],
+    [
+      "ScottzillaSystems/Huihui-Qwen3.5-9B-Claude-4.6-Opus-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3.5-9B-Claude-4.6-Opus-abliterated:weights"
+    ],
+    [
+      "SergiusFlavius/Qwen3-VL-4B-Instruct-heretic:weights",
+      "abergzzzzz/Qwen3-VL-4B-Instruct-heretic:weights"
+    ],
+    [
+      "Shifusen/Qwen3.5-122B-A10B-abliterated-FP8:weights",
+      "fp-magos/Qwen3.5-122B-A10B-abliterated-FP8:weights",
+      "gsting/Qwen3.5-122B-A10B-abliterated-FP8:weights"
+    ],
+    [
+      "SicariusSicariiStuff/Impish_LLAMA_4B_Abliterated:weights",
+      "nguyenthilaitrieulong/Impish_LLAMA_4B_Abliterated:weights"
+    ],
+    [
+      "SolsticeAI/Nanbeige4.3-33B-Unlocked-Uncensored-Heretic:weights",
+      "SolsticeAI/Nanbeige4.3-33B-Unlocked-Uncensored:weights"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ1_M.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ1_M.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_M.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_M.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_S.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_S.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_XS.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_XS.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_XXS.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ2_XXS.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ3_M/ArliAI_GLM-4.5-Air-Derestricted-IQ3_M.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ3_M/ArliAI_GLM-4.5-Air-Derestricted-IQ3_M.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ3_XS/ArliAI_GLM-4.5-Air-Derestricted-IQ3_XS.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ3_XS/ArliAI_GLM-4.5-Air-Derestricted-IQ3_XS.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ3_XXS/ArliAI_GLM-4.5-Air-Derestricted-IQ3_XXS.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ3_XXS/ArliAI_GLM-4.5-Air-Derestricted-IQ3_XXS.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ4_NL/ArliAI_GLM-4.5-Air-Derestricted-IQ4_NL.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ4_NL/ArliAI_GLM-4.5-Air-Derestricted-IQ4_NL.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ4_XS/ArliAI_GLM-4.5-Air-Derestricted-IQ4_XS.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-IQ4_XS/ArliAI_GLM-4.5-Air-Derestricted-IQ4_XS.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q2_K.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q2_K.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q2_K_L.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q2_K_L.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_L/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_L.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_L/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_L.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_M/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_M.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_M/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_M.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_S/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_S.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_S/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_S.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_XL/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_XL.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q3_K_XL/ArliAI_GLM-4.5-Air-Derestricted-Q3_K_XL.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_0/ArliAI_GLM-4.5-Air-Derestricted-Q4_0.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_0/ArliAI_GLM-4.5-Air-Derestricted-Q4_0.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_1/ArliAI_GLM-4.5-Air-Derestricted-Q4_1.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_1/ArliAI_GLM-4.5-Air-Derestricted-Q4_1.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_K_L/ArliAI_GLM-4.5-Air-Derestricted-Q4_K_L.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_K_L/ArliAI_GLM-4.5-Air-Derestricted-Q4_K_L.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_K_M/ArliAI_GLM-4.5-Air-Derestricted-Q4_K_M.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_K_M/ArliAI_GLM-4.5-Air-Derestricted-Q4_K_M.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_K_S/ArliAI_GLM-4.5-Air-Derestricted-Q4_K_S.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q4_K_S/ArliAI_GLM-4.5-Air-Derestricted-Q4_K_S.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q5_K_M/ArliAI_GLM-4.5-Air-Derestricted-Q5_K_M.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q5_K_M/ArliAI_GLM-4.5-Air-Derestricted-Q5_K_M.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q5_K_S/ArliAI_GLM-4.5-Air-Derestricted-Q5_K_S.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q5_K_S/ArliAI_GLM-4.5-Air-Derestricted-Q5_K_S.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q6_K/ArliAI_GLM-4.5-Air-Derestricted-Q6_K.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q6_K/ArliAI_GLM-4.5-Air-Derestricted-Q6_K.gguf"
+    ],
+    [
+      "TMNE/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q8_0/ArliAI_GLM-4.5-Air-Derestricted-Q8_0.gguf",
+      "bartowski/ArliAI_GLM-4.5-Air-Derestricted-GGUF:ArliAI_GLM-4.5-Air-Derestricted-Q8_0/ArliAI_GLM-4.5-Air-Derestricted-Q8_0.gguf"
+    ],
+    [
+      "TNT3530/Qwen3.5-122B-A10B-abliterated-GGUF:Qwen3.5-122B-A10B-abliterated-Q4_K_M.gguf",
+      "natemow777/Qwen3.5-122B-A10B-abliterated-GGUF:Qwen3.5-122B-A10B-abliterated-Q4_K_M.gguf"
+    ],
+    [
+      "TheNinjaMasturbation8000/Qwen2.5-72B-Instruct-abliterated:weights",
+      "chvcrp001/Purpul:weights",
+      "huihui-ai/Qwen2.5-72B-Instruct-abliterated:weights",
+      "indigoskyai/Qwen2.5-72B-Instruct-abliterated:weights"
+    ],
+    [
+      "Torbeck/glm47-flash:weights",
+      "huihui-ai/Huihui-GLM-4.7-Flash-abliterated:weights",
+      "kepom/Huihui-GLM-4.7-Flash-abliterated:weights",
+      "rbinrs/Huihui-GLM-4.7-Flash-abliterated:weights"
+    ],
+    [
+      "Wwayu/GLM-4.5-Air-Derestricted-mlx-6Bit:weights",
+      "garrison/GLM-4.5-Air-Derestricted-mlx-6Bit:weights"
+    ],
+    [
+      "Yaovi78/gemma-3-27b-it-abliterated:weights",
+      "mlabonne/gemma-3-27b-it-abliterated:weights",
+      "xvencedor/gemma-3-27b-it-abliterated:weights"
+    ],
+    [
+      "YzM123/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated:weights"
+    ],
+    [
       "ZeroWw/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated.f16.gguf",
       "legraphista/Meta-Llama-3.1-8B-Instruct-abliterated-IMat-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated.FP16.gguf"
+    ],
+    [
+      "ZuzeTt/Qwen3-4B-Thinking-2507-Heretic-Imatrix-GGUF:Qwen3-4B-Thinking-2507-Heretic-imatrix-Q4_K.gguf",
+      "ZuzeTt/Qwen3-4B-Thinking-2507-Heretic-Imatrix-GGUF:Qwen3-4B-Thinking-2507-Heretic-imatrix-Q4_K_M.gguf"
+    ],
+    [
+      "aceswild7/Qwen3-Coder-Next-Uncensored-Heretic:weights",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic:weights"
+    ],
+    [
+      "ansulev/Huihui-Ornith-1.5-35B-A3B-abliterated:weights",
+      "huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated:weights",
+      "spinochenza/Huihui-Ornith-1.5-35B-A3B-abliterated:weights"
+    ],
+    [
+      "ansulev/LFM2.5-1.2B-Instruct-abliterated:weights",
+      "huihui-ai/Huihui-LFM2.5-1.2B-Instruct-abliterated:weights"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:BF16/Qwen3.8-27B-Fable-Distill-Heretic-ara-BF16.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:BF16/Qwen3.8-27B-Fable-Distill-Heretic-ara-BF16.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-IQ4_NL.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-IQ4_NL.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-IQ4_XS.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-IQ4_XS.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q2_K.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q2_K.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q3_K_L.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q3_K_L.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q3_K_M.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q3_K_M.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q3_K_S.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q3_K_S.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q4_K_M.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q4_K_M.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q4_K_S.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q4_K_S.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q5_K_M.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q5_K_M.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q5_K_S.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q5_K_S.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q6_K.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q6_K.gguf"
+    ],
+    [
+      "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q8_0.gguf",
+      "brindusa/Qwen3.8-27B-Fable-Distill-Heretic-ara-GGUF:Qwen3.8-27B-Fable-Distill-Heretic-ara-Q8_0.gguf"
     ],
     [
       "asherapolo/mlabonne_Qwen3-4B-abliterated-GGUF:mlabonne_Qwen3-4B-abliterated-IQ2_M.gguf",
@@ -546,8 +1374,62 @@
       "fol222jk/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated-f32.gguf"
     ],
     [
+      "bartowski/p-e-w_gpt-oss-20b-heretic-GGUF:p-e-w_gpt-oss-20b-heretic-Q6_K.gguf",
+      "bartowski/p-e-w_gpt-oss-20b-heretic-GGUF:p-e-w_gpt-oss-20b-heretic-Q6_K_L.gguf"
+    ],
+    [
       "bigwinboy/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_K_M-GGUF:deepseek-r1-distill-llama-8b-abliterated-q4_k_m.gguf",
       "cstr/DeepSeek-R1-Distill-Llama-8B-abliterated-Q4_K_M-GGUF:deepseek-r1-distill-llama-8b-abliterated-q4_k_m.gguf"
+    ],
+    [
+      "brianbellx/Huihui-Qwen3.8-Flash-Next-abliterated-copy:weights",
+      "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated:weights"
+    ],
+    [
+      "d2hshsj/Qwen2.5-7B-Instruct-abliterated-v2:weights",
+      "filippovg199/Qwen2.5-7B-Instruct-abliterated-v2:weights",
+      "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2:weights",
+      "qwe1413592128/Qwen2.5-7B-Instruct-abliterated-v2:weights",
+      "skilledu/Qwen2.5-7B-Instruct-abliterated-v2:weights",
+      "xeno007/Qwen2.5-7B-Instruct-abliterated-v2:weights"
+    ],
+    [
+      "daydreamwarrior/Qwen3-4B-Thinking-2507-heretic-Duplicate:weights",
+      "heretic-org/Qwen3-4B-Thinking-2507-heretic:weights"
+    ],
+    [
+      "deewu0809/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated:weights",
+      "gsting/Qwen3-Coder-30B-A3B-Instruct-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated:weights",
+      "zigwangles/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated:weights"
+    ],
+    [
+      "fcvcggvvv/DeepSeek-R1-Distill-Qwen-32B-abliterated:weights",
+      "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated:weights",
+      "jjmm/DeepSeek-R1-Distill-Qwen-32B-abliterated:weights",
+      "td-builder/DeepSeek-R1-Distill-Qwen-32B-number-2:weights"
+    ],
+    [
+      "felipeconqueso/gemma-4-31b-it-abliterated:weights",
+      "lactroiii/gemma-4-31b-it-abliterated:weights",
+      "null-space/gemma-4-31b-it-abliterated:weights"
+    ],
+    [
+      "garrison/GLM-4.5-Air-Derestricted-mlx-4Bit:weights",
+      "jesusoctavioas/GLM-4.5-Air-Derestricted-mlx-4Bit:weights"
+    ],
+    [
+      "goblinModeMan/Qwen2.5-0.5B-Instruct-abliterated-v3:weights",
+      "huihui-ai/Qwen2.5-0.5B-Instruct-abliterated-v3:weights"
+    ],
+    [
+      "gsting/Qwen3-VL-30B-A3B-Instruct-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated:weights"
+    ],
+    [
+      "gsting/Qwen3-VL-32B-Instruct-abliterated:weights",
+      "huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated:weights",
+      "ifire/ifire-Qwen3-VL-32B-Instruct-abliterated:weights"
     ],
     [
       "hakks660/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated.IQ3_M.gguf",
@@ -610,6 +1492,11 @@
       "mradermacher/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated.f16.gguf"
     ],
     [
+      "harimuliawan999/Huihui-Qwen3-14B-abliterated-v2:weights",
+      "huihui-ai/Huihui-Qwen3-14B-abliterated-v2:weights",
+      "maktraxer/Huihui-Qwen3-14B-abliterated-v2:weights"
+    ],
+    [
       "hellmans/Huihui-Qwen3-4B-abliterated-v2-GGUF:Huihui-Qwen3-4B-abliterated-v2.IQ4_XS.gguf",
       "mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF:Huihui-Qwen3-4B-abliterated-v2.IQ4_XS.gguf"
     ],
@@ -658,6 +1545,56 @@
       "mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF:Huihui-Qwen3-4B-abliterated-v2.f16.gguf"
     ],
     [
+      "helloman7/ZSH-1.2-14B:weights",
+      "sci4ai/Qwen2.5-Coder-14B-Abliterated:weights"
+    ],
+    [
+      "hfmaster/Qwen3-VL-2B:weights",
+      "huihui-ai/Huihui-Qwen3-VL-2B-Instruct-abliterated:weights",
+      "trithemius/Huihui-Qwen3-VL-2B-Instruct-abliterated:weights"
+    ],
+    [
+      "hkshawn/14b:weights",
+      "rbinrs/Qwen2.5-14B-Instruct-abliterated-v2:weights"
+    ],
+    [
+      "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated:weights",
+      "nguyenthilaitrieulong/DeepSeek-R1-Distill-Llama-70B-abliterated:weights"
+    ],
+    [
+      "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2:weights",
+      "rong1747/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2:weights"
+    ],
+    [
+      "huihui-ai/Huihui-MiniCPM-V-4.6-abliterated:weights",
+      "leonasu/Huihui-MiniCPM-V-4.6-abliterated:weights"
+    ],
+    [
+      "huihui-ai/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated:weights",
+      "jiangfeng9850/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated:weights",
+      "nicoboss/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed:weights"
+    ],
+    [
+      "huihui-ai/Huihui-Qwen-AgentWorld-35B-A3B-abliterated:weights",
+      "saraa777/Huihui-Qwen-AgentWorld-35B-A3B-abliterated:weights"
+    ],
+    [
+      "huihui-ai/Huihui-Qwen3-4B-Thinking-2507-abliterated:weights",
+      "nlile/qwen3-4b-thinking-2507-unsafe:weights"
+    ],
+    [
+      "huihui-ai/Huihui-Qwen3-Coder-Next-abliterated:weights",
+      "spinochenza/Huihui-Qwen3-Coder-Next-abliterated:weights"
+    ],
+    [
+      "huihui-ai/Huihui-Qwen3-VL-8B-Thinking-abliterated:weights",
+      "numadream/Qwen3-VL-8B-Thinking-abliterated-vllm-fix:weights"
+    ],
+    [
+      "huihui-ai/Huihui-Qwen3.5-0.8B-abliterated:weights",
+      "mubasherch5200/Huihui-Qwen3.5-0.8B-abliterated:weights"
+    ],
+    [
       "jjmm/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q4_K_M.gguf",
       "lhca521/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q4_K_M.gguf",
       "mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q4_K_M.gguf"
@@ -667,8 +1604,20 @@
       "mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-i1-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.i1-Q4_K_M.gguf"
     ],
     [
+      "jwhisenhunt/gpt-oss-20b-heretic-Q8_0-GGUF:gpt-oss-20b-heretic-q8_0.gguf",
+      "zdog90210/gpt-oss-20b-heretic-Q8_0-GGUF:gpt-oss-20b-heretic-q8_0.gguf"
+    ],
+    [
+      "kepom/Qwen2.5-Coder-1.5B-Instruct-abliterated:weights",
+      "rbinrs/Qwen2.5-Coder-1.5B-Instruct-abliterated:weights"
+    ],
+    [
       "kuronekkko/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q6_K-GGUF:huihui-qwen3-30b-a3b-instruct-2507-abliterated-q6_k.gguf",
       "luciazverkova/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q6_K-GGUF:huihui-qwen3-30b-a3b-instruct-2507-abliterated-q6_k.gguf"
+    ],
+    [
+      "legendbl/glm5-abliterated-fp8:weights",
+      "skyblanket/glm5-abliterated-fp8:weights"
     ],
     [
       "lhca521/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.IQ4_XS.gguf",
@@ -701,6 +1650,10 @@
     [
       "lhca521/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q5_K_S.gguf",
       "mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q5_K_S.gguf"
+    ],
+    [
+      "llmfan46/Qwen3-VL-32B-Instruct-ultra-uncensored-heretic:weights",
+      "mbhdev/Qwen3-VL-32B-Instruct-ultra-uncensored-heretic:weights"
     ],
     [
       "marafx2007/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-IQ1_M.gguf",
@@ -789,7 +1742,15 @@
     [
       "marafx2007/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-Q6_K.gguf",
       "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-Q6_K.gguf"
+    ],
+    [
+      "rax4901/DeepSeek-V4.1-Flash-Abliterated:weights",
+      "securepeak/DeepSeek-V4.1-Flash-Abliterated:weights"
+    ],
+    [
+      "rbinrs/Qwen2.5-Coder-32B-Instruct-abliterated:weights",
+      "shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated:weights"
     ]
   ],
-  "alternative_records": 234
+  "alternative_records": 658
 }

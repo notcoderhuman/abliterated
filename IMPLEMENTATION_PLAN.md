@@ -2,6 +2,15 @@
 
 Owner and maintainer: Ayush Vij (@notcoderhuman).
 
+## PR #3 integration — 25 December 2026
+
+The complete four-commit, 59-file PR #3 is squash-imported locally, with local
+work preserved and reconciled. Current dataset: 411 publisher-claimed checkpoints,
+3,716 configurations, 30,748 candidates, 167 hardware records, 11 runtimes.
+62 Python, 44 engine and 28 parallel browser tests passed; build/type checks
+passed. Publication gates and the full reconciliation are recorded in
+[the integration report](docs/reviews/pr3-integration.md).
+
 ## Current continuation checkpoint â€” 24 December 2026
 
 Branch: `codex/stabilize-and-expand`, based on merged PR #1 (`fb46421`). The
@@ -33,8 +42,11 @@ broader runtime estimators, architecture-specific MoE/active-parameter evidence,
 checkpoint-specific benchmarks, additional hardware and full route/device
 coverage. Continue behavior-preserving decomposition only where useful; the
 shared Forge component is still large. No performance improvement is claimed
-without profiling. Next delivery step: final diff/checks, owner-authored milestone
-commits, GitHub CI/PR merge, then verify the resulting Vercel production build.
+without profiling. PR #2 merged as `b27f92d` after green CI. Production serves
+26 checkpoints/1,547 configurations, with 27 live browser tests and 534 responsive
+route checks passing. See the validation report for deployment and CI links.
+Next branch: `codex/continue-candidate-review`, refreshing the full configured
+discovery scope and reviewing newly sourced publisher inventories.
 
 ## Delivery gates
 

@@ -1,0 +1,1520 @@
+{
+  "checked_at": "2026-12-24",
+  "records": 167,
+  "seeded": 137,
+  "manual_review_required": 30,
+  "checks": [
+    {
+      "id": "gtx-1060-6",
+      "source": "https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1060/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "gtx-1070",
+      "source": "https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1070/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "gtx-1080",
+      "source": "https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1080/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "gtx-1080-ti",
+      "source": "https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1080-ti/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "gtx-1650",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/16-series/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "gtx-1660-super",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/16-series/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "gtx-1660-ti",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/16-series/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "rtx-2060",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-2070",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-2080",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-2080-ti",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3050-8",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3050/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3060-ti",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3070",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3080-10",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3080-3080ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3080-12",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3080-3080ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3090",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3090-ti",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4060",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4060-ti-8",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4060-ti-16",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4070",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4070-ti-super",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4080",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4080-family/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4080-super",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4080-family/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5060",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5060-ti-8",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5060-ti-16",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5070",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5070-ti",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5080",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "gtx-1650-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/gaming-laptops/gtx-1650/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "rtx-2060-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3050-laptop-4",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3050-laptop-6",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3060-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3070-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3080-laptop-16",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5050-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5060-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5070-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5070-ti-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5080-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5090-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-a4000",
+      "source": "https://www.nvidia.com/en-us/design-visualization/rtx-a4000/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-a5000",
+      "source": "https://www.nvidia.com/en-us/design-visualization/rtx-a5000/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-4000-ada",
+      "source": "https://www.nvidia.com/en-us/design-visualization/rtx-4000/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-6000-ada",
+      "source": "https://www.nvidia.com/en-us/design-visualization/rtx-6000/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-pro-6000-blackwell",
+      "source": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "t4",
+      "source": "https://www.nvidia.com/en-us/data-center/tesla-t4/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "l4",
+      "source": "https://www.nvidia.com/en-us/data-center/l4/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "a10",
+      "source": "https://www.nvidia.com/en-us/data-center/products/a10-gpu/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "l40s",
+      "source": "https://www.nvidia.com/en-us/data-center/l40s/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "a100-40-pcie",
+      "source": "https://www.nvidia.com/en-us/data-center/a100/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "a100-80-sxm",
+      "source": "https://www.nvidia.com/en-us/data-center/a100/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "h100-pcie",
+      "source": "https://www.nvidia.com/en-us/data-center/h100/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "dgx-spark",
+      "source": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "jetson-orin-nano-super",
+      "source": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "jetson-agx-orin-64",
+      "source": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-5700-xt",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/5000-series/amd-radeon-rx-5700xt.html",
+      "http_status": 404,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "rx-6600",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6600.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-6700-xt",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6700-xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-6800-xt",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6800-xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-7600",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-7700-xt",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700-xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-7800-xt",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-7900-xt",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-9060-xt-16",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-9070",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-9070-xt",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "radeon-pro-w7800",
+      "source": "https://www.amd.com/en/products/graphics/workstations/radeon-pro/w7800.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "mi250x",
+      "source": "https://www.amd.com/en/products/accelerators/instinct/mi200/mi250x.html",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "mi325x",
+      "source": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi325x.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "mi355x",
+      "source": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-ai-max-plus-395-128",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-ai-9-hx-370",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-9-hx-370.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "instruction_sets"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-9-7950x",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7950x.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "instruction_sets"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-7-9700x",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "instruction_sets"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "arc-a380",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/227959/intel-arc-a380-graphics/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "arc-a750",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/227954/intel-arc-a750-graphics/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "arc-b570",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "arc-b580",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "gaudi-3",
+      "source": "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "core-i5-12400",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "instruction_sets"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "core-ultra-7-155h",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/236847/intel-core-ultra-7-processor-155h-24m-cache-up-to-4-80-ghz/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "instruction_sets"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "core-ultra-7-258v-32",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/240957/intel-core-ultra-7-processor-258v-12m-cache-up-to-4-80-ghz/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "core-ultra-9-285k",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-5-70-ghz/specifications.html",
+      "http_status": 200,
+      "confirmed": [
+        "instruction_sets"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "snapdragon-x-elite-32",
+      "source": "https://www.qualcomm.com/laptops/products/snapdragon-x-elite",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "snapdragon-8-elite",
+      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-mobile-platform",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m1-8",
+      "source": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m1-16",
+      "source": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m1-pro-16",
+      "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m1-pro-32",
+      "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m1-max-32",
+      "source": "https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m1-ultra-64",
+      "source": "https://www.apple.com/newsroom/2022/03/apple-unveils-m1-ultra-the-worlds-most-powerful-chip-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m1-ultra-128",
+      "source": "https://www.apple.com/newsroom/2022/03/apple-unveils-m1-ultra-the-worlds-most-powerful-chip-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-8",
+      "source": "https://www.apple.com/newsroom/2022/06/apple-unveils-m2-with-breakthrough-performance-and-capabilities/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m2-16",
+      "source": "https://www.apple.com/newsroom/2022/06/apple-unveils-m2-with-breakthrough-performance-and-capabilities/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-24",
+      "source": "https://www.apple.com/newsroom/2022/06/apple-unveils-m2-with-breakthrough-performance-and-capabilities/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-pro-16",
+      "source": "https://www.apple.com/newsroom/2023/01/apple-unveils-m2-pro-and-m2-max-next-generation-chips-for-next-level-workflows/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-pro-32",
+      "source": "https://www.apple.com/newsroom/2023/01/apple-unveils-m2-pro-and-m2-max-next-generation-chips-for-next-level-workflows/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-max-32",
+      "source": "https://www.apple.com/newsroom/2023/01/apple-unveils-m2-pro-and-m2-max-next-generation-chips-for-next-level-workflows/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-max-64",
+      "source": "https://www.apple.com/newsroom/2023/01/apple-unveils-m2-pro-and-m2-max-next-generation-chips-for-next-level-workflows/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-max-96",
+      "source": "https://www.apple.com/newsroom/2023/01/apple-unveils-m2-pro-and-m2-max-next-generation-chips-for-next-level-workflows/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-ultra-64",
+      "source": "https://www.apple.com/newsroom/2023/06/apple-introduces-m2-ultra/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-ultra-128",
+      "source": "https://www.apple.com/newsroom/2023/06/apple-introduces-m2-ultra/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m2-ultra-192",
+      "source": "https://www.apple.com/newsroom/2023/06/apple-introduces-m2-ultra/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m3-8",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m3-16",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m3-24",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m3-pro-18",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m3-pro-36",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m3-max-36",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m3-max-48",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m3-max-64",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m3-max-128",
+      "source": "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m3-ultra-96",
+      "source": "https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m3-ultra-256",
+      "source": "https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m3-ultra-512",
+      "source": "https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m4-16",
+      "source": "https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "m4-24",
+      "source": "https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m4-32",
+      "source": "https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [
+        "bandwidth_gbps"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "m4-pro-24",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m4-pro-48",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m4-pro-64",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m4-max-36",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m4-max-48",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m4-max-64",
+      "source": "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m5-16",
+      "source": "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m5-24",
+      "source": "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "m5-32",
+      "source": "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "aws-g4dn-xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g4/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g5-xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g5/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g6-xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g6/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-p5-48xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/p5/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "gcp-g2-standard-8",
+      "source": "https://cloud.google.com/compute/docs/gpus",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "gcp-a2-highgpu-1g",
+      "source": "https://cloud.google.com/compute/docs/gpus",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [
+        "ram_gib"
+      ],
+      "manual_review_required": true
+    }
+  ]
+}

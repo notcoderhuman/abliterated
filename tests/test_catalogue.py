@@ -9,6 +9,23 @@ from scripts.generate import escape
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_gpt_oss_expert_aliases_preserve_moe_and_unknown_active_parameters(self):
+        review = {'id': 'publisher/model', 'revision': 'a' * 40,
+                  'base_model': 'base/model', 'status': 'publisher-claimed',
+                  'method': 'Directional ablation', 'evidence_anchor': 'ablation',
+                  'summary': 'Publisher claim', 'reviewed_at': '2026-12-24T00:00:00Z',
+                  'model_type': 'language', 'input_modalities': ['text'], 'capabilities': []}
+        snapshot = {'info': {'id': review['id'], 'sha': review['revision'],
+                            'siblings': [{'rfilename': 'model.safetensors', 'size': 100}]},
+                    'card': {'text': 'ablation', 'retrieved_at': review['reviewed_at']},
+                    'config': {'model_type': 'gpt_oss', 'num_local_experts': 32,
+                               'experts_per_token': 4, 'num_hidden_layers': 24}}
+        model, _ = materialize(review, snapshot)
+        self.assertEqual(model['density']['value'], 'moe')
+        self.assertEqual(model['dimensions']['value']['num_experts'], 32)
+        self.assertEqual(model['dimensions']['value']['num_experts_per_tok'], 4)
+        self.assertIsNone(model['active_parameters']['value'])
+
     def test_unknown_is_not_zero(self):
         self.assertEqual(fact()['provenance'], 'unknown')
         self.assertEqual(fact(0, 'https://huggingface.co')['value'], 0)

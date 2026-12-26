@@ -13,3 +13,5 @@ out/
 public/data/
 public/assets/
 src/lib/summaries.generated.json
+src/lib/models.generated.json
+src/lib/hardware.generated.json

@@ -13,7 +13,7 @@
     "test:web": "playwright test",
     "format": "prettier --write src tests scripts/prepare-web.mjs next.config.ts playwright.config.ts postcss.config.mjs --ignore-unknown",
     "format:check": "prettier --check src tests scripts/prepare-web.mjs next.config.ts playwright.config.ts postcss.config.mjs --ignore-unknown",
-    "test:engine": "node --test tests/engine.test.ts"
+    "test:engine": "node --test tests/engine.test.ts tests/hardware-regression.test.ts"
   },
   "dependencies": {
     "@number-flow/react": "^0.6.2",

@@ -1,6 +1,6 @@
-import modelData from "../../data/models/catalogue.json";
+import modelData from "./models.generated.json";
 import categories from "../../data/categories/taxonomy.json";
-import hardware from "../../data/hardware/components.json";
+import hardware from "./hardware.generated.json";
 import summary from "../../data/statistics/summary.json";
 import modelSummaries from "./summaries.generated.json";
 import type { Model } from "../engine/index";
@@ -8,7 +8,12 @@ export const models = modelData as unknown as Model[];
 export { categories, hardware, summary };
 export const summaries = modelSummaries as Record<
   string,
-  { formats: string[]; count: number; minWeight: number; precisions: string[] }
+  {
+    formats: string[];
+    count: number;
+    minWeight: number | null;
+    precisions: string[];
+  }
 >;
 export const repo = "https://github.com/notcoderhuman/abliterated";
 export const modelHref = (m: Model) => "/models/" + m.id + "/";

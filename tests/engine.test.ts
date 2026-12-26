@@ -170,10 +170,17 @@ test("multi-GPU does not pool without confirmed layer splitting", () => {
   );
 });
 test("MoE keeps total file weights resident", () => {
-  const m = models.find((m) => m.density.value === "moe")!;
-  const v = variants.find(
-    (v) => v.checkpoint_id === m.id && v.format === "GGUF",
-  )!;
+  // A MoE checkpoint with a validated cache estimator and a sized GGUF variant.
+  const v = variants.find((v) => {
+    const owner = models.find((m) => m.id === v.checkpoint_id);
+    return (
+      v.format === "GGUF" &&
+      v.weight_size_bytes.value !== null &&
+      owner?.density.value === "moe" &&
+      cacheBytes(owner, 4096) !== null
+    );
+  })!;
+  const m = models.find((m) => m.id === v.checkpoint_id)!;
   const r = assess(m, v, {
     ...base,
     ramGiB: 256,

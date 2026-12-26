@@ -1,32 +1,56 @@
-# Memory estimation and hardware compatibility
+# Memory estimation and hardware compatibility (engine 2.0)
 
-This estimator reports conservative planning estimates, not physical measurements or guaranteed fit. Component capacity is a manufacturer specification; OS reservations and runtime buffers are explicit adjustable assumptions. GB on vendor pages is displayed as nominal GiB capacity for configuration; users can override actual available capacity.
+This estimator reports conservative planning estimates, not physical measurements or guaranteed fit. Component capacity is a manufacturer specification; OS reservations and runtime buffers are explicit, adjustable assumptions. GB on vendor pages is displayed as nominal GiB capacity; users can override actual available capacity. Memory feasibility is reported separately from performance, and tokens per second stay unknown until measured.
 
-## Supported initial scope
+## 1. Runtime compatibility comes first
 
-The initial calculation supports decoder-only Llama, Qwen2, Qwen3, Qwen3 MoE, Mistral and Phi-3 GGUF configurations in llama.cpp. It uses each checkpoint's observed dimensions. Vision-language, diffusion, video, audio, unknown architectures, MLA, recurrent/hybrid architectures and unsupported formats return **Unknown** until an appropriate workload-specific estimator exists. No universal modality formula is used.
+Every assessment first checks the documented [runtime matrix](../../data/hardware/runtime-matrix.json): runtime × weight format × operating system × CPU architecture × backend × GPU vendor, with each backend labelled `native`, `experimental` or `community`. Sufficient memory never implies compatibility.
 
-## Weight and cache memory
+| Runtime | Formats | Estimator |
+|---|---|---|
+| llama.cpp, Ollama, LM Studio | GGUF (LM Studio also MLX) | GGUF allocator with CPU offloading and layer split |
+| MLX (mlx-lm) | MLX | Unified memory, Apple silicon only |
+| Transformers | Safetensors, PyTorch, AWQ, GPTQ | Full-precision allocator (larger runtime allowance), CPU offloading |
+| vLLM, SGLang | Safetensors, AWQ, GPTQ | Pre-allocating server (0.9 / 0.88 GPU fraction), tensor parallel, no offloading |
+| ExLlamaV2 | EXL2, GPTQ | GPU-resident only |
+| ONNX Runtime GenAI, OpenVINO, Diffusers | ONNX, OpenVINO IR, diffusion pipelines | None: **Insufficient evidence** |
 
-- Weight storage comes from the actual complete weight-file group. GGUF quantization scales and metadata are already included; do not count them twice.
-- For full attention with equal key/value head dimensions, F16 KV bytes = `2 × layers × context_tokens × KV_heads × head_dimension × 2`. Batch/concurrent sequence count is one. A checkpoint's explicit `head_dim` takes precedence over `hidden_size / attention_heads`.
-- This intentionally uses full attention allocation for supported sliding-window models as a conservative upper bound. It does not promise that context fits or estimate runtime throughput from context alone.
-- MoE requires all resident expert weights. Active parameter count is never substituted for actual weight size.
-- Runtime reserve is `max(0.5 GiB, 10% of weight size)` plus a separate OS reservation. These are configurable planning allowances, not measured architecture constants. Large batches, backend implementations and graph buffers can require more.
-- Storage includes observed non-weight companion files once. Optional multimodal projectors are not estimated because multimodal models are outside the initial estimator.
+A format the runtime cannot load is *runtime incompatible* (status Unknown, because another runtime may run it). A documented backend that excludes the OS, CPU architecture or GPU vendor (for example CUDA with an AMD GPU, or vLLM on macOS) is *runtime incompatible* and Incompatible or Unknown accordingly.
 
-## Execution paths
+## 2. Supported architectures and modalities
 
-CPU uses system memory after the OS reserve. Dedicated GPU paths reserve memory on each device and keep a host staging allowance. Offloading requires the entire conservative CPU allocation to fit in system RAM; the estimator does not promise that a guessed distribution between RAM and VRAM will load.
+KV-cache formulas exist only for decoders with standard grouped-query attention: Llama, Qwen2, Qwen3, Qwen3-MoE, Mistral, Phi-3, Gemma 2/3 text and Granite. Vision-language checkpoints are supported when their language decoder maps to one of these (Qwen2/2.5/3-VL, Phi-3-V, Gemma 3). MLA (DeepSeek-V2/V3), recurrent and hybrid state-space designs, image, video and audio generation, speech and embeddings return **Insufficient evidence**. Text formulas are never applied to other modalities.
 
-Unified memory is one pool, never RAM plus VRAM. Apple Metal uses a conservative 70% of installed memory as an additional planning limit, not a claimed OS hard limit. Other shared-memory GPUs require a confirmed backend or use CPU-only assessment.
+## 3. Memory terms
 
-Multi-GPU assessment requires explicitly confirmed CUDA layer-split support and per-device capacities. It reserves non-layer weights on the first device, assigns whole estimated layer units to individual devices, and checks each allocation. It does not blindly add VRAM. Layer weights are approximated uniformly; resulting status is at most Workable and needs runtime validation. Unsupported splits return Unknown.
+- **Weights**: the actual complete published weight-file group. Quantization scales and metadata are already included. Mixture-of-experts models keep every expert resident; active parameters affect speed, not memory.
+- **KV cache**: `2 × layers × context × KV heads × head dimension × 2 bytes` per sequence, multiplied by the number of concurrent sequences (batch). GGUF runtimes can model 8-bit or 4-bit caches (×½, ×¼). Other runtimes assume F16. Full attention is assumed for sliding-window models, which is an upper bound.
+- **Vision projector**: for the image-input workload with GGUF, the largest published `mmproj` file is added. A missing or unsized projector returns Unknown; text-only checkpoints are incompatible with image input.
+- **Runtime allowance**: `max(0.5 GiB, 10 % of weights)`, or `max(1 GiB, 20 %)` for Transformers. These are planning allowances, not measured constants.
+- **Reserves**: an OS reserve on system RAM and a per-GPU reserve on every device.
+- **Storage**: weights, companion files and the projector, compared with available storage.
 
-## Status and ranking
+## 4. Execution paths and classifications
 
-Unknown means evidence is missing. Incompatible means a known required constraint fails. Workable means memory may fit with narrow headroom, CPU execution, offloading or split compromises. Good means estimated fit with headroom on a confirmed accelerated backend. Optimal is reserved for evidence-backed measured configurations and is not emitted by this initial estimator.
+| Classification | Meaning |
+|---|---|
+| Fits entirely on GPU | Weights, cache, projector and allowance fit one device (or every device of a confirmed split) |
+| Fits with CPU offloading | Full GPU residency fails, but the whole allocation fits in usable RAM |
+| Fits in unified memory | Apple Metal/MLX within `min(RAM − OS reserve, 70 % of RAM)`; RAM and VRAM are never added |
+| CPU execution possible | Whole allocation fits in usable system RAM |
+| Memory constrained | Fits with under 10 % headroom, or only a GPU/RAM split fits |
+| Runtime incompatible | Format, OS, CPU architecture, backend or vendor is not documented for the runtime |
+| Insufficient hardware | A known memory or storage requirement fails |
+| Insufficient evidence | Missing architecture, metadata, estimator or valid input |
 
-Quality mode favors greater available precision among feasible variants. Speed mode favors fully accelerated execution and lower weight traffic; balanced mode targets conventional 4–6-bit GGUF with headroom. These are transparent planning heuristics, not intelligence scores or measured speed predictions. Capability evidence filters tasks; downloads and parameter counts are not ranking scores. All expected tokens-per-second values remain unknown until exact measurements exist.
+Pre-allocating servers check the configured GPU fraction and never offload. GPU-resident runtimes fail when VRAM is insufficient. When the user chooses *GPU only*, offloading is disabled.
 
-Sources: [llama.cpp build/backends](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md), [multi-GPU behavior](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md), and the revision-pinned model configurations in the catalogue.
+**Multi-GPU** VRAM is never pooled without explicit confirmation. Layer-split runtimes (CUDA/ROCm) place fixed buffers on the first device and whole layers on each device in order. Tensor-parallel runtimes require the attention-head count to divide evenly across GPUs and an equal share to fit the smallest GPU's budget. Cloud instances are expanded into their separate accelerators.
+
+## 5. Status and ranking
+
+Status remains Good / Workable / Incompatible / Unknown for compatibility with earlier views. Good requires a confirmed accelerated backend and at least 20 % headroom. Optimal is reserved for evidence-backed measured configurations and is never emitted. Ranking only considers formats the selected runtime can load and prefers native backends. Quality, balanced and speed preferences are transparent heuristics, not intelligence scores.
+
+Validation: `npm run test:engine` runs 44 tests, including the hardware regression suite in `tests/hardware-regression.test.ts` (CPU-only 8/16 GB, GTX 1650 laptop, RTX 3050 laptop 6 GB, RTX 3060/4060/4090/5090, Apple 8–128 GB, AMD Vulkan/ROCm/CUDA, Intel SYCL, multi-GPU, AWS p5 tensor parallelism, vLLM, MLX, unknown hardware, invalid input, missing metadata, vision projectors, batch and KV precision, and nominal-VRAM boundary cases).
+
+Sources: the runtime documentation linked from each runtime-matrix entry and the revision-pinned model configurations in the catalogue.
