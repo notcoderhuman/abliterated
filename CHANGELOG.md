@@ -1,5 +1,13 @@
 # Changelog
 
+## Phase 3B — Evidence resolution and specialist coverage
+
+- Reviewed all 394 supplemental leads and separated pinned conversions from unresolved parent claims.
+- Added five publisher-claimed originals, five alternate sources and four conversion repositories.
+- Added a task audit with inherited specialist evidence for debugging, document images, OCR and visual reasoning.
+- Documented four consumer GPU configurations and MLX Swift LM. Added SmolLM3 cache geometry.
+- Extended published inventory checks and suppressed automatic retries of access-restricted sources.
+
 ## 0.3.0 — Catalogue expansion and hardware compatibility
 
 - Discovery: bulk listing metadata (`expand[]`) covers 500 candidates per API request; 26 fully paginated queries, including the five previously pending and ten new method, tool and publisher queries.

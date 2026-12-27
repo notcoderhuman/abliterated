@@ -333,3 +333,11 @@ test("Android ARM64 GGUF requires an app-specific memory estimate", () => {
   assert.equal(fit.status, "Unknown");
   assert.match(fit.reasons.join(" "), /estimator/);
 });
+
+test("SmolLM3 full attention allocates KV for all 36 layers", () => {
+  const smol = models.find((m) => m.family.value === "smollm3")!;
+  assert.equal(cacheBytes(smol, 4096), 288 * 1024 ** 2);
+  const unrelated = structuredClone(smol);
+  unrelated.model_type.value = "image-generation";
+  assert.equal(cacheBytes(unrelated, 4096), null);
+});

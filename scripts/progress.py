@@ -3,10 +3,10 @@ from collections import Counter
 from scripts.hub import read, write
 
 # Decision outcomes that close a candidate at its inspected revision until it changes.
-FINAL = {'rejected', 'insufficient-evidence', 'conflicting-evidence', 'duplicate-mirror'}
+FINAL = {'confirmed-conversion', 'rejected', 'insufficient-evidence', 'conflicting-evidence', 'duplicate-mirror'}
 # Outcomes that are recorded but still need a person or another pipeline step.
 DEFERRED = {'needs-derivative-review', 'needs-lineage-review', 'needs-modality-review', 'needs-manual-review',
-            'needs-clarification', 'conversion-lineage'}
+            'needs-adapter-review', 'needs-duplicate-review', 'needs-clarification', 'conversion-lineage'}
 
 
 def progress():
@@ -26,13 +26,17 @@ def progress():
     deferred = {i for i, d in latest.items() if d in DEFERRED}
     inspected = {ident.casefold() for ident, record in records.items() if not record.get('error')}
     failed = {ident.casefold() for ident, record in records.items() if record.get('error')}
+    restricted = {k.casefold() for k, r in records.items()
+                  if str(r.get('error', '')).startswith(('HTTP Error 401:', 'HTTP Error 403:'))}
     candidates = {candidate['id'].casefold() for candidate in queue}
     outcome_counts = Counter(latest[i] for i in candidates if i in latest and i not in accepted)
     report = {
         'discovered_candidates': len(candidates),
         'source_inspected_candidates': len(candidates & inspected),
         'remaining_source_inspection': len(candidates - inspected - accepted - rejected),
-        'failed_requests_pending_retry': len(candidates & failed),
+        'failed_requests_pending_retry': len((candidates & failed) - restricted),
+        'access_restricted': len(candidates & restricted),
+        'confirmed_conversions': outcome_counts.get('confirmed-conversion', 0),
         'accepted_checkpoints': len(models),
         'independently_verified': sum(m['abliteration']['status'] == 'verified' for m in models),
         'publisher_claimed': sum(m['abliteration']['status'] == 'publisher-claimed' for m in models),
@@ -61,7 +65,7 @@ def progress():
             'Discovery covers the configured public Hub queries; it is not proof that every model has been found.',
             'No physical hardware measurements or independently verified task benchmarks are claimed.',
         ],
-        'next_action': 'Resume source inspection; re-run rule-assisted review; collect accepted checkpoints; collect conversions; human review of deferred lanes.',
+        'next_action': 'Review unresolved lineage and derivative claims. Leave restricted sources untouched until access changes.',
     }
     write('data/statistics/progress.json', report)
     return report

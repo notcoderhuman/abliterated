@@ -92,6 +92,19 @@
       ]
     },
     {
+      "id": "mlx-swift",
+      "name": "MLX Swift LM",
+      "source": "https://github.com/ml-explore/mlx-swift",
+      "formats": ["MLX"],
+      "estimator": null,
+      "cpu_offload": false,
+      "multi_gpu": "none",
+      "backends": [
+        { "id": "metal", "level": "native", "os": ["macos", "ios"], "architectures": ["arm64"], "manufacturers": ["Apple"] }
+      ],
+      "limitations": ["Requires a supported model implementation and Apple silicon. Mobile app memory limits and model-specific support remain unverified."]
+    },
+    {
       "id": "mlx",
       "name": "MLX (mlx-lm)",
       "source": "https://github.com/ml-explore/mlx-lm",

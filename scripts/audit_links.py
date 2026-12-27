@@ -13,7 +13,7 @@ def audit(resume=False, workers=4):
     groups = defaultdict(dict)
     for v in read('data/quantizations/variants.json', []):
         for f in v['files']:
-            groups[(v['repository'], v['revision'])][f['path']] = f['size_bytes']
+            groups[(v['repository'], v['revision'])][f['path']] = (f['size_bytes'], f.get('sha256'))
     previous = {(r['repository'], r['revision']): r
                 for r in read('data/sources/link-audit.json', {}).get('results', [])}
     results = []
@@ -28,8 +28,9 @@ def audit(resume=False, workers=4):
                 return receipt
         try:
             info = hub.json(f'https://huggingface.co/api/models/{repo}/revision/{revision}?blobs=true')
-            inventory = {f['rfilename']: f.get('size') for f in info.get('siblings', [])}
-            missing = [p for p, size in expected.items() if p not in inventory or inventory[p] != size]
+            inventory = {f['rfilename']: (f.get('size'), (f.get('lfs') or {}).get('sha256')) for f in info.get('siblings', [])}
+            missing = [p for p, (size, digest) in expected.items()
+                       if p not in inventory or inventory[p][0] != size or (digest and inventory[p][1] != digest)]
             return {'repository': repo, 'revision': revision, 'checked_files': len(expected),
                             'status': 'mismatch' if missing else 'inventory-confirmed', 'mismatches': missing,
                             'checked_at': now(), 'inventory_signature': signature}
@@ -40,9 +41,12 @@ def audit(resume=False, workers=4):
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         for result in pool.map(check, sorted(groups.items())):
             results.append(result)
-            write('data/sources/link-audit.json', {'at': now(), 'method': 'revision-pinned API inventory; no weight payload downloaded', 'results': results})
+            previous[(result['repository'], result['revision'])] = result
+            if len(results) % 20 == 0:
+                write('data/sources/link-audit.json', {'at': now(), 'method': 'Pinned size and LFS digest review in progress',
+                                                      'results': list(previous.values())})
             print(f"{len(results)}/{len(groups)} {result['repository']}: {result['status']}", flush=True)
-    write('data/sources/link-audit.json', {'at': now(), 'method': 'revision-pinned API inventory; no weight payload downloaded', 'results': results})
+    write('data/sources/link-audit.json', {'at': now(), 'method': 'Pinned API size and published LFS digest comparison. No payload downloaded.', 'results': results})
     failures = [r for r in results if r['status'] != 'inventory-confirmed']
     print(f'Checked {len(results)} repositories; {len(failures)} unresolved. Existing records preserved.')
     if failures:

@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 2 of 8 tasks represented · 1 checkpoints with publisher task claims · 51 with inherited evidence only.
+**Coverage** · 2 of 8 tasks represented · 1 with publisher task claims · 51 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 

@@ -54,3 +54,9 @@ Status remains Good / Workable / Incompatible / Unknown for compatibility with e
 Validation: `npm run test:engine` runs 44 tests, including the hardware regression suite in `tests/hardware-regression.test.ts` (CPU-only 8/16 GB, GTX 1650 laptop, RTX 3050 laptop 6 GB, RTX 3060/4060/4090/5090, Apple 8–128 GB, AMD Vulkan/ROCm/CUDA, Intel SYCL, multi-GPU, AWS p5 tensor parallelism, vLLM, MLX, unknown hardware, invalid input, missing metadata, vision projectors, batch and KV precision, and nominal-VRAM boundary cases).
 
 Sources: the runtime documentation linked from each runtime-matrix entry and the revision-pinned model configurations in the catalogue.
+
+### Engine 2.1
+
+[SmolLM3](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) uses grouped-query attention. The [configuration](https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json) specifies 36 layers, 16 query heads, four KV heads, a hidden size of 2,048 and no sliding window. Full F16 KV storage for one 4,096-token sequence is 288 MiB. This is an allocation estimate, not a throughput measurement. Hybrid and unsupported modalities still require workload-specific estimates.
+
+[MLX Swift](https://github.com/ml-explore/mlx-swift) provides Apple silicon examples. A compatible device alone cannot establish a particular model implementation or app memory budget. The runtime remains without a validated estimator.

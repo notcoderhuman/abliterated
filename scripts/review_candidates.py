@@ -141,7 +141,7 @@ def classify(files, tags, relation, text, signals):
     return 'no-explicit-evidence-found'
 
 
-def inspect(candidate, hub, snap=None):
+def inspect(candidate, hub, snap=None, *, pinned=False):
     ident = candidate['id']
     if snap and snap.get('sha'):
         info = {'id': snap['id'], 'sha': snap['sha'], 'tags': snap.get('tags', []),
@@ -149,7 +149,10 @@ def inspect(candidate, hub, snap=None):
                 'cardData': snap.get('card', {}), 'pipeline_tag': snap.get('pipeline_tag'),
                 'config': snap.get('config') or {}, 'safetensors': snap.get('safetensors'), 'gguf': snap.get('gguf')}
     else:
-        info = hub.json(f'https://huggingface.co/api/models/{ident}?blobs=true')
+        suffix = '/revision/' + candidate['revision'] if pinned else ''
+        info = hub.json(f'https://huggingface.co/api/models/{ident}{suffix}?blobs=true')
+        if pinned and (info['sha'] != candidate['revision'] or info['id'].casefold() != ident.casefold()):
+            raise ValueError('Pinned identity changed')
     ident = info.get('id', ident)
     revision = info['sha']
     tags = set(info.get('tags', []))
@@ -213,6 +216,8 @@ def process(publishers=None, seconds=None, hub=None, workers=1, save_every=30.0,
         if ident.casefold() in accepted:
             continue
         previous = records.get(ident, {})
+        if str(previous.get('error', '')).startswith(('HTTP Error 401:', 'HTTP Error 403:')):
+            continue
         if previous.get('fingerprint') == fingerprint(candidate) and not previous.get('error'):
             continue
         pending.append(candidate)

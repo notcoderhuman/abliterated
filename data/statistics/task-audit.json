@@ -1,0 +1,817 @@
+{
+  "tasks": {
+    "general-ai/general-conversation": {
+      "documented_assignments": {
+        "base-model-inherited": 271
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "general-ai/question-answering": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "general-ai/instruction-following": {
+      "documented_assignments": {
+        "base-model-inherited": 5
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "general-ai/multilingual-conversation": {
+      "documented_assignments": {
+        "base-model-inherited": 1
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "general-ai/translation": {
+      "documented_assignments": {
+        "base-model-inherited": 1
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "general-ai/summarization": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "general-ai/information-extraction": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "general-ai/knowledge-assistance": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "general-ai/text-generation": {
+      "documented_assignments": {
+        "publisher-reported": 7
+      },
+      "inspection_hints_only": 9823,
+      "gap": null
+    },
+    "coding/code-understanding": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/code-writing": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/code-generation": {
+      "documented_assignments": {
+        "base-model-inherited": 17
+      },
+      "inspection_hints_only": 1080,
+      "gap": null
+    },
+    "coding/command-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/code-auditing": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/code-review": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/code-explanation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/code-completion": {
+      "documented_assignments": {
+        "base-model-inherited": 1
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "coding/debugging": {
+      "documented_assignments": {
+        "base-model-inherited": 10
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "coding/refactoring": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/unit-testing": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/documentation-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/algorithm-development": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/frontend-development": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/backend-development": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/full-stack-development": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/database-development": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/sql": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "coding/language-specific-programming": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/defensive-cybersecurity": {
+      "documented_assignments": {
+        "publisher-reported": 1
+      },
+      "inspection_hints_only": 396,
+      "gap": null
+    },
+    "cybersecurity/secure-code-review": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/security-auditing": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/authorized-vulnerability-assessment": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/malware-analysis": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/reverse-engineering": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/digital-forensics": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/network-analysis": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/log-analysis": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/incident-response": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/threat-intelligence": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/authorized-ctf-assistance": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "cybersecurity/defensive-security-scripting": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/image-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/image-understanding": {
+      "documented_assignments": {
+        "base-model-inherited": 130
+      },
+      "inspection_hints_only": 7415,
+      "gap": null
+    },
+    "image-ai/image-editing": {
+      "documented_assignments": {},
+      "inspection_hints_only": 9,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/text-to-image": {
+      "documented_assignments": {},
+      "inspection_hints_only": 103,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/image-to-image": {
+      "documented_assignments": {},
+      "inspection_hints_only": 4,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/image-captioning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 14,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/image-classification": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/object-recognition": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "image-ai/ocr": {
+      "documented_assignments": {
+        "base-model-inherited": 4
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "image-ai/visual-reasoning": {
+      "documented_assignments": {
+        "base-model-inherited": 6
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "image-ai/document-image-understanding": {
+      "documented_assignments": {
+        "base-model-inherited": 6
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "video-ai/video-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "video-ai/video-editing": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "video-ai/text-to-video": {
+      "documented_assignments": {},
+      "inspection_hints_only": 8,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "video-ai/image-to-video": {
+      "documented_assignments": {},
+      "inspection_hints_only": 3,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "video-ai/video-understanding": {
+      "documented_assignments": {
+        "base-model-inherited": 4
+      },
+      "inspection_hints_only": 1,
+      "gap": null
+    },
+    "video-ai/video-captioning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "video-ai/video-summarization": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "video-ai/temporal-reasoning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "audio-ai/audio-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "audio-ai/audio-understanding": {
+      "documented_assignments": {
+        "base-model-inherited": 1
+      },
+      "inspection_hints_only": 11,
+      "gap": null
+    },
+    "audio-ai/text-to-speech": {
+      "documented_assignments": {},
+      "inspection_hints_only": 4,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "audio-ai/speech-to-text": {
+      "documented_assignments": {
+        "base-model-inherited": 3
+      },
+      "inspection_hints_only": 94,
+      "gap": null
+    },
+    "audio-ai/speech-translation": {
+      "documented_assignments": {
+        "base-model-inherited": 2
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "audio-ai/voice-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "audio-ai/audio-classification": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "audio-ai/music-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "audio-ai/sound-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "reasoning/general-reasoning": {
+      "documented_assignments": {
+        "base-model-inherited": 50,
+        "publisher-reported": 1
+      },
+      "inspection_hints_only": 2085,
+      "gap": null
+    },
+    "reasoning/deep-reasoning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "reasoning/logical-reasoning": {
+      "documented_assignments": {
+        "base-model-inherited": 1
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "reasoning/mathematical-reasoning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 210,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "reasoning/abstract-reasoning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "reasoning/multi-step-reasoning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "reasoning/planning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "reasoning/problem-solving": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "research/academic-research": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "research/scientific-research": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "research/technical-research": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "research/document-analysis": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "research/long-context-understanding": {
+      "documented_assignments": {
+        "base-model-inherited": 15
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "research/information-extraction": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "research/knowledge-retrieval": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "research/retrieval-augmented-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/creative-writing": {
+      "documented_assignments": {
+        "base-model-inherited": 15
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "creative-ai/storytelling": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/fiction": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/poetry": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/scriptwriting": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/character-development": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/roleplay": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/brainstorming": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "creative-ai/worldbuilding": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "agentic-ai/tool-calling": {
+      "documented_assignments": {
+        "base-model-inherited": 6,
+        "publisher-reported": 1
+      },
+      "inspection_hints_only": 269,
+      "gap": null
+    },
+    "agentic-ai/function-calling": {
+      "documented_assignments": {
+        "base-model-inherited": 2
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "agentic-ai/structured-output": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "agentic-ai/workflow-automation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "agentic-ai/task-planning": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "agentic-ai/browser-assistance": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "agentic-ai/computer-use-assistance": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "agentic-ai/multi-agent-workflows": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/basic-mathematics": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/advanced-mathematics": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/statistics": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/physics": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/chemistry": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/biology": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/scientific-computing": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/engineering": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "mathematics-and-science/mathematical-reasoning": {
+      "documented_assignments": {
+        "base-model-inherited": 15
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "data-and-business/data-analysis": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "data-and-business/sql-generation": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "data-and-business/spreadsheet-understanding": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "data-and-business/structured-data-extraction": {
+      "documented_assignments": {
+        "base-model-inherited": 6
+      },
+      "inspection_hints_only": 0,
+      "gap": null
+    },
+    "data-and-business/financial-analysis": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "data-and-business/business-intelligence": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "data-and-business/legal-document-analysis": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/embeddings": {
+      "documented_assignments": {},
+      "inspection_hints_only": 20,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/semantic-search": {
+      "documented_assignments": {},
+      "inspection_hints_only": 5,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/reranking": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/classification": {
+      "documented_assignments": {},
+      "inspection_hints_only": 43,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/recommendation-models": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/multimodal-understanding": {
+      "documented_assignments": {
+        "base-model-inherited": 1
+      },
+      "inspection_hints_only": 468,
+      "gap": null
+    },
+    "other-ai-tasks/educational-assistance": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/medical-research": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/other-documented-capabilities": {
+      "documented_assignments": {},
+      "inspection_hints_only": 0,
+      "gap": "No reviewed checkpoint evidence for this task."
+    },
+    "other-ai-tasks/pipeline-component": {
+      "documented_assignments": {},
+      "inspection_hints_only": 64,
+      "gap": "No reviewed checkpoint evidence for this task."
+    }
+  },
+  "represented": 26,
+  "supplemental_lanes": {
+    "adapter-review": 5,
+    "conversion-lineage-review": 65,
+    "derivative-review": 1,
+    "needs-evidence-review": 3,
+    "no-explicit-evidence-found": 290,
+    "no-model-card": 25,
+    "no-supported-weight-inventory": 1,
+    "weak-signal-review": 4
+  },
+  "distinct_published_weight_groups": 9387,
+  "missing_metadata_or_inventory": {
+    "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2": [
+      "parameter_count"
+    ],
+    "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2": [
+      "parameter_count"
+    ],
+    "RowanBird779/cosmos-reason2-8b-abliterated": [
+      "license"
+    ],
+    "Sabomako/Mistral-Small-3.2-24B-Instruct-2506-heretic": [
+      "license"
+    ],
+    "Sabomako/Qwen3.6-27B-MTP-heretic": [
+      "license"
+    ],
+    "Sabomako/gemma-4-31B-it-heretic": [
+      "license"
+    ],
+    "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara": [
+      "license"
+    ],
+    "armand0e/Qwen3.8-27B-Heretic-ara": [
+      "license"
+    ],
+    "coder3101/Big-Tiger-Gemma-27B-v3-heretic": [
+      "license"
+    ],
+    "coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2": [
+      "license"
+    ],
+    "coder3101/Qwen2.5-VL-3B-Instruct-heretic": [
+      "license"
+    ],
+    "evolveon/Mistral-7B-Instruct-v0.3-abliterated": [
+      "license"
+    ],
+    "failspy/Phi-3-vision-128k-instruct-abliterated-alpha": [
+      "parameter_count"
+    ],
+    "foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64": [
+      "parameter_count"
+    ],
+    "ghost-actual/qwen35-0.8b-opus-abliterated-heretic": [
+      "license"
+    ],
+    "grayarea/Magidonia-24B-v4.3-heretic-v1.2": [
+      "license"
+    ],
+    "grayarea/Magistral-Small-2509-Heretic-v1.2": [
+      "license"
+    ],
+    "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2": [
+      "license"
+    ],
+    "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Text-Only-Heretic-v1.2": [
+      "license"
+    ],
+    "grayarea/Phi-4-mini-instruct-heretic-v1.2": [
+      "license"
+    ],
+    "grayarea/Skyfall-31B-v4.1-Heretic-v1.2": [
+      "license"
+    ],
+    "grayarea/gemma-3-27b-it-heretic-v1.2": [
+      "license"
+    ],
+    "grayarea/gemma-3-4b-it-heretic-v1.2": [
+      "license"
+    ],
+    "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated": [
+      "license"
+    ],
+    "huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated": [
+      "license"
+    ],
+    "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated": [
+      "license"
+    ],
+    "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2": [
+      "license"
+    ],
+    "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated": [
+      "license"
+    ],
+    "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2": [
+      "license"
+    ],
+    "huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated": [
+      "license"
+    ],
+    "huihui-ai/Qwen2.5-32B-Instruct-abliterated": [
+      "original-inventory"
+    ],
+    "nxfx21/LFM3-VL-2B-Heretic": [
+      "license"
+    ],
+    "pharrow/DeepSeek-R1-Distill-Llama-8B-abliterated-SuperScaled": [
+      "license"
+    ],
+    "sci4ai/Qwen3.8-27B-Med-Ablit-Heretic": [
+      "license"
+    ],
+    "tgncr/typhoon2.5-qwen3-30b-a3b-abliterated": [
+      "license"
+    ]
+  }
+}

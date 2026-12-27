@@ -84,3 +84,15 @@ Of 30,748 primary queue entries, 30,660 were source-inspected. Thirteen previous
 The two conversion passes added 6,769 GGUF configurations from 646 repositories under 197 existing checkpoints. Review required a single matching declared parent, a matching parent reference in the card body, matching revision, complete weight groups, positive sizes and published file hashes. Conflicting explicit source lines, training statements, gated files and cross-parent hash conflicts were excluded from this import. Of 10,487 configurations, 9,310 have distinct complete groups of published weight hashes. Equivalent downloads can have different packaging, so the hash count does not establish semantic uniqueness.
 
 This inspection pass does not complete acceptance review. The generated progress report distinguishes undecided records, unresolved parentage, publisher statements and stronger evidence. No automatic promotion of uncertain sources took place.
+
+## Phase 3B review
+
+The [task audit](../data/statistics/task-audit.json) enumerates every taxonomy task. A gap means no accepted evidence was recorded. Inspection hints are leads only and can include unrelated terminology. Publisher task descriptions are not evidence of specialist training. No benchmark from an upstream specialist was transferred to its derivative.
+
+The Qwen2.5 Coder cards explicitly describe code fixing. The Qwen2.5 VL cards report document understanding and visual reasoning tasks, and selected sizes also report OCRBench. The corresponding task labels are inherited and link to the exact upstream revisions. Other tasks remain empty where no reviewed source supports an assignment. No new cybersecurity capability was inferred.
+
+The [supplemental ledger](../data/sources/supplemental-inspections.json) covers 394 pinned leads outside the main queue. In this pass 290 had no explicit signal, 25 lacked a card, 65 required conversion review, five were adapters, one lacked a supported weight inventory, four had weak signals, three required closer evidence review and one required derivative review. No supplemental lead was promoted. The stronger leads included mixed training and editing claims, missing base metadata and unrelated persona or collusion experiments. A lack of recognized signals is not proof of absence.
+
+A confirmed conversion closes only the question of whether the distribution is a new original. It requires a matching pinned inventory or a matching explicit quantizer statement and single declared parent. The resolver preserves prior decisions as history and does not publish weights or accept the parent. The primary queue and supplementary searches have separate denominators. The primary 75 HTTP 401 records are excluded from automatic retries.
+
+Run `python -m scripts.inspect_supplemental` to resume unfinished supplemental work. Run `python -m scripts.resolve_evidence` with the inspection cache available to reconcile conversion claims, then review the changes before publication. Run `python -m scripts.audit_links --resume` for published metadata checks and `python -m scripts.generate` to refresh derived reports.

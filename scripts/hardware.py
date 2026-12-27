@@ -34,6 +34,10 @@ NOMINAL = ('Nominal manufacturer capacity; enter actual installed memory and ava
 # (id, name, kind, manufacturer, variant, architecture, vram, ram, unified, bandwidth GB/s, qualifier, memory type, source, extra)
 G = 'gpu'
 SEED = [
+    ('rtx-3050-6', 'GeForce RTX 3050 · 6 GB', G, 'NVIDIA', 'desktop', 'Ampere', 6, None, False, None, None, 'GDDR6', NV_30 + 'rtx-3050/', {}),
+    ('rtx-5050', 'GeForce RTX 5050 · 8 GB', G, 'NVIDIA', 'desktop', 'Blackwell', 8, None, False, 320, None, 'GDDR6', NV_DESK, {}),
+    ('rx-6400', 'Radeon RX 6400 · 4 GB', G, 'AMD', 'desktop', 'RDNA 2', 4, None, False, 128, 'up-to', 'GDDR6', 'https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html', {}),
+    ('rx-6500-xt-8', 'Radeon RX 6500 XT · 8 GB', G, 'AMD', 'desktop', 'RDNA 2', 8, None, False, 144, 'up-to', 'GDDR6', 'https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html', {'notes': ['This profile uses the published maximum capacity. Confirm installed VRAM before selection.']}),
     # NVIDIA GeForce desktop
     ('gtx-1060-6', 'GeForce GTX 1060 · 6 GB', G, 'NVIDIA', 'desktop', 'Pascal', 6, None, False, 192, None, 'GDDR5', 'https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1060/', {}),
     ('gtx-1070', 'GeForce GTX 1070 · 8 GB', G, 'NVIDIA', 'desktop', 'Pascal', 8, None, False, 256, None, 'GDDR5', 'https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1070/', {}),
