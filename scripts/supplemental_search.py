@@ -3,7 +3,12 @@ from urllib.parse import urlencode
 from scripts.hub import Hub, read, write, now
 
 QUERIES = ('directionally-ablated', 'orthogonalised', 'ablated', 'abliterant', 'unrefusable',
-           'abliteration-free', 'refusal-vector', 'abliterados', 'ablationkit', 'weight-ablated')
+           'abliteration-free', 'refusal-vector', 'abliterados', 'ablationkit', 'weight-ablated',
+           'abliterix', 'abliterationkit', 'directional-ablation', 'weight-orthogonalization',
+           'refusal-ablated', 'refusal-removed', 'coder-abliterated', 'math-abliterated',
+           'science-abliterated', 'research-abliterated', 'vision-abliterated', 'audio-abliterated',
+           'speech-abliterated', 'security-abliterated', 'smollm-abliterated', 'lfm2-abliterated',
+           'author:ai-anytime', 'author:Null-Guard', 'author:abliterant')
 
 
 def scan():
@@ -14,7 +19,8 @@ def scan():
     for term in QUERIES:
         if report.get(term, {}).get('complete') and 'full=true' in report[term]['source']:
             continue
-        url = 'https://huggingface.co/api/models?' + urlencode({'search': term, 'limit': 500, 'full': 'true'})
+        query = {'author': term.split(':', 1)[1]} if term.startswith('author:') else {'search': term}
+        url = 'https://huggingface.co/api/models?' + urlencode({**query, 'limit': 500, 'full': 'true'})
         matches = {}
         for page, _ in hub.pages(url):
             for item in page:

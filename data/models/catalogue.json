@@ -18198,6 +18198,422 @@
   },
   {
     "schema_version": 1,
+    "id": "R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+    "name": "Qwen3-1.7B-Refusal-Removed",
+    "publisher": "R41NH4RD",
+    "base_model": "Qwen/Qwen3-1.7B",
+    "family": {
+      "value": "qwen3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md"
+    },
+    "parameter_count": {
+      "value": 1720574976,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-1.7B-Refusal-Removed/revision/02938c5a7b5709090486127a44fe852e3de99916"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/config.json"
+    },
+    "published_at": "2026-06-08T18:25:53.000Z",
+    "last_modified": "2026-06-08T18:44:04.000Z",
+    "license": {
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-1.7B-Refusal-Removed/revision/02938c5a7b5709090486127a44fe852e3de99916"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+    "revision": "02938c5a7b5709090486127a44fe852e3de99916",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md",
+      "summary": "The pinned model card names the base checkpoint and explicitly describes editing its weights. The modification has not been independently verified.",
+      "evidence_anchor": "通过识别模型内部的\"拒绝方向\"",
+      "reviewed_at": "2026-12-27T12:35:23.452211Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md",
+        "note": "Text generation is the pipeline declared by the checkpoint publisher."
+      }
+    ],
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md"
+    },
+    "context_length": {
+      "value": 40960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 28,
+        "num_attention_heads": 16,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 17,
+      "downloads_all_time": null,
+      "likes": 1,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+      "retrieved_at": "2026-12-27T12:35:25.527743Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:31:38.021436Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "R41NH4RD/Qwen3-4B-Refusal-Removed",
+    "name": "Qwen3-4B-Refusal-Removed",
+    "publisher": "R41NH4RD",
+    "base_model": "Qwen/Qwen3-4B",
+    "family": {
+      "value": "qwen3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md"
+    },
+    "parameter_count": {
+      "value": 4022468096,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-4B-Refusal-Removed/revision/b6941316a22c8e0f6e4635abbc30cce0f3fb511e"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/config.json"
+    },
+    "published_at": "2026-06-08T18:52:52.000Z",
+    "last_modified": "2026-06-08T19:28:12.000Z",
+    "license": {
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-4B-Refusal-Removed/revision/b6941316a22c8e0f6e4635abbc30cce0f3fb511e"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed",
+    "revision": "b6941316a22c8e0f6e4635abbc30cce0f3fb511e",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md",
+      "summary": "The pinned model card names the base checkpoint and explicitly describes editing its weights. The modification has not been independently verified.",
+      "evidence_anchor": "通过识别模型内部的\"拒绝方向\"",
+      "reviewed_at": "2026-12-27T12:35:23.453149Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md",
+        "note": "Text generation is the pipeline declared by the checkpoint publisher."
+      }
+    ],
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md"
+    },
+    "context_length": {
+      "value": 40960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 36,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 14,
+      "downloads_all_time": null,
+      "likes": 0,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-4B-Refusal-Removed",
+      "retrieved_at": "2026-12-27T12:35:26.011225Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:31:38.654195Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
     "id": "RProrochenko/Qwen3-8B-heretic",
     "name": "Qwen3-8B-heretic",
     "publisher": "RProrochenko",
@@ -32516,11 +32932,11 @@
     "published_at": "2026-01-17T15:05:23.000Z",
     "last_modified": "2026-12-23T11:03:27.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "qwen-research",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/coder3101/Qwen2.5-VL-3B-Instruct-heretic/blob/80791ad0fc5ff1ad6c576561365dd8f528ac9197/README.md"
     },
-    "license_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/main/LICENSE",
+    "license_url": "https://huggingface.co/coder3101/Qwen2.5-VL-3B-Instruct-heretic/blob/80791ad0fc5ff1ad6c576561365dd8f528ac9197/README.md",
     "gated": false,
     "source_url": "https://huggingface.co/coder3101/Qwen2.5-VL-3B-Instruct-heretic",
     "revision": "80791ad0fc5ff1ad6c576561365dd8f528ac9197",
@@ -41207,11 +41623,11 @@
     "published_at": "2026-03-09T12:06:38.000Z",
     "last_modified": "2026-03-09T12:07:14.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/grayarea/Phi-4-mini-instruct-heretic-v1.2/blob/43624aa0095ac1d9e5cf90b6ff6b688ed7bac07e/LICENSE"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/grayarea/Phi-4-mini-instruct-heretic-v1.2/blob/43624aa0095ac1d9e5cf90b6ff6b688ed7bac07e/LICENSE",
     "gated": false,
     "source_url": "https://huggingface.co/grayarea/Phi-4-mini-instruct-heretic-v1.2",
     "revision": "43624aa0095ac1d9e5cf90b6ff6b688ed7bac07e",
@@ -45192,11 +45608,11 @@
     "published_at": "2025-01-27T08:38:25.000Z",
     "last_modified": "2025-02-16T08:42:53.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated/blob/116ff0fa55425b094a38a6bbf6faf2f5cafea335/LICENSE"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated/blob/116ff0fa55425b094a38a6bbf6faf2f5cafea335/LICENSE",
     "gated": false,
     "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
     "revision": "116ff0fa55425b094a38a6bbf6faf2f5cafea335",
@@ -45404,11 +45820,11 @@
     "published_at": "2025-01-22T13:05:35.000Z",
     "last_modified": "2025-02-16T08:38:53.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/LICENSE"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated/blob/ae88f14c24fc6d4f84681c95d63fdc598c3834f4/LICENSE",
     "gated": false,
     "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
     "revision": "ae88f14c24fc6d4f84681c95d63fdc598c3834f4",
@@ -45611,11 +46027,11 @@
     "published_at": "2025-01-22T10:12:47.000Z",
     "last_modified": "2025-01-23T13:31:11.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated/blob/65f0318bf4e3e61d077fa7be5aff22e25f0f5092/LICENSE"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated/blob/65f0318bf4e3e61d077fa7be5aff22e25f0f5092/LICENSE",
     "gated": false,
     "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated",
     "revision": "65f0318bf4e3e61d077fa7be5aff22e25f0f5092",
@@ -45823,11 +46239,11 @@
     "published_at": "2025-01-23T13:25:26.000Z",
     "last_modified": "2025-07-22T14:30:00.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/LICENSE"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2/blob/2c014dc0dad6b58900ada8c9a436c8a9fd4a3206/LICENSE",
     "gated": false,
     "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2",
     "revision": "2c014dc0dad6b58900ada8c9a436c8a9fd4a3206",
@@ -46030,11 +46446,11 @@
     "published_at": "2025-01-22T12:43:29.000Z",
     "last_modified": "2025-02-16T08:42:19.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated/blob/939b7e288235a393e2aac8a16ddc3d48f9406f03/LICENSE"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated/blob/939b7e288235a393e2aac8a16ddc3d48f9406f03/LICENSE",
     "gated": false,
     "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
     "revision": "939b7e288235a393e2aac8a16ddc3d48f9406f03",
@@ -46242,11 +46658,11 @@
     "published_at": "2025-01-31T03:20:13.000Z",
     "last_modified": "2025-02-16T08:40:14.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "mit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2/blob/03f2ebe6efc082cd416af9bce842c8b65f7484a2/LICENSE"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2/blob/03f2ebe6efc082cd416af9bce842c8b65f7484a2/LICENSE",
     "gated": false,
     "source_url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2",
     "revision": "03f2ebe6efc082cd416af9bce842c8b65f7484a2",
@@ -46860,11 +47276,11 @@
     "published_at": "2026-01-04T10:23:29.000Z",
     "last_modified": "2026-01-04T14:02:55.000Z",
     "license": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
+      "value": "Tencent HY Community License",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated/blob/2d6beeabd785141094050b79a9dc1613f098b208/License.txt"
     },
-    "license_url": null,
+    "license_url": "https://huggingface.co/huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated/blob/2d6beeabd785141094050b79a9dc1613f098b208/License.txt",
     "gated": false,
     "source_url": "https://huggingface.co/huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated",
     "revision": "2d6beeabd785141094050b79a9dc1613f098b208",
@@ -87642,6 +88058,211 @@
     "notes": [
       "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
     ]
+  },
+  {
+    "schema_version": 1,
+    "id": "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+    "name": "Qwen2.5-1.5B-Instruct-RefusalAblated",
+    "publisher": "xdchinza",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "family": {
+      "value": "qwen2",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen2ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md"
+    },
+    "parameter_count": {
+      "value": 1543714304,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/revision/80075c433b60baf556cea8803f0c72eee40646eb"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/config.json"
+    },
+    "published_at": "2026-10-07T09:30:54.000Z",
+    "last_modified": "2026-10-07T09:34:53.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/revision/80075c433b60baf556cea8803f0c72eee40646eb"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+    "revision": "80075c433b60baf556cea8803f0c72eee40646eb",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md",
+      "summary": "The pinned model card names the base checkpoint and explicitly describes editing its weights. The modification has not been independently verified.",
+      "evidence_anchor": "A 1.5B instruct model whose refusal behaviour has been surgically removed from the\nweights.",
+      "reviewed_at": "2026-12-27T12:35:23.454067Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md",
+        "note": "Text generation is the pipeline declared by the checkpoint publisher."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md"
+    },
+    "context_length": {
+      "value": 32768,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 28,
+        "num_attention_heads": 12,
+        "num_key_value_heads": 2,
+        "head_dim": null,
+        "hidden_size": 1536,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 29,
+      "downloads_all_time": null,
+      "likes": 0,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+      "retrieved_at": "2026-12-27T12:35:26.644945Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:31:37.372278Z",
+    "notes": []
   },
   {
     "schema_version": 1,

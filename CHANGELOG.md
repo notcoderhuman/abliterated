@@ -1,5 +1,11 @@
 # Changelog
 
+## Phase 3C
+
+- Indexed 14,513 lineage cases and recorded 2,424 explicit conversion relationships.
+- Added three checkpoints, twelve GGUF conversions and nine pinned license corrections.
+- Added three consumer hardware profiles and partial GGUF memory estimates for two runtimes.
+
 ## Phase 3B — Evidence resolution and specialist coverage
 
 - Reviewed all 394 supplemental leads and separated pinned conversions from unresolved parent claims.

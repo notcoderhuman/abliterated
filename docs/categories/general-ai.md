@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 5 of 9 tasks represented · 7 with publisher task claims · 277 with inherited evidence only.
+**Coverage** · 5 of 9 tasks represented · 10 with publisher task claims · 277 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -331,5 +331,8 @@ No reviewed qualifying checkpoint currently recorded.
 | [Null-Guard/LFM2.5-230M-Uncensored](https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored) | 0.23B | [publisher-claimed](https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md) | Safetensors | 0.43–0.43 GiB | 58 | 0 |
 | [Null-Guard/LFM2.5-350M-Uncensored](https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored) | 0.35B | [publisher-claimed](https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md) | GGUF, Safetensors | 0.10–0.66 GiB | 38 | 1 |
 | [Null-Guard/Qwen3.5-0.8B-Uncensored](https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored) | 0.75B | [publisher-claimed](https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md) | GGUF, Safetensors | 0.31–1.41 GiB | 33 | 0 |
+| [R41NH4RD/Qwen3-1.7B-Refusal-Removed](https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed) | 1.72B | [publisher-claimed](https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md) | Safetensors | 3.20–3.20 GiB | 17 | 1 |
+| [R41NH4RD/Qwen3-4B-Refusal-Removed](https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed) | 4.02B | [publisher-claimed](https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md) | Safetensors | 7.49–7.49 GiB | 14 | 0 |
 | [ai-anytime/Llama-3.2-1B-Instruct-abliterated](https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated) | 1.24B | [publisher-claimed](https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md) | Safetensors | 2.30–2.30 GiB | 264 | 2 |
 | [ai-anytime/Mistral-Nemo-Instruct-2407-abliterated](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated) | 12.25B | [publisher-claimed](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md) | Safetensors | 22.81–22.81 GiB | 311 | 4 |
+| [xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated) | 1.54B | [publisher-claimed](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md) | GGUF, Safetensors | 0.63–2.88 GiB | 29 | 0 |

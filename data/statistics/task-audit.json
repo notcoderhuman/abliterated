@@ -50,9 +50,9 @@
     },
     "general-ai/text-generation": {
       "documented_assignments": {
-        "publisher-reported": 7
+        "publisher-reported": 10
       },
-      "inspection_hints_only": 9823,
+      "inspection_hints_only": 9848,
       "gap": null
     },
     "coding/code-understanding": {
@@ -69,7 +69,7 @@
       "documented_assignments": {
         "base-model-inherited": 17
       },
-      "inspection_hints_only": 1080,
+      "inspection_hints_only": 1081,
       "gap": null
     },
     "coding/command-generation": {
@@ -232,7 +232,7 @@
       "documented_assignments": {
         "base-model-inherited": 130
       },
-      "inspection_hints_only": 7415,
+      "inspection_hints_only": 7418,
       "gap": null
     },
     "image-ai/image-editing": {
@@ -349,7 +349,7 @@
       "documented_assignments": {
         "base-model-inherited": 3
       },
-      "inspection_hints_only": 94,
+      "inspection_hints_only": 95,
       "gap": null
     },
     "audio-ai/speech-translation": {
@@ -384,7 +384,7 @@
         "base-model-inherited": 50,
         "publisher-reported": 1
       },
-      "inspection_hints_only": 2085,
+      "inspection_hints_only": 2087,
       "gap": null
     },
     "reasoning/deep-reasoning": {
@@ -659,7 +659,7 @@
     },
     "other-ai-tasks/classification": {
       "documented_assignments": {},
-      "inspection_hints_only": 43,
+      "inspection_hints_only": 44,
       "gap": "No reviewed checkpoint evidence for this task."
     },
     "other-ai-tasks/recommendation-models": {
@@ -697,16 +697,17 @@
   },
   "represented": 26,
   "supplemental_lanes": {
-    "adapter-review": 5,
-    "conversion-lineage-review": 65,
+    "adapter-review": 10,
+    "conversion-lineage-review": 87,
     "derivative-review": 1,
+    "merge-review": 1,
     "needs-evidence-review": 3,
-    "no-explicit-evidence-found": 290,
-    "no-model-card": 25,
+    "no-explicit-evidence-found": 299,
+    "no-model-card": 36,
     "no-supported-weight-inventory": 1,
-    "weak-signal-review": 4
+    "weak-signal-review": 8
   },
-  "distinct_published_weight_groups": 9387,
+  "distinct_published_weight_groups": 9402,
   "missing_metadata_or_inventory": {
     "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2": [
       "parameter_count"
@@ -738,9 +739,6 @@
     "coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2": [
       "license"
     ],
-    "coder3101/Qwen2.5-VL-3B-Instruct-heretic": [
-      "license"
-    ],
     "evolveon/Mistral-7B-Instruct-v0.3-abliterated": [
       "license"
     ],
@@ -765,9 +763,6 @@
     "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Text-Only-Heretic-v1.2": [
       "license"
     ],
-    "grayarea/Phi-4-mini-instruct-heretic-v1.2": [
-      "license"
-    ],
     "grayarea/Skyfall-31B-v4.1-Heretic-v1.2": [
       "license"
     ],
@@ -775,27 +770,6 @@
       "license"
     ],
     "grayarea/gemma-3-4b-it-heretic-v1.2": [
-      "license"
-    ],
-    "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated": [
-      "license"
-    ],
-    "huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated": [
-      "license"
-    ],
-    "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated": [
-      "license"
-    ],
-    "huihui-ai/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2": [
-      "license"
-    ],
-    "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated": [
-      "license"
-    ],
-    "huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2": [
-      "license"
-    ],
-    "huihui-ai/Huihui-HY-MT1.5-1.8B-abliterated": [
       "license"
     ],
     "huihui-ai/Qwen2.5-32B-Instruct-abliterated": [

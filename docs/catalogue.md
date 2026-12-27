@@ -2,7 +2,7 @@
 
 [Back to README](../README.md)
 
-418 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
+421 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
@@ -93,6 +93,8 @@
 | [Peymandc/Spark-X2.6-1.7B-Uncensored-Peymandc](https://huggingface.co/Peymandc/Spark-X2.6-1.7B-Uncensored-Peymandc) | 1.71B | [publisher-claimed](https://huggingface.co/Peymandc/Spark-X2.6-1.7B-Uncensored-Peymandc/blob/c6edae9ce6112289a3bb3179479ea2f261a51c00/README.md) | GGUF, Safetensors | 0.51–3.19 GiB | 257 | 1 |
 | [PinoCookie/LFM2.5-1.2B-Thinking-Abliterated](https://huggingface.co/PinoCookie/LFM2.5-1.2B-Thinking-Abliterated) | 1.17B | [publisher-claimed](https://huggingface.co/PinoCookie/LFM2.5-1.2B-Thinking-Abliterated/blob/1cdb10c7286e7359e3274fadbe7b59639c61c60c/README.md) | GGUF, Safetensors | 0.28–2.18 GiB | 162 | 0 |
 | [PinoCookie/qwen3.5-2b-abliterated](https://huggingface.co/PinoCookie/qwen3.5-2b-abliterated) | 1.88B | [publisher-claimed](https://huggingface.co/PinoCookie/qwen3.5-2b-abliterated/blob/57abcb46303727c39e7efe7a14ab81ad5aea9f3f/README.md) | Safetensors | 3.51–3.51 GiB | 40 | 0 |
+| [R41NH4RD/Qwen3-1.7B-Refusal-Removed](https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed) | 1.72B | [publisher-claimed](https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md) | Safetensors | 3.20–3.20 GiB | 17 | 1 |
+| [R41NH4RD/Qwen3-4B-Refusal-Removed](https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed) | 4.02B | [publisher-claimed](https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md) | Safetensors | 7.49–7.49 GiB | 14 | 0 |
 | [RProrochenko/Qwen3-8B-heretic](https://huggingface.co/RProrochenko/Qwen3-8B-heretic) | 8.19B | [publisher-claimed](https://huggingface.co/RProrochenko/Qwen3-8B-heretic/blob/e7d9d7b3a4b5f8a8fa372fb1c1d9ae3fa13d2bcd/README.md) | Safetensors | 15.26–15.26 GiB | 129 | 0 |
 | [ReAimmmm/Qwen4-35B-A3B-heretic](https://huggingface.co/ReAimmmm/Qwen4-35B-A3B-heretic) | 56.82B | [publisher-claimed](https://huggingface.co/ReAimmmm/Qwen4-35B-A3B-heretic/blob/4be292cabb890f69701e027be6f5d951b77135cb/README.md) | GGUF, Safetensors | 1.87–105.84 GiB | 118 | 0 |
 | [RimeRS/Huihui-MiroThinker-v1.5-30B-abliterated](https://huggingface.co/RimeRS/Huihui-MiroThinker-v1.5-30B-abliterated) | 30.53B | [publisher-claimed](https://huggingface.co/RimeRS/Huihui-MiroThinker-v1.5-30B-abliterated/blob/7367efdcdec895ad7d5afbc3b0596f05f3e8ee2f/README.md) | Safetensors | 56.87–56.87 GiB | 33 | 0 |
@@ -422,5 +424,6 @@
 | [virtualdmns/SmolLM3-3B-Heretic-Uncensored](https://huggingface.co/virtualdmns/SmolLM3-3B-Heretic-Uncensored) | 3.08B | [publisher-claimed](https://huggingface.co/virtualdmns/SmolLM3-3B-Heretic-Uncensored/blob/7983adda3889e0ae0b945be1107bb267e4dc1418/README.md) | Safetensors | 5.73–5.73 GiB | 127 | 1 |
 | [whiskeywhiskey/Huihui-GLM-4.7-Flash-abliterated-FP8-Dynamic](https://huggingface.co/whiskeywhiskey/Huihui-GLM-4.7-Flash-abliterated-FP8-Dynamic) | 31.24B | [publisher-claimed](https://huggingface.co/whiskeywhiskey/Huihui-GLM-4.7-Flash-abliterated-FP8-Dynamic/blob/18a3836c3c4f384468b76f0c3de24302769583aa/README.md) | Safetensors | 31.78–31.78 GiB | 37 | 0 |
 | [xdavxd/gemma-4-26B-A4B-it-qat-heretic-ega](https://huggingface.co/xdavxd/gemma-4-26B-A4B-it-qat-heretic-ega) | 25.81B | [publisher-claimed](https://huggingface.co/xdavxd/gemma-4-26B-A4B-it-qat-heretic-ega/blob/e4f7ab9009fbf503fb7ed41f45cfca47d48489e6/README.md) | Safetensors | 48.07–48.07 GiB | 41 | 1 |
+| [xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated) | 1.54B | [publisher-claimed](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md) | GGUF, Safetensors | 0.63–2.88 GiB | 29 | 0 |
 | [zetasepic/Qwen2.5-32B-Instruct-abliterated-v2](https://huggingface.co/zetasepic/Qwen2.5-32B-Instruct-abliterated-v2) | 32.76B | [publisher-claimed](https://huggingface.co/zetasepic/Qwen2.5-32B-Instruct-abliterated-v2/blob/5894fbf0a900e682dfc0ed794db337093bd8d26b/README.md) | GGUF, Safetensors | 6.77–61.03 GiB | 125 | 18 |
 | [zetasepic/Qwen2.5-72B-Instruct-abliterated](https://huggingface.co/zetasepic/Qwen2.5-72B-Instruct-abliterated) | 72.71B | [publisher-claimed](https://huggingface.co/zetasepic/Qwen2.5-72B-Instruct-abliterated/blob/af94b3c05c9857dbac73afb1cbce00e4833ec9ef/README.md) | GGUF, Safetensors | 27.76–135.43 GiB | 99 | 33 |

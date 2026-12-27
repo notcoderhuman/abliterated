@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T12:14:10.198961Z",
+  "at": "2026-12-27T12:35:51.295231Z",
   "entries": [
     {
       "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -22745,6 +22745,14 @@
       "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
       "status": "needs-lineage-review",
       "checked_at": "2026-12-27T12:14:08.821631Z"
+    },
+    {
+      "id": "mradermacher/Qwen2.5-1.5B-Instruct-RefusalAblated-GGUF",
+      "checkpoint_id": "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "a867b88ce1d5d0f6562e1210b399c80899165e16",
+      "checked_at": "2026-12-27T12:35:50.141272Z"
     }
   ]
 }

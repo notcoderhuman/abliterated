@@ -164,6 +164,12 @@ def materialize(review, snapshot):
     variants = make_variants(info, ident, api, card['retrieved_at'], config)
     if not variants:
         raise ValueError('No downloadable complete supported weight inventory')
+    evidence = read('data/sources/license-evidence.json', {}).get(ident)
+    if evidence and evidence['revision'] == info['sha'] and not model['license']['value']:
+        model['license'] = fact(evidence['value'], evidence['source'])
+        model['license_url'] = evidence['source']
+        for variant in variants:
+            variant['license'] = evidence['value']
     return model, variants
 
 

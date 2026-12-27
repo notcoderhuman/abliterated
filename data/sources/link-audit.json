@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T12:18:09.295936Z",
+  "at": "2026-12-27T12:37:29.769632Z",
   "method": "Pinned API size and published LFS digest comparison. No payload downloaded.",
   "results": [
     {
@@ -3205,6 +3205,24 @@
       "mismatches": [],
       "checked_at": "2026-12-27T12:13:51.031942Z",
       "inventory_signature": "3aa99b3a73f2edf44e1d8adb514f03dd439c9181611669840103712a382da914"
+    },
+    {
+      "repository": "R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+      "revision": "02938c5a7b5709090486127a44fe852e3de99916",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-27T12:37:28.232076Z",
+      "inventory_signature": "4a7fcd3ba3e5d181310504d6ff4d103e46ef047517130708745069b7c3325874"
+    },
+    {
+      "repository": "R41NH4RD/Qwen3-4B-Refusal-Removed",
+      "revision": "b6941316a22c8e0f6e4635abbc30cce0f3fb511e",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-27T12:37:28.225342Z",
+      "inventory_signature": "47bfda724d51ee4a5405d37f1de70dda526e9b66e74aece1299739f34ea4bc32"
     },
     {
       "repository": "RProrochenko/Qwen3-8B-heretic",
@@ -11550,6 +11568,15 @@
       "inventory_signature": "655a615120639178361b52366b5ad78105c5dfb90183a7f1cc809e89e68d431c"
     },
     {
+      "repository": "mradermacher/Qwen2.5-1.5B-Instruct-RefusalAblated-GGUF",
+      "revision": "a867b88ce1d5d0f6562e1210b399c80899165e16",
+      "checked_files": 12,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-27T12:37:28.269985Z",
+      "inventory_signature": "c0291e7f2f00fae450ba9aea621afc70bce377fee802f341c171f56c3f6c2ae7"
+    },
+    {
       "repository": "mradermacher/Qwen2.5-32B-Instruct-abliterated-GGUF",
       "revision": "2c6bfad0471495a4b0de8c4d79013f8a7e50d923",
       "checked_files": 11,
@@ -15139,6 +15166,15 @@
       "mismatches": [],
       "checked_at": "2026-12-27T12:17:28.220987Z",
       "inventory_signature": "fcef1d751c67289a993df9c2cec28b06ea636ac60fc500b6b716639bf75c4e26"
+    },
+    {
+      "repository": "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+      "revision": "80075c433b60baf556cea8803f0c72eee40646eb",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-27T12:37:28.270565Z",
+      "inventory_signature": "2e2feacbd3dd50750ab429f223f037b0c3199002c1664d335ab02f4d675a1257"
     },
     {
       "repository": "xeno007/Qwen2.5-7B-Instruct-abliterated-v2",
