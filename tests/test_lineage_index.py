@@ -24,3 +24,17 @@ class PinnedSectionTests(unittest.TestCase):
         self.assertEqual(classify(self.record, self.header)['outcome'], 'manual')
         self.assertEqual(classify(dict(self.record, weight_files=0), self.header + self.statement)['outcome'], 'manual')
         self.assertEqual(classify(self.record, self.header + 'fine tune\n' + self.statement)['outcome'], 'manual')
+
+    def test_mlx_tool_and_label_must_match_declared_source(self):
+        record = dict(self.record, id="mlx-community/test", formats=["MLX"])
+        text = "Example was\nconverted to MLX format from [org/model](https://huggingface.co/org/model) using mlx-lm version 1"
+        self.assertEqual(classify(record, text)["outcome"], "confirmed-conversion")
+        for changed in (text.replace("mlx-lm", "llama.cpp"), text.replace("[org/model]", "[org/other]"), text * 2):
+            self.assertEqual(classify(record, changed)["outcome"], "conflict")
+        self.assertEqual(classify(dict(record, training_claim=True), text)["outcome"], "manual")
+
+    def test_bartowski_requires_quantizer_credit(self):
+        record = dict(self.record, id="bartowski/test")
+        text = "---\nquantized_by: bartowski\n---\nllama.cpp\nOriginal model: https://huggingface.co/org/model"
+        self.assertEqual(classify(record, text)["outcome"], "confirmed-conversion")
+        self.assertEqual(classify(record, text.replace("bartowski","other"))["outcome"], "manual")

@@ -8,6 +8,9 @@ class HardwareDataTests(unittest.TestCase):
         records = read('data/hardware/components.json')
         self.assertEqual(len({r['id'] for r in records}), len(records))
         boards = {
+            'rx-6650-xt': ('Radeon-RX-6650-XT-MECH-2X-8G', 8),
+            'rtx-2070-super': ('GeForce-RTX-2070-SUPER-VENTUS-OC', 8),
+            'rtx-2060-super': ('geforce-rtx-2060-super-ventus-oc', 8),
             'gtx-1650-super': ('GeForce-GTX-1650-SUPER-VENTUS-XS', 4),
             'gtx-1660': ('GeForce-GTX-1660-VENTUS-XS-6G-OC', 6),
         }

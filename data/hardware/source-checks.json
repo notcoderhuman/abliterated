@@ -1,9 +1,39 @@
 {
-  "checked_at": "2026-12-24",
-  "records": 186,
-  "seeded": 156,
+  "checked_at": "2026-12-27",
+  "records": 189,
+  "seeded": 159,
   "manual_review_required": 42,
   "checks": [
+    {
+      "id": "rx-6650-xt",
+      "source": "https://www.msi.com/Graphics-Card/Radeon-RX-6650-XT-MECH-2X-8G/Specification",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-2070-super",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-RTX-2070-SUPER-VENTUS-OC/Specification",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-2060-super",
+      "source": "https://www.msi.com/Graphics-Card/geforce-rtx-2060-super-ventus-oc/Specification",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
     {
       "id": "gtx-1060-6",
       "source": "https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1060/",

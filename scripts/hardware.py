@@ -34,6 +34,12 @@ NOMINAL = ('Nominal manufacturer capacity; enter actual installed memory and ava
 # (id, name, kind, manufacturer, variant, architecture, vram, ram, unified, bandwidth GB/s, qualifier, memory type, source, extra)
 G = 'gpu'
 SEED = [
+    ('rx-6650-xt', 'Radeon RX 6650 XT MECH 2X 8G · 8 GB', G, 'AMD', 'desktop', 'RDNA 2', 8, None, False, None, None, 'GDDR6',
+     'https://www.msi.com/Graphics-Card/Radeon-RX-6650-XT-MECH-2X-8G/Specification', {}),
+    ('rtx-2070-super', 'GeForce RTX 2070 SUPER VENTUS OC · 8 GB', G, 'NVIDIA', 'desktop', 'Turing', 8, None, False, None, None, 'GDDR6',
+     'https://www.msi.com/Graphics-Card/GeForce-RTX-2070-SUPER-VENTUS-OC/Specification', {}),
+    ('rtx-2060-super', 'GeForce RTX 2060 SUPER VENTUS OC · 8 GB', G, 'NVIDIA', 'desktop', 'Turing', 8, None, False, None, None, 'GDDR6',
+     'https://www.msi.com/Graphics-Card/geforce-rtx-2060-super-ventus-oc/Specification', {}),
     ('core-i5-12450hx', 'Intel Core i5-12450HX', 'cpu', 'Intel', 'laptop', 'x86_64', None, None, False, None, None, None,
      'https://www.intel.com/content/www/us/en/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html', {}),
     ('gtx-1650-super', 'GeForce GTX 1650 SUPER Ventus XS · 4 GB', G, 'NVIDIA', 'desktop', 'Turing', 4, None, False, None, None, 'GDDR6',

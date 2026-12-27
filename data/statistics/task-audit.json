@@ -52,7 +52,7 @@
       "documented_assignments": {
         "publisher-reported": 10
       },
-      "inspection_hints_only": 9848,
+      "inspection_hints_only": 9852,
       "gap": null
     },
     "coding/code-understanding": {
@@ -69,7 +69,7 @@
       "documented_assignments": {
         "base-model-inherited": 17
       },
-      "inspection_hints_only": 1081,
+      "inspection_hints_only": 1083,
       "gap": null
     },
     "coding/command-generation": {
@@ -232,7 +232,7 @@
       "documented_assignments": {
         "base-model-inherited": 130
       },
-      "inspection_hints_only": 7418,
+      "inspection_hints_only": 7423,
       "gap": null
     },
     "image-ai/image-editing": {
@@ -691,20 +691,20 @@
     },
     "other-ai-tasks/pipeline-component": {
       "documented_assignments": {},
-      "inspection_hints_only": 64,
+      "inspection_hints_only": 66,
       "gap": "No reviewed checkpoint evidence for this task."
     }
   },
   "represented": 26,
   "supplemental_lanes": {
-    "adapter-review": 10,
-    "conversion-lineage-review": 87,
+    "adapter-review": 12,
+    "conversion-lineage-review": 91,
     "derivative-review": 1,
     "merge-review": 1,
-    "needs-evidence-review": 3,
-    "no-explicit-evidence-found": 299,
+    "needs-evidence-review": 4,
+    "no-explicit-evidence-found": 301,
     "no-model-card": 36,
-    "no-supported-weight-inventory": 1,
+    "no-supported-weight-inventory": 2,
     "weak-signal-review": 8
   },
   "distinct_published_weight_groups": 9402,

@@ -64,3 +64,7 @@ Sources: the runtime documentation linked from each runtime-matrix entry and the
 ## Engine 2.2 partial estimates
 
 For [llama.cpp Android](https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md) and [KoboldCpp](https://github.com/LostRuins/koboldcpp/blob/concedo/koboldcpp.py), supported CPU text profiles can show the published GGUF bytes and estimated F16 KV cache per concurrent sequence within documented context. These values exclude workspace, allocator and OS limits. Overall fit remains Unknown. MLX Swift application residency, ONNX Runtime GenAI execution providers, OpenVINO compiled graphs and Diffusers pipeline allocations still lack calibrated budgets. Media generation receives no language cache estimate.
+
+## Engine 2.3 storage accounting
+
+Partial CPU estimates include the complete published weight and companion file sum where known. Low disk space produces a separate warning. No workspace, driver, application limit or throughput is inferred. Overall feasibility stays Unknown on partial runtimes. Invalid file sizes and unsafe integer totals cannot yield full fit recommendations. Existing GPU profiles and backend confirmation rules remain unchanged.

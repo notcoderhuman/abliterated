@@ -370,6 +370,13 @@ test("i5-12450HX and 6 GB RTX 3050 laptop never inherit backend confirmation", (
     context: 8192,
   });
   assert.equal(longer.kvGiB, fit.kvGiB * 2);
+  const paired = assess(model, variant, {
+    ...laptop,
+    backendConfirmed: true,
+    batch: 2,
+  });
+  assert.equal(paired.kvGiB, longer.kvGiB);
+  assert.equal(paired.weightGiB, fit.weightGiB);
 });
 
 test("partial GGUF footprints never become positive recommendations", () => {
@@ -386,4 +393,36 @@ test("partial GGUF footprints never become positive recommendations", () => {
   assert.equal(fit.status, "Unknown");
   assert.equal(assess(model, variant, { ...cpu, kvCacheBits: 8 }).kvGiB, null);
   assert.equal(rank([model], [variant], cpu).length, 0);
+});
+
+test("partial runtime storage includes companions and never implies a memory fit", () => {
+  const p: Profile = {
+    ...base,
+    mode: "cpu",
+    backend: "cpu",
+    runtime: "koboldcpp",
+    storageGiB: 0,
+  };
+  const file = {
+    path: "tokenizer.json",
+    url: "https://example.org/tokenizer.json",
+    size_bytes: 1024,
+  };
+  const result = assess(model, { ...variant, companion_files: [file] }, p);
+  assert.equal(result.status, "Unknown");
+  assert.equal(
+    result.storageGiB,
+    (variant.weight_size_bytes.value! + 1024) / 1024 ** 3,
+  );
+  assert.ok(
+    result.reasons.some((s) => s.includes("exceeds available storage")),
+  );
+  assert.equal(
+    assess(
+      model,
+      { ...variant, companion_files: [{ ...file, size_bytes: -1 }] },
+      p,
+    ).storageGiB,
+    null,
+  );
 });

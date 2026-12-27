@@ -1,0 +1,57 @@
+{
+  "huihui-ai/Huihui-Ornith-1.5-9B-abliterated": {
+    "revision": "1768a092b98864c4d32b6803d3a1d1be4413f092",
+    "files": [
+      {
+        "path": "MTP/mtp.safetensors",
+        "size_bytes": 486582848,
+        "sha256": "e9f83dae0fed4d0633fba652cd7eb942642491a283b11072c3cfc77731e0fae9"
+      }
+    ]
+  },
+  "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated": {
+    "revision": "ab982bc91941d8fb1404683ba9e8d3baef3ebe39",
+    "files": [
+      {
+        "path": "abliterated-patch-all/abliterated-patch_0-20.safetensors",
+        "size_bytes": 12226405184,
+        "sha256": "e8a86a923adb1cc4d818c4118d5f17faa549fd6a2d0b13a3ae69a6d4d2653535"
+      },
+      {
+        "path": "abliterated-patch-all/abliterated-patch_21-40.safetensors",
+        "size_bytes": 10559168168,
+        "sha256": "4f359aae15271d68111a400df3cd4aaf6b2542de097bcf23b2a634bebb540aec"
+      }
+    ]
+  },
+  "sanasol2008/GigaChat4-37B-A4B-abliterated": {
+    "revision": "d4e24da91f3ae1beb999fadf7b889fb138b715df",
+    "files": [
+      {
+        "path": "dflash_draft/model.safetensors",
+        "size_bytes": 1264809200,
+        "sha256": "38cc13417f9af6de8df16f115a215f2682aa49c2f463f1783e54394d4e8f589c"
+      }
+    ]
+  },
+  "sanasol2008/GigaChat4-708B-A41B-abliterated": {
+    "revision": "20a61532b0c5ff6c2ad89ec9b95f07d21e9ca758",
+    "files": [
+      {
+        "path": "dflash_draft/model.safetensors",
+        "size_bytes": 6479425008,
+        "sha256": "f209f7b0d4a96b8695ce35a51d55a62b35b66d66019e5dcc2d33efb05b3ca43c"
+      }
+    ]
+  },
+  "spinochenza/Huihui-Nex-N2-mini-abliterated": {
+    "revision": "9dc8ccd06588b2755441eb031000d7f44a2a29b4",
+    "files": [
+      {
+        "path": "MTP/mtp.safetensors",
+        "size_bytes": 1689376032,
+        "sha256": "f831da57668975b09d1e7c518c421c59146621d565d6655a7cff92e0a8070bbe"
+      }
+    ]
+  }
+}

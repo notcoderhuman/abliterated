@@ -10,10 +10,16 @@ from scripts.resolve_evidence import PATH, card_text
 from scripts.review_candidates import TRAINING
 
 INDEX = 'data/sources/lineage-index.json'
-VERSION = 'publisher-sections:v1'
+VERSION = 'publisher-sections:v2'
 LINK = r'https://huggingface\.co/([\w.-]+/[\w.-]+)/?'
 QUANTS = re.compile(r'(?im)^(?:static|weighted/imatrix) quants of ' + LINK + r'[ \t]*$')
 ORIGINAL = re.compile(r'(?im)^- Original model: ' + LINK + r'[ \t]*$')
+
+
+CONVERTED = re.compile(
+    r'(?i)was\s+converted to (MLX|GGUF)(?: format)? from\s+\[`?([\w.-]+/[\w.-]+)`?\]\('
+    + LINK + r'\)\s+using\s+`?(mlx-lm|mlx-vlm|llama\.cpp)\b'
+)
 
 
 def classify(record, text):
@@ -22,13 +28,33 @@ def classify(record, text):
                   reason='no-supported-declaration', source=record['card_url'])
     if record.get('lane') != 'conversion-lineage-review' or not record.get('weight_files'):
         return dict(result, reason='missing-conversion-inventory')
-    if 'GGUF' not in record.get('formats', []):
+    formats = set(record.get('formats', []))
+    if not formats.intersection({'GGUF','MLX'}):
         return dict(result, reason='other-format')
     if not text:
         return dict(result, reason='card-not-cached')
     text = text.replace('\r\n', '\n')
     author = record['id'].split('/')[0]
-    if author == 'mradermacher' and re.search(r'(?m)^quantized_by: mradermacher$', text):
+    header, _, body = text[4:].partition('\n---\n') if text.startswith('---\n') else ('', '', text)
+    declarations = CONVERTED.findall(body)
+    if declarations:
+        if not base or record.get('training_claim'):
+            return result
+        if len(declarations) != 1:
+            return dict(result, outcome='conflict', reason='multiple-conversions')
+        fmt, label, parent, tool = declarations[0]
+        if label != parent or parent != base or (fmt.upper() == 'MLX') != tool.lower().startswith('mlx'):
+            return dict(result, outcome='conflict', reason='parent-or-tool-disagreement')
+        if fmt.upper() not in formats:
+            return dict(result, outcome='conflict', reason='format-disagreement')
+        matches = [parent]
+        section = body
+    elif 'GGUF' in formats and author == 'bartowski' and re.search(r'(?m)^quantized_by: bartowski$',header) and 'llama.cpp' in body:
+        matches = re.findall(r'(?im)^Original model: ' + LINK + r'[ \t]*$',body)
+        section = body.split('All quants')[0]
+    elif 'GGUF' not in formats:
+        return result
+    elif author == 'mradermacher' and re.search(r'(?m)^quantized_by: mradermacher$', text):
         section = re.sub(r'\A---\n.*?\n---\n', '', text, count=1, flags=re.S).split('<!-- provided-files -->')[0]
         matches = QUANTS.findall(section)
         if not base:
@@ -38,7 +64,7 @@ def classify(record, text):
         matches = ORIGINAL.findall(section)
     else:
         return result
-    if len(matches) != 1 or (base and matches[0] != base) or matches[0] == record['id']:
+    if len(matches) != 1 or (base and matches[0] != base) or matches[0].casefold() == record['id'].casefold():
         return dict(result, outcome='conflict' if matches else 'manual',
                     reason='parent-disagreement', references=matches)
     if TRAINING.search(section):
@@ -64,8 +90,8 @@ def run():
         key = VERSION + ':' + r['revision']
         item = index.get(ident, {})
         if item.get('key') != key or item.get('reason') == 'card-not-cached':
-            supported = ident.startswith(('mradermacher/', 'RichardErkhov/'))
-            item = classify(r, card_text(r) if supported else None)
+            supported = ident.startswith(('mradermacher/', 'RichardErkhov/', 'bartowski/', 'mlx-community/'))
+            item = classify(r, card_text(r))
             if not supported and item['reason'] == 'card-not-cached':
                 item['reason'] = 'unrecognized-publisher-template'
             index[ident] = dict(item, key=key)
