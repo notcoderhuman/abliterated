@@ -1,4 +1,8 @@
 "use client";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useRef } from "react";
+import { Pipeline } from "./pipeline";
 import { Icon } from "./ui/icon";
 import { selectComponent, updateProfile } from "../engine/profile";
 import { SiteFaq } from "./site-faq";
@@ -175,20 +179,14 @@ function Field({
   );
 }
 
+// Ephemeral workspace data never leaves this browser tab.
+let draft: { profile: Profile; compare: string[]; search: string } | undefined;
 export default function Forge({ route }: { route: string[] }) {
   const view = route[0] ?? "home";
-  useEffect(() => {
-    if (window.matchMedia("(max-width:640px)").matches) {
-      const nav = document.querySelector<HTMLElement>(".sidebar nav");
-      const active = nav?.querySelector<HTMLElement>('a[aria-current="page"]');
-      if (nav && active) nav.scrollLeft = active.offsetLeft - nav.offsetLeft;
-    }
-  }, [view]);
   const selectedModel =
     view === "models" && route.length === 3
       ? models.find((m) => m.id === route.slice(1).join("/"))
       : undefined;
-  const [theme, setTheme] = useState("light");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState(
     view === "categories" ? (route[1] ?? "") : "",
@@ -222,18 +220,17 @@ export default function Forge({ route }: { route: string[] }) {
   const [limit, setLimit] = useState(12);
   const [filtersReady, setFiltersReady] = useState(false);
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem("forge-theme");
-      const t =
-        saved ??
-        (window.matchMedia("(prefers-color-scheme: dark)").matches
-          ? "dark"
-          : "light");
-      setTheme(t);
-      document.documentElement.dataset.theme = t;
-    } catch {}
     const q = new URLSearchParams(window.location.search);
-    setQuery(q.get("q") ?? "");
+    if (draft) {
+      setProfile({ ...draft.profile, backendConfirmed: false });
+      setCompare(draft.compare);
+    }
+    setQuery(
+      q.get("q") ??
+        (view === "models" && !selectedModel && !q.size
+          ? (draft?.search ?? "")
+          : ""),
+    );
     setFormat(q.get("format") ?? "");
     setPublisher(q.get("publisher") ?? "");
     setLicense(q.get("license") ?? "");
@@ -252,6 +249,15 @@ export default function Forge({ route }: { route: string[] }) {
       );
     setFiltersReady(true);
   }, []);
+  useEffect(() => {
+    if (filtersReady)
+      draft = {
+        profile,
+        compare,
+        search:
+          view === "models" && !selectedModel ? query : (draft?.search ?? ""),
+      };
+  }, [filtersReady, profile, compare, query, view, selectedModel]);
   useEffect(() => {
     if (!selectedModel && view !== "quantizations") return;
     const controller = new AbortController();
@@ -273,14 +279,6 @@ export default function Forge({ route }: { route: string[] }) {
       .finally(() => setBusy(false));
     return () => controller.abort();
   }, [selectedModel, view]);
-  function toggleTheme() {
-    const t = theme === "light" ? "dark" : "light";
-    setTheme(t);
-    document.documentElement.dataset.theme = t;
-    try {
-      localStorage.setItem("forge-theme", t);
-    } catch {}
-  }
   function selectCompare(id: string) {
     setCompare((ids) =>
       ids.includes(id)
@@ -498,9 +496,18 @@ export default function Forge({ route }: { route: string[] }) {
         >
           {compared.map((m) => (
             <article className="comparison-card" key={m.id}>
+              <Button
+                variant="outline"
+                aria-label={"Remove " + m.name + " from comparison"}
+                onClick={() => selectCompare(m.id)}
+              >
+                Remove
+              </Button>
               <span className="mono">{m.publisher}</span>
               <h3>
-                <a href={modelHref(m)}>{m.name}</a>
+                <Link prefetch={false} href={modelHref(m)}>
+                  {m.name}
+                </Link>
               </h3>
               <Status value="Publisher-claimed" />
               <FactCell
@@ -565,9 +572,13 @@ export default function Forge({ route }: { route: string[] }) {
                     : "inherited task evidence"}
                 </small>
               </p>
-              <a className="text-link" href={m.abliteration.evidence_url}>
+              <Link
+                prefetch={false}
+                className="text-link"
+                href={m.abliteration.evidence_url}
+              >
                 Read source evidence ↗
-              </a>
+              </Link>
             </article>
           ))}
         </div>
@@ -619,9 +630,13 @@ export default function Forge({ route }: { route: string[] }) {
                     />
                   </td>
                   <td>
-                    <a className="model-name" href={modelHref(m)}>
+                    <Link
+                      prefetch={false}
+                      className="model-name"
+                      href={modelHref(m)}
+                    >
                       {m.name}
-                    </a>
+                    </Link>
                     <span className="model-meta">
                       {m.publisher}
                       <span className="dot-separator">·</span>
@@ -677,13 +692,14 @@ export default function Forge({ route }: { route: string[] }) {
                     </small>
                   </td>
                   <td>
-                    <a
+                    <Link
+                      prefetch={false}
                       className="icon-link"
                       aria-label={"View " + m.name}
                       href={modelHref(m)}
                     >
                       <Icon name="arrow" />
-                    </a>
+                    </Link>
                   </td>
                 </tr>
               );
@@ -714,9 +730,9 @@ export default function Forge({ route }: { route: string[] }) {
               </span>
             </h2>
           </div>
-          <a className="text-link" href="/categories/">
+          <Link prefetch={false} className="text-link" href="/categories/">
             Browse categories <Icon name="arrow" />
-          </a>
+          </Link>
         </div>
         <div className="toolbar">
           <InputGroup className="search-box">
@@ -945,7 +961,9 @@ export default function Forge({ route }: { route: string[] }) {
               Load 12 more ↓
             </button>
           )}
-          <a href={repo + "/tree/main/data"}>Inspect the dataset ↗</a>
+          <Link prefetch={false} href={repo + "/tree/main/data"}>
+            Inspect the dataset ↗
+          </Link>
         </div>
         {results && ranked.length > 0 && (
           <div className="recommendation-notes">
@@ -977,7 +995,8 @@ export default function Forge({ route }: { route: string[] }) {
                     value={<FlowMemory value={r.assessment.kvGiB} />}
                   />
                 </div>
-                <a
+                <Link
+                  prefetch={false}
                   href={
                     "https://huggingface.co/" +
                     r.variant.repository +
@@ -986,7 +1005,7 @@ export default function Forge({ route }: { route: string[] }) {
                   }
                 >
                   Open this exact weight configuration ↗
-                </a>
+                </Link>
               </details>
             ))}
           </div>
@@ -1039,6 +1058,7 @@ export default function Forge({ route }: { route: string[] }) {
           Sample values below. Enter your actual hardware; nothing is
           auto-detected.
         </p>
+        <h3 className="setup-heading">System and runtime</h3>
         <div className="form-grid">
           <Field label="Operating system">
             <select
@@ -1214,6 +1234,7 @@ export default function Forge({ route }: { route: string[] }) {
             </button>
           </div>
         )}
+        <h3 className="setup-heading">Inference settings</h3>
         <div className="form-grid">
           <Field label="Desired context · tokens">
             <input
@@ -1425,7 +1446,9 @@ export default function Forge({ route }: { route: string[] }) {
         </Button>
         <p className="form-footnote">
           <span>◇ No account. No hardware uploads.</span>
-          <a href="/methodology/">How estimates work ↗</a>
+          <Link prefetch={false} href="/methodology/">
+            How estimates work ↗
+          </Link>
         </p>
       </form>
     );
@@ -1458,9 +1481,13 @@ export default function Forge({ route }: { route: string[] }) {
             <span>
               {m.family.value} · {m.density.value}
             </span>
-            <a className="button primary" href={m.source_url}>
+            <Link
+              prefetch={false}
+              className="button primary"
+              href={m.source_url}
+            >
               Open checkpoint ↗
-            </a>
+            </Link>
             <Button
               disabled={!filtersReady}
               className="button"
@@ -1500,18 +1527,25 @@ export default function Forge({ route }: { route: string[] }) {
               <dd>{m.abliteration.method}</dd>
               <dt>Base checkpoint</dt>
               <dd>
-                <a href={"https://huggingface.co/" + m.base_model}>
+                <Link
+                  prefetch={false}
+                  href={"https://huggingface.co/" + m.base_model}
+                >
                   {m.base_model} ↗
-                </a>
+                </Link>
               </dd>
               <dt>Reviewed revision</dt>
               <dd className="mono break">{m.revision}</dd>
               <dt>Reviewed</dt>
               <dd>{m.abliteration.reviewed_at.slice(0, 10)}</dd>
             </dl>
-            <a className="text-link" href={m.abliteration.evidence_url}>
+            <Link
+              prefetch={false}
+              className="text-link"
+              href={m.abliteration.evidence_url}
+            >
               Read pinned evidence ↗
-            </a>
+            </Link>
             {m.notes.map((n) => (
               <p className="notice" key={n}>
                 {n}
@@ -1545,9 +1579,9 @@ export default function Forge({ route }: { route: string[] }) {
               <p className="eyebrow">ACTUAL PUBLISHED FILES</p>
               <h2 id="model-files">Choose a weight configuration.</h2>
             </div>
-            <a className="text-link" href="/hardware/">
+            <Link prefetch={false} className="text-link" href="/hardware/">
               Estimate hardware fit →
-            </a>
+            </Link>
           </div>
           <p>
             File sizes are not runtime RAM/VRAM. Download all shards in a group
@@ -1568,9 +1602,12 @@ export default function Forge({ route }: { route: string[] }) {
               runtime’s model loader. Set context explicitly and check actual
               memory use. Do not execute custom repository code by default.
             </p>
-            <a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md">
+            <Link
+              prefetch={false}
+              href="https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md"
+            >
               Official llama.cpp installation and backend documentation ↗
-            </a>
+            </Link>
           </details>
         </section>
       </>
@@ -1578,591 +1615,474 @@ export default function Forge({ route }: { route: string[] }) {
   }
 
   return (
-    <div className="app-shell">
-      <a className="skip-link" href="#main">
-        Skip to content
-      </a>
-      <aside className="sidebar">
-        <a href="/" className="brand" aria-label="Abliterated Forge home">
-          <img
-            src="/assets/abliterated-forge.svg"
-            width="244"
-            height="29"
-            alt="Abliterated Forge"
-          />
-        </a>
-        <div className="brand-caption">DISCOVER. COMPARE. RUN.</div>
-        <nav aria-label="Main navigation">
-          <span className="nav-label">WORKSPACE</span>
-          {[
-            ["home", "/", "grid", "Overview"],
-            ["models", "/models/", "search", "Model catalogue"],
-            ["hardware", "/hardware/", "chip", "Hardware finder"],
-            ["categories", "/categories/", "grid", "Categories"],
-            ["compare", "/compare/", "compare", "Compare models"],
-          ].map(([id, url, icon, label]) => (
-            <a
-              className={view === id ? "active" : ""}
-              aria-current={view === id ? "page" : undefined}
-              href={url}
-              key={id}
-            >
-              <Icon name={icon} />
-              {label}
-              {id === "models" && (
-                <span className="nav-count">
-                  <FlowNumber value={models.length} />
-                </span>
-              )}
-            </a>
-          ))}
-          <span className="nav-label">RESEARCH</span>
-          {[
-            [
-              "most-downloaded",
-              "/most-downloaded/",
-              "download",
-              "Most downloaded",
-            ],
-            ["recent", "/recent/", "clock", "Recently reviewed"],
-            ["quantizations", "/quantizations/", "layers", "Quantizations"],
-            ["trending", "/trending/", "trend", "Trending"],
-            [
-              "hardware-reference",
-              "/hardware-reference/",
-              "server",
-              "Hardware references",
-            ],
-            ["methodology", "/methodology/", "book", "Methodology"],
-          ].map(([id, url, icon, label]) => (
-            <a
-              className={view === id ? "active" : ""}
-              aria-current={view === id ? "page" : undefined}
-              href={url}
-              key={id}
-            >
-              <Icon name={icon} />
-              {label}
-            </a>
-          ))}
-        </nav>
-        <div className="sidebar-bottom">
-          <div className="evidence-note">
-            <span className="small-dot" />
-            Evidence, not marketing.
-            <p>
-              Every accepted checkpoint has a source. Every unknown stays
-              unknown.
-            </p>
-          </div>
-          <a href={repo}>View on GitHub ↗</a>
-          <a href="/contribute/">Contribute to the catalogue</a>
-          <span className="owner">Built by Ayush Vij</span>
-        </div>
-      </aside>
-      <div className="workspace">
-        <header className="topbar">
-          <div className="breadcrumb">
-            <span className="copper-dot" />
-            OPEN MODEL RESEARCH <span>/</span>
-            <span>
-              {selectedModel
-                ? "Model record"
-                : view === "home"
-                  ? "Overview"
-                  : view.replaceAll("-", " ")}
-            </span>
-          </div>
-          <div className="topbar-actions">
-            <a href="/search/" aria-label="Open catalogue search">
-              <Icon name="search" />
-            </a>
-            <AnimatedThemeToggler
-              aria-label="Toggle light and dark theme"
-              className="icon-button"
-              theme={theme === "dark" ? "dark" : "light"}
-              onThemeChange={toggleTheme}
+    <>
+      {" "}
+      <main tabIndex={-1} id="main" className="typeset typeset-forge">
+        <div className="mobile-brand" data-not-typeset>
+          <Link prefetch={false} href="/">
+            <img
+              src="/assets/abliterated-forge.svg"
+              alt="Abliterated Forge"
+              width="250"
+              height="30"
             />
-            <a className="github-link" href={repo}>
-              GitHub ↗
-            </a>
-          </div>
-        </header>
-        <main id="main" className="typeset typeset-forge">
-          <div className="mobile-brand" data-not-typeset>
-            <a href="/">
-              <img
-                src="/assets/abliterated-forge.svg"
-                alt="Abliterated Forge"
-                width="250"
-                height="30"
-              />
-            </a>
-            <nav aria-label="Mobile navigation">
-              <a href="/models/">Models</a>
-              <a href="/hardware/">Hardware</a>
-              <a href="/compare/">Compare</a>
-              <a href="/categories/">Categories</a>
-            </nav>
-          </div>
-          <SiteProximitySidebar
-            view={view}
-            selectedModel={!!selectedModel}
-            currentCategory={!!currentCategory}
-          />
-          {view === "home" && (
-            <>
-              <section className="hero">
-                <div className="hero-copy">
-                  <p className="eyebrow">
-                    <span className="small-dot" />
-                    INDEPENDENT CATALOGUE · OPEN SOURCE
-                  </p>
-                  <h1>
-                    Open weights.
-                    <br />
-                    Clear evidence.
-                    <br />
-                    <em>Your hardware.</em>
-                  </h1>
-                  <p className="hero-description">
-                    Find locally runnable, abliterated models without the
-                    guesswork. Explore documented checkpoints, compare real
-                    quantizations, and build a shortlist for your machine.
-                  </p>
-                  <div className="hero-links">
-                    <a className="button dark" href="#hardware-finder">
-                      <AnimatedShinyText>Find my model</AnimatedShinyText>{" "}
-                      <Icon name="arrow" />
-                    </a>
-                    <a className="text-link" href="/models/">
-                      Explore all models ↗
-                    </a>
-                  </div>
-                  <div className="hero-bottom">
-                    <span className="mono">01 / DISCOVER</span>
-                    <span>A clearer path from model to machine.</span>
-                  </div>
-                </div>
-                <div className="hero-visual" aria-hidden="true">
-                  <div className="diagram-label">THE FORGE / RESEARCH FLOW</div>
-                  <div className="diagram-step">
-                    <span>01</span>
-                    <strong>Source evidence</strong>
-                    <i>model cards · revisions</i>
-                  </div>
-                  <div className="diagram-line" />
-                  <div className="diagram-step focus">
-                    <span>02</span>
-                    <strong>Your hardware</strong>
-                    <i>memory · context · runtime</i>
-                    <Icon name="chip" />
-                  </div>
-                  <div className="diagram-line" />
-                  <div className="diagram-step">
-                    <span>03</span>
-                    <strong>A practical shortlist</strong>
-                    <i>real files · explicit estimates</i>
-                  </div>
-                  <div className="diagram-footer">
-                    <span className="small-dot" />
-                    TRACEABLE BY DESIGN
-                  </div>
-                </div>
-              </section>
-              <section
-                className="stats-strip"
-                aria-label="Catalogue statistics"
-              >
-                <Stat
-                  value={summary.checkpoints}
-                  label="Reviewed checkpoints"
-                />
-                <Stat value={summary.variants} label="Weight configurations" />
-                <Stat
-                  value={summary.candidates}
-                  label="Candidates discovered"
-                />
-                <Stat
-                  value={summary.independently_verified}
-                  label="Independently verified"
-                />
-              </section>
-              <section className="finder-section" id="hardware-finder">
-                <div className="finder-intro">
-                  <p className="eyebrow">START WITH YOUR MACHINE</p>
-                  <h2>
-                    Less searching.
-                    <br />
-                    More understanding.
-                  </h2>
-                  <p>
-                    Memory is only the beginning. We account for context, cache,
-                    runtime reserves and how your devices share the work.
-                  </p>
-                  <ol>
-                    <li>
-                      <span>01</span>
-                      <div>
-                        <strong>Describe your setup</strong>
-                        <p>Use a sourced component or enter your own.</p>
-                      </div>
-                    </li>
-                    <li>
-                      <span>02</span>
-                      <div>
-                        <strong>Choose your trade-off</strong>
-                        <p>Quality, balanced, or speed-oriented estimates.</p>
-                      </div>
-                    </li>
-                    <li>
-                      <span>03</span>
-                      <div>
-                        <strong>Inspect the evidence</strong>
-                        <p>
-                          See why a configuration fits—and what remains unknown.
-                        </p>
-                      </div>
-                    </li>
-                  </ol>
-                  <a className="text-link" href="/methodology/">
-                    Read the methodology ↗
-                  </a>
-                </div>
-                {hardwareForm()}
-              </section>
-            </>
-          )}
-          {view === "hardware" && (
-            <>
-              <div className="page-heading">
-                <p className="eyebrow">HARDWARE FINDER</p>
-                <h1>A model that fits your machine.</h1>
-                <p>
-                  Enter the actual configuration. Estimates stay on this device
-                  and never become performance guarantees.
+          </Link>
+          <nav aria-label="Mobile navigation">
+            <Link prefetch={false} href="/models/">
+              Models
+            </Link>
+            <Link prefetch={false} href="/hardware/">
+              Hardware
+            </Link>
+            <Link prefetch={false} href="/compare/">
+              Compare
+            </Link>
+            <Link prefetch={false} href="/categories/">
+              Categories
+            </Link>
+          </nav>
+        </div>
+        <SiteProximitySidebar
+          view={view}
+          selectedModel={!!selectedModel}
+          currentCategory={!!currentCategory}
+        />
+        {view === "home" && (
+          <>
+            <section className="hero">
+              <div className="hero-copy">
+                <p className="eyebrow">
+                  <span className="small-dot" />
+                  INDEPENDENT CATALOGUE · OPEN SOURCE
                 </p>
-              </div>
-              <div className="standalone-finder">
-                {hardwareForm()}
-                <article id="results-guide" className="paper">
-                  <h2>Understand the result</h2>
-                  {[
-                    [
-                      "Good",
-                      "Estimated accelerated fit with comfortable headroom.",
-                    ],
-                    [
-                      "Workable",
-                      "CPU execution, offloading, tight headroom or a multi-GPU compromise.",
-                    ],
-                    ["Incompatible", "A known required constraint fails."],
-                    [
-                      "Unknown",
-                      "Evidence or an appropriate estimator is missing.",
-                    ],
-                  ].map(([s, d]) => (
-                    <div className="status-explainer" key={s}>
-                      <Status value={s} />
-                      <p>{d}</p>
-                    </div>
-                  ))}
-                  <p>
-                    Optimal is reserved for measured configurations. None is
-                    claimed in this initial dataset. Basic mode provides a
-                    lower-confidence CPU estimate; GPU recommendations require
-                    detailed backend confirmation.
-                  </p>
-                  <a href="/hardware-reference/">
-                    View sourced hardware references →
-                  </a>
-                </article>
-              </div>
-            </>
-          )}
-          {error && (
-            <div className="error" role="alert">
-              {error}
-            </div>
-          )}
-          <div className="live-notice" role="status" aria-live="polite">
-            {notice}
-          </div>
-          {isCatalogue && (
-            <>
-              {!["home", "hardware"].includes(view) && (
-                <div className="page-heading">
-                  <p className="eyebrow">DOCUMENTED. DOWNLOADABLE. OPEN.</p>
-                  <h1>
-                    {view === "search"
-                      ? "Search the collection."
-                      : view === "most-downloaded"
-                        ? "What people are downloading."
-                        : view === "recent"
-                          ? "The latest reviewed records."
-                          : view === "trending"
-                            ? "Trends, when there is evidence."
-                            : "A catalogue with receipts."}
-                  </h1>
-                  <p>
-                    <FlowNumber value={models.length} /> initial
-                    publisher-claimed checkpoints. No invented benchmarks.
-                    Browse the evidence behind every record.
-                  </p>
-                </div>
-              )}
-              {catalogue()}
-            </>
-          )}
-          {selectedModel && modelDetail(selectedModel)}
-          {view === "categories" && (
-            <>
-              <div className="page-heading">
-                <p className="eyebrow">TASK EXPLORER</p>
                 <h1>
-                  {currentCategory?.name ?? "Start with what you want to do."}
+                  Open weights.
+                  <br />
+                  Clear evidence.
+                  <br />
+                  <em>Your hardware.</em>
+                </h1>
+                <p className="hero-description">
+                  Explore abliterated checkpoints, compare weight files and
+                  estimate what fits your machine. Publisher claims are distinct
+                  from independent verification.
+                </p>
+                <div className="hero-links">
+                  <Link
+                    prefetch={false}
+                    className="button dark discover"
+                    href="#hardware-finder"
+                  >
+                    <AnimatedShinyText>Find my model</AnimatedShinyText>{" "}
+                    <Icon name="arrow" />
+                  </Link>
+                  <Link prefetch={false} className="text-link" href="/models/">
+                    Explore all models ↗
+                  </Link>
+                </div>
+              </div>
+              <Pipeline />{" "}
+            </section>
+            <section className="stats-strip" aria-label="Catalogue statistics">
+              <Stat value={summary.checkpoints} label="Reviewed checkpoints" />
+              <Stat value={summary.variants} label="Weight configurations" />
+              <Stat value={summary.candidates} label="Candidates discovered" />
+              <Stat
+                value={summary.independently_verified}
+                label="Independently verified"
+              />
+            </section>
+            <section className="finder-section" id="hardware-finder">
+              <div className="finder-intro">
+                <p className="eyebrow">START WITH YOUR MACHINE</p>
+                <h2>
+                  Less searching.
+                  <br />
+                  More understanding.
+                </h2>
+                <p>
+                  Memory is only the beginning. We account for context, cache,
+                  runtime reserves and how your devices share the work.
+                </p>
+                <ol>
+                  <li>
+                    <span>01</span>
+                    <div>
+                      <strong>Describe your setup</strong>
+                      <p>Use a sourced component or enter your own.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span>02</span>
+                    <div>
+                      <strong>Choose your trade-off</strong>
+                      <p>Quality, balanced, or speed-oriented estimates.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span>03</span>
+                    <div>
+                      <strong>Inspect the evidence</strong>
+                      <p>
+                        See why a configuration fits—and what remains unknown.
+                      </p>
+                    </div>
+                  </li>
+                </ol>
+                <Link
+                  prefetch={false}
+                  className="text-link"
+                  href="/methodology/"
+                >
+                  Read the methodology ↗
+                </Link>
+              </div>
+              {hardwareForm()}
+            </section>
+          </>
+        )}
+        {view === "hardware" && (
+          <>
+            <div className="page-heading">
+              <p className="eyebrow">HARDWARE FINDER</p>
+              <h1>A model that fits your machine.</h1>
+              <p>
+                Enter the actual configuration. Estimates stay on this device
+                and never become performance guarantees.
+              </p>
+            </div>
+            <div className="standalone-finder">
+              {hardwareForm()}
+              <article id="results-guide" className="paper">
+                <h2>Understand the result</h2>
+                {[
+                  [
+                    "Good",
+                    "Estimated accelerated fit with comfortable headroom.",
+                  ],
+                  [
+                    "Workable",
+                    "CPU execution, offloading, tight headroom or a multi-GPU compromise.",
+                  ],
+                  ["Incompatible", "A known required constraint fails."],
+                  [
+                    "Unknown",
+                    "Evidence or an appropriate estimator is missing.",
+                  ],
+                ].map(([s, d]) => (
+                  <div className="status-explainer" key={s}>
+                    <Status value={s} />
+                    <p>{d}</p>
+                  </div>
+                ))}
+                <p>
+                  Optimal is reserved for measured configurations. None is
+                  claimed in this initial dataset. Basic mode provides a
+                  lower-confidence CPU estimate; GPU recommendations require
+                  detailed backend confirmation.
+                </p>
+                <Link prefetch={false} href="/hardware-reference/">
+                  View sourced hardware references →
+                </Link>
+              </article>
+            </div>
+          </>
+        )}
+        {error && (
+          <div className="error" role="alert">
+            {error}
+          </div>
+        )}
+        <div className="live-notice" role="status" aria-live="polite">
+          {notice}
+        </div>
+        {isCatalogue && (
+          <>
+            {!["home", "hardware"].includes(view) && (
+              <div className="page-heading">
+                <p className="eyebrow">DOCUMENTED. DOWNLOADABLE. OPEN.</p>
+                <h1>
+                  {view === "search"
+                    ? "Search the collection."
+                    : view === "most-downloaded"
+                      ? "What people are downloading."
+                      : view === "recent"
+                        ? "The latest reviewed records."
+                        : view === "trending"
+                          ? "Trends, when there is evidence."
+                          : "A catalogue with receipts."}
                 </h1>
                 <p>
-                  Categories are populated only where documented tasks support
-                  the assignment. Empty areas remain visible research gaps.
+                  <FlowNumber value={models.length} /> initial publisher-claimed
+                  checkpoints. No invented benchmarks. Browse the evidence
+                  behind every record.
                 </p>
               </div>
-              {currentCategory ? (
-                <>
-                  <div className="category-chips">
-                    <button
-                      disabled={!filtersReady}
-                      className={!subcategory ? "selected" : ""}
-                      onClick={() => setSubcategory("")}
-                    >
-                      All {currentCategory.name}
-                    </button>
-                    {currentCategory.subcategories.map((s) => (
-                      <a
-                        className={subcategory === s.id ? "selected" : ""}
-                        href={
-                          "/categories/" + currentCategory.id + "/" + s.id + "/"
-                        }
-                        key={s.id}
-                      >
-                        {s.name}
-                      </a>
-                    ))}
-                  </div>
-                  {catalogue()}
-                </>
-              ) : (
-                <div id="category-grid" className="category-grid">
-                  {categories.map((c, i) => {
-                    const count = models.filter((m) =>
-                      m.capabilities.some((cap) => cap.category === c.id),
-                    ).length;
-                    return (
-                      <a
-                        className="category-card"
-                        key={c.id}
-                        href={"/categories/" + c.id + "/"}
-                      >
-                        <div className="category-card-top">
-                          <span className="mono">
-                            {String(i + 1).padStart(2, "0")}
-                          </span>
-                          <Icon name="arrow" />
-                        </div>
-                        <h2>{c.name}</h2>
-                        <p>
-                          {c.subcategories
-                            .slice(0, 3)
-                            .map((s) => s.name)
-                            .join(" · ")}
-                        </p>
-                        <span className={count ? "category-count" : "muted"}>
-                          {count ? (
-                            <>
-                              <FlowNumber value={count} /> reviewed checkpoints
-                            </>
-                          ) : (
-                            "No reviewed qualifying model yet"
-                          )}
-                        </span>
-                      </a>
-                    );
-                  })}
-                </div>
-              )}
-            </>
-          )}
-          {view === "compare" && (
-            <>
-              <div className="page-heading">
-                <p className="eyebrow">SIDE BY SIDE</p>
-                <h1>Make the trade-offs visible.</h1>
-                <p>
-                  Compare up to four actual checkpoints. Measured, reported and
-                  unknown values stay distinct.
-                </p>
-              </div>
-              <Collapsible
-                id="select-models"
-                className="comparison-chooser"
-                defaultOpen={compare.length === 0}
-              >
-                <CollapsibleTrigger className="comparison-chooser-trigger">
-                  <span>
-                    <strong>Choose checkpoints</strong>
-                    <small>Select up to four models to compare</small>
-                  </span>
-                  <span className="comparison-chooser-count">
-                    {compare.length} / 4 selected{" "}
-                    <span
-                      className="comparison-chooser-chevron"
-                      aria-hidden="true"
-                    >
-                      ⌄
-                    </span>
-                  </span>
-                </CollapsibleTrigger>
-                <CollapsibleContent>
-                  <div className="comparison-picker">
-                    {models.map((m) => (
-                      <label key={m.id}>
-                        <input
-                          disabled={
-                            !filtersReady ||
-                            (!compare.includes(m.id) && compare.length >= 4)
-                          }
-                          type="checkbox"
-                          checked={compare.includes(m.id)}
-
-                          onChange={() => selectCompare(m.id)}
-                        />
-                        {m.name}
-                      </label>
-                    ))}
-                  </div>
-                  <a
-                    className="comparison-view-link text-link"
-                    href="#comparison"
-                  >
-                    View comparison ↓
-                  </a>
-                </CollapsibleContent>
-              </Collapsible>
-              <div id="comparison">{comparison()}</div>
-            </>
-          )}
-          {view === "quantizations" && (
-            <>
-              <div className="page-heading">
-                <p className="eyebrow">REAL CONFIGURATIONS</p>
-                <h1>Every precision has a trade-off.</h1>
-                <p>
-                  Compare published formats and exact file sizes. Lower
-                  precision may reduce quality; checkpoint-specific quality
-                  deltas and speeds are unknown.
-                </p>
-              </div>
-              <Field id="configurations" label="Checkpoint">
-                <select
-                  disabled={!filtersReady}
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                >
-                  <option value="">All reviewed checkpoints</option>
-                  {models.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      {m.name}
-                    </option>
-                  ))}
-                </select>
-              </Field>
-              {busy ? (
-                <p role="status">Loading available configurations…</p>
-              ) : (
-                <VariantTable
-                  items={variants.filter(
-                    (v) => !query || v.checkpoint_id === query,
-                  )}
-                />
-              )}
-            </>
-          )}
-          {view === "hardware-reference" && (
-            <>
-              <div className="page-heading">
-                <p className="eyebrow">MANUFACTURER SOURCES</p>
-                <h1>Know the exact component.</h1>
-                <p>
-                  Laptop and desktop variants are distinct. Nominal capacity is
-                  not free memory, and a specification is not runtime
-                  certification.
-                </p>
-              </div>
-              <div id="hardware-references" className="hardware-grid">
-                {hardware.map((h) => (
-                  <article className="paper" key={h.id}>
-                    <p className="eyebrow">
-                      {h.manufacturer} · {h.variant}
-                    </p>
-                    <h3>{h.name}</h3>
-                    <FactCell
-                      label={
-                        h.vram_gib.value ? "Dedicated VRAM" : "Installed RAM"
-                      }
-                      value={
-                        (h.vram_gib.value ?? h.ram_gib.value) ? (
-                          <FlowMemory
-                            value={h.vram_gib.value ?? h.ram_gib.value}
-                          />
-                        ) : (
-                          "User configured"
-                        )
-                      }
-                    />
-                    <p>
-                      {h.architecture.value ?? "Architecture not recorded"}
-                      {h.unified_memory ? " · shared memory" : ""}
-                    </p>
-                    <a href={h.source}>Manufacturer specification ↗</a>
-                  </article>
-                ))}
-              </div>
-              <p className="notice">
-                Initial reference coverage:{" "}
-                <FlowNumber value={hardware.length} /> components. Unlisted
-                devices can be configured manually in the hardware finder.
+            )}
+            {catalogue()}
+          </>
+        )}
+        {selectedModel && modelDetail(selectedModel)}
+        {view === "categories" && (
+          <>
+            <div className="page-heading">
+              <p className="eyebrow">TASK EXPLORER</p>
+              <h1>
+                {currentCategory?.name ?? "Start with what you want to do."}
+              </h1>
+              <p>
+                Categories are populated only where documented tasks support the
+                assignment. Empty areas remain visible research gaps.
               </p>
-            </>
-          )}
-          {["methodology", "about", "contribute"].includes(view) && (
-            <InfoPage view={view} />
-          )}
-          <footer className="footer">
-            <div>
-              <img
-                src="/assets/abliterated-forge.svg"
-                width="200"
-                height="24"
-                alt="Abliterated Forge"
+            </div>
+            {currentCategory ? (
+              <>
+                <div className="category-chips">
+                  <button
+                    disabled={!filtersReady}
+                    className={!subcategory ? "selected" : ""}
+                    onClick={() => setSubcategory("")}
+                  >
+                    All {currentCategory.name}
+                  </button>
+                  {currentCategory.subcategories.map((s) => (
+                    <Link
+                      prefetch={false}
+                      className={subcategory === s.id ? "selected" : ""}
+                      href={
+                        "/categories/" + currentCategory.id + "/" + s.id + "/"
+                      }
+                      key={s.id}
+                    >
+                      {s.name}
+                    </Link>
+                  ))}
+                </div>
+                {catalogue()}
+              </>
+            ) : (
+              <div id="category-grid" className="category-grid">
+                {categories.map((c, i) => {
+                  const count = models.filter((m) =>
+                    m.capabilities.some((cap) => cap.category === c.id),
+                  ).length;
+                  return (
+                    <Link
+                      prefetch={false}
+                      className="category-card"
+                      key={c.id}
+                      href={"/categories/" + c.id + "/"}
+                    >
+                      <div className="category-card-top">
+                        <span className="mono">
+                          {String(i + 1).padStart(2, "0")}
+                        </span>
+                        <Icon name="arrow" />
+                      </div>
+                      <h2>{c.name}</h2>
+                      <p>
+                        {c.subcategories
+                          .slice(0, 3)
+                          .map((s) => s.name)
+                          .join(" · ")}
+                      </p>
+                      <span className={count ? "category-count" : "muted"}>
+                        {count ? (
+                          <>
+                            <FlowNumber value={count} /> reviewed checkpoints
+                          </>
+                        ) : (
+                          "No reviewed qualifying model yet"
+                        )}
+                      </span>
+                    </Link>
+                  );
+                })}
+              </div>
+            )}
+          </>
+        )}
+        {view === "compare" && (
+          <>
+            <div className="page-heading">
+              <p className="eyebrow">SIDE BY SIDE</p>
+              <h1>Make the trade-offs visible.</h1>
+              <p>
+                Compare up to four actual checkpoints. Measured, reported and
+                unknown values stay distinct.
+              </p>
+            </div>
+            <Collapsible
+              id="select-models"
+              className="comparison-chooser"
+              defaultOpen={compare.length === 0}
+            >
+              <CollapsibleTrigger className="comparison-chooser-trigger">
+                <span>
+                  <strong>Choose checkpoints</strong>
+                  <small>Select up to four models to compare</small>
+                </span>
+                <span className="comparison-chooser-count">
+                  {compare.length} / 4 selected{" "}
+                  <span
+                    className="comparison-chooser-chevron"
+                    aria-hidden="true"
+                  >
+                    ⌄
+                  </span>
+                </span>
+              </CollapsibleTrigger>
+              <CollapsibleContent>
+                <div className="comparison-picker">
+                  {models.map((m) => (
+                    <label key={m.id}>
+                      <input
+                        disabled={
+                          !filtersReady ||
+                          (!compare.includes(m.id) && compare.length >= 4)
+                        }
+                        type="checkbox"
+                        checked={compare.includes(m.id)}
+
+                        onChange={() => selectCompare(m.id)}
+                      />
+                      {m.name}
+                    </label>
+                  ))}
+                </div>
+                <Link
+                  prefetch={false}
+                  className="comparison-view-link text-link"
+                  href="#comparison"
+                >
+                  View comparison ↓
+                </Link>
+              </CollapsibleContent>
+            </Collapsible>
+            <div id="comparison">{comparison()}</div>
+          </>
+        )}
+        {view === "quantizations" && (
+          <>
+            <div className="page-heading">
+              <p className="eyebrow">REAL CONFIGURATIONS</p>
+              <h1>Every precision has a trade-off.</h1>
+              <p>
+                Compare published formats and exact file sizes. Lower precision
+                may reduce quality; checkpoint-specific quality deltas and
+                speeds are unknown.
+              </p>
+            </div>
+            <Field id="configurations" label="Checkpoint">
+              <select
+                disabled={!filtersReady}
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+              >
+                <option value="">All reviewed checkpoints</option>
+                {models.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.name}
+                  </option>
+                ))}
+              </select>
+            </Field>
+            {busy ? (
+              <p role="status">Loading available configurations…</p>
+            ) : (
+              <VariantTable
+                items={variants.filter(
+                  (v) => !query || v.checkpoint_id === query,
+                )}
               />
-              <p>Discover. Compare. Run.</p>
+            )}
+          </>
+        )}
+        {view === "hardware-reference" && (
+          <>
+            <div className="page-heading">
+              <p className="eyebrow">MANUFACTURER SOURCES</p>
+              <h1>Know the exact component.</h1>
+              <p>
+                Laptop and desktop variants are distinct. Nominal capacity is
+                not free memory, and a specification is not runtime
+                certification.
+              </p>
             </div>
-            <div>
-              <a href="/methodology/">Methodology</a>
-              <a href="/about/">About</a>
-              <a href="/contribute/">Contribute</a>
-              <a href={repo}>GitHub ↗</a>
+            <div id="hardware-references" className="hardware-grid">
+              {hardware.map((h) => (
+                <article className="paper" key={h.id}>
+                  <p className="eyebrow">
+                    {h.manufacturer} · {h.variant}
+                  </p>
+                  <h3>{h.name}</h3>
+                  <FactCell
+                    label={
+                      h.vram_gib.value ? "Dedicated VRAM" : "Installed RAM"
+                    }
+                    value={
+                      (h.vram_gib.value ?? h.ram_gib.value) ? (
+                        <FlowMemory
+                          value={h.vram_gib.value ?? h.ram_gib.value}
+                        />
+                      ) : (
+                        "User configured"
+                      )
+                    }
+                  />
+                  <p>
+                    {h.architecture.value ?? "Architecture not recorded"}
+                    {h.unified_memory ? " · shared memory" : ""}
+                  </p>
+                  <Link prefetch={false} href={h.source}>
+                    Manufacturer specification ↗
+                  </Link>
+                </article>
+              ))}
             </div>
-            <span>
-              Created and maintained by Ayush Vij
-              <br />
-              <small>
-                Snapshot {summary.snapshot_at.slice(0, 10)} · MIT-licensed code
-              </small>
-            </span>
-          </footer>
-        </main>
-      </div>
+            <p className="notice">
+              Initial reference coverage: <FlowNumber value={hardware.length} />{" "}
+              components. Unlisted devices can be configured manually in the
+              hardware finder.
+            </p>
+          </>
+        )}
+        {["methodology", "about", "contribute"].includes(view) && (
+          <InfoPage view={view} />
+        )}
+        <footer className="footer">
+          <div>
+            <img
+              src="/assets/abliterated-forge.svg"
+              width="200"
+              height="24"
+              alt="Abliterated Forge"
+            />
+            <p>Discover. Compare. Run.</p>
+          </div>
+          <div>
+            <Link prefetch={false} href="/methodology/">
+              Methodology
+            </Link>
+            <Link prefetch={false} href="/about/">
+              About
+            </Link>
+            <Link prefetch={false} href="/contribute/">
+              Contribute
+            </Link>
+            <Link prefetch={false} href={repo}>
+              GitHub ↗
+            </Link>
+          </div>
+          <span>
+            Created and maintained by Ayush Vij
+            <br />
+            <small>
+              Snapshot {summary.snapshot_at.slice(0, 10)} · MIT-licensed code
+            </small>
+          </span>
+        </footer>
+      </main>
       {compare.length > 0 && view !== "compare" && (
         <div className="compare-dock">
           <span>
@@ -2202,24 +2122,34 @@ export default function Forge({ route }: { route: string[] }) {
               <Icon name="close" />
             </Dialog.Close>
             {comparison()}
-            <a
+            <Link
+              prefetch={false}
               href={
                 "/compare/?compare=" + encodeURIComponent(compare.join(","))
               }
             >
               Open full comparison →
-            </a>
+            </Link>
           </Dialog.Content>
         </Dialog.Portal>
       </Dialog.Root>
-    </div>
+    </>
   );
 }
 
 function VariantTable({ items }: { items: Variant[] }) {
   const [format, setFormat] = useState("");
+  const [variantSearch, setVariantSearch] = useState("");
   const [limit, setLimit] = useState(20);
   const list = items
+    .filter(
+      (v) =>
+        !variantSearch.trim() ||
+        [v.repository, v.checkpoint_id, ...v.files.map((f) => f.path)]
+          .join(" ")
+          .toLowerCase()
+          .includes(variantSearch.trim().toLowerCase()),
+    )
     .filter((v) => !format || v.format === format)
     .sort(
       (a, b) =>
@@ -2229,6 +2159,16 @@ function VariantTable({ items }: { items: Variant[] }) {
   return (
     <>
       <div className="variant-toolbar">
+        <input
+          type="search"
+          aria-label="Search weight files"
+          placeholder="Repository or file name"
+          value={variantSearch}
+          onChange={(e) => {
+            setVariantSearch(e.target.value);
+            setLimit(20);
+          }}
+        />
         <span>
           <FlowNumber value={list.length} /> published configurations
         </span>
@@ -2273,7 +2213,8 @@ function VariantTable({ items }: { items: Variant[] }) {
                   />
                 </td>
                 <td>
-                  <a
+                  <Link
+                    prefetch={false}
                     href={
                       "https://huggingface.co/" +
                       v.repository +
@@ -2282,14 +2223,17 @@ function VariantTable({ items }: { items: Variant[] }) {
                     }
                   >
                     {v.repository} ↗
-                  </a>
+                  </Link>
                   {v.files.length === 0 && v.file_count ? (
                     <small>
                       <FlowNumber value={v.file_count} /> weight file
                       {v.file_count === 1 ? "" : "s"} ·{" "}
-                      <a href={"/models/" + v.checkpoint_id + "/"}>
+                      <Link
+                        prefetch={false}
+                        href={"/models/" + v.checkpoint_id + "/"}
+                      >
                         exact links on the checkpoint page
-                      </a>
+                      </Link>
                     </small>
                   ) : (
                     <details>
@@ -2300,7 +2244,9 @@ function VariantTable({ items }: { items: Variant[] }) {
                       <ul>
                         {v.files.map((f) => (
                           <li key={f.url}>
-                            <a href={f.url}>{f.path}</a>
+                            <Link prefetch={false} href={f.url}>
+                              {f.path}
+                            </Link>
                             <small>
                               <FlowMemory
                                 value={
@@ -2448,9 +2394,9 @@ function InfoPage({ view }: { view: string }) {
             research collection with substantial remaining review work, not an
             exhaustive inventory or a safety certification.
           </p>
-          <a className="button primary" href={repo}>
+          <Link prefetch={false} className="button primary" href={repo}>
             Explore the source →
-          </a>
+          </Link>
           <SiteFaq />
         </>
       ) : (
@@ -2478,21 +2424,205 @@ function InfoPage({ view }: { view: string }) {
             Automated refreshes propose draft pull requests; they do not approve
             candidates or merge themselves.
           </p>
-          <a className="button primary" href={repo + "/issues/new/choose"}>
+          <Link
+            prefetch={false}
+            className="button primary"
+            href={repo + "/issues/new/choose"}
+          >
             Open a contribution →
-          </a>
+          </Link>
         </>
       )}
       <div className="source-links">
-        <a href={repo + "/blob/main/docs/methodology.md"}>Full methodology ↗</a>
-        <a href={repo + "/blob/main/docs/coverage.md"}>
+        <Link prefetch={false} href={repo + "/blob/main/docs/methodology.md"}>
+          Full methodology ↗
+        </Link>
+        <Link prefetch={false} href={repo + "/blob/main/docs/coverage.md"}>
           Coverage and limitations ↗
-        </a>
-        <a href={repo + "/blob/main/CONTRIBUTING.md"}>Contribution guide ↗</a>
-        <a href={repo + "/blob/main/docs/hardware/memory-methodology.md"}>
+        </Link>
+        <Link prefetch={false} href={repo + "/blob/main/CONTRIBUTING.md"}>
+          Contribution guide ↗
+        </Link>
+        <Link
+          prefetch={false}
+          href={repo + "/blob/main/docs/hardware/memory-methodology.md"}
+        >
           Memory formulas and assumptions ↗
-        </a>
+        </Link>
       </div>
     </article>
+  );
+}
+
+export function Workspace({ children }: { children: React.ReactNode }) {
+  const path = usePathname() || "/";
+  const segments = path.split("/").filter(Boolean);
+  const view = segments[0] ?? "home";
+  const selectedModel = view === "models" && segments.length === 3;
+  useEffect(() => {
+    if (window.matchMedia("(max-width:640px)").matches) {
+      const nav = document.querySelector<HTMLElement>(".sidebar nav");
+      const active = nav?.querySelector<HTMLElement>('a[aria-current="page"]');
+      if (nav && active) nav.scrollLeft = active.offsetLeft - nav.offsetLeft;
+    }
+  }, [view]);
+  const [theme, setTheme] = useState("light");
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("forge-theme");
+      const t =
+        saved ??
+        (window.matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light");
+      setTheme(t);
+      document.documentElement.dataset.theme = t;
+    } catch {}
+  }, []);
+  function toggleTheme() {
+    const t = theme === "light" ? "dark" : "light";
+    setTheme(t);
+    document.documentElement.dataset.theme = t;
+    try {
+      localStorage.setItem("forge-theme", t);
+    } catch {}
+  }
+
+  const previous = useRef(path);
+  useEffect(() => {
+    if (previous.current !== path) {
+      previous.current = path;
+      document.getElementById("main")?.focus({ preventScroll: true });
+    }
+  }, [path]);
+  return (
+    <div className="app-shell">
+      <Link prefetch={false} className="skip-link" href="#main">
+        Skip to content
+      </Link>
+      <aside className="sidebar">
+        <Link
+          prefetch={false}
+          href="/"
+          className="brand"
+          aria-label="Abliterated Forge home"
+        >
+          <img
+            src="/assets/abliterated-forge.svg"
+            width="244"
+            height="29"
+            alt="Abliterated Forge"
+          />
+        </Link>
+        <div className="brand-caption">DISCOVER. COMPARE. RUN.</div>
+        <nav aria-label="Main navigation">
+          <span className="nav-label">WORKSPACE</span>
+          {[
+            ["home", "/", "grid", "Overview"],
+            ["models", "/models/", "search", "Model catalogue"],
+            ["hardware", "/hardware/", "chip", "Hardware finder"],
+            ["categories", "/categories/", "grid", "Categories"],
+            ["compare", "/compare/", "compare", "Compare models"],
+          ].map(([id, url, icon, label]) => (
+            <Link
+              prefetch={false}
+              className={view === id ? "active" : ""}
+              aria-current={view === id ? "page" : undefined}
+              href={url}
+              key={id}
+            >
+              <Icon name={icon} />
+              {label}
+              {id === "models" && (
+                <span className="nav-count">
+                  <FlowNumber value={models.length} />
+                </span>
+              )}
+            </Link>
+          ))}
+          <span className="nav-label">RESEARCH</span>
+          {[
+            [
+              "most-downloaded",
+              "/most-downloaded/",
+              "download",
+              "Most downloaded",
+            ],
+            ["recent", "/recent/", "clock", "Recently reviewed"],
+            ["quantizations", "/quantizations/", "layers", "Quantizations"],
+            ["trending", "/trending/", "trend", "Trending"],
+            [
+              "hardware-reference",
+              "/hardware-reference/",
+              "server",
+              "Hardware references",
+            ],
+            ["methodology", "/methodology/", "book", "Methodology"],
+          ].map(([id, url, icon, label]) => (
+            <Link
+              prefetch={false}
+              className={view === id ? "active" : ""}
+              aria-current={view === id ? "page" : undefined}
+              href={url}
+              key={id}
+            >
+              <Icon name={icon} />
+              {label}
+            </Link>
+          ))}
+        </nav>
+        <div className="sidebar-bottom">
+          <div className="evidence-note">
+            <span className="small-dot" />
+            Evidence, not marketing.
+            <p>
+              Every accepted checkpoint has a source. Every unknown stays
+              unknown.
+            </p>
+          </div>
+          <Link prefetch={false} href={repo}>
+            View on GitHub ↗
+          </Link>
+          <Link prefetch={false} href="/contribute/">
+            Contribute to the catalogue
+          </Link>
+          <span className="owner">Built by Ayush Vij</span>
+        </div>
+      </aside>
+      <div className="workspace">
+        <header className="topbar">
+          <div className="breadcrumb">
+            <span className="copper-dot" />
+            OPEN MODEL RESEARCH <span>/</span>
+            <span>
+              {selectedModel
+                ? "Model record"
+                : view === "home"
+                  ? "Overview"
+                  : view.replaceAll("-", " ")}
+            </span>
+          </div>
+          <div className="topbar-actions">
+            <Link
+              prefetch={false}
+              href="/search/"
+              aria-label="Open catalogue search"
+            >
+              <Icon name="search" />
+            </Link>
+            <AnimatedThemeToggler
+              aria-label="Toggle light and dark theme"
+              className="icon-button"
+              theme={theme === "dark" ? "dark" : "light"}
+              onThemeChange={toggleTheme}
+            />
+            <Link prefetch={false} className="github-link" href={repo}>
+              GitHub ↗
+            </Link>
+          </div>
+        </header>
+        {children}
+      </div>
+    </div>
   );
 }

@@ -1,0 +1,382 @@
+:root {
+  --unit: 4px;
+  --gutter: clamp(16px, 2vw, 32px);
+  --edge: 12px;
+  --control: 44px;
+  --ease: 180ms cubic-bezier(0.22, 0.65, 0.35, 1);
+  --rule: 1px solid var(--line);
+  --focus: var(--accent);
+  --signal: color-mix(in srgb, var(--accent), var(--ink) 24%);
+}
+html body .typeset h1 {
+  text-wrap: balance;
+  line-height: 1.08;
+  letter-spacing: -0.043em;
+}
+html body .page-heading {
+  margin-block: 0 var(--gutter);
+  padding-bottom: 16px;
+  border-bottom: var(--rule);
+}
+html body .page-heading h1 {
+  font-size: clamp(30px, 3vw, 48px);
+  margin-block: 8px 12px;
+}
+html body .hero {
+  padding: var(--gutter);
+  gap: var(--gutter);
+  grid-template-columns: 1.1fr 1fr;
+  background: var(--bg);
+  border: var(--rule);
+  box-shadow: none;
+}
+html body .hero-copy h1 {
+  font-size: clamp(36px, 4.2vw, 74px);
+  margin: 16px 0;
+}
+html body .hero-description {
+  line-height: 1.6;
+  font-size: clamp(15px, 1.1vw, 18px);
+}
+.pipeline {
+  background:
+    radial-gradient(var(--line) 0.75px, transparent 0.9px) 0 0/14px 14px,
+    var(--paper);
+  padding: 16px;
+  border: var(--rule);
+  border-radius: 16px;
+  min-width: 0;
+}
+.pipeline > div {
+  font:
+    600 13px "IBM Plex Mono",
+    monospace;
+  letter-spacing: 0.1em;
+  color: var(--signal);
+  text-transform: uppercase;
+  padding: 0 0 6px;
+}
+html body .pipeline a {
+  display: grid;
+  position: relative;
+  align-items: center;
+  grid-template-columns: 36px 1fr 20px;
+  column-gap: 12px;
+  text-decoration: none;
+  padding: 9px 6px;
+  color: var(--ink);
+  line-height: 1.38;
+  background: var(--bg);
+  border: var(--rule);
+  border-radius: 10px;
+  margin-top: 12px;
+  transition: border-color var(--ease);
+}
+.pipeline a > span {
+  grid-row: 1/3;
+  display: grid;
+  place-items: center;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--tint);
+  color: var(--signal);
+  animation: forge-pulse 4s ease infinite paused;
+  animation-delay: inherit;
+}
+.pipeline svg {
+  width: 18px;
+  height: 18px;
+}
+.pipeline a > svg {
+  grid-column: 3;
+  grid-row: 1/3;
+  color: var(--muted);
+}
+.pipeline a strong {
+  font-size: 15px;
+}
+.pipeline a small {
+  font-size: 13px;
+  color: var(--muted);
+}
+.pipeline a + a:before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 23px;
+  height: 14px;
+  width: 2px;
+  background: var(--copper);
+  transform-origin: top;
+  animation: forge-wire 4s infinite paused;
+  animation-delay: inherit;
+}
+.pipeline[data-running]:not(:hover):not(:focus-within) a:is(a) + a:before,
+.pipeline[data-running]:not(:hover):not(:focus-within) a > span {
+  animation-play-state: running;
+}
+@keyframes forge-pulse {
+  0%,
+  28%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  12% {
+    box-shadow: 0 0 0 3px var(--copper);
+  }
+}
+@keyframes forge-wire {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  80% {
+    transform: scaleY(1);
+  }
+  81% {
+    transform: scaleY(0.05);
+  }
+}
+html body .pipeline a:is(:hover, :focus-visible),
+html body .category-card:hover {
+  border-color: var(--accent);
+}
+/* Adapted from ObsidianUI Discover Button, see docs/ObsidianUI-LICENSE.txt */
+.hero-links .discover {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.discover:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--copper);
+  opacity: 0.23;
+  clip-path: circle(15px at calc(100% - 25px) 50%);
+  transition: clip-path 210ms ease;
+  z-index: -1;
+}
+.discover:is(:hover, :focus-visible):before {
+  clip-path: circle(110% at 90% 50%);
+}
+html
+  body
+  :is(
+    .category-card,
+    .hardware-grid .paper,
+    .comparison-card,
+    .hardware-panel,
+    .table-scroll,
+    .fact-grid,
+    .stats-strip
+  ) {
+  border-radius: var(--edge);
+  box-shadow: none;
+  border: var(--rule);
+}
+html body :is(.category-grid, .comparison-grid, .hardware-grid, .form-grid) {
+  gap: calc(var(--unit) * 4);
+}
+html body :is(.category-card, .comparison-card, .hardware-grid .paper) {
+  padding: clamp(16px, 1.55vw, 24px);
+}
+html body .sidebar nav a {
+  transition:
+    background var(--ease),
+    color var(--ease);
+  border-radius: 8px;
+}
+html body .sidebar nav a.active {
+  box-shadow: inset 3px 0 var(--accent);
+}
+html
+  body
+  :is(input:not([type="checkbox"], [type="radio"]), select, .toolbar button) {
+  min-height: var(--control);
+  border-radius: 9px;
+  min-width: 0;
+}
+html body :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+html body main:focus {
+  outline: none;
+}
+html body :is(td, .stats-strip, .comparison-grid, .fact-grid) {
+  font-variant-numeric: tabular-nums;
+}
+html
+  body
+  :is(.variant-table td:first-child, .model-table td:nth-child(3), code) {
+  font-family: "IBM Plex Mono", monospace;
+}
+html body .variant-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.variant-toolbar input {
+  flex: 1 1 190px;
+  max-width: 100%;
+}
+html body .model-table tbody tr:hover {
+  background: var(--tint);
+}
+html body .hardware-panel .form-grid {
+  padding-block: 12px;
+}
+html body .comparison-card:has(:checked) {
+  border-color: var(--accent);
+}
+html body .table-scroll {
+  overscroll-behavior-inline: contain;
+}
+@media (max-width: 1100px) {
+  html body .hero {
+    grid-template-columns: 1fr;
+  }
+  .pipeline {
+    padding: 12px;
+  }
+  .pipeline a {
+    margin-top: 10px;
+  }
+}
+@media (max-width: 640px) {
+  html body .hero-links {
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-block: 16px 0;
+  }
+  html body .pipeline a {
+    column-gap: 7px;
+  }
+  html body .page-heading {
+    margin-bottom: 16px;
+  }
+  html body .sidebar nav a.active {
+    box-shadow: inset 0 -2px var(--accent);
+  }
+  html body .hardware-panel .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  main#main,
+  .dialog-content,
+  details[open] > :not(summary) {
+    animation: enter-forge var(--ease);
+  }
+  @keyframes enter-forge {
+    from {
+      opacity: 0.78;
+      transform: translateY(4px);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pipeline a > span,
+  .pipeline a + a:before {
+    animation: none;
+  }
+  .discover:before {
+    transition: none;
+  }
+}
+html body .hardware-panel .setup-heading {
+  font-size: 17px;
+  margin: 18px 0 0;
+  padding-top: 16px;
+  border-top: var(--rule);
+}
+html body .comparison-card > button:first-child {
+  margin: 0 0 12px;
+}
+@media (max-width: 640px) {
+  html body .catalogue-section .table-scroll:has(.model-table)::before {
+    display: none;
+  }
+  html body .catalogue-section table.model-table,
+  html body .model-table tbody {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+  html body .model-table thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  html body .catalogue-section .model-table tbody tr {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) minmax(0, 1fr) 40px;
+    align-items: center;
+    min-height: 0;
+    height: auto;
+    padding: 12px 4px;
+    border-bottom: var(--rule);
+  }
+  html body .catalogue-section .model-table tbody tr td {
+    padding: 6px 3px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    width: auto;
+    min-width: 0;
+    border: 0;
+    height: auto;
+    position: static;
+  }
+  .model-table td:first-child {
+    grid-area: 1/1;
+  }
+  .model-table td:nth-child(2) {
+    grid-area: 1/2/2/4;
+  }
+  .model-table td:last-child {
+    grid-area: 1/4;
+  }
+  .model-table td:nth-child(3) {
+    grid-area: 2/1/3/3;
+  }
+  .model-table td:nth-child(4) {
+    grid-area: 2/3/3/5;
+  }
+  .model-table td:nth-child(5) {
+    grid-area: 3/1/4/3;
+  }
+  .model-table td:nth-child(6) {
+    grid-area: 3/3/4/5;
+  }
+  .model-table td:nth-child(3):before {
+    content: "Parameters";
+  }
+  .model-table td:nth-child(4):before {
+    content: "Formats";
+  }
+  .model-table td:nth-child(5):before {
+    content: "Weights / fit";
+  }
+  .model-table td:nth-child(6):before {
+    content: "Downloads · 30d";
+  }
+  .model-table td:before {
+    display: block;
+    color: var(--muted);
+    font:
+      500 13px "DM Sans",
+      sans-serif;
+    margin-bottom: 4px;
+  }
+  html body .model-table :is(.model-name, .model-meta, .format-tags) {
+    white-space: normal;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+    min-width: 0;
+    max-width: 100%;
+  }
+}
