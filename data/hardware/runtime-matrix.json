@@ -4,6 +4,19 @@
   "note": "Documented support only. A listed combination means the runtime documents it, not that every model, driver or build works. 'native' = first-party maintained backend; 'experimental' = documented as experimental/preview; 'community' = maintained outside the core project.",
   "runtimes": [
     {
+      "id": "llama-android",
+      "name": "llama.android (llama.cpp Android binding)",
+      "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md",
+      "formats": ["GGUF"],
+      "estimator": null,
+      "cpu_offload": false,
+      "multi_gpu": "none",
+      "backends": [
+        { "id": "cpu", "level": "native", "os": ["android"], "architectures": ["arm64"], "manufacturers": null }
+      ],
+      "limitations": ["Only ARM64 Android CPU inference is recorded. App memory limits, thermal throttling and GPU or NPU support are unverified."]
+    },
+    {
       "id": "koboldcpp",
       "name": "KoboldCpp",
       "source": "https://github.com/LostRuins/koboldcpp",

@@ -157,6 +157,9 @@ CLOUD = [
     *[(f'aws-g5-{size}xlarge', f'AWS g5.{size}xlarge - 1x A10G', 'AWS', None, 1, 24, ram,
        'https://aws.amazon.com/ec2/instance-types/g5/')
       for size, ram in [(2, 32), (4, 64), (8, 128), (16, 256)]],
+    *[(f'aws-g4dn-{size}xlarge', f'AWS g4dn.{size}xlarge - 1x T4', 'AWS', 't4', 1, 16, ram,
+       'https://aws.amazon.com/ec2/instance-types/g4/')
+      for size, ram in [(2, 32), (4, 64), (8, 128), (16, 256)]],
     *[(f'aws-g6-{size}xlarge', f'AWS g6.{size}xlarge - 1x L4', 'AWS', 'l4', 1, 24, ram,
        'https://aws.amazon.com/ec2/instance-types/g6/')
       for size, ram in [(2, 32), (4, 64), (8, 128), (16, 256)]],

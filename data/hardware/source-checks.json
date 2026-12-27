@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-24",
-  "records": 175,
-  "seeded": 145,
-  "manual_review_required": 38,
+  "records": 179,
+  "seeded": 149,
+  "manual_review_required": 42,
   "checks": [
     {
       "id": "gtx-1060-6",
@@ -1609,6 +1609,50 @@
       ],
       "unconfirmed": [
         "ram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g4dn-2xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g4/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g4dn-4xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g4/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g4dn-8xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g4/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib",
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "aws-g4dn-16xlarge",
+      "source": "https://aws.amazon.com/ec2/instance-types/g4/",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [
+        "ram_gib",
+        "vram_gib"
       ],
       "manual_review_required": true
     }
