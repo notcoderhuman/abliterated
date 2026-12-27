@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-24",
-  "records": 183,
-  "seeded": 153,
+  "records": 186,
+  "seeded": 156,
   "manual_review_required": 42,
   "checks": [
     {
@@ -1694,6 +1694,36 @@
       "http_status": 200,
       "confirmed": [
         "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "core-i5-12450hx",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "instruction_sets"
+      ],
+      "manual_review_required": false
+    },
+    {
+      "id": "gtx-1650-super",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1650-SUPER-VENTUS-XS/Specification",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "gtx-1660",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1660-VENTUS-XS-6G-OC/Specification",
+      "http_status": 200,
+      "confirmed": [
         "vram_gib"
       ],
       "unconfirmed": [],

@@ -388,11 +388,37 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
     return stop(support.status ?? "Unknown", support.reason, support.fit);
   if (!support.ok && support.status === "Unknown")
     return stop("Unknown", support.reason, support.fit);
-  if (!rt.estimator)
+  if (!rt.estimator) {
+    // A partial footprint is not a runtime fit. No workspace or OS allowance
+    // can be inferred from a file format, particularly on mobile devices.
+    const bytes = variant.weight_size_bytes.value;
+    const kv = cacheBytes(model, p.context);
+    if (
+      support.ok &&
+      ["llama-android", "koboldcpp"].includes(rt.id) &&
+      variant.format === "GGUF" &&
+      model.model_type.value === "language" &&
+      workload === "text" &&
+      p.mode === "cpu" &&
+      kvBits === 16 &&
+      kv !== null &&
+      Number.isSafeInteger(kv * batch) &&
+      positive(bytes) &&
+      positive(model.context_length.value) &&
+      p.context <= model.context_length.value
+    ) {
+      out.weightGiB = bytes / GiB;
+      out.kvGiB = (kv * batch) / GiB;
+      out.supportLevel = support.level;
+      out.reasons.push(
+        `Published weights: ${out.weightGiB.toFixed(2)} GiB. F16 KV estimate: ${out.kvGiB.toFixed(2)} GiB for ${batch} sequence(s). Runtime workspace and application memory limits remain unknown.`,
+      );
+    }
     return stop(
       "Unknown",
-      `${rt.name} has no validated memory estimator for this workload.`,
+      `${rt.name} has no validated memory estimator for this workload. ${rt.limitations.join(" ")}`,
     );
+  }
   const kv16 = cacheBytes(model, p.context);
   if (kv16 === null)
     return stop(

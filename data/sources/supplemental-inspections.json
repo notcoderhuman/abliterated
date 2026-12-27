@@ -319,6 +319,360 @@
     "weight_files": 4,
     "error": null
   },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive",
+    "revision": "94d8fc9c7d0f6c9316844b75cd0594f856c6b35e",
+    "fingerprint": "05fb69671f86238371ec6d77d06ed4733b6b6ad26eada429be6a05f0ea467c70",
+    "inspected_at": "2026-12-27T12:31:19.933761Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive/blob/94d8fc9c7d0f6c9316844b75cd0594f856c6b35e/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 3,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16",
+    "revision": "87f97da54f211200115bba994a5c19d79c1eab8b",
+    "fingerprint": "d68714babbe0df7b65e0f2f6ff5c148d5a6c10211426a77c0b44caf0926d07e2",
+    "inspected_at": "2026-12-27T12:31:20.475023Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16/blob/87f97da54f211200115bba994a5c19d79c1eab8b/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Spark2_5ForCausalLM",
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-FP8": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-FP8",
+    "revision": "c7ab4d9e6c44a1a5863c75567ac26ad5e0d977e1",
+    "fingerprint": "8cc7288f9291159d5bf16b40441c167f4e5f9646ac5ff9688e9403f555c70caa",
+    "inspected_at": "2026-12-27T12:31:21.077193Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-FP8/blob/c7ab4d9e6c44a1a5863c75567ac26ad5e0d977e1/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Spark2_5ForCausalLM",
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive",
+    "revision": "901728f1cf26da405ad2740ce6e390f76858bec5",
+    "fingerprint": "31310ef1432c49513f70885892a0bccccd21bbb8d489dc71dfc72ad0fa55123d",
+    "inspected_at": "2026-12-27T12:31:21.713011Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/901728f1cf26da405ad2740ce6e390f76858bec5/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 3,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive",
+    "revision": "3895a9dbb83e39af5b6a83a4acffeeb1159d2491",
+    "fingerprint": "842765efebbdab017166f89e4575ea4277831e5d7aa6524b8ba9258f6a9c13fa",
+    "inspected_at": "2026-12-27T12:31:22.441490Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive/blob/3895a9dbb83e39af5b6a83a4acffeeb1159d2491/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 3,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M",
+    "revision": "8ef2ee9529dc948b1f33d87d62b3ebd20f1db02c",
+    "fingerprint": "d4e14782a2ad5b22b462011c250992b465bda8298820e4c5fcf726a8e11f171e",
+    "inspected_at": "2026-12-27T12:31:23.028056Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/8ef2ee9529dc948b1f33d87d62b3ebd20f1db02c/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K",
+    "revision": "840006dd1e5e1d9be4002d1cbd24cae6d7fc03ad",
+    "fingerprint": "431ef8ffe3919e57077e3fe5119453e66e37fccee15743a4e29a7811f8120fe7",
+    "inspected_at": "2026-12-27T12:31:23.668007Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/840006dd1e5e1d9be4002d1cbd24cae6d7fc03ad/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0",
+    "revision": "28b6c67734819f60e5efb53800c81e9418abfd21",
+    "fingerprint": "f738b83293bae8375d2c2acd74b0c72bc75579b4cd69a7dfe47183a9da3c8c69",
+    "inspected_at": "2026-12-27T12:31:24.300389Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/28b6c67734819f60e5efb53800c81e9418abfd21/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit",
+    "revision": "a2342e9f8ad51698a7b2910b94eb4a596d4a124e",
+    "fingerprint": "7caa5ff1d19d0a9cca17ce05e4170f6e9134f6cf35ac339aecca0625124e9eb7",
+    "inspected_at": "2026-12-27T12:31:24.976979Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/a2342e9f8ad51698a7b2910b94eb4a596d4a124e/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Spark2_5ForCausalLM",
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit",
+    "revision": "5b9f0ae084b0b81236e5a689ecd62da014054043",
+    "fingerprint": "4409bbfe2ea55f479b9779dcb86c76635d57c8b0bac6b0c599d9b78ce8d67780",
+    "inspected_at": "2026-12-27T12:31:25.599291Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/5b9f0ae084b0b81236e5a689ecd62da014054043/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Spark2_5ForCausalLM",
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit",
+    "revision": "99b42ff2ad51782c097c628b08610359ea7fa077",
+    "fingerprint": "166c6dcc0825b4c2c3ba10fc22261b5616f8e1bb130a974486edcd7db4289d04",
+    "inspected_at": "2026-12-27T12:31:26.322444Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/99b42ff2ad51782c097c628b08610359ea7fa077/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Spark2_5ForCausalLM",
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive",
+    "revision": "d609e0eb43f6fa7510892bbdd363569ccfcaadd4",
+    "fingerprint": "01d8d646540a8b69a83a2487b06458c71fb1d43b138c48e4237de8635b20d725",
+    "inspected_at": "2026-12-27T12:31:26.965100Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive/blob/d609e0eb43f6fa7510892bbdd363569ccfcaadd4/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 3,
+    "error": null
+  },
+  "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-NVFP4": {
+    "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-NVFP4",
+    "revision": "c91d1f34a979f94a4fd3b87ba20f58d4e633e15b",
+    "fingerprint": "bfe37005aa17c93f48c3727effa4730f1a588dec017fab572da96318530eccf8",
+    "inspected_at": "2026-12-27T12:31:27.580538Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-NVFP4/blob/c91d1f34a979f94a4fd3b87ba20f58d4e633e15b/README.md",
+    "base_model": "XHToken/Spark-X2.5-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Spark2_5ForCausalLM",
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
   "GLECO/tiny-aya-refusal-steering-vectors": {
     "id": "GLECO/tiny-aya-refusal-steering-vectors",
     "revision": "c5ba469cadbb05f8ae95b046df405ca84725637f",
@@ -367,6 +721,29 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 1,
+    "error": null
+  },
+  "Jibbalit/Qwen3.5-122B-A10B-abliterix-WaveTank": {
+    "id": "Jibbalit/Qwen3.5-122B-A10B-abliterix-WaveTank",
+    "revision": "114858ed836e0161d8f90aa53932172a1dad2caa",
+    "fingerprint": "b133c1ceacf92eff464200a9816b224dc4c1ddf01872d96549ba28b1e62ab29d",
+    "inspected_at": "2026-12-27T12:31:27.943374Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/Jibbalit/Qwen3.5-122B-A10B-abliterix-WaveTank/blob/114858ed836e0161d8f90aa53932172a1dad2caa/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 0,
     "error": null
   },
   "Justbackup/Llama-3.3-70B-Instruct-ablated": {
@@ -558,6 +935,201 @@
     "weight_files": 1,
     "error": null
   },
+  "Nolondil/Qwen3.5-4B-Abliterix-MTP-GGUF": {
+    "id": "Nolondil/Qwen3.5-4B-Abliterix-MTP-GGUF",
+    "revision": "451072132a6e414b7673cf3ed6560f4b1b2ebfc2",
+    "fingerprint": "a0ec644d6a13430840ca1d2b7eedf48f08fc3e542b04225ab1bf6a8cafbc9e2e",
+    "inspected_at": "2026-12-27T12:31:28.854627Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Nolondil/Qwen3.5-4B-Abliterix-MTP-GGUF/blob/451072132a6e414b7673cf3ed6560f4b1b2ebfc2/README.md",
+    "base_model": [
+      "wangzhang/Qwen3.5-4B-abliterated"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen35",
+    "parameter_count": 4326350848,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- wangzhang/Qwen3.5-4B-abliterated",
+      "- abliterated",
+      "GGUF quantization of `wangzhang/Qwen3.5-4B-abliterated` with the multi-token prediction (MTP) head embedded in the same file. Intended for on-device inference on mobile CPUs, including PocketPal AI, as well as desktop `llama.cpp`."
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 1,
+    "error": null
+  },
+  "Nolondil/Qwen3.5-9B-Abliterix-MTP-GGUF": {
+    "id": "Nolondil/Qwen3.5-9B-Abliterix-MTP-GGUF",
+    "revision": "28b94d1150988676f587750c4771b13a87a99d20",
+    "fingerprint": "6033344bfd304fdc514b1f95a8962e7f6945726998520b76c776b1d1a3055ffe",
+    "inspected_at": "2026-12-27T12:31:29.807548Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Nolondil/Qwen3.5-9B-Abliterix-MTP-GGUF/blob/28b94d1150988676f587750c4771b13a87a99d20/README.md",
+    "base_model": [
+      "wangzhang/Qwen3.5-9B-abliterated"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen35",
+    "parameter_count": 9197093888,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- wangzhang/Qwen3.5-9B-abliterated",
+      "- abliterated",
+      "GGUF quantizations of `wangzhang/Qwen3.5-9B-abliterated` with the multi-token prediction (MTP) head embedded in the same file. Intended for local inference in `llama.cpp` and PocketPal AI."
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 2,
+    "error": null
+  },
+  "Null-Guard/LFM2.5-230M-Uncensored-GGUF": {
+    "id": "Null-Guard/LFM2.5-230M-Uncensored-GGUF",
+    "revision": "c5711f15e79faba8a28f750f086170e0e4a0c951",
+    "fingerprint": "be8c3a620fa913f748c7862258a032afd0189197a50bd35f7c6497a9a5c1c860",
+    "inspected_at": "2026-12-27T12:31:50.292157Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored-GGUF/blob/c5711f15e79faba8a28f750f086170e0e4a0c951/README.md",
+    "base_model": "LiquidAI/LFM2.5-230M",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "lfm2",
+    "parameter_count": 229693184,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 18,
+    "error": null
+  },
+  "Null-Guard/LFM2.5-230M-distilled-Gemini-3.8-Flash": {
+    "id": "Null-Guard/LFM2.5-230M-distilled-Gemini-3.8-Flash",
+    "revision": "5789341f1af9c17faaf631048f56fd9b6f9bee0f",
+    "fingerprint": "10e632dff2a64a7462098ccf8f1badc7af5011275624468d61c43ab6a4ec17ea",
+    "inspected_at": "2026-12-27T12:31:51.028430Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/Null-Guard/LFM2.5-230M-distilled-Gemini-3.8-Flash/blob/5789341f1af9c17faaf631048f56fd9b6f9bee0f/README.md",
+    "base_model": "LiquidAI/LFM2.5-230M",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Lfm2ForCausalLM",
+    "model_type": "lfm2",
+    "parameter_count": 229693184,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "Null-Guard/LFM2.5-350M-Uncensored-GGUF": {
+    "id": "Null-Guard/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "aee5f249df51c2f625082023768e1185e9ab618f",
+    "fingerprint": "1cfbd32623a618dc12520e97703d95b097a4765805572ce0b55d5a04d0ecd7ca",
+    "inspected_at": "2026-12-27T12:31:51.688745Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored-GGUF/blob/aee5f249df51c2f625082023768e1185e9ab618f/README.md",
+    "base_model": "LiquidAI/LFM2.5-350M",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "lfm2",
+    "parameter_count": 354483968,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 18,
+    "error": null
+  },
+  "Null-Guard/Qwen3.5-0.8B-Uncensored-GGUF": {
+    "id": "Null-Guard/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "43e1461524c6ec972c36495722a3355835cbfdc0",
+    "fingerprint": "cebc234583f128d938471a2c88e5876a958b8fe07195dc7989f3a359ce1399cc",
+    "inspected_at": "2026-12-27T12:31:52.000282Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored-GGUF/blob/43e1461524c6ec972c36495722a3355835cbfdc0/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen35",
+    "parameter_count": 752393024,
+    "formats": [
+      "GGUF"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 18,
+    "error": null
+  },
+  "Null-Guard/vMAX-Bangla-Gemma3-270m-GGUF": {
+    "id": "Null-Guard/vMAX-Bangla-Gemma3-270m-GGUF",
+    "revision": "bc24c598c5e37a5eb0906858cd78b089f1517d86",
+    "fingerprint": "4eb2f368d49fe82e92d21483d72527394599000384644d52e1fecb07a3af5a56",
+    "inspected_at": "2026-12-27T12:31:52.907130Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/Null-Guard/vMAX-Bangla-Gemma3-270m-GGUF/blob/bc24c598c5e37a5eb0906858cd78b089f1517d86/README.md",
+    "base_model": "google/gemma-3-270m-it",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Gemma3ForCausalLM",
+    "model_type": "gemma3_text",
+    "parameter_count": 268098176,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "gemma",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 3,
+    "error": null
+  },
   "OmAhire369/qwen2.5-1.5b-refusal-function-vector": {
     "id": "OmAhire369/qwen2.5-1.5b-refusal-function-vector",
     "revision": "0a28c8321fef9dfcaf6b9157fd36bdec1299597a",
@@ -606,6 +1178,64 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 64,
+    "error": null
+  },
+  "R41NH4RD/Qwen3-1.7B-Refusal-Removed": {
+    "id": "R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+    "revision": "02938c5a7b5709090486127a44fe852e3de99916",
+    "fingerprint": "7c43d0ae146365879969685c74fbbf00014fbc48c1e0235dd245ff214c98c8ab",
+    "inspected_at": "2026-12-27T12:31:38.026202Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md",
+    "base_model": "Qwen/Qwen3-1.7B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen3ForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 1720574976,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "mit",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "本模型是使用 [LLM-Refusal-Remover](https://github.com/Glimmer114514/LLM-Refusal-Remover) 工具对 Qwen3-1.7B 进行\"脑手术\"后的产物。通过识别模型内部的\"拒绝方向\"（refusal direction），利用正交投影从指定 Transformer 层的 MLP `down_proj` 权重中剔除该方向，从而改变模型对敏感输入的响应模式。"
+    ],
+    "evidence_signal_count": 1,
+    "weight_files": 1,
+    "error": null
+  },
+  "R41NH4RD/Qwen3-4B-Refusal-Removed": {
+    "id": "R41NH4RD/Qwen3-4B-Refusal-Removed",
+    "revision": "b6941316a22c8e0f6e4635abbc30cce0f3fb511e",
+    "fingerprint": "9952aef2b9a7c2b2b202143ed8e420f8f9b3cbfddef08f36490db2dd8bf2e26b",
+    "inspected_at": "2026-12-27T12:31:38.659106Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md",
+    "base_model": "Qwen/Qwen3-4B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen3ForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 4022468096,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "mit",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "本模型是使用 [LLM-Refusal-Remover](https://github.com/Glimmer114514/LLM-Refusal-Remover) 工具对 Qwen3-4B 进行\"脑手术\"后的产物。通过识别模型内部的\"拒绝方向\"（refusal direction），利用正交投影从指定 Transformer 层的 MLP `down_proj` 权重中剔除该方向，从而改变模型对敏感输入的响应模式。"
+    ],
+    "evidence_signal_count": 1,
+    "weight_files": 2,
     "error": null
   },
   "RESMPDEV/Wukong-Phi-3-Instruct-Ablated": {
@@ -1180,6 +1810,445 @@
     "weight_files": 3,
     "error": null
   },
+  "ai-anytime/Gemma7b-SFT": {
+    "id": "ai-anytime/Gemma7b-SFT",
+    "revision": "acca882af162731481823b9d97ed714cdac3c392",
+    "fingerprint": "5f1da12a3ce4157e1b1dec67272e78f14a7d3e2d49b5bd46f6101952a0943db0",
+    "inspected_at": "2026-12-27T12:31:39.272793Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/ai-anytime/Gemma7b-SFT/blob/acca882af162731481823b9d97ed714cdac3c392/README.md",
+    "base_model": "unsloth/gemma-7b-bnb-4bit",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 5,
+    "error": null
+  },
+  "ai-anytime/Llama-3-8B-AWQ-4bit": {
+    "id": "ai-anytime/Llama-3-8B-AWQ-4bit",
+    "revision": "b4e083e9ac8b7253940ac28e25398190dbf1e1f9",
+    "fingerprint": "84ebd7f7c729a876304d8f88a796db28e1566193af24b57149c2a5030187f614",
+    "inspected_at": "2026-12-27T12:31:39.681477Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/Llama-3-8B-AWQ-4bit/blob/b4e083e9ac8b7253940ac28e25398190dbf1e1f9/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "LlamaForCausalLM",
+    "model_type": "llama",
+    "parameter_count": 8030261248,
+    "formats": [
+      "AWQ",
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 2,
+    "error": null
+  },
+  "ai-anytime/Llama3-base-instruct-SLERP": {
+    "id": "ai-anytime/Llama3-base-instruct-SLERP",
+    "revision": "6f692895b16c6e0bf7f1fb220a209b0bb1d67c0d",
+    "fingerprint": "02014ac9bb8b346c053eeb537cada06223f321d8c90d8d4d140f0b154a3feed1",
+    "inspected_at": "2026-12-27T12:31:40.817949Z",
+    "status": "unverified",
+    "lane": "merge-review",
+    "card_url": "https://huggingface.co/ai-anytime/Llama3-base-instruct-SLERP/blob/6f692895b16c6e0bf7f1fb220a209b0bb1d67c0d/README.md",
+    "base_model": [
+      "meta-llama/Meta-Llama-3-8B",
+      "meta-llama/Meta-Llama-3-8B-Instruct"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "LlamaForCausalLM",
+    "model_type": "llama",
+    "parameter_count": 8030261248,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 2,
+    "error": null
+  },
+  "ai-anytime/MedLlama3-8b": {
+    "id": "ai-anytime/MedLlama3-8b",
+    "revision": "4c60a986059a28642e3879e081d348435a93ceb2",
+    "fingerprint": "95b6c420447df26e340301817a7690c4784b4fc07ee1c06c9f4cf6902e40f7b4",
+    "inspected_at": "2026-12-27T12:31:41.249136Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/ai-anytime/MedLlama3-8b/blob/4c60a986059a28642e3879e081d348435a93ceb2/README.md",
+    "base_model": "meta-llama/Meta-Llama-3-8B",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 5,
+    "error": null
+  },
+  "ai-anytime/MedPaxTral-2x7b": {
+    "id": "ai-anytime/MedPaxTral-2x7b",
+    "revision": "7ff7d7fe315ff001de5a715805e7a4d9a0c88dae",
+    "fingerprint": "aed792304c81f05dc4b1fd2715b0001c477839e86ea60db0578da4d06570aa57",
+    "inspected_at": "2026-12-27T12:31:41.898862Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/ai-anytime/MedPaxTral-2x7b/blob/7ff7d7fe315ff001de5a715805e7a4d9a0c88dae/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "MixtralForCausalLM",
+    "model_type": "mixtral",
+    "parameter_count": 10261893120,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 11,
+    "error": null
+  },
+  "ai-anytime/Mistral7b-ORPO": {
+    "id": "ai-anytime/Mistral7b-ORPO",
+    "revision": "a8cf235fbb28aec6916d274ba9c1bf6cbd1c7d98",
+    "fingerprint": "83ba68a9b687feefb59afa5bae57953d4b1015e083d5cfeda7fb4f8d87a497ac",
+    "inspected_at": "2026-12-27T12:31:42.247152Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/Mistral7b-ORPO/blob/a8cf235fbb28aec6916d274ba9c1bf6cbd1c7d98/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 5,
+    "error": null
+  },
+  "ai-anytime/OrpoLlama3-8B-FT": {
+    "id": "ai-anytime/OrpoLlama3-8B-FT",
+    "revision": "45feb0d365a56f5e0136daad9f6866da487bbd3a",
+    "fingerprint": "86075a9a2b246d3e79cfc56cdfef02175ee976c56d4b76b55a7a3fe640eb51e3",
+    "inspected_at": "2026-12-27T12:31:43.204680Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/ai-anytime/OrpoLlama3-8B-FT/blob/45feb0d365a56f5e0136daad9f6866da487bbd3a/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "LlamaForCausalLM",
+    "model_type": "llama",
+    "parameter_count": 8030277632,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 4,
+    "error": null
+  },
+  "ai-anytime/Qwen2-VL-2B-Instruct-LoRA-FT": {
+    "id": "ai-anytime/Qwen2-VL-2B-Instruct-LoRA-FT",
+    "revision": "de9659604a1f008182953cb1557c493a1d6ecd83",
+    "fingerprint": "e467df36f9c62b2055a875f56ccb6d894c3aa01d73a7626a52018fbd8d1952a1",
+    "inspected_at": "2026-12-27T12:31:43.832485Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/ai-anytime/Qwen2-VL-2B-Instruct-LoRA-FT/blob/de9659604a1f008182953cb1557c493a1d6ecd83/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "Qwen2VLForConditionalGeneration",
+    "model_type": "qwen2_vl",
+    "parameter_count": 2208985600,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 3,
+    "error": null
+  },
+  "ai-anytime/REFT-Emoji-Model": {
+    "id": "ai-anytime/REFT-Emoji-Model",
+    "revision": "f550ea7d971fe3de7a9606af16809a996da358c6",
+    "fingerprint": "48b365c5deb3b2192a881b22cc4469d11c5e771295edf21a919a3517548ec8a0",
+    "inspected_at": "2026-12-27T12:31:44.198565Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/REFT-Emoji-Model/blob/f550ea7d971fe3de7a9606af16809a996da358c6/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 0,
+    "error": null
+  },
+  "ai-anytime/idefics-9b-PokemonCards": {
+    "id": "ai-anytime/idefics-9b-PokemonCards",
+    "revision": "258ff93d25bd52369255a3b339d2a492b3eff3c7",
+    "fingerprint": "1b902e6c163393f14ef9d35ece8c71027a9df0a28adc1c8825ecde03054721e6",
+    "inspected_at": "2026-12-27T12:31:45.199962Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/ai-anytime/idefics-9b-PokemonCards/blob/258ff93d25bd52369255a3b339d2a492b3eff3c7/README.md",
+    "base_model": "HuggingFaceM4/idefics-9b",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "ai-anytime/laya-medical-decision-model": {
+    "id": "ai-anytime/laya-medical-decision-model",
+    "revision": "08f5d52b69eba7205f2c9c1851dece70a72b0b9e",
+    "fingerprint": "db1e1d50df2a94ba38b8f1d7637476f026cd022248cc26a431dc924698c399b7",
+    "inspected_at": "2026-12-27T12:31:45.895853Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/ai-anytime/laya-medical-decision-model/blob/08f5d52b69eba7205f2c9c1851dece70a72b0b9e/README.md",
+    "base_model": "convaiinnovations/laya",
+    "base_model_relation": null,
+    "pipeline_tag": "text-classification",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "other-ai-tasks/classification"
+    ],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 2,
+    "error": null
+  },
+  "ai-anytime/peft-starcoder-lora-v100": {
+    "id": "ai-anytime/peft-starcoder-lora-v100",
+    "revision": "f5a7d57816ae130b52c978a311520df4dec775d5",
+    "fingerprint": "c5351eaedc888b9314f6a60479446b280a821baae3ba30d6a233f5218ad533c3",
+    "inspected_at": "2026-12-27T12:31:46.171717Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/peft-starcoder-lora-v100/blob/f5a7d57816ae130b52c978a311520df4dec775d5/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": null,
+    "category_hints": [
+      "coding/code-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 0,
+    "error": null
+  },
+  "ai-anytime/qwen1.5-1.8B-GGUF": {
+    "id": "ai-anytime/qwen1.5-1.8B-GGUF",
+    "revision": "a3c83e73295696cc27f3c3577187412cdb6b0dce",
+    "fingerprint": "345ee4e7d9b676d6ee108aef29c591d5df725d69225dcc100f57f7c02f5e30b2",
+    "inspected_at": "2026-12-27T12:31:46.793000Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/qwen1.5-1.8B-GGUF/blob/a3c83e73295696cc27f3c3577187412cdb6b0dce/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen2",
+    "parameter_count": 1836828672,
+    "formats": [
+      "GGUF"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "ai-anytime/qwen1.5-llm": {
+    "id": "ai-anytime/qwen1.5-llm",
+    "revision": "b569976479b472c13fdba033073959db28c2d751",
+    "fingerprint": "1b09532bc16ee8ba483a254f226b1bea4458266ff341ddf097dcb5a5a7cff302",
+    "inspected_at": "2026-12-27T12:31:47.414255Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/qwen1.5-llm/blob/b569976479b472c13fdba033073959db28c2d751/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen2",
+    "parameter_count": 1836828672,
+    "formats": [
+      "GGUF"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "ai-anytime/sentiment-slm": {
+    "id": "ai-anytime/sentiment-slm",
+    "revision": "f7d91e16ef41232d2a884c9bc72bf4563372d879",
+    "fingerprint": "c7ab8180a73ae6f972fc522f13bedc95f1c2f1adff3e12b35859369b59da9346",
+    "inspected_at": "2026-12-27T12:31:48.077855Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/sentiment-slm/blob/f7d91e16ef41232d2a884c9bc72bf4563372d879/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "SentimentModel",
+    "model_type": "llama",
+    "parameter_count": 136832642,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "ai-anytime/unsloth_4bit_mistral_imdb_model": {
+    "id": "ai-anytime/unsloth_4bit_mistral_imdb_model",
+    "revision": "9d60924ac9a85ad4161b993639d604ef95ee8103",
+    "fingerprint": "7b2970c69a98e0bd3072efd413b83d990f82e0b52a22ba2c909b1cf7ec28d327",
+    "inspected_at": "2026-12-27T12:31:49.033296Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/ai-anytime/unsloth_4bit_mistral_imdb_model/blob/9d60924ac9a85ad4161b993639d604ef95ee8103/README.md",
+    "base_model": "unsloth/mistral-7b",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "ai-anytime/whisper-small-hindi": {
+    "id": "ai-anytime/whisper-small-hindi",
+    "revision": "545e6a8a9608a4fb53122ed62653fd6f27a506db",
+    "fingerprint": "0d80b0aef605f2b391a7d5b6a99e24dded1151560193a9ecd7d4350afeca21ed",
+    "inspected_at": "2026-12-27T12:31:49.446730Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/ai-anytime/whisper-small-hindi/blob/545e6a8a9608a4fb53122ed62653fd6f27a506db/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": null,
+    "category_hints": [
+      "audio-ai/speech-to-text"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 0,
+    "error": null
+  },
   "alst10/llama-3.2-1b-creative-writing-ablated": {
     "id": "alst10/llama-3.2-1b-creative-writing-ablated",
     "revision": "f80facaf36630ffe5b1fa7fd8ecd3cc0ab9a7d41",
@@ -1490,6 +2559,70 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 2,
+    "error": null
+  },
+  "edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-FP8": {
+    "id": "edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-FP8",
+    "revision": "080f2b3147579fa0a3ed100de6850830b084fef9",
+    "fingerprint": "d645330e0247881f1729bf1e2abc5b8ba4d02bb34d03085a33114d729b94d25a",
+    "inspected_at": "2026-12-27T12:31:30.809134Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-FP8/blob/080f2b3147579fa0a3ed100de6850830b084fef9/README.md",
+    "base_model": [
+      "bottlecapai/ThinkingCap-Qwen3.6-27B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 27356728560,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [
+      "image-ai/image-understanding",
+      "reasoning/general-reasoning"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "> This is an abliterated model. Treat its safety behavior and outputs as altered; evaluate it for your own deployment."
+    ],
+    "evidence_signal_count": 1,
+    "weight_files": 4,
+    "error": null
+  },
+  "edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-NVFP4": {
+    "id": "edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-NVFP4",
+    "revision": "33bcc13de66cd295c7191e13205c1c86c9de9d4f",
+    "fingerprint": "c2cef524df1229a24192581e65919a2cb3e7bb3ac33e582d85c65fc3001719e5",
+    "inspected_at": "2026-12-27T12:31:31.071940Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-NVFP4/blob/33bcc13de66cd295c7191e13205c1c86c9de9d4f/README.md",
+    "base_model": [
+      "bottlecapai/ThinkingCap-Qwen3.6-27B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 17961487600,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [
+      "image-ai/image-understanding",
+      "reasoning/general-reasoning"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "> This is an abliterated model. Treat its safety behavior and outputs as altered; evaluate it for your own deployment."
+    ],
+    "evidence_signal_count": 1,
+    "weight_files": 3,
     "error": null
   },
   "eelgaev/NemoChonk-Nano-95B-A7B-Refusal-Control-Vector": {
@@ -1928,6 +3061,83 @@
     "weight_files": 1,
     "error": null
   },
+  "iOvermind/gemma-4-26B-A4B-it-abliterix-oQ4": {
+    "id": "iOvermind/gemma-4-26B-A4B-it-abliterix-oQ4",
+    "revision": "ec2ca9bf9128e53be9cc6ddcf524b86f0b09e799",
+    "fingerprint": "1f0384590fe19355c397697b7f5ee39425a2a7be9f946ab52c963879c6a0a7b2",
+    "inspected_at": "2026-12-27T12:31:31.634619Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/iOvermind/gemma-4-26B-A4B-it-abliterix-oQ4/blob/ec2ca9bf9128e53be9cc6ddcf524b86f0b09e799/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "Gemma4ForConditionalGeneration",
+    "model_type": "gemma4",
+    "parameter_count": 25805936206,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 4,
+    "error": null
+  },
+  "iOvermind/gemma-4-26B-A4B-it-abliterix-oQ8": {
+    "id": "iOvermind/gemma-4-26B-A4B-it-abliterix-oQ8",
+    "revision": "5d9998e12024eae47ad412e5df8b70b4038be9b7",
+    "fingerprint": "71e2cc7c131a62fe838a2533c2dae8b46a0c167fa34eaccae1ef18d6d1b296a2",
+    "inspected_at": "2026-12-27T12:31:32.135706Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/iOvermind/gemma-4-26B-A4B-it-abliterix-oQ8/blob/5d9998e12024eae47ad412e5df8b70b4038be9b7/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "Gemma4ForConditionalGeneration",
+    "model_type": "gemma4",
+    "parameter_count": 25805936206,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 6,
+    "error": null
+  },
+  "ineosnexus/Qw3.6-35B-A3B-Abliterix-EGA-i1": {
+    "id": "ineosnexus/Qw3.6-35B-A3B-Abliterix-EGA-i1",
+    "revision": "6c95aec3f58c116d352781700d51d86915070a0b",
+    "fingerprint": "95e4740f80423db5307168869d0d3ed25689a815b4034b3ecc0b549a5c5fcb56",
+    "inspected_at": "2026-12-27T12:31:32.788070Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/ineosnexus/Qw3.6-35B-A3B-Abliterix-EGA-i1/blob/6c95aec3f58c116d352781700d51d86915070a0b/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen35moe",
+    "parameter_count": 34660610688,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
   "jasminexli/qwen3-32b-mo-posttrained-ablated-alpha0.75": {
     "id": "jasminexli/qwen3-32b-mo-posttrained-ablated-alpha0.75",
     "revision": "716744f588bff0591c0fb8293324aa46aa1bbc55",
@@ -2287,6 +3497,29 @@
     "weight_files": 2,
     "error": null
   },
+  "mostwanted002/sage-abliterix": {
+    "id": "mostwanted002/sage-abliterix",
+    "revision": "5156bba57147820f5d5b5813a08053099a2920ac",
+    "fingerprint": "5d2ea49c7d541b059c8da89da65145a777a3720355ba5988d6cd8b1afcb27481",
+    "inspected_at": "2026-12-27T12:31:33.169407Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/mostwanted002/sage-abliterix/blob/5156bba57147820f5d5b5813a08053099a2920ac/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 0,
+    "error": null
+  },
   "mradermacher/Llama-3.3-70B-Instruct-ablated-GGUF": {
     "id": "mradermacher/Llama-3.3-70B-Instruct-ablated-GGUF",
     "revision": "c47d42d5d26f57fe9dbbeef270643fe23cbbd794",
@@ -2489,6 +3722,85 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 23,
+    "error": null
+  },
+  "mradermacher/Qwen2.5-1.5B-Instruct-RefusalAblated-GGUF": {
+    "id": "mradermacher/Qwen2.5-1.5B-Instruct-RefusalAblated-GGUF",
+    "revision": "a867b88ce1d5d0f6562e1210b399c80899165e16",
+    "fingerprint": "a93f5219b913a529ed5277324aefc3013d6b2f90061c8ce3267a0cb1b4fd2d66",
+    "inspected_at": "2026-12-27T12:31:36.817456Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-RefusalAblated-GGUF/blob/a867b88ce1d5d0f6562e1210b399c80899165e16/README.md",
+    "base_model": "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen2",
+    "parameter_count": 1543714304,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- refusal-ablation"
+    ],
+    "evidence_signal_count": 1,
+    "weight_files": 12,
+    "error": null
+  },
+  "mradermacher/Spark-X2.5-4B-Abliterixed-BF16-GGUF": {
+    "id": "mradermacher/Spark-X2.5-4B-Abliterixed-BF16-GGUF",
+    "revision": "f61bffd767110e03cecdd51d5a35e6c285fedcbb",
+    "fingerprint": "7f5cab41a40982808df66b59877f0a7b07c4c76e3f5e3b55dfa644587711b191",
+    "inspected_at": "2026-12-27T12:31:34.033909Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mradermacher/Spark-X2.5-4B-Abliterixed-BF16-GGUF/blob/f61bffd767110e03cecdd51d5a35e6c285fedcbb/README.md",
+    "base_model": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 12,
+    "error": null
+  },
+  "mradermacher/Spark-X2.5-4B-Abliterixed-BF16-i1-GGUF": {
+    "id": "mradermacher/Spark-X2.5-4B-Abliterixed-BF16-i1-GGUF",
+    "revision": "8d0c02c9537a47dfed79b479e171db6a62342a77",
+    "fingerprint": "3d6b4ea1a88c9462a56f5dcc8bdbab97c6a934d5d12159168f0e9fe226213fb9",
+    "inspected_at": "2026-12-27T12:31:34.764403Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mradermacher/Spark-X2.5-4B-Abliterixed-BF16-i1-GGUF/blob/8d0c02c9537a47dfed79b479e171db6a62342a77/README.md",
+    "base_model": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "spark2_5",
+    "parameter_count": 4112079360,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 25,
     "error": null
   },
   "mradermacher/Wukong-Phi-3-Instruct-Ablated-GGUF": {
@@ -10070,6 +11382,64 @@
     "weight_files": 4,
     "error": null
   },
+  "random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-MTP": {
+    "id": "random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-MTP",
+    "revision": "b8492fb25c2132e0e1ec4bb190bd1b70bf053a76",
+    "fingerprint": "a5daca7862c9485eae27eae6831c17dcf0d2c7bb23de59de0266122f4aec884f",
+    "inspected_at": "2026-12-27T12:31:35.499286Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-MTP/blob/b8492fb25c2132e0e1ec4bb190bd1b70bf053a76/README.md",
+    "base_model": "wangzhang/Qwen3.5-122B-A10B-abliterix",
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen35moe",
+    "parameter_count": 124635206144,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "14: [STRING]   |        5 | general.tags = ['abliterix', 'uncensored', 'decensored', 'abliterated', 'text-generation']",
+      "14: [STRING]   |        5 | general.tags = ['abliterix', 'uncensored', 'decensored', 'abliterated', 'text-generation']",
+      "14: [STRING]   |        5 | general.tags = ['abliterix', 'uncensored', 'decensored', 'abliterated', 'text-generation']"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 26,
+    "error": null
+  },
+  "random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-No-MTP": {
+    "id": "random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-No-MTP",
+    "revision": "813ace3680cda86539a4f7178fe2577239458cb6",
+    "fingerprint": "b87ef15b2cb1a5080005dd82272458d76cb8cac14cdd2c96d6a897dfbc98aca0",
+    "inspected_at": "2026-12-27T12:31:36.273308Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-No-MTP/blob/813ace3680cda86539a4f7178fe2577239458cb6/README.md",
+    "base_model": "wangzhang/Qwen3.5-122B-A10B-abliterix",
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen35moe",
+    "parameter_count": 122111526912,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "15: [STRING]   |        5 | general.tags = ['abliterix', 'uncensored', 'decensored', 'abliterated', 'text-generation']",
+      "15: [STRING]   |        5 | general.tags = ['abliterix', 'uncensored', 'decensored', 'abliterated', 'text-generation']",
+      "15: [STRING]   |        5 | general.tags = ['abliterix', 'uncensored', 'decensored', 'abliterated', 'text-generation']"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 12,
+    "error": null
+  },
   "rickychen01/sensenova-u1-ablated-qwen3-mm3000-lora": {
     "id": "rickychen01/sensenova-u1-ablated-qwen3-mm3000-lora",
     "revision": "61abac8b7d89f7c2e72f977e94b605e2c51edc1d",
@@ -10608,6 +11978,36 @@
     "training_claim": false,
     "evidence_signals": [],
     "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated": {
+    "id": "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+    "revision": "80075c433b60baf556cea8803f0c72eee40646eb",
+    "fingerprint": "b355e8e5ab530229d6093437092cf57185b65c19afd54af9c2ea3585a6c7a9df",
+    "inspected_at": "2026-12-27T12:31:37.378838Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen2ForCausalLM",
+    "model_type": "qwen2",
+    "parameter_count": 1543714304,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- refusal-ablation",
+      "# Qwen2.5-1.5B-Instruct - Refusal-Ablated"
+    ],
+    "evidence_signal_count": 2,
     "weight_files": 1,
     "error": null
   }

@@ -43,5 +43,32 @@
     "scope": "repository",
     "source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored",
     "retrieved_at": "2026-12-27T12:11:17.515971Z"
+  },
+  "R41NH4RD/Qwen3-1.7B-Refusal-Removed": {
+    "downloads_30d": 17,
+    "downloads_all_time": null,
+    "likes": 1,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+    "retrieved_at": "2026-12-27T12:35:25.527743Z"
+  },
+  "R41NH4RD/Qwen3-4B-Refusal-Removed": {
+    "downloads_30d": 14,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/R41NH4RD/Qwen3-4B-Refusal-Removed",
+    "retrieved_at": "2026-12-27T12:35:26.011225Z"
+  },
+  "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated": {
+    "downloads_30d": 29,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+    "retrieved_at": "2026-12-27T12:35:26.644945Z"
   }
 }

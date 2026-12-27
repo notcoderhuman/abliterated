@@ -34,6 +34,12 @@ NOMINAL = ('Nominal manufacturer capacity; enter actual installed memory and ava
 # (id, name, kind, manufacturer, variant, architecture, vram, ram, unified, bandwidth GB/s, qualifier, memory type, source, extra)
 G = 'gpu'
 SEED = [
+    ('core-i5-12450hx', 'Intel Core i5-12450HX', 'cpu', 'Intel', 'laptop', 'x86_64', None, None, False, None, None, None,
+     'https://www.intel.com/content/www/us/en/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html', {}),
+    ('gtx-1650-super', 'GeForce GTX 1650 SUPER Ventus XS · 4 GB', G, 'NVIDIA', 'desktop', 'Turing', 4, None, False, None, None, 'GDDR6',
+     'https://www.msi.com/Graphics-Card/GeForce-GTX-1650-SUPER-VENTUS-XS/Specification', {}),
+    ('gtx-1660', 'GeForce GTX 1660 Ventus XS OC · 6 GB', G, 'NVIDIA', 'desktop', 'Turing', 6, None, False, None, None, 'GDDR5',
+     'https://www.msi.com/Graphics-Card/GeForce-GTX-1660-VENTUS-XS-6G-OC/Specification', {}),
     ('rtx-3050-6', 'GeForce RTX 3050 · 6 GB', G, 'NVIDIA', 'desktop', 'Ampere', 6, None, False, None, None, 'GDDR6', NV_30 + 'rtx-3050/', {}),
     ('rtx-5050', 'GeForce RTX 5050 · 8 GB', G, 'NVIDIA', 'desktop', 'Blackwell', 8, None, False, 320, None, 'GDDR6', NV_DESK, {}),
     ('rx-6400', 'Radeon RX 6400 · 4 GB', G, 'AMD', 'desktop', 'RDNA 2', 4, None, False, 128, 'up-to', 'GDDR6', 'https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html', {}),
@@ -177,6 +183,7 @@ CLOUD = [
 ]
 
 CPU_ISA = {
+    'core-i5-12450hx': ['AVX2'],
     # Instruction-set facts are only published on vendor specification pages; unconfirmed values stay unknown.
     'ryzen-9-7950x': ['AVX2', 'AVX-512'], 'ryzen-7-9700x': ['AVX2', 'AVX-512'], 'ryzen-ai-9-hx-370': ['AVX2', 'AVX-512'],
     'core-i5-12400': ['AVX2'], 'core-ultra-7-155h': ['AVX2'], 'core-ultra-9-285k': ['AVX2'],

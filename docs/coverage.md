@@ -1,6 +1,14 @@
-# Current coverage — PR #3 integration
+# Phase 3C coverage
 
-Current reconciled data: 30,748 discovered candidates across 26 completed queries;
+Of 15,727 pending decisions, 12,089 need lineage review. The 75 restricted IDs are included in pending decisions. Count the latest receipt per case-insensitive ID. The 446 supplemental inspections can overlap the primary queue.
+
+Run `python -m scripts.lineage_index` after evidence resolution and use `--fetch-missing` on a populated index for missing supported cards. Revision and rule version control reuse. Two publisher templates yielded 2,424 explicit parent declarations. These establish publisher attribution only. Other formats, unfamiliar templates, missing inventories and possible training require review.
+
+Published inventories match for 11 selected checkpoints. Zero modifications are independently established. 21 licenses and four exact parameter counts remain unknown. Only 26 of 128 tasks have evidence. See [task audit](../data/statistics/task-audit.json).
+
+## Historical PR #3 snapshot
+
+Then-current reconciled data: 30,748 discovered candidates across 26 completed queries;
 15,858 source-inspected; 411 publisher-claimed checkpoints; zero independently
 verified; 3,716 active weight configurations. 14,877 candidates still require
 source inspection. Nine categories and 17 subcategories are populated. The

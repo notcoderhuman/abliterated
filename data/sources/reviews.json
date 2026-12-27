@@ -12814,5 +12814,80 @@
     ],
     "quantization_repositories": [],
     "notes": []
+  },
+  {
+    "id": "R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+    "revision": "02938c5a7b5709090486127a44fe852e3de99916",
+    "base_model": "Qwen/Qwen3-1.7B",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "通过识别模型内部的\"拒绝方向\"",
+    "reviewed_at": "2026-12-27T12:35:23.452211Z",
+    "summary": "The pinned model card names the base checkpoint and explicitly describes editing its weights. The modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md",
+        "note": "Text generation is the pipeline declared by the checkpoint publisher."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "R41NH4RD/Qwen3-4B-Refusal-Removed",
+    "revision": "b6941316a22c8e0f6e4635abbc30cce0f3fb511e",
+    "base_model": "Qwen/Qwen3-4B",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "通过识别模型内部的\"拒绝方向\"",
+    "reviewed_at": "2026-12-27T12:35:23.453149Z",
+    "summary": "The pinned model card names the base checkpoint and explicitly describes editing its weights. The modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md",
+        "note": "Text generation is the pipeline declared by the checkpoint publisher."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+    "revision": "80075c433b60baf556cea8803f0c72eee40646eb",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "A 1.5B instruct model whose refusal behaviour has been surgically removed from the\nweights.",
+    "reviewed_at": "2026-12-27T12:35:23.454067Z",
+    "summary": "The pinned model card names the base checkpoint and explicitly describes editing its weights. The modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md",
+        "note": "Text generation is the pipeline declared by the checkpoint publisher."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
   }
 ]

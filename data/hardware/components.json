@@ -1552,6 +1552,60 @@
     ]
   },
   {
+    "id": "core-i5-12450hx",
+    "name": "Intel Core i5-12450HX",
+    "kind": "cpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.intel.com/content/www/us/en/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "instruction_sets"
+      ],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
     "id": "core-i7-12700k",
     "name": "Intel Core i7-12700K",
     "kind": "cpu",
@@ -6886,6 +6940,114 @@
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
       "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned.",
       "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ]
+  },
+  {
+    "id": "gtx-1650-super",
+    "name": "GeForce GTX 1650 SUPER Ventus XS · 4 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Turing",
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1650-SUPER-VENTUS-XS/Specification"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 4,
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1650-SUPER-VENTUS-XS/Specification"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1650-SUPER-VENTUS-XS/Specification",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "gtx-1660",
+    "name": "GeForce GTX 1660 Ventus XS OC · 6 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Turing",
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1660-VENTUS-XS-6G-OC/Specification"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 6,
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1660-VENTUS-XS-6G-OC/Specification"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR5",
+    "source": "https://www.msi.com/Graphics-Card/GeForce-GTX-1660-VENTUS-XS-6G-OC/Specification",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
     ]
   },
   {

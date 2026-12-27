@@ -31,6 +31,9 @@ def verify_originals(hub):
         'Null-Guard/LFM2.5-230M-Uncensored',
         'Null-Guard/LFM2.5-350M-Uncensored',
         'Null-Guard/Qwen3.5-0.8B-Uncensored',
+        'R41NH4RD/Qwen3-1.7B-Refusal-Removed',
+        'R41NH4RD/Qwen3-4B-Refusal-Removed',
+        'xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated',
     ):
         original, = [v for v in variants if v['repository'] == v['checkpoint_id'] == repo]
         revision = original['revision']

@@ -1652,5 +1652,404 @@
         "revision": "e3272d27ef6ec7135c08f37da73b6d143e7a3398"
       }
     ]
+  },
+  "abliterix": {
+    "source": "https://huggingface.co/api/models?search=abliterix&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:05.871277Z",
+    "complete": true,
+    "matches": 133,
+    "new_leads": [
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive",
+        "revision": "94d8fc9c7d0f6c9316844b75cd0594f856c6b35e"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16",
+        "revision": "87f97da54f211200115bba994a5c19d79c1eab8b"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-FP8",
+        "revision": "c7ab4d9e6c44a1a5863c75567ac26ad5e0d977e1"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive",
+        "revision": "901728f1cf26da405ad2740ce6e390f76858bec5"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive",
+        "revision": "3895a9dbb83e39af5b6a83a4acffeeb1159d2491"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M",
+        "revision": "8ef2ee9529dc948b1f33d87d62b3ebd20f1db02c"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K",
+        "revision": "840006dd1e5e1d9be4002d1cbd24cae6d7fc03ad"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0",
+        "revision": "28b6c67734819f60e5efb53800c81e9418abfd21"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit",
+        "revision": "a2342e9f8ad51698a7b2910b94eb4a596d4a124e"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit",
+        "revision": "5b9f0ae084b0b81236e5a689ecd62da014054043"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit",
+        "revision": "99b42ff2ad51782c097c628b08610359ea7fa077"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive",
+        "revision": "d609e0eb43f6fa7510892bbdd363569ccfcaadd4"
+      },
+      {
+        "id": "GCSA-AiLab/Spark-X2.5-4B-Abliterixed-NVFP4",
+        "revision": "c91d1f34a979f94a4fd3b87ba20f58d4e633e15b"
+      },
+      {
+        "id": "Jibbalit/Qwen3.5-122B-A10B-abliterix-WaveTank",
+        "revision": "114858ed836e0161d8f90aa53932172a1dad2caa"
+      },
+      {
+        "id": "Nolondil/Qwen3.5-4B-Abliterix-MTP-GGUF",
+        "revision": "451072132a6e414b7673cf3ed6560f4b1b2ebfc2"
+      },
+      {
+        "id": "Nolondil/Qwen3.5-9B-Abliterix-MTP-GGUF",
+        "revision": "28b94d1150988676f587750c4771b13a87a99d20"
+      },
+      {
+        "id": "edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-FP8",
+        "revision": "080f2b3147579fa0a3ed100de6850830b084fef9"
+      },
+      {
+        "id": "edougawa/ThinkingCap-Qwen3.6-27B-Abliterix-NVFP4",
+        "revision": "33bcc13de66cd295c7191e13205c1c86c9de9d4f"
+      },
+      {
+        "id": "iOvermind/gemma-4-26B-A4B-it-abliterix-oQ4",
+        "revision": "ec2ca9bf9128e53be9cc6ddcf524b86f0b09e799"
+      },
+      {
+        "id": "iOvermind/gemma-4-26B-A4B-it-abliterix-oQ8",
+        "revision": "5d9998e12024eae47ad412e5df8b70b4038be9b7"
+      },
+      {
+        "id": "ineosnexus/Qw3.6-35B-A3B-Abliterix-EGA-i1",
+        "revision": "6c95aec3f58c116d352781700d51d86915070a0b"
+      },
+      {
+        "id": "mostwanted002/sage-abliterix",
+        "revision": "5156bba57147820f5d5b5813a08053099a2920ac"
+      },
+      {
+        "id": "mradermacher/Spark-X2.5-4B-Abliterixed-BF16-GGUF",
+        "revision": "f61bffd767110e03cecdd51d5a35e6c285fedcbb"
+      },
+      {
+        "id": "mradermacher/Spark-X2.5-4B-Abliterixed-BF16-i1-GGUF",
+        "revision": "8d0c02c9537a47dfed79b479e171db6a62342a77"
+      },
+      {
+        "id": "random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-MTP",
+        "revision": "b8492fb25c2132e0e1ec4bb190bd1b70bf053a76"
+      },
+      {
+        "id": "random257/Qwen3.5-122B-A10B-Wangzhang-Abliterix-No-MTP",
+        "revision": "813ace3680cda86539a4f7178fe2577239458cb6"
+      }
+    ]
+  },
+  "abliterationkit": {
+    "source": "https://huggingface.co/api/models?search=abliterationkit&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:06.344185Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "directional-ablation": {
+    "source": "https://huggingface.co/api/models?search=directional-ablation&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:06.880947Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "weight-orthogonalization": {
+    "source": "https://huggingface.co/api/models?search=weight-orthogonalization&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:08.662086Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "refusal-ablated": {
+    "source": "https://huggingface.co/api/models?search=refusal-ablated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:09.178160Z",
+    "complete": true,
+    "matches": 11,
+    "new_leads": [
+      {
+        "id": "georgeis55/Nemotron-3.5-Lightning-30B-A3B-refusal-ablated-MLX-oQ8-mtp",
+        "revision": "27303714e22a454adc794d103d83acee62d7f073"
+      },
+      {
+        "id": "georgeis55/Ornith-1.0-35B-refusal-ablated-MLX-oQ8",
+        "revision": "10d1d9101b379157263f942a307f19b0982f9865"
+      },
+      {
+        "id": "georgeis55/Ornith-1.5-35B-A3B-refusal-ablated-MLX-oQ8-mtp",
+        "revision": "3ef2f2e5d922da161385cb1342b6f3dd772d55b4"
+      },
+      {
+        "id": "georgeis55/Qwen3.6-35B-A3B-refusal-ablated-MLX-oQ6-fp16-mtp",
+        "revision": "66c62537433fad6c7a306f6d37ddfa245d0abb1c"
+      },
+      {
+        "id": "georgeis55/Qwen3.6-35B-A3B-refusal-ablated-MLX-oQ8-fp16-mtp",
+        "revision": "a969818a9a0d0e7eed8b65596f4af3afabc49b1b"
+      },
+      {
+        "id": "georgeis55/Qwen4-35B-A3B-refusal-ablated-MLX-oQ8e-mtp",
+        "revision": "0eac977332a8c4436375748ad2f3b61e6f8a1880"
+      },
+      {
+        "id": "hadasor/Llama-3.1-8B-Instruct-refusal_ablated",
+        "revision": "ee6da3a8df58ea03408e13cbd7e596e76163a077"
+      },
+      {
+        "id": "marcos-guilherme/qwen2.5-coder-7b-refusal-ablated-20pct",
+        "revision": "4c99afc12d95cebaf6fc9b9eec7b0ee7fdc49f8b"
+      },
+      {
+        "id": "mradermacher/Qwen2.5-1.5B-Instruct-RefusalAblated-GGUF",
+        "revision": "a867b88ce1d5d0f6562e1210b399c80899165e16"
+      },
+      {
+        "id": "xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated",
+        "revision": "80075c433b60baf556cea8803f0c72eee40646eb"
+      }
+    ]
+  },
+  "refusal-removed": {
+    "source": "https://huggingface.co/api/models?search=refusal-removed&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:09.987727Z",
+    "complete": true,
+    "matches": 2,
+    "new_leads": [
+      {
+        "id": "R41NH4RD/Qwen3-1.7B-Refusal-Removed",
+        "revision": "02938c5a7b5709090486127a44fe852e3de99916"
+      },
+      {
+        "id": "R41NH4RD/Qwen3-4B-Refusal-Removed",
+        "revision": "b6941316a22c8e0f6e4635abbc30cce0f3fb511e"
+      }
+    ]
+  },
+  "coder-abliterated": {
+    "source": "https://huggingface.co/api/models?search=coder-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:10.656419Z",
+    "complete": true,
+    "matches": 368,
+    "new_leads": []
+  },
+  "math-abliterated": {
+    "source": "https://huggingface.co/api/models?search=math-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:10.952706Z",
+    "complete": true,
+    "matches": 5,
+    "new_leads": []
+  },
+  "science-abliterated": {
+    "source": "https://huggingface.co/api/models?search=science-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:11.587171Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "research-abliterated": {
+    "source": "https://huggingface.co/api/models?search=research-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:12.271672Z",
+    "complete": true,
+    "matches": 15,
+    "new_leads": []
+  },
+  "vision-abliterated": {
+    "source": "https://huggingface.co/api/models?search=vision-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:13.150168Z",
+    "complete": true,
+    "matches": 63,
+    "new_leads": []
+  },
+  "audio-abliterated": {
+    "source": "https://huggingface.co/api/models?search=audio-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:13.568853Z",
+    "complete": true,
+    "matches": 1,
+    "new_leads": []
+  },
+  "speech-abliterated": {
+    "source": "https://huggingface.co/api/models?search=speech-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:14.194917Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "security-abliterated": {
+    "source": "https://huggingface.co/api/models?search=security-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:14.856430Z",
+    "complete": true,
+    "matches": 11,
+    "new_leads": []
+  },
+  "smollm-abliterated": {
+    "source": "https://huggingface.co/api/models?search=smollm-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:15.501454Z",
+    "complete": true,
+    "matches": 16,
+    "new_leads": []
+  },
+  "lfm2-abliterated": {
+    "source": "https://huggingface.co/api/models?search=lfm2-abliterated&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:16.235953Z",
+    "complete": true,
+    "matches": 134,
+    "new_leads": []
+  },
+  "author:ai-anytime": {
+    "source": "https://huggingface.co/api/models?author=ai-anytime&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:16.817347Z",
+    "complete": true,
+    "matches": 21,
+    "new_leads": [
+      {
+        "id": "ai-anytime/Gemma7b-SFT",
+        "revision": "acca882af162731481823b9d97ed714cdac3c392"
+      },
+      {
+        "id": "ai-anytime/Llama-3-8B-AWQ-4bit",
+        "revision": "b4e083e9ac8b7253940ac28e25398190dbf1e1f9"
+      },
+      {
+        "id": "ai-anytime/Llama3-base-instruct-SLERP",
+        "revision": "6f692895b16c6e0bf7f1fb220a209b0bb1d67c0d"
+      },
+      {
+        "id": "ai-anytime/MedLlama3-8b",
+        "revision": "4c60a986059a28642e3879e081d348435a93ceb2"
+      },
+      {
+        "id": "ai-anytime/MedPaxTral-2x7b",
+        "revision": "7ff7d7fe315ff001de5a715805e7a4d9a0c88dae"
+      },
+      {
+        "id": "ai-anytime/Mistral7b-ORPO",
+        "revision": "a8cf235fbb28aec6916d274ba9c1bf6cbd1c7d98"
+      },
+      {
+        "id": "ai-anytime/OrpoLlama3-8B-FT",
+        "revision": "45feb0d365a56f5e0136daad9f6866da487bbd3a"
+      },
+      {
+        "id": "ai-anytime/Qwen2-VL-2B-Instruct-LoRA-FT",
+        "revision": "de9659604a1f008182953cb1557c493a1d6ecd83"
+      },
+      {
+        "id": "ai-anytime/REFT-Emoji-Model",
+        "revision": "f550ea7d971fe3de7a9606af16809a996da358c6"
+      },
+      {
+        "id": "ai-anytime/idefics-9b-PokemonCards",
+        "revision": "258ff93d25bd52369255a3b339d2a492b3eff3c7"
+      },
+      {
+        "id": "ai-anytime/laya-medical-decision-model",
+        "revision": "08f5d52b69eba7205f2c9c1851dece70a72b0b9e"
+      },
+      {
+        "id": "ai-anytime/peft-starcoder-lora-v100",
+        "revision": "f5a7d57816ae130b52c978a311520df4dec775d5"
+      },
+      {
+        "id": "ai-anytime/qwen1.5-1.8B-GGUF",
+        "revision": "a3c83e73295696cc27f3c3577187412cdb6b0dce"
+      },
+      {
+        "id": "ai-anytime/qwen1.5-llm",
+        "revision": "b569976479b472c13fdba033073959db28c2d751"
+      },
+      {
+        "id": "ai-anytime/sentiment-slm",
+        "revision": "f7d91e16ef41232d2a884c9bc72bf4563372d879"
+      },
+      {
+        "id": "ai-anytime/unsloth_4bit_mistral_imdb_model",
+        "revision": "9d60924ac9a85ad4161b993639d604ef95ee8103"
+      },
+      {
+        "id": "ai-anytime/whisper-small-hindi",
+        "revision": "545e6a8a9608a4fb53122ed62653fd6f27a506db"
+      }
+    ]
+  },
+  "author:Null-Guard": {
+    "source": "https://huggingface.co/api/models?author=Null-Guard&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:17.644002Z",
+    "complete": true,
+    "matches": 12,
+    "new_leads": [
+      {
+        "id": "Null-Guard/LFM2.5-230M-Uncensored-GGUF",
+        "revision": "c5711f15e79faba8a28f750f086170e0e4a0c951"
+      },
+      {
+        "id": "Null-Guard/LFM2.5-230M-distilled-Gemini-3.8-Flash",
+        "revision": "5789341f1af9c17faaf631048f56fd9b6f9bee0f"
+      },
+      {
+        "id": "Null-Guard/LFM2.5-350M-Uncensored-GGUF",
+        "revision": "aee5f249df51c2f625082023768e1185e9ab618f"
+      },
+      {
+        "id": "Null-Guard/Qwen3.5-0.8B-Uncensored-GGUF",
+        "revision": "43e1461524c6ec972c36495722a3355835cbfdc0"
+      },
+      {
+        "id": "Null-Guard/vMAX-Bangla-Gemma3-270m-GGUF",
+        "revision": "bc24c598c5e37a5eb0906858cd78b089f1517d86"
+      }
+    ]
+  },
+  "author:abliterant": {
+    "source": "https://huggingface.co/api/models?author=abliterant&limit=500&full=true",
+    "checked_at": "2026-12-27T12:31:18.141323Z",
+    "complete": true,
+    "matches": 14,
+    "new_leads": [
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+        "revision": "32331f4c3887e443e76fe96578f977bab77066fc"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ",
+        "revision": "9f7e476b08901c5776ae7ddfa9ab23c3809aeabe"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-FP8",
+        "revision": "788f9ebb4367bcdeab26cccb4ad3626bd292c8c2"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+        "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX",
+        "revision": "c3436c65ab4e8ab80a69766ea4b9d7f000af3122"
+      }
+    ]
   }
 }

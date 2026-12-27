@@ -10,9 +10,9 @@ An evidence-led catalogue of locally downloadable, weight-abliterated AI checkpo
 
 > [Explore Abliterated Forge](https://abliterated-forge.vercel.app/) — an initial research catalogue with conservative, browser-local hardware estimates. Publisher claims are not independent verification.
 
-**30,748 candidates discovered · 418 reviewed checkpoints · 10569 available weight configurations · 13/13 categories populated**
+**30,748 candidates discovered · 421 reviewed checkpoints · 10584 available weight configurations · 13/13 categories populated**
 
-Independent verification: **0**. Publisher-claimed: **418**. Statistics snapshot: `2026-12-27T12:11:17.515971Z`.
+Independent verification: **0**. Publisher-claimed: **421**. Statistics snapshot: `2026-12-27T12:35:26.644945Z`.
 
 ## Contents
 
@@ -39,31 +39,31 @@ Generated from validated datasets by `python -m scripts.generate`; see [progress
 | Awaiting source inspection | 75 |
 | Failed requests queued for retry | 0 |
 | Access restricted | 75 |
-| Confirmed conversion identities | 3,666 |
-| Accepted checkpoints | 418 |
+| Confirmed conversion identities | 6,090 |
+| Accepted checkpoints | 421 |
 | Independently verified | 0 |
-| Publisher-claimed | 418 |
+| Publisher-claimed | 421 |
 | Rejected | 1,813 |
 | Conflicting evidence | 340 |
 | Insufficient evidence | 6,081 |
-| Deferred for derivative, lineage, modality or manual review | 18,067 |
+| Deferred for derivative, lineage, modality or manual review | 15,643 |
 | Pending without a decision | 84 |
-| Weight configurations | 10,569 |
+| Weight configurations | 10,584 |
 | Categories populated | 13 |
-| Hardware records | 183 |
+| Hardware records | 186 |
 | Runtimes documented / with estimator | 14 / 8 |
 
-Decision outcomes: confirmed-conversion 3,666, conflicting-evidence 340, conversion-lineage 666, duplicate-mirror 279, insufficient-evidence 6,081, needs-adapter-review 3, needs-clarification 10, needs-derivative-review 2,717, needs-duplicate-review 1, needs-lineage-review 14,513, needs-manual-review 50, needs-modality-review 107, rejected 1,813.
+Decision outcomes: confirmed-conversion 6,090, conflicting-evidence 340, conversion-lineage 666, duplicate-mirror 279, insufficient-evidence 6,081, needs-adapter-review 3, needs-clarification 10, needs-derivative-review 2,717, needs-duplicate-review 1, needs-lineage-review 12,089, needs-manual-review 50, needs-modality-review 107, rejected 1,813.
 
-Formats: AWQ 4, EXL2 1, GGUF 9,794, MLX 31, PyTorch 1, Safetensors 738. Largest families: qwen2 (46), qwen3 (46), llama (41), qwen3_5 (41), qwen3_vl (29), gemma4 (20), gemma3 (16), qwen3_5_moe (15).
+Formats: AWQ 4, EXL2 1, GGUF 9,806, MLX 31, PyTorch 1, Safetensors 741. Largest families: qwen3 (48), qwen2 (47), llama (41), qwen3_5 (41), qwen3_vl (29), gemma4 (20), gemma3 (16), qwen3_5_moe (15).
 
-Hardware by platform: cloud 18, datacenter 11, desktop 62, embedded 2, laptop 24, mobile 1, server 6, single-board 4, unified 46, workstation 9. 42 capacities are flagged for manual source review.
+Hardware by platform: cloud 18, datacenter 11, desktop 64, embedded 2, laptop 25, mobile 1, server 6, single-board 4, unified 46, workstation 9. 42 capacities are flagged for manual source review.
 
 **Known limitations:** Source inspection extracts review leads; it does not establish acceptance or independent verification. Rule-assisted acceptance records a quoted publisher statement at a pinned revision; it is publisher-claimed, not verified. Discovery covers the configured public Hub queries; it is not proof that every model has been found. No physical hardware measurements or independently verified task benchmarks are claimed.
 
 ## Catalogue
 
-The 50 most-downloaded accepted checkpoints are shown below. The [complete catalogue](docs/catalogue.md) lists all 418.
+The 50 most-downloaded accepted checkpoints are shown below. The [complete catalogue](docs/catalogue.md) lists all 421.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
@@ -124,9 +124,9 @@ Complete revision-pinned files and sizes: [variant database](data/quantizations/
 
 ## Categories
 
-[Task evidence audit](data/statistics/task-audit.json) · 26 of 128 tasks represented. 9,387 distinct published weight hash groups. Alternate downloads are retained.
+[Task evidence audit](data/statistics/task-audit.json) · 26 of 128 tasks represented. 9,402 distinct published weight hash groups. Alternate downloads are retained.
 
-- [General AI](docs/categories/general-ai.md) — 284 reviewed checkpoints
+- [General AI](docs/categories/general-ai.md) — 287 reviewed checkpoints
 - [Coding](docs/categories/coding.md) — 17 reviewed checkpoints
 - [Cybersecurity](docs/categories/cybersecurity.md) — 1 reviewed checkpoints
 - [Image AI](docs/categories/image-ai.md) — 130 reviewed checkpoints
@@ -163,6 +163,9 @@ Ordered by catalogue review time; source publication dates are preserved separat
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
+| [xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated) | 1.54B | [publisher-claimed](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md) | GGUF, Safetensors | 0.63–2.88 GiB | 29 | 0 |
+| [R41NH4RD/Qwen3-4B-Refusal-Removed](https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed) | 4.02B | [publisher-claimed](https://huggingface.co/R41NH4RD/Qwen3-4B-Refusal-Removed/blob/b6941316a22c8e0f6e4635abbc30cce0f3fb511e/README.md) | Safetensors | 7.49–7.49 GiB | 14 | 0 |
+| [R41NH4RD/Qwen3-1.7B-Refusal-Removed](https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed) | 1.72B | [publisher-claimed](https://huggingface.co/R41NH4RD/Qwen3-1.7B-Refusal-Removed/blob/02938c5a7b5709090486127a44fe852e3de99916/README.md) | Safetensors | 3.20–3.20 GiB | 17 | 1 |
 | [Null-Guard/Qwen3.5-0.8B-Uncensored](https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored) | 0.75B | [publisher-claimed](https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md) | GGUF, Safetensors | 0.31–1.41 GiB | 33 | 0 |
 | [Null-Guard/LFM2.5-350M-Uncensored](https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored) | 0.35B | [publisher-claimed](https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md) | GGUF, Safetensors | 0.10–0.66 GiB | 38 | 1 |
 | [Null-Guard/LFM2.5-230M-Uncensored](https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored) | 0.23B | [publisher-claimed](https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md) | Safetensors | 0.43–0.43 GiB | 58 | 0 |
@@ -170,9 +173,6 @@ Ordered by catalogue review time; source publication dates are preserved separat
 | [ai-anytime/Mistral-Nemo-Instruct-2407-abliterated](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated) | 12.25B | [publisher-claimed](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md) | Safetensors | 22.81–22.81 GiB | 311 | 4 |
 | [AblatedHuman/qwen-1.5b-abliterated](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated) | 1.54B | [publisher-claimed](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md) | Safetensors | 2.88–2.88 GiB | 73 | 0 |
 | [7h3f4n/granite-4.1-8b-abliterated](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated) | 8.38B | [publisher-claimed](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md) | Safetensors | 15.61–15.61 GiB | 120 | 1 |
-| [grayarea/gemma-3-27b-it-heretic-v1.2](https://huggingface.co/grayarea/gemma-3-27b-it-heretic-v1.2) | 27.43B | [publisher-claimed](https://huggingface.co/grayarea/gemma-3-27b-it-heretic-v1.2/blob/69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43/README.md) | GGUF, Safetensors | 5.83–51.10 GiB | 12 | 3 |
-| [grayarea/Magistral-Small-2509-Heretic-v1.2](https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2) | 24.01B | [publisher-claimed](https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2/blob/f4a54de9c07e752036c689ebcd39ea0b78e3edf8/README.md) | GGUF, Safetensors | 4.91–44.72 GiB | 21 | 1 |
-| [coder3101/Big-Tiger-Gemma-27B-v3-heretic](https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic) | 27.43B | [publisher-claimed](https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic/blob/3ae5ad53ede22a850396c6733b4c5743f201de65/README.md) | Safetensors | 51.10–51.10 GiB | 29 | 0 |
 
 ## Hardware
 

@@ -1,0 +1,117 @@
+"""Index revision-specific conversion evidence. Never approve a parent checkpoint."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from urllib.error import HTTPError
+import re
+from collections import Counter
+from scripts.hub import Hub, now, read, write
+from scripts.propose_reviews import single_base
+from scripts.resolve_evidence import PATH, card_text
+from scripts.review_candidates import TRAINING
+
+INDEX = 'data/sources/lineage-index.json'
+VERSION = 'publisher-sections:v1'
+LINK = r'https://huggingface\.co/([\w.-]+/[\w.-]+)/?'
+QUANTS = re.compile(r'(?im)^(?:static|weighted/imatrix) quants of ' + LINK + r'[ \t]*$')
+ORIGINAL = re.compile(r'(?im)^- Original model: ' + LINK + r'[ \t]*$')
+
+
+def classify(record, text):
+    base = single_base(record.get('base_model'))
+    result = dict(revision=record['revision'], parent=base, outcome='manual', confidence='insufficient',
+                  reason='no-supported-declaration', source=record['card_url'])
+    if record.get('lane') != 'conversion-lineage-review' or not record.get('weight_files'):
+        return dict(result, reason='missing-conversion-inventory')
+    if 'GGUF' not in record.get('formats', []):
+        return dict(result, reason='other-format')
+    if not text:
+        return dict(result, reason='card-not-cached')
+    text = text.replace('\r\n', '\n')
+    author = record['id'].split('/')[0]
+    if author == 'mradermacher' and re.search(r'(?m)^quantized_by: mradermacher$', text):
+        section = re.sub(r'\A---\n.*?\n---\n', '', text, count=1, flags=re.S).split('<!-- provided-files -->')[0]
+        matches = QUANTS.findall(section)
+        if not base:
+            return dict(result, reason='missing-structured-parent')
+    elif author == 'RichardErkhov' and text.startswith('Quantization made by Richard Erkhov.'):
+        section = text.split('| Name | Quant method |')[0]
+        matches = ORIGINAL.findall(section)
+    else:
+        return result
+    if len(matches) != 1 or (base and matches[0] != base) or matches[0] == record['id']:
+        return dict(result, outcome='conflict' if matches else 'manual',
+                    reason='parent-disagreement', references=matches)
+    if TRAINING.search(section):
+        return dict(result, reason='training-in-conversion-section')
+    return dict(result, parent=matches[0], outcome='confirmed-conversion',
+                confidence='corroborated' if base else 'explicit-publisher',
+                reason='quantizer-source-section')
+
+
+def run():
+    ledger = read('data/sources/candidate-progress.json')['records']
+    decisions = read(PATH)
+    latest = {x['id']: x for x in decisions}
+    accepted = {x['id'] for x in read('data/models/catalogue.json')}
+    index = read(INDEX, {})
+    additions = 0
+    for ident, prior in latest.items():
+        if prior['decision'] != 'needs-lineage-review' or ident in accepted:
+            continue
+        r = ledger.get(ident)
+        if not r or r.get('error') or not r.get('revision'):
+            continue
+        key = VERSION + ':' + r['revision']
+        item = index.get(ident, {})
+        if item.get('key') != key or item.get('reason') == 'card-not-cached':
+            supported = ident.startswith(('mradermacher/', 'RichardErkhov/'))
+            item = classify(r, card_text(r) if supported else None)
+            if not supported and item['reason'] == 'card-not-cached':
+                item['reason'] = 'unrecognized-publisher-template'
+            index[ident] = dict(item, key=key)
+        if (item['outcome'] != 'confirmed-conversion' or prior.get('revision') != r['revision']
+                or not prior.get('decided_by','').startswith('rule-assisted')):
+            continue
+        decisions.append(dict(id=ident, revision=r['revision'], parent=item['parent'],
+                              decision='confirmed-conversion', status='confirmed-conversion',
+                              reason_code=item['reason'], confidence=item['confidence'],
+                              reason='The pinned quantizer section explicitly names ' + item['parent'] +
+                                     '. Parent eligibility and download availability are separate checks.',
+                              source=item['source'], decided_by=VERSION, reviewed_at=now()))
+        additions += 1
+        if additions % 500 == 0:
+            write(INDEX, index)
+            write(PATH, decisions)
+    write(INDEX, dict(sorted(index.items())))
+    if additions:
+        write(PATH, decisions)
+    print(additions, Counter(x['reason'] for x in index.values()))
+
+
+def fetch_missing():
+    hub = Hub()
+    index = read(INDEX, {})
+    def load(entry):
+        url = entry['source'].replace('/blob/', '/resolve/')
+        try:
+            hub.get(url)
+        except HTTPError as exc:
+            if exc.code in (401, 403, 404):
+                entry['reason'] = 'restricted' if exc.code != 404 else 'card-unavailable'
+            else:
+                raise
+    missing = [x for x in index.values() if x['reason'] == 'card-not-cached']
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        for n, _ in enumerate(pool.map(load, missing), 1):
+            if n % 100 == 0:
+                write(INDEX, index)
+                print(n, len(missing), flush=True)
+    write(INDEX, index)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--fetch-missing', action='store_true')
+    if parser.parse_args().fetch_missing:
+        fetch_missing()
+    run()
