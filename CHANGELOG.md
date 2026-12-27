@@ -1,5 +1,12 @@
 # Changelog
 
+## Phase 3D and workspace upgrade
+
+- Published the shared workspace and interactive Forge pipeline in PR #12.
+- Resolved 1,144 more declared conversions and checked 411 distinct Safetensors originals.
+- Reviewed ten new leads, recorded separate auxiliary payloads and added three 8 GB consumer boards.
+- Added partial download accounting and conservative validation of sequence and file totals.
+
 ## Phase 3C
 
 - Indexed 14,513 lineage cases and recorded 2,424 explicit conversion relationships.

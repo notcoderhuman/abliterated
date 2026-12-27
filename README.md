@@ -39,25 +39,25 @@ Generated from validated datasets by `python -m scripts.generate`; see [progress
 | Awaiting source inspection | 75 |
 | Failed requests queued for retry | 0 |
 | Access restricted | 75 |
-| Confirmed conversion identities | 6,090 |
+| Confirmed conversion identities | 7,234 |
 | Accepted checkpoints | 421 |
 | Independently verified | 0 |
 | Publisher-claimed | 421 |
 | Rejected | 1,813 |
 | Conflicting evidence | 340 |
 | Insufficient evidence | 6,081 |
-| Deferred for derivative, lineage, modality or manual review | 15,643 |
+| Deferred for derivative, lineage, modality or manual review | 14,499 |
 | Pending without a decision | 84 |
 | Weight configurations | 10,584 |
 | Categories populated | 13 |
-| Hardware records | 186 |
+| Hardware records | 189 |
 | Runtimes documented / with estimator | 14 / 8 |
 
-Decision outcomes: confirmed-conversion 6,090, conflicting-evidence 340, conversion-lineage 666, duplicate-mirror 279, insufficient-evidence 6,081, needs-adapter-review 3, needs-clarification 10, needs-derivative-review 2,717, needs-duplicate-review 1, needs-lineage-review 12,089, needs-manual-review 50, needs-modality-review 107, rejected 1,813.
+Decision outcomes: confirmed-conversion 7,234, conflicting-evidence 340, conversion-lineage 666, duplicate-mirror 279, insufficient-evidence 6,081, needs-adapter-review 3, needs-clarification 10, needs-derivative-review 2,717, needs-duplicate-review 1, needs-lineage-review 10,945, needs-manual-review 50, needs-modality-review 107, rejected 1,813.
 
 Formats: AWQ 4, EXL2 1, GGUF 9,806, MLX 31, PyTorch 1, Safetensors 741. Largest families: qwen3 (48), qwen2 (47), llama (41), qwen3_5 (41), qwen3_vl (29), gemma4 (20), gemma3 (16), qwen3_5_moe (15).
 
-Hardware by platform: cloud 18, datacenter 11, desktop 64, embedded 2, laptop 25, mobile 1, server 6, single-board 4, unified 46, workstation 9. 42 capacities are flagged for manual source review.
+Hardware by platform: cloud 18, datacenter 11, desktop 67, embedded 2, laptop 25, mobile 1, server 6, single-board 4, unified 46, workstation 9. 42 capacities are flagged for manual source review.
 
 **Known limitations:** Source inspection extracts review leads; it does not establish acceptance or independent verification. Rule-assisted acceptance records a quoted publisher statement at a pinned revision; it is publisher-claimed, not verified. Discovery covers the configured public Hub queries; it is not proof that every model has been found. No physical hardware measurements or independently verified task benchmarks are claimed.
 
