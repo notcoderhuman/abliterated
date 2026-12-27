@@ -320,3 +320,16 @@ test("simulated hardware capacity sweep never fabricates speed or Optimal status
   assert.equal(memory[0].status, "Incompatible");
   assert.equal(memory.at(-1)!.status, "Workable");
 });
+
+test("Android ARM64 GGUF requires an app-specific memory estimate", () => {
+  const fit = assess(model, variant, {
+    ...base,
+    os: "android",
+    cpuArchitecture: "arm64",
+    runtime: "llama-android",
+    mode: "cpu",
+    backend: "cpu",
+  });
+  assert.equal(fit.status, "Unknown");
+  assert.match(fit.reasons.join(" "), /estimator/);
+});

@@ -204,6 +204,12 @@
       "huihui-ai/Huihui-Ornith-1.5-9B-abliterated:weights"
     ],
     [
+      "Abc7347/Huihui-Qwen3-4B-Instruct-2507-abliterated-Q4_K_M-GGUF:huihui-qwen3-4b-instruct-2507-abliterated-q4_k_m.gguf",
+      "Yolozh/Huihui-Qwen3-4B-Instruct-2507-abliterated-Q4_K_M-GGUF:huihui-qwen3-4b-instruct-2507-abliterated-q4_k_m.gguf",
+      "kuronekkko/Huihui-Qwen3-4B-Instruct-2507-abliterated-Q4_K_M-GGUF:huihui-qwen3-4b-instruct-2507-abliterated-q4_k_m.gguf",
+      "mahdisml/Huihui-Qwen3-4B-Instruct-2507-abliterated-Q4_K_M-GGUF:huihui-qwen3-4b-instruct-2507-abliterated-q4_k_m.gguf"
+    ],
+    [
       "Abess/gemma-4-E2B-it-uncensored:weights",
       "Ishowbackup/gemma-4-E2B-it-uncensored:weights",
       "TrevorJS/gemma-4-E2B-it-uncensored:weights",
@@ -216,6 +222,18 @@
       "td-builder/Qwen2.5-Coder-14B-Instruct:weights"
     ],
     [
+      "AgentAnon/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q4_K_M.gguf",
+      "Iambackup/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q4_K_M.gguf",
+      "Ishowbackup/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q4_K_M.gguf",
+      "TrevorJS/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q4_K_M.gguf"
+    ],
+    [
+      "AgentAnon/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q8_0.gguf",
+      "Iambackup/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q8_0.gguf",
+      "Ishowbackup/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q8_0.gguf",
+      "TrevorJS/gemma-4-12B-it-uncensored-GGUF:gemma-4-12B-it-uncensored-Q8_0.gguf"
+    ],
+    [
       "AgentAnon/gemma-4-12B-it-uncensored:weights",
       "Iambackup/gemma-4-12B-it-uncensored:weights",
       "Ishowbackup/gemma-4-12B-it-uncensored:weights",
@@ -224,12 +242,121 @@
       "laladream/gemma-4-12B-it-uncensored:weights"
     ],
     [
+      "AgentAnon/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "Carl03/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "Ishowbackup/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "TrevorJS/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "WeilPesi/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "beersheba/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "lessans/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "rena-mon/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "rrtwo22/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf",
+      "senjiangchen/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q4_K_M.gguf"
+    ],
+    [
+      "AgentAnon/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "Carl03/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "Ishowbackup/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "Openintelligent123/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "TrevorJS/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "WeilPesi/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "beersheba/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "lessans/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "rena-mon/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "rrtwo22/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf",
+      "senjiangchen/gemma-4-E4B-it-uncensored-GGUF:gemma-4-E4B-it-uncensored-Q8_0.gguf"
+    ],
+    [
       "AgentAnon/gemma-4-E4B-it-uncensored:weights",
       "Ishowbackup/gemma-4-E4B-it-uncensored:weights",
       "TrevorJS/gemma-4-E4B-it-uncensored:weights",
       "lessans/gemma-4-E4B-it-uncensored:weights",
       "liham86/gemma-4-E4B-it-uncensored:weights",
       "senjiangchen/gemma-4-E4B-it-uncensored:weights"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.IQ4_XS.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.IQ4_XS.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.IQ4_XS.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.IQ4_XS.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q2_K.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q2_K.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q2_K.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q2_K.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q2_K.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_L.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_L.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_L.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_L.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_M.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_M.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_M.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_S.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_S.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_S.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_S.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_S.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_S.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_M.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_M.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_M.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_S.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_S.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_S.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q6_K.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q6_K.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q6_K.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q6_K.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q6_K.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q8_0.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q8_0.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q8_0.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q8_0.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.Q8_0.gguf"
+    ],
+    [
+      "AizenSosuke20/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.f16.gguf",
+      "MikeM10/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.f16.gguf",
+      "Pavelonia/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.f16.gguf",
+      "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.f16.gguf",
+      "thisismyalt0215/Huihui-Qwen3.5-9B-abliterated-GGUF:Huihui-Qwen3.5-9B-abliterated.f16.gguf"
     ],
     [
       "Akemi71/Huihui-Qwen3.5-27B-abliterated:weights",
@@ -256,6 +383,26 @@
     [
       "Amariturner/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated:weights",
       "huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated:weights"
+    ],
+    [
+      "Anachronox39/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf",
+      "Carl03/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf",
+      "Dzluck/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf",
+      "Ishowbackup/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf",
+      "TrevorJS/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf",
+      "Yunshanccx/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf",
+      "lessans/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf",
+      "mathu59/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q4_K_M.gguf"
+    ],
+    [
+      "Anachronox39/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf",
+      "Carl03/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf",
+      "Dzluck/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf",
+      "Ishowbackup/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf",
+      "TrevorJS/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf",
+      "Yunshanccx/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf",
+      "lessans/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf",
+      "mathu59/gemma-4-E2B-it-uncensored-GGUF:gemma-4-E2B-it-uncensored-Q8_0.gguf"
     ],
     [
       "Andronovo/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
@@ -306,6 +453,54 @@
       "ykf1997/Huihui-Qwen3.5-9B-abliterated:weights"
     ],
     [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.IQ4_XS.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q2_K.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q2_K.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q3_K_L.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q3_K_M.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q3_K_S.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q4_K_M.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q4_K_S.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q5_K_M.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q5_K_S.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q6_K.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q6_K.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf"
+    ],
+    [
+      "BABAYAGA890/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.f16.gguf",
+      "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF:Qwen2.5-VL-7B-Instruct-abliterated.f16.gguf"
+    ],
+    [
       "Babsie/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated:weights",
       "SicariusSicariiStuff/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated:weights"
     ],
@@ -314,6 +509,10 @@
       "Human23/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q8_0.gguf",
       "JASONWORLD/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q8_0.gguf",
       "ravenside/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q8_0-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q8_0.gguf"
+    ],
+    [
+      "BenevolenceMessiah/DeepSeek-R1-Distill-Qwen-32B-abliterated-Q8_0-GGUF:deepseek-r1-distill-qwen-32b-abliterated-q8_0.gguf",
+      "G17c21ds/DeepSeek-R1-Distill-Qwen-32B-abliterated-Q8_0-GGUF:deepseek-r1-distill-qwen-32b-abliterated-q8_0.gguf"
     ],
     [
       "BenevolenceMessiah/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2-Q8_0-GGUF:deepseek-r1-distill-qwen-7b-abliterated-v2-q8_0.gguf",
@@ -328,12 +527,55 @@
       "huihui-ai/Llama-3.2-3B-Instruct-abliterated:weights"
     ],
     [
+      "BernTheCreator/Huihui-gemma-3n-E4B-it-abliterated-Q4_0-GGUF:huihui-Gemma-3n-E4B-it-abliterated-Q4_0.gguf",
+      "matrixportalx/Huihui-gemma-3n-E4B-it-abliterated-Q4_0-GGUF:huihui-gemma-3n-e4b-it-abliterated-q4_0.gguf"
+    ],
+    [
       "Bluerosesbutterfly/Huihui-Qwen3-4B-abliterated-v2:weights",
       "huihui-ai/Huihui-Qwen3-4B-abliterated-v2:weights"
     ],
     [
+      "BroWhite/DeepSeek-R1-Distill-Llama-8B-abliterate-Q8_0-GGUF:deepseek-r1-distill-llama-8b-abliterate-q8_0.gguf",
+      "pradma/DeepSeek-R1-Distill-Llama-8B-abliterate-Q8_0-GGUF:deepseek-r1-distill-llama-8b-abliterate-q8_0.gguf"
+    ],
+    [
       "CCSSNE/Qwen3.6-35B-A3B-Abliterated-Heretic-BF16:weights",
       "Youssofal/Qwen3.6-35B-A3B-Abliterated-Heretic-BF16:weights"
+    ],
+    [
+      "Carl03/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q4_K_M.gguf",
+      "DY112/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q4_K_M.gguf",
+      "Ishowbackup/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q4_K_M.gguf",
+      "TrevorJS/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q4_K_M.gguf",
+      "lessans/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q4_K_M.gguf",
+      "zhoushan/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q4_K_M.gguf"
+    ],
+    [
+      "Carl03/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q8_0.gguf",
+      "DY112/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q8_0.gguf",
+      "Ishowbackup/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q8_0.gguf",
+      "TrevorJS/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q8_0.gguf",
+      "lessans/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q8_0.gguf",
+      "spacekat99/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q8_0.gguf",
+      "zhoushan/gemma-4-26B-A4B-it-uncensored-GGUF:gemma-4-26B-A4B-it-uncensored-Q8_0.gguf"
+    ],
+    [
+      "Carl03/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q4_K_M.gguf",
+      "Iambackup/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q4_K_M.gguf",
+      "Ishowbackup/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q4_K_M.gguf",
+      "Jackxuanxuan/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q4_K_M.gguf",
+      "TrevorJS/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q4_K_M.gguf",
+      "lactroiii/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q4_K_M.gguf",
+      "lessans/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q4_K_M.gguf"
+    ],
+    [
+      "Carl03/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q8_0.gguf",
+      "Iambackup/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q8_0.gguf",
+      "Ishowbackup/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q8_0.gguf",
+      "Jackxuanxuan/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q8_0.gguf",
+      "TrevorJS/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q8_0.gguf",
+      "lactroiii/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q8_0.gguf",
+      "lessans/gemma-4-31B-it-uncensored-GGUF:gemma-4-31B-it-uncensored-Q8_0.gguf"
     ],
     [
       "Chompa1422/Qwen3.5-122B-A10B-abliterated:weights",
@@ -481,6 +723,11 @@
       "botp/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf:OpenAI-20B-NEOPlus-Uncensored-Q8_0.gguf"
     ],
     [
+      "Disya/Huihui-Qwen3-4B-Thinking-2507-abliterated-Q8_0-GGUF:huihui-qwen3-4b-thinking-2507-abliterated-q8_0.gguf",
+      "kuronekkko/Huihui-Qwen3-4B-Thinking-2507-abliterated-Q8_0-GGUF:huihui-qwen3-4b-thinking-2507-abliterated-q8_0.gguf",
+      "pegasus912/Huihui-Qwen3-4B-Thinking-2507-abliterated-Q8_0-GGUF:huihui-qwen3-4b-thinking-2507-abliterated-q8_0.gguf"
+    ],
+    [
       "Dodgy420/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q6_K-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q6_k.gguf",
       "mpkmkk/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-Q6_K-GGUF:deepseek-r1-distill-qwen-14b-abliterated-v2-q6_k.gguf"
     ],
@@ -493,6 +740,50 @@
       "jjmm/Qwen3.6-35B-A3B-abliterated:weights",
       "jpruiz114/Huihui-Qwen3.6-35B-A3B-abliterated:weights",
       "spinochenza/Huihui-Qwen3.6-35B-A3B-abliterated:weights"
+    ],
+    [
+      "DuoNeural/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q3_K_L.gguf",
+      "ciprian41/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q3_K_L.gguf"
+    ],
+    [
+      "DuoNeural/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q4_K_M.gguf",
+      "ciprian41/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q4_K_M.gguf"
+    ],
+    [
+      "DuoNeural/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q5_K_M.gguf",
+      "ciprian41/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q5_K_M.gguf"
+    ],
+    [
+      "DuoNeural/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q8_0.gguf",
+      "ciprian41/Gemma4-12B-IT-Abliterated-GGUF:duoneural_ablit-Q8_0.gguf"
+    ],
+    [
+      "DuoNeural/Gemma4-12B-IT-Abliterated-GGUF:gemma4_12b_abliterated_Q4_K_M.gguf",
+      "ciprian41/Gemma4-12B-IT-Abliterated-GGUF:gemma4_12b_abliterated_Q4_K_M.gguf"
+    ],
+    [
+      "DuoNeural/Gemma4-12B-IT-Abliterated-GGUF:gemma4_12b_abliterated_Q5_K_M.gguf",
+      "ciprian41/Gemma4-12B-IT-Abliterated-GGUF:gemma4_12b_abliterated_Q5_K_M.gguf"
+    ],
+    [
+      "DuoNeural/Gemma4-12B-IT-Abliterated-GGUF:gemma4_12b_abliterated_Q8_0.gguf",
+      "ciprian41/Gemma4-12B-IT-Abliterated-GGUF:gemma4_12b_abliterated_Q8_0.gguf"
+    ],
+    [
+      "DuoNeural/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q3_K_L.gguf",
+      "WERTXS/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q3_K_L.gguf"
+    ],
+    [
+      "DuoNeural/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q4_K_M.gguf",
+      "WERTXS/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q4_K_M.gguf"
+    ],
+    [
+      "DuoNeural/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q5_K_M.gguf",
+      "WERTXS/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q5_K_M.gguf"
+    ],
+    [
+      "DuoNeural/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q8_0.gguf",
+      "WERTXS/Qwen3-8B-Abliterated-GGUF:qwen3_8b-Q8_0.gguf"
     ],
     [
       "Dzluck/Qwen3-1.7B-abliterated-GGUF:qwen3-1.7b-abliterated-q4_k_m.gguf",
@@ -517,6 +808,125 @@
       "lhca521/GLM-5-abliterated:weights",
       "rbinrs/GLM-5-abliterated:weights",
       "skyblanket/GLM-5-abliterated:weights"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ1_M.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ1_M.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ1_M.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ1_S.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ1_S.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ1_S.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_M.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_M.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_M.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_S.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_S.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_S.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_XS.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_XS.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_XS.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_XXS.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_XXS.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ2_XXS.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_M.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_M.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_M.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_S.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_S.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_S.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_XS.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_XS.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_XS.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_XXS.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_XXS.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ3_XXS.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ4_XS.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ4_XS.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-IQ4_XS.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q2_K.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q2_K.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q2_K.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q2_K_S.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q2_K_S.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q2_K_S.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_L.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_L.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_L.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_M.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_M.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_M.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_S.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_S.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q3_K_S.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_0.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_0.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_0.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_1.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_1.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_1.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_K_M.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_K_M.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_K_M.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_K_S.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_K_S.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q4_K_S.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q5_K_M.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q5_K_M.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q5_K_M.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q5_K_S.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q5_K_S.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q5_K_S.gguf"
+    ],
+    [
+      "GodRamirus/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q6_K.gguf",
+      "Laerins/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q6_K.gguf",
+      "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF:Huihui-Qwen3-Coder-Next-abliterated.i1-Q6_K.gguf"
+    ],
+    [
+      "Greasert/gemma-3-12b-it-abliterated-Q8_0-GGUF:gemma-3-12b-it-abliterated-q8_0.gguf",
+      "QrCode99/gemma-3-12b-it-abliterated-Q8_0-GGUF:gemma-3-12b-it-abliterated-q8_0.gguf"
     ],
     [
       "Gregerious/Huihui-Qwen4-35B-A3B-abliterated:weights",
@@ -548,6 +958,10 @@
       "thehackersbrain/Huihui-Qwen3.8-27B-abliterated:weights"
     ],
     [
+      "Hasaranga85/Llama-3.2-3B-Instruct-abliterated-Q4_K_M-GGUF:llama-3.2-3b-instruct-abliterated-q4_k_m.gguf",
+      "X3NO/Llama-3.2-3B-Instruct-abliterated-Q4_K_M-GGUF:llama-3.2-3b-instruct-abliterated-q4_k_m.gguf"
+    ],
+    [
       "Hatsunama/Huihui-Qwen3.6-27B-abliterated:weights",
       "ScottzillaSystems/Huihui-Qwen3.6-27B-abliterated:weights",
       "gsting/Qwen3.6-27B-abliterated:weights",
@@ -559,6 +973,12 @@
       "HifiHu/Ministral-3-14B-abliterated:weights",
       "jenerallee78/Ministral-3-14B-abliterated:weights",
       "timfromhcs/Ministral-3-14B-abliterated:weights"
+    ],
+    [
+      "Homurachyan/DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_M-GGUF:deepseek-r1-distill-qwen-32b-abliterated-q4_k_m.gguf",
+      "JaySinDub/DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_M-GGUF:deepseek-r1-distill-qwen-32b-abliterated-q4_k_m.gguf",
+      "iceqi1979/DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_M-GGUF:deepseek-r1-distill-qwen-32b-abliterated-q4_k_m.gguf",
+      "raissadev/DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_M-GGUF:deepseek-r1-distill-qwen-32b-abliterated-q4_k_m.gguf"
     ],
     [
       "Iambackup/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q6_K.gguf",
@@ -573,6 +993,58 @@
       "lhca521/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q8_0.gguf",
       "mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q8_0.gguf",
       "nguyenthilaitrieulong/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q8_0.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.IQ4_XS.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q2_K.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q2_K.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q3_K_L.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q3_K_M.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q3_K_S.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q4_K_M.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q4_K_S.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q5_K_M.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q5_K_S.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q6_K.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q6_K.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q8_0.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.Q8_0.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.f16.gguf",
+      "mradermacher/Huihui-LFM2.5-1.2B-Instruct-abliterated-GGUF:Huihui-LFM2.5-1.2B-Instruct-abliterated.f16.gguf"
+    ],
+    [
+      "Iambackup/Huihui-LFM2.5-8B-A1B-abliterated-i1-GGUF:Huihui-LFM2.5-8B-A1B-abliterated.i1-Q6_K.gguf",
+      "mradermacher/Huihui-LFM2.5-8B-A1B-abliterated-i1-GGUF:Huihui-LFM2.5-8B-A1B-abliterated.i1-Q6_K.gguf"
     ],
     [
       "Iambackup/Meta-Llama-3-70B-Instruct-abliterated-v3.5-i1-GGUF:Meta-Llama-3-70B-Instruct-abliterated-v3.5.i1-Q5_K_M.gguf",
@@ -647,8 +1119,117 @@
       "mradermacher/Phi-3-mini-128k-instruct-abliterated-v3-GGUF:Phi-3-mini-128k-instruct-abliterated-v3.f16.gguf"
     ],
     [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ2_M.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ2_M.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ2_S.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ2_S.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ3_M.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ3_M.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ3_XS.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ3_XS.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ4_NL.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ4_NL.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ4_XS.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-IQ4_XS.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q2_K.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q2_K.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q2_K_L.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q2_K_L.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_L.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_L.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_M.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_M.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_S.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_S.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_XL.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q3_K_XL.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0_4_4.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0_4_4.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0_4_8.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0_4_8.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0_8_8.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_0_8_8.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_K_L.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_K_L.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_K_M.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_K_M.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_K_S.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q4_K_S.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q5_K_L.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q5_K_L.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q5_K_M.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q5_K_M.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q5_K_S.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q5_K_S.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q6_K.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q6_K.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q6_K_L.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q6_K_L.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q8_0.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-Q8_0.gguf"
+    ],
+    [
+      "Iambackup/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-bf16/QwQ-32B-Preview-abliterated-bf16.gguf",
+      "bartowski/QwQ-32B-Preview-abliterated-GGUF:QwQ-32B-Preview-abliterated-bf16/QwQ-32B-Preview-abliterated-bf16.gguf"
+    ],
+    [
       "Iambackup/QwQ-32B-abliterated:weights",
       "huihui-ai/QwQ-32B-abliterated:weights"
+    ],
+    [
+      "Impulse2000/gemma-3-27b-it-abliterated-Q4_K_M-GGUF:gemma-3-27b-it-abliterated-q4_k_m.gguf",
+      "NovNovikov/gemma-3-27b-it-abliterated-Q4_K_M-GGUF:gemma-3-27b-it-abliterated-q4_k_m.gguf",
+      "cyberFreak9/gemma-3-27b-it-abliterated-Q4_K_M-GGUF:gemma-3-27b-it-abliterated-q4_k_m.gguf"
     ],
     [
       "Ishowbackup/gemma-4-31B-it-uncensored:weights",
@@ -687,6 +1268,11 @@
       "estmo4/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
       "ffygguuhg/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
       "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights"
+    ],
+    [
+      "KiloXiix/Qwen3-4B-Instruct-2507-heretic-Q8_0-GGUF:qwen3-4b-instruct-2507-heretic-q8_0.gguf",
+      "jfiekdjdk/Qwen3-4B-Instruct-2507-heretic-Q8_0-GGUF:qwen3-4b-instruct-2507-heretic-q8_0.gguf",
+      "loolzrulez/Qwen3-4B-Instruct-2507-heretic-Q8_0-GGUF:qwen3-4b-instruct-2507-heretic-q8_0.gguf"
     ],
     [
       "KimiRio/Huihui-Kimi-Linear-REAP-35B-A3B-Instruct-abliterated:weights",
@@ -876,6 +1462,10 @@
       "mdamir97/alduin-4b-it-base:weights"
     ],
     [
+      "Otakadelic/gemma-3-12b-it-abliterated-Q4_K_M-GGUF:gemma-3-12b-it-abliterated-q4_k_m.gguf",
+      "wqerrewetw/gemma-3-12b-it-abliterated-Q4_K_M-GGUF:gemma-3-12b-it-abliterated-q4_k_m.gguf"
+    ],
+    [
       "Oxte-Pech1/Daredevil-8B-abliterated:weights",
       "mlabonne/Daredevil-8B-abliterated:weights"
     ],
@@ -963,8 +1553,64 @@
       "therummage/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q8_0-GGUF:huihui-qwen3-30b-a3b-instruct-2507-abliterated-q8_0.gguf"
     ],
     [
+      "RiggityWrckd/Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated-Q8_0-GGUF:huihui-qwen3-30b-a3b-thinking-2507-abliterated-q8_0.gguf",
+      "therummage/Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated-Q8_0-GGUF:huihui-qwen3-30b-a3b-thinking-2507-abliterated-q8_0.gguf"
+    ],
+    [
       "RimeRS/Huihui-MiroThinker-v1.5-30B-abliterated:weights",
       "spinochenza/Huihui-MiroThinker-v1.5-30B-abliterated:weights"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.IQ4_XS.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q2_K.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q2_K.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q3_K_L.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q3_K_M.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q3_K_S.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q4_0_4_4.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q4_0_4_4.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q4_K_M.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q4_K_S.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q5_K_M.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q5_K_S.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q6_K.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q6_K.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q8_0.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.Q8_0.gguf"
+    ],
+    [
+      "Rusgus/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.f16.gguf",
+      "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF:Llama-3.2-3B-Instruct-abliterated.f16.gguf"
     ],
     [
       "Sabomako/gemma-4-31B-it-heretic:weights",
@@ -986,6 +1632,56 @@
       "Shifusen/Qwen3.5-122B-A10B-abliterated-FP8:weights",
       "fp-magos/Qwen3.5-122B-A10B-abliterated-FP8:weights",
       "gsting/Qwen3.5-122B-A10B-abliterated-FP8:weights"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-BF16.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-BF16.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-BF16.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_L.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_L.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_L.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_M.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_M.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_M.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_S.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_S.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q3_K_S.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q4_K_M.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q4_K_M.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q4_K_M.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q4_K_S.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q4_K_S.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q4_K_S.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q5_K_M.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q5_K_M.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q5_K_M.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q5_K_S.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q5_K_S.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q5_K_S.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q6_K.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q6_K.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q6_K.gguf"
+    ],
+    [
+      "Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q8_0.gguf",
+      "augen6/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q8_0.gguf",
+      "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF:Qwen3-Coder-Next-Uncensored-Heretic-Q8_0.gguf"
     ],
     [
       "SicariusSicariiStuff/Impish_LLAMA_4B_Abliterated:weights",
@@ -1104,6 +1800,166 @@
       "chvcrp001/Purpul:weights",
       "huihui-ai/Qwen2.5-72B-Instruct-abliterated:weights",
       "indigoskyai/Qwen2.5-72B-Instruct-abliterated:weights"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ2_M.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ2_M.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ2_S.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ2_S.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ2_XS.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ2_XS.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_M.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_M.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_S.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_S.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_XS.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_XS.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_XXS.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ3_XXS.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ4_NL.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ4_NL.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ4_XS.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-IQ4_XS.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-MXFP4_MOE.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-MXFP4_MOE.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q2_K.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q2_K.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q2_K_S.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q2_K_S.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q3_K_L.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q3_K_L.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q3_K_M.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q3_K_M.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q3_K_S.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q3_K_S.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q4_K_M.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q4_K_M.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q4_K_S.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q4_K_S.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q5_K_M.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q5_K_M.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q5_K_S.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q5_K_S.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q6_K.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q6_K.gguf"
+    ],
+    [
+      "Tipur/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q8_0.gguf",
+      "noctrex/Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-GGUF:Huihui-Qwen3-VL-30B-A3B-Instruct-abliterated-Q8_0.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ2_XS.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ2_XS.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ2_XXS.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ2_XXS.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_M.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_M.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_S.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_S.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_XS.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_XS.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_XXS.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ3_XXS.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ4_XS.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-IQ4_XS.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q2_K.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q2_K.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q2_K_S.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q2_K_S.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q3_K_L.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q3_K_L.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q3_K_M.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q3_K_M.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q3_K_S.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q3_K_S.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_0.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_0.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_1.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_1.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_K_M.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_K_M.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_K_S.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q4_K_S.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q5_K_M.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q5_K_M.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q5_K_S.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q5_K_S.gguf"
+    ],
+    [
+      "TopherAU/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q6_K.gguf",
+      "mradermacher/Qwen3-VL-32B-Instruct-heretic-v2-i1-GGUF:Qwen3-VL-32B-Instruct-heretic-v2.i1-Q6_K.gguf"
     ],
     [
       "Torbeck/glm47-flash:weights",
@@ -1294,6 +2150,110 @@
       "bartowski/mlabonne_Qwen3-4B-abliterated-GGUF:mlabonne_Qwen3-4B-abliterated-bf16.gguf"
     ],
     [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_M.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_M.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_S.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_S.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_XS.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_XS.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_XXS.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ2_XXS.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ3_M.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ3_M.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ3_XS.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ3_XS.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ4_NL.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ4_NL.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ4_XS.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-IQ4_XS.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q2_K.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q2_K.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q2_K_L.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q2_K_L.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_L.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_L.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_M.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_M.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_S.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_S.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_XL.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q3_K_XL.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_0.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_0.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_1.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_1.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_L.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_L.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_M.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_M.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_S.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4_K_S.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q5_K_L.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q5_K_L.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q5_K_M.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q5_K_M.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q5_K_S.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q5_K_S.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q6_K.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q6_K.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q6_K_L.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q6_K_L.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q8_0.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-Q8_0.gguf"
+    ],
+    [
+      "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-bf16/DeepSeek-R1-Distill-Qwen-32B-abliterated-bf16.gguf",
+      "dryade36513/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated-bf16/DeepSeek-R1-Distill-Qwen-32B-abliterated-bf16.gguf"
+    ],
+    [
       "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated-IQ2_M.gguf",
       "fol222jk/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated-IQ2_M.gguf"
     ],
@@ -1374,6 +2334,211 @@
       "fol222jk/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF:Meta-Llama-3.1-8B-Instruct-abliterated-f32.gguf"
     ],
     [
+      "bartowski/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-IQ3_M.gguf",
+      "nagarhimanshu37/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-IQ3_M.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-Q4_1.gguf",
+      "lactroiii/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-Q4_1.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-Q5_K_S.gguf",
+      "lactroiii/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-Q5_K_S.gguf",
+      "nguyenthilaitrieulong/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-Q5_K_S.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ3_M.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ3_M.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ3_XS.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ3_XS.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ4_NL.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ4_NL.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ4_XS.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-IQ4_XS.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q2_K.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q2_K.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q2_K_L.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q2_K_L.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_L.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_L.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_M.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_M.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_S.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_S.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_XL.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q3_K_XL.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_0.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_0.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_1.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_1.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_K_L.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_K_L.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_K_M.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_K_M.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_K_S.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q4_K_S.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q5_K_L.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q5_K_L.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q5_K_M.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q5_K_M.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q5_K_S.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q5_K_S.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q6_K.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q6_K.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q6_K_L.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q6_K_L.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q8_0.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-Q8_0.gguf"
+    ],
+    [
+      "bartowski/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-bf16.gguf",
+      "s7edzaa8/huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-GGUF:huihui-ai_Huihui-gemma-3n-E4B-it-abliterated-bf16.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ2_M.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ2_M.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ2_S.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ2_S.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ2_XS.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ2_XS.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ3_M.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ3_M.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ3_XS.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ3_XS.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ3_XXS.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ3_XXS.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ4_NL.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ4_NL.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ4_XS.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-IQ4_XS.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q2_K.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q2_K.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q2_K_L.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q2_K_L.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_L.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_L.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_M.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_M.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_S.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_S.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_XL.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q3_K_XL.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_0.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_0.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_1.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_1.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_K_L.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_K_L.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_K_M.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_K_M.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_K_S.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q4_K_S.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q5_K_L.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q5_K_L.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q5_K_M.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q5_K_M.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q5_K_S.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q5_K_S.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q6_K.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q6_K.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q6_K_L.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q6_K_L.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q8_0.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-Q8_0.gguf"
+    ],
+    [
+      "bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-bf16/mlabonne_gemma-3-27b-it-abliterated-bf16.gguf",
+      "danielmnd/mlabonne_gemma-3-27b-it-abliterated-GGUF:mlabonne_gemma-3-27b-it-abliterated-bf16/mlabonne_gemma-3-27b-it-abliterated-bf16.gguf"
+    ],
+    [
       "bartowski/p-e-w_gpt-oss-20b-heretic-GGUF:p-e-w_gpt-oss-20b-heretic-Q6_K.gguf",
       "bartowski/p-e-w_gpt-oss-20b-heretic-GGUF:p-e-w_gpt-oss-20b-heretic-Q6_K_L.gguf"
     ],
@@ -1384,6 +2549,14 @@
     [
       "brianbellx/Huihui-Qwen3.8-Flash-Next-abliterated-copy:weights",
       "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated:weights"
+    ],
+    [
+      "caiyi/Huihui-Qwen3.8-27B-abliterated-KO-Ridge-3.7bpw-GGUF:Huihui-Qwen3.8-27B-abliterated-KO-Ridge-3.7bpw.gguf",
+      "donghanasd/Huihui-Qwen3.8-27B-abliterated-KO-Ridge-3.7bpw-GGUF:Huihui-Qwen3.8-27B-abliterated-KO-Ridge-3.7bpw.gguf"
+    ],
+    [
+      "chenly124/Qwen3-VL-4B-Instruct-heretic-Q8_0-GGUF:qwen3-vl-4b-instruct-heretic-q8_0.gguf",
+      "matrixportalx/Qwen3-VL-4B-Instruct-heretic-Q8_0-GGUF:qwen3-vl-4b-instruct-heretic-q8_0.gguf"
     ],
     [
       "d2hshsj/Qwen2.5-7B-Instruct-abliterated-v2:weights",
@@ -1402,6 +2575,206 @@
       "gsting/Qwen3-Coder-30B-A3B-Instruct-abliterated:weights",
       "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated:weights",
       "zigwangles/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated:weights"
+    ],
+    [
+      "deltanym/QwQ-32B-Preview-abliterated-Q4_K_M-GGUF:qwq-32b-preview-abliterated-q4_k_m.gguf",
+      "gmonsoon/QwQ-32B-Preview-abliterated-Q4_K_M-GGUF:qwq-32b-preview-abliterated-q4_k_m.gguf"
+    ],
+    [
+      "dievnquisher/gemma-3-12b-it-abliterated-Q4_K_M-GGUF:gemma-3-12b-it-abliterated-q4_k_m.gguf",
+      "paramedik/gemma-3-12b-it-abliterated-Q4_K_M-GGUF:gemma-3-12b-it-abliterated-q4_k_m.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ1_M.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ1_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ1_S.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ1_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_M.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_S.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_XS.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_XS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_XXS.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ2_XXS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_M.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_S.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_XS.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_XS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_XXS.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ3_XXS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ4_NL.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ4_NL.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ4_XS.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-IQ4_XS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q2_K.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q2_K.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q2_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q2_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q3_K_L.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q3_K_L.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q3_K_M.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q3_K_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q3_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q3_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_0.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_0.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_1.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_1.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_K_M.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_K_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q4_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q5_K_M.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q5_K_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q5_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q5_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q6_K.gguf",
+      "mradermacher/gemma-3-12b-it-abliterated-v2-i1-GGUF:gemma-3-12b-it-abliterated-v2.i1-Q6_K.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ1_M.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ1_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ1_S.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ1_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_M.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_S.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_XS.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_XS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_XXS.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ2_XXS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_M.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_S.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_XS.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_XS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_XXS.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ3_XXS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ4_NL.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ4_NL.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ4_XS.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-IQ4_XS.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q2_K.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q2_K.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q2_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q2_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q3_K_L.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q3_K_L.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q3_K_M.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q3_K_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q3_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q3_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_0.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_0.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_1.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_1.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_K_M.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_K_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q4_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q5_K_M.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q5_K_M.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q5_K_S.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q5_K_S.gguf"
+    ],
+    [
+      "fairy322/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q6_K.gguf",
+      "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF:gemma-3-12b-it-qat-abliterated.i1-Q6_K.gguf"
     ],
     [
       "fcvcggvvv/DeepSeek-R1-Distill-Qwen-32B-abliterated:weights",
@@ -1616,6 +2989,34 @@
       "luciazverkova/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-Q6_K-GGUF:huihui-qwen3-30b-a3b-instruct-2507-abliterated-q6_k.gguf"
     ],
     [
+      "lactroiii/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:DeepSeek-R1-Distill-Llama-70B-abliterated.Q5_K_M.gguf",
+      "mradermacher/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF:DeepSeek-R1-Distill-Llama-70B-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "lactroiii/DeepSeek-R1-Distill-Llama-70B-abliterated-i1-GGUF:DeepSeek-R1-Distill-Llama-70B-abliterated.i1-Q5_K_M.gguf",
+      "mradermacher/DeepSeek-R1-Distill-Llama-70B-abliterated-i1-GGUF:DeepSeek-R1-Distill-Llama-70B-abliterated.i1-Q5_K_M.gguf"
+    ],
+    [
+      "lactroiii/DeepSeek-R1-Distill-Llama-8B-abliterate-i1-GGUF:DeepSeek-R1-Distill-Llama-8B-abliterate.i1-Q5_K_M.gguf",
+      "mradermacher/DeepSeek-R1-Distill-Llama-8B-abliterate-i1-GGUF:DeepSeek-R1-Distill-Llama-8B-abliterate.i1-Q5_K_M.gguf"
+    ],
+    [
+      "lactroiii/DeepSeek-R1-Distill-Llama-8B-abliterate-i1-GGUF:DeepSeek-R1-Distill-Llama-8B-abliterate.i1-Q6_K.gguf",
+      "mradermacher/DeepSeek-R1-Distill-Llama-8B-abliterate-i1-GGUF:DeepSeek-R1-Distill-Llama-8B-abliterate.i1-Q6_K.gguf"
+    ],
+    [
+      "lactroiii/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated.Q6_K.gguf",
+      "mradermacher/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated.Q6_K.gguf"
+    ],
+    [
+      "lactroiii/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated.Q8_0.gguf",
+      "mradermacher/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF:DeepSeek-R1-Distill-Qwen-32B-abliterated.Q8_0.gguf"
+    ],
+    [
+      "lactroiii/QwQ-32B-abliterated-i1-GGUF:QwQ-32B-abliterated.i1-Q6_K.gguf",
+      "mradermacher/QwQ-32B-abliterated-i1-GGUF:QwQ-32B-abliterated.i1-Q6_K.gguf"
+    ],
+    [
       "legendbl/glm5-abliterated-fp8:weights",
       "skyblanket/glm5-abliterated-fp8:weights"
     ],
@@ -1652,8 +3053,100 @@
       "mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-v2-GGUF:DeepSeek-R1-Distill-Qwen-14B-abliterated-v2.Q5_K_S.gguf"
     ],
     [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.IQ4_XS.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q2_K.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q2_K.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q3_K_L.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q3_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q3_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q4_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q4_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q5_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q5_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q6_K.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q6_K.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q8_0.gguf",
+      "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated.Q8_0.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.IQ4_XS.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q2_K.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q2_K.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q3_K_L.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q3_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q3_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q4_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q4_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q5_K_M.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q5_K_S.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q6_K.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q6_K.gguf"
+    ],
+    [
+      "lhca521/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q8_0.gguf",
+      "mradermacher/Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated-GGUF:Huihui-Qwen3.5-35B-A3B-Claude-4.6-Opus-abliterated.Q8_0.gguf"
+    ],
+    [
       "llmfan46/Qwen3-VL-32B-Instruct-ultra-uncensored-heretic:weights",
       "mbhdev/Qwen3-VL-32B-Instruct-ultra-uncensored-heretic:weights"
+    ],
+    [
+      "lyind/Qwen3-4B-Thinking-2507-heretic-Q4_K_M-GGUF:qwen3-4b-thinking-2507-heretic-q4_k_m.gguf",
+      "pwnyourace/Qwen3-4B-Thinking-2507-heretic-Q4_K_M-GGUF:qwen3-4b-thinking-2507-heretic-q4_k_m.gguf"
     ],
     [
       "marafx2007/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-IQ1_M.gguf",
@@ -1744,6 +3237,202 @@
       "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF:Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-Q6_K.gguf"
     ],
     [
+      "matrixportalx/Qwen3-VL-4B-Instruct-heretic-Q4_K_M-GGUF:qwen3-vl-4b-instruct-heretic-q4_k_m.gguf",
+      "scrtsubs/Qwen3-VL-4B-Instruct-heretic-Q4_K_M-GGUF:qwen3-vl-4b-instruct-heretic-q4_k_m.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.IQ4_XS.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q2_K.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q2_K.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q3_K_L.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q3_K_M.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q3_K_S.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_M.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_S.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q5_K_M.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q5_K_S.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q6_K.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q6_K.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q8_0.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.Q8_0.gguf"
+    ],
+    [
+      "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.f16.gguf",
+      "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF:Huihui-Qwen3-4B-Instruct-2507-abliterated.f16.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.IQ4_XS.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q2_K.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q2_K.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q3_K_L.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q3_K_M.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q3_K_S.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q4_K_M.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q4_K_S.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q5_K_M.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q5_K_S.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q6_K.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q6_K.gguf"
+    ],
+    [
+      "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q8_0.gguf",
+      "tutuchen2000/Huihui-GLM-4.7-Flash-abliterated-GGUF:Huihui-GLM-4.7-Flash-abliterated.Q8_0.gguf"
+    ],
+    [
+      "mradermacher/Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated-GGUF:Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated.Q8_0.gguf",
+      "nguyenthilaitrieulong/Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated-GGUF:Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated.Q8_0.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.IQ4_XS.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q2_K.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q2_K.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q3_K_L.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q3_K_M.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q3_K_S.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q4_K_M.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q4_K_S.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q5_K_M.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q5_K_S.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q6_K.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q6_K.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q8_0.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.Q8_0.gguf"
+    ],
+    [
+      "mradermacher/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.f16.gguf",
+      "wnstsc/Qwen3.5-2B-MoE-A1.3B-abliterated-GGUF:Qwen3.5-2B-MoE-A1.3B-abliterated.f16.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.IQ4_XS.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.IQ4_XS.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q2_K.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q2_K.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q3_K_L.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q3_K_L.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q3_K_M.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q3_K_M.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q3_K_S.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q3_K_S.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q4_K_M.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q4_K_M.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q4_K_S.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q4_K_S.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q5_K_M.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q5_K_M.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q5_K_S.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q5_K_S.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q6_K.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q6_K.gguf"
+    ],
+    [
+      "mradermacher/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q8_0.gguf",
+      "youkoutenhouin/gemma-3-27b-it-abliterated-GGUF:gemma-3-27b-it-abliterated.Q8_0.gguf"
+    ],
+    [
+      "oktayozturk/Huihui-Qwen3.5-35B-A3B-abliterated-Q4_K_M-GGUF:huihui-qwen3.5-35b-a3b-abliterated-q4_k_m.gguf",
+      "tosavailable/Huihui-Qwen3.5-35B-A3B-abliterated-Q4_K_M-GGUF:huihui-qwen3.5-35b-a3b-abliterated-q4_k_m.gguf"
+    ],
+    [
       "rax4901/DeepSeek-V4.1-Flash-Abliterated:weights",
       "securepeak/DeepSeek-V4.1-Flash-Abliterated:weights"
     ],
@@ -1752,5 +3441,5 @@
       "shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated:weights"
     ]
   ],
-  "alternative_records": 658
+  "alternative_records": 1177
 }

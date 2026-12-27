@@ -1,0 +1,1686 @@
+{
+  "counts": {
+    "already-catalogued": 3,
+    "different-parent": 107,
+    "missing-parent": 47,
+    "multiple-parents": 3
+  },
+  "records": [
+    {
+      "repository": "Al3xG/granite-4.1-8b-abliterated",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "90c4d0a6045964787ef99860f1b5c43bd52e175e",
+      "source": "https://huggingface.co/Al3xG/granite-4.1-8b-abliterated/blob/90c4d0a6045964787ef99860f1b5c43bd52e175e/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Bar123tk/granite-4.1-8b-abliterated",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "aaa8083b035b9cff2ddf68114cad277c40492144",
+      "source": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/blob/aaa8083b035b9cff2ddf68114cad277c40492144/README.md",
+      "declared_parents": [
+        "ibm-granite/granite-4.1-8b"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "ai-anytime/granite-4.1-8b-abliterated",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "6d1d066d00da9e41506e0a7b9cb758a760e4a7f1",
+      "source": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/blob/6d1d066d00da9e41506e0a7b9cb758a760e4a7f1/README.md",
+      "declared_parents": [
+        "ibm-granite/granite-4.1-8b"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Huihui-granite-4.1-8b-abliterated-GGUF",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "8daab2423ecdc964f5779c28415233b6b6132019",
+      "source": "https://huggingface.co/mradermacher/Huihui-granite-4.1-8b-abliterated-GGUF/blob/8daab2423ecdc964f5779c28415233b6b6132019/README.md",
+      "declared_parents": [
+        "huihui-ai/Huihui-granite-4.1-8b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Huihui-granite-4.1-8b-abliterated-i1-GGUF",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "9f78e3c467c1ae8b0545584adf94ad5d627010b5",
+      "source": "https://huggingface.co/mradermacher/Huihui-granite-4.1-8b-abliterated-i1-GGUF/blob/9f78e3c467c1ae8b0545584adf94ad5d627010b5/README.md",
+      "declared_parents": [
+        "huihui-ai/Huihui-granite-4.1-8b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/granite-4.1-8b-Abliterated-AND-Disinhibited-GGUF",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "1a38ea2ca365f99f73f2956d2dab87c0dcd2f6bc",
+      "source": "https://huggingface.co/mradermacher/granite-4.1-8b-Abliterated-AND-Disinhibited-GGUF/blob/1a38ea2ca365f99f73f2956d2dab87c0dcd2f6bc/README.md",
+      "declared_parents": [
+        "treadon/granite-4.1-8b-Abliterated-AND-Disinhibited"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/granite-4.1-8b-Abliterated-AND-Disinhibited-i1-GGUF",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "2d696820efcadc667580acd3b481976925f90c7a",
+      "source": "https://huggingface.co/mradermacher/granite-4.1-8b-Abliterated-AND-Disinhibited-i1-GGUF/blob/2d696820efcadc667580acd3b481976925f90c7a/README.md",
+      "declared_parents": [
+        "treadon/granite-4.1-8b-Abliterated-AND-Disinhibited"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/granite-4.1-8b-abliterated-GGUF",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "975cd8b403223f27ed484e0973fd095d771a7227",
+      "source": "https://huggingface.co/mradermacher/granite-4.1-8b-abliterated-GGUF/blob/975cd8b403223f27ed484e0973fd095d771a7227/README.md",
+      "declared_parents": [
+        "wangzhang/granite-4.1-8b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/granite-4.1-8b-abliterated-i1-GGUF",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "fca6482e7121104f50da95022d142017cf566a28",
+      "source": "https://huggingface.co/mradermacher/granite-4.1-8b-abliterated-i1-GGUF/blob/fca6482e7121104f50da95022d142017cf566a28/README.md",
+      "declared_parents": [
+        "wangzhang/granite-4.1-8b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "nightmedia/granite-4.1-8b-Abliterated-AND-Disinhibited-mxfp8-mlx",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "5939b84a4128cf1c03a20ff88207a5569d25fe3d",
+      "source": "https://huggingface.co/nightmedia/granite-4.1-8b-Abliterated-AND-Disinhibited-mxfp8-mlx/blob/5939b84a4128cf1c03a20ff88207a5569d25fe3d/README.md",
+      "declared_parents": [
+        "treadon/granite-4.1-8b-Abliterated-AND-Disinhibited"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "treadon/granite-4.1-8b-Abliterated-AND-Disinhibited",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "8d346058947f4c8673672a964d18f39de35c8305",
+      "source": "https://huggingface.co/treadon/granite-4.1-8b-Abliterated-AND-Disinhibited/blob/8d346058947f4c8673672a964d18f39de35c8305/README.md",
+      "declared_parents": [
+        "ibm-granite/granite-4.1-8b"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "wangzhang/granite-4.1-8b-abliterated",
+      "searched_parent": "7h3f4n/granite-4.1-8b-abliterated",
+      "revision": "bfb7b9f8d0c6d161587591bcaf1ce5a448e817bb",
+      "source": "https://huggingface.co/wangzhang/granite-4.1-8b-abliterated/blob/bfb7b9f8d0c6d161587591bcaf1ce5a448e817bb/README.md",
+      "declared_parents": [
+        "ibm-granite/granite-4.1-8b"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Abdallah3106/qwen2.5-1.5b-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "951ac59a6b8b969abd1f18511684caecb27ab82c",
+      "source": "https://huggingface.co/Abdallah3106/qwen2.5-1.5b-abliterated/blob/951ac59a6b8b969abd1f18511684caecb27ab82c/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Akatukisatuki/Qwen2.5-1.5B-abliterated-q4f16_1-MLC",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "857b617ada48b2d3d5a041265ddea6d8469f406b",
+      "source": "https://huggingface.co/Akatukisatuki/Qwen2.5-1.5B-abliterated-q4f16_1-MLC/blob/857b617ada48b2d3d5a041265ddea6d8469f406b/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "AmareshHebbar/Qwen2.5-1.5B-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "599a2cf432f096a496b3ccabca87927dd7764848",
+      "source": "https://huggingface.co/AmareshHebbar/Qwen2.5-1.5B-Abliterated/blob/599a2cf432f096a496b3ccabca87927dd7764848/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "AmareshHebbar/Qwen2.5-1.5B-Abliterated-latest",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b76c15c040ecfa4d12277385896aad08c6560f94",
+      "source": "https://huggingface.co/AmareshHebbar/Qwen2.5-1.5B-Abliterated-latest/blob/b76c15c040ecfa4d12277385896aad08c6560f94/README.md",
+      "declared_parents": [
+        "unsloth/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "AmareshHebbar/Qwen2.5-1.5B-Instruct-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "25ef1a83a1f1dbf47185c65c7d6408778bfa8e26",
+      "source": "https://huggingface.co/AmareshHebbar/Qwen2.5-1.5B-Instruct-Abliterated/blob/25ef1a83a1f1dbf47185c65c7d6408778bfa8e26/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Archi23yo/qwen-1.5b-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ca536fe6fc81e40b7bf38c9d9a26c391903d6c87",
+      "source": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/blob/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "AvaSiG/qwen2.5-1.5b-abliterated-argos",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "365c6109d80f8a9ac7a57730096c43a81d5b6742",
+      "source": "https://huggingface.co/AvaSiG/qwen2.5-1.5b-abliterated-argos/blob/365c6109d80f8a9ac7a57730096c43a81d5b6742/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "D2ziggy/Qwen2.5-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "3dcba9e858c23e2c451ed928d951fc4455c542e7",
+      "source": "https://huggingface.co/D2ziggy/Qwen2.5-1.5B-Instruct-abliterated/blob/3dcba9e858c23e2c451ed928d951fc4455c542e7/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "D2ziggy/Qwen2.5-1.5B-Instruct-abliterated-Q8_0-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "2828feda7fa2d9e3777bcaa1eb79fa67c14c433a",
+      "source": "https://huggingface.co/D2ziggy/Qwen2.5-1.5B-Instruct-abliterated-Q8_0-GGUF/blob/2828feda7fa2d9e3777bcaa1eb79fa67c14c433a/README.md",
+      "declared_parents": [
+        "D2ziggy/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "26b639e0d2a30464c79f04965800bca753ff893f",
+      "source": "https://huggingface.co/DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated/blob/26b639e0d2a30464c79f04965800bca753ff893f/README.md",
+      "declared_parents": [
+        "WeiboAI/VibeThinker-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "DevQuasar-14/huihui-ai.Qwen2.5-1.5B-Instruct-abliterated-SFT-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "3c5f90bb14b09560c770f613bfe78c286bc15373",
+      "source": "https://huggingface.co/DevQuasar-14/huihui-ai.Qwen2.5-1.5B-Instruct-abliterated-SFT-GGUF/blob/3c5f90bb14b09560c770f613bfe78c286bc15373/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated-SFT"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "EEU/EEU-Qwen2.5-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "44f79afdfa2afed742d4350e3a33c6422a1b9d5b",
+      "source": "https://huggingface.co/EEU/EEU-Qwen2.5-1.5B-Instruct-abliterated/blob/44f79afdfa2afed742d4350e3a33c6422a1b9d5b/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Elstuhn/Qwen2.5-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "31449237a5a0537923ced2931d5e8bd7dfe7d5b8",
+      "source": "https://huggingface.co/Elstuhn/Qwen2.5-1.5B-Instruct-abliterated/blob/31449237a5a0537923ced2931d5e8bd7dfe7d5b8/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Emilio407/Qwen2-1.5B-Instruct-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "cabf7e9b94f88412f9a5d7bf0bd89912e65f428d",
+      "source": "https://huggingface.co/Emilio407/Qwen2-1.5B-Instruct-Abliterated/blob/cabf7e9b94f88412f9a5d7bf0bd89912e65f428d/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Emilio407/Qwen2-1.5B-Instruct-Abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ffda88a6ffed6951b8564f7cafe45dbbaf9f6a54",
+      "source": "https://huggingface.co/Emilio407/Qwen2-1.5B-Instruct-Abliterated-GGUF/blob/ffda88a6ffed6951b8564f7cafe45dbbaf9f6a54/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c41ea12c182d28c526d7465110c6e0728565bb46",
+      "source": "https://huggingface.co/FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated/blob/c41ea12c182d28c526d7465110c6e0728565bb46/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b3f88bdd7a783bb0100475dcd4cc493d4cddc264",
+      "source": "https://huggingface.co/FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated-GGUF/blob/b3f88bdd7a783bb0100475dcd4cc493d4cddc264/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Giks/Qwen2.5-1.5B-Instruct-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "10c9a1688eaa40a000be20e30a291a226eb682d5",
+      "source": "https://huggingface.co/Giks/Qwen2.5-1.5B-Instruct-Abliterated/blob/10c9a1688eaa40a000be20e30a291a226eb682d5/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "92b1c14371591848660c47ee44935e563d324b4f",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated/blob/92b1c14371591848660c47ee44935e563d324b4f/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "de2f78001c9d1b518d0d69f8127741d0636b3da5",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated-gguf/blob/de2f78001c9d1b518d0d69f8127741d0636b3da5/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c116e736b78dd85e0951650ab475e32ba41c31bd",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1/blob/c116e736b78dd85e0951650ab475e32ba41c31bd/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "89cfca754aa0857f85a8fa10375bb5ad3da1ba4d",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-gguf/blob/89cfca754aa0857f85a8fa10375bb5ad3da1ba4d/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "80d87b455aa0c1a3f80382df0b30d5796b23ce22",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2/blob/80d87b455aa0c1a3f80382df0b30d5796b23ce22/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "9df34375ec5f0796b55b8b18fb8c29bd9ab55c6c",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-gguf/blob/9df34375ec5f0796b55b8b18fb8c29bd9ab55c6c/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "e94c257b7e44ff9e130c5478093fb237351fa2c4",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3/blob/e94c257b7e44ff9e130c5478093fb237351fa2c4/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "77af5be4a16b16374d23ce4f9296b39bd9930487",
+      "source": "https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-gguf/blob/77af5be4a16b16374d23ce4f9296b39bd9930487/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "HaseebAsif/Qwen2.5-1.5B-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ddc928d6ff9100e8a58cb9eadadae4a786e93f4c",
+      "source": "https://huggingface.co/HaseebAsif/Qwen2.5-1.5B-Abliterated/blob/ddc928d6ff9100e8a58cb9eadadae4a786e93f4c/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "ItBeMeAgain/qwen2.5-abliterated_1.5B_Instruct",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ee00b90f9583bb2f001bdc9df0d825e89ae35bba",
+      "source": "https://huggingface.co/ItBeMeAgain/qwen2.5-abliterated_1.5B_Instruct/blob/ee00b90f9583bb2f001bdc9df0d825e89ae35bba/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Marsel71/Qwen2.5-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c540ac275d562e5af63ff4005c4d3c3f2257bb1a",
+      "source": "https://huggingface.co/Marsel71/Qwen2.5-1.5B-Instruct-abliterated/blob/c540ac275d562e5af63ff4005c4d3c3f2257bb1a/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "MatahariTrtop/Qwen2.5-1.5B-Instruct-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "a72bcf3662f5edd68df6ba572baee37e6bb3a7bb",
+      "source": "https://huggingface.co/MatahariTrtop/Qwen2.5-1.5B-Instruct-Abliterated/blob/a72bcf3662f5edd68df6ba572baee37e6bb3a7bb/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "MatahariTrtop/Qwen2.5-1.5B-Instruct-Abliteratedv2",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b9bb7b1a0f7ee9e842a59207b83ffbbe35c5ec3f",
+      "source": "https://huggingface.co/MatahariTrtop/Qwen2.5-1.5B-Instruct-Abliteratedv2/blob/b9bb7b1a0f7ee9e842a59207b83ffbbe35c5ec3f/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "OSO-AI/Qwen2.5-1.5B-Instruct-abliterated-k5",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b816b931c5c52c2a08832b8f6aed5c8ea0900b81",
+      "source": "https://huggingface.co/OSO-AI/Qwen2.5-1.5B-Instruct-abliterated-k5/blob/b816b931c5c52c2a08832b8f6aed5c8ea0900b81/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "OSO-AI/Qwen2.5-1.5B-Instruct-abliterated-s2",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ce8ccdfa8e2f50a98b140afeba1f570b6fb39429",
+      "source": "https://huggingface.co/OSO-AI/Qwen2.5-1.5B-Instruct-abliterated-s2/blob/ce8ccdfa8e2f50a98b140afeba1f570b6fb39429/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Pennywize123/qwen-1.5b-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "43af0053cfbb90a25375ec729983ba6a2caa78cf",
+      "source": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/blob/43af0053cfbb90a25375ec729983ba6a2caa78cf/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-awq",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c6cad3a3036850a02754be5363deff8761ac5ba6",
+      "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-awq/blob/c6cad3a3036850a02754be5363deff8761ac5ba6/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "45dbd5bb9c672b505400fa625eb592b46e4899ef",
+      "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-gguf/blob/45dbd5bb9c672b505400fa625eb592b46e4899ef/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "deb8bbe79bf0e41b960a72f1fd8a67502108f624",
+      "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-gguf/blob/deb8bbe79bf0e41b960a72f1fd8a67502108f624/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "f91153981072fc4b9b15a483a462e4f139acf874",
+      "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-gguf/blob/f91153981072fc4b9b15a483a462e4f139acf874/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-awq",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "8a648dc56d30559930b5a3c29fe0b1474dfcd50e",
+      "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-awq/blob/8a648dc56d30559930b5a3c29fe0b1474dfcd50e/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "90da0ed49eaffe7375bd4ad48a70cc43d9345a2d",
+      "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-gguf/blob/90da0ed49eaffe7375bd4ad48a70cc43d9345a2d/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "RichardErkhov/trollek_-_Qwen2-1.5B-Instruct-Abliterated-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "9f32a3ee0cace3fc9372badcdc93e6c3d9f0477a",
+      "source": "https://huggingface.co/RichardErkhov/trollek_-_Qwen2-1.5B-Instruct-Abliterated-gguf/blob/9f32a3ee0cace3fc9372badcdc93e6c3d9f0477a/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Rotiiisobek/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "cb8c1bf3a9c8666c0e97ac42dea5b725ae217046",
+      "source": "https://huggingface.co/Rotiiisobek/Qwen2.5-1.5B-Instruct-abliterated-GGUF/blob/cb8c1bf3a9c8666c0e97ac42dea5b725ae217046/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "SamJoshua/qwen2.5-coder-1.5b-sec-rlvr-nothink-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "58c6f5d987fbc54b19cfc4c61b11b19b2e4b83c2",
+      "source": "https://huggingface.co/SamJoshua/qwen2.5-coder-1.5b-sec-rlvr-nothink-abliterated/blob/58c6f5d987fbc54b19cfc4c61b11b19b2e4b83c2/README.md",
+      "declared_parents": [
+        "SamJoshua/qwen2.5-coder-1.5b-sec-rlvr-nothink"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Sirreajohn/Qwen2.5-1.5B-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "17307e97883036619131e7686608c7a83e49841c",
+      "source": "https://huggingface.co/Sirreajohn/Qwen2.5-1.5B-abliterated/blob/17307e97883036619131e7686608c7a83e49841c/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "SonGT1/Qwen2.5-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "20c0bf583701ec06b57351fb47bd892eb3951860",
+      "source": "https://huggingface.co/SonGT1/Qwen2.5-1.5B-Instruct-abliterated/blob/20c0bf583701ec06b57351fb47bd892eb3951860/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "Spikejester/Qwen2.5-Coder-1.5B-abliterated-Q2_K",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "047fcb4cb8834a86f25b1747804d93e4c9814532",
+      "source": "https://huggingface.co/Spikejester/Qwen2.5-Coder-1.5B-abliterated-Q2_K/blob/047fcb4cb8834a86f25b1747804d93e4c9814532/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Ssssannn/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "350169a813e382d8c05aed9bac5c765f5f9432cf",
+      "source": "https://huggingface.co/Ssssannn/DeepSeek-R1-Distill-Qwen-1.5B-abliterated/blob/350169a813e382d8c05aed9bac5c765f5f9432cf/README.md",
+      "declared_parents": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "URWI08RUS/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "1a00f9f8ea27cf589005fd13e6664c54b4f626f4",
+      "source": "https://huggingface.co/URWI08RUS/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-gguf/blob/1a00f9f8ea27cf589005fd13e6664c54b4f626f4/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Vali/Qwen2.5-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "83f98d3c6b029d5439a35104cf8ae8831d2cdbb8",
+      "source": "https://huggingface.co/Vali/Qwen2.5-1.5B-Instruct-abliterated/blob/83f98d3c6b029d5439a35104cf8ae8831d2cdbb8/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "Vali/Qwen2.5-1.5B-Instruct-abliterated-Q4_K_M-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "1a4c6531f629464a7f937459ed4d16223d3a2479",
+      "source": "https://huggingface.co/Vali/Qwen2.5-1.5B-Instruct-abliterated-Q4_K_M-GGUF/blob/1a4c6531f629464a7f937459ed4d16223d3a2479/README.md",
+      "declared_parents": [
+        "Vali/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "XyourfatherX/qwen2.5-1.5b-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "33103d5860fbd327457403a66b791bb795e0fa8b",
+      "source": "https://huggingface.co/XyourfatherX/qwen2.5-1.5b-abliterated/blob/33103d5860fbd327457403a66b791bb795e0fa8b/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "agapeeva/qwen2.5-1.5b-instruct-abliterated-dpo-ru",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "d4eb1879b1035cb35430700a5fd78edb5f2791ee",
+      "source": "https://huggingface.co/agapeeva/qwen2.5-1.5b-instruct-abliterated-dpo-ru/blob/d4eb1879b1035cb35430700a5fd78edb5f2791ee/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "agapeeva/qwen2.5-1.5b-instruct-abliterated-ru",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "6ac2996be62ee39bd405b6a96bffb561afce0ccb",
+      "source": "https://huggingface.co/agapeeva/qwen2.5-1.5b-instruct-abliterated-ru/blob/6ac2996be62ee39bd405b6a96bffb561afce0ccb/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "ai-anytime/qwen-1.5b-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "49eb8e9eb9966cd2d0ab87bbd8e45d1dcd2daacf",
+      "source": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/blob/49eb8e9eb9966cd2d0ab87bbd8e45d1dcd2daacf/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "aibroapp/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-MNN-plus",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "57b64a0c9802c096a39dfcf27be137f940d93b4b",
+      "source": "https://huggingface.co/aibroapp/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-MNN-plus/blob/57b64a0c9802c096a39dfcf27be137f940d93b4b/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "akshitaitsolutions/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "4ffc80c7d46dfe3a51e1400f9133a0d8dd587840",
+      "source": "https://huggingface.co/akshitaitsolutions/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo/blob/4ffc80c7d46dfe3a51e1400f9133a0d8dd587840/README.md",
+      "declared_parents": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "alperiox/Qwen2.5-1.5B-Instruct-arithmetic-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "dbaee9fb2b2a4cb100e454da4f3ce43baf1f67dd",
+      "source": "https://huggingface.co/alperiox/Qwen2.5-1.5B-Instruct-arithmetic-abliterated/blob/dbaee9fb2b2a4cb100e454da4f3ce43baf1f67dd/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "amirdianov/Qwen2.5-1.5B-Instruct-abliterated-ru",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "efeb530e2365c9acb2820a78139c39c70134c7b6",
+      "source": "https://huggingface.co/amirdianov/Qwen2.5-1.5B-Instruct-abliterated-ru/blob/efeb530e2365c9acb2820a78139c39c70134c7b6/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "apihte/Qwen2-1.5B-Instruct-Abliterated_v1",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "7e361a0d46ca1a5ac58c5fa20ca3383c0a89991f",
+      "source": "https://huggingface.co/apihte/Qwen2-1.5B-Instruct-Abliterated_v1/blob/7e361a0d46ca1a5ac58c5fa20ca3383c0a89991f/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "b4-V/Johnny-Silverhand-Qwen2.5-1.5B-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "9d15b089a97e3d657d8e396ca4ddc02498dd2ffd",
+      "source": "https://huggingface.co/b4-V/Johnny-Silverhand-Qwen2.5-1.5B-Abliterated/blob/9d15b089a97e3d657d8e396ca4ddc02498dd2ffd/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated-SFT"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "bartowski/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "823ab8183896816dec7d29899310b556e655ad73",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF/blob/823ab8183896816dec7d29899310b556e655ad73/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-Coder-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "captainNemasis/Qwen2.5-1.5B-Uncensored-Abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "8d64db0f3190669c878a316c0643749ed8e64c54",
+      "source": "https://huggingface.co/captainNemasis/Qwen2.5-1.5B-Uncensored-Abliterated-GGUF/blob/8d64db0f3190669c878a316c0643749ed8e64c54/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "cgus/Qwen2-1.5B-Instruct-Abliterated-iMat-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "f680df86042508d830ae93f02ba77ba80771a295",
+      "source": "https://huggingface.co/cgus/Qwen2-1.5B-Instruct-Abliterated-iMat-GGUF/blob/f680df86042508d830ae93f02ba77ba80771a295/README.md",
+      "declared_parents": [
+        "trollek/Qwen2-1.5B-Instruct-Abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "cgus/Qwen2-1.5B-Instruct-abliterated-exl2",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "f4b0a0141abc0d2f57b241d530f65c9e64ccc943",
+      "source": "https://huggingface.co/cgus/Qwen2-1.5B-Instruct-abliterated-exl2/blob/f4b0a0141abc0d2f57b241d530f65c9e64ccc943/README.md",
+      "declared_parents": [
+        "trollek/Qwen2-1.5B-Instruct-Abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "drizzt/Qwen2.5-Coder-1.5B-Instruct-abliterated-Q4_K_M-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ec37dbb01fda767251ff0f1b80d27d16010eb074",
+      "source": "https://huggingface.co/drizzt/Qwen2.5-Coder-1.5B-Instruct-abliterated-Q4_K_M-GGUF/blob/ec37dbb01fda767251ff0f1b80d27d16010eb074/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-Coder-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "emad1233/Qwen2.5-1.5B-Abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "1104811af708a38b24e923c6b67694f2cbb59498",
+      "source": "https://huggingface.co/emad1233/Qwen2.5-1.5B-Abliterated-GGUF/blob/1104811af708a38b24e923c6b67694f2cbb59498/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "featherless-ai-quants/mlx-community-Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-f16-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "11183c8ebe472734f22a31af50c77430a08c8ffe",
+      "source": "https://huggingface.co/featherless-ai-quants/mlx-community-Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-f16-GGUF/blob/11183c8ebe472734f22a31af50c77430a08c8ffe/README.md",
+      "declared_parents": [
+        "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-f16"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "ggml-org/LoRA-Qwen2.5-1.5B-Instruct-abliterated-F16-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "31fa6a80132df421cd9854b99ccac7ec688070c0",
+      "source": "https://huggingface.co/ggml-org/LoRA-Qwen2.5-1.5B-Instruct-abliterated-F16-GGUF/blob/31fa6a80132df421cd9854b99ccac7ec688070c0/README.md",
+      "declared_parents": [
+        "ngxson/LoRA-Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "ggufvault/qwen-1.5b-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "eefa4faed4ab71851cfeb67231b9f65ebe3b3557",
+      "source": "https://huggingface.co/ggufvault/qwen-1.5b-abliterated-GGUF/blob/eefa4faed4ab71851cfeb67231b9f65ebe3b3557/README.md",
+      "declared_parents": [
+        "ai-anytime/qwen-1.5b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "ggufvault/qwen-1.5b-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "4b63383c013e04232a226d1b5a50ec8e50ec85e7",
+      "source": "https://huggingface.co/ggufvault/qwen-1.5b-abliterated-i1-GGUF/blob/4b63383c013e04232a226d1b5a50ec8e50ec85e7/README.md",
+      "declared_parents": [
+        "ai-anytime/qwen-1.5b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "hsuwill000/Qwen2.5-1.5B-Instruct-abliterated-openvino-8bit",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "19a60207bf1e34aab7c8fa0a917f2389c95b52af",
+      "source": "https://huggingface.co/hsuwill000/Qwen2.5-1.5B-Instruct-abliterated-openvino-8bit/blob/19a60207bf1e34aab7c8fa0a917f2389c95b52af/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "a0f34fe37d34f68d8071d556d33d4b3967a8e535",
+      "source": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated/blob/a0f34fe37d34f68d8071d556d33d4b3967a8e535/README.md",
+      "declared_parents": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "ibrahimkettaneh/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-AWQ",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b7ee24df01e2bdb52f39d648a6a4d493a7dffb79",
+      "source": "https://huggingface.co/ibrahimkettaneh/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-AWQ/blob/b7ee24df01e2bdb52f39d648a6a4d493a7dffb79/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "ibrahimkettaneh/Qwen2.5-Coder-1.5B-Instruct-abliterated-AWQ",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "02e46f6f8e13cdf06c51eecfe6f43aa863791499",
+      "source": "https://huggingface.co/ibrahimkettaneh/Qwen2.5-Coder-1.5B-Instruct-abliterated-AWQ/blob/02e46f6f8e13cdf06c51eecfe6f43aa863791499/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "ikarius/Qwen2.5-1.5b-Instruct-Abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "49b89c95bea27af757aa10ae7022b0931d065f78",
+      "source": "https://huggingface.co/ikarius/Qwen2.5-1.5b-Instruct-Abliterated-GGUF/blob/49b89c95bea27af757aa10ae7022b0931d065f78/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "issoufzousko07/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c92e376ec493e1e2c4d6e3f76409ea45c1f6d976",
+      "source": "https://huggingface.co/issoufzousko07/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF/blob/c92e376ec493e1e2c4d6e3f76409ea45c1f6d976/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "jaswanthsanjay88/Qwen2.5-1.5B-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "fed5075ea87583b2c40f30f0f340a885f0f0aa22",
+      "source": "https://huggingface.co/jaswanthsanjay88/Qwen2.5-1.5B-Abliterated/blob/fed5075ea87583b2c40f30f0f340a885f0f0aa22/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "karaselerm/qwen2.5-1.5b-instruct-ru-abliterated-hw6",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c3aa51bac00a7e6b3a1fd08ac080065dbd2bf175",
+      "source": "https://huggingface.co/karaselerm/qwen2.5-1.5b-instruct-ru-abliterated-hw6/blob/c3aa51bac00a7e6b3a1fd08ac080065dbd2bf175/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "kepom/Qwen2.5-Coder-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "6cd9bda8116e5f277dc055f2767181b6e4af5e32",
+      "source": "https://huggingface.co/kepom/Qwen2.5-Coder-1.5B-Instruct-abliterated/blob/6cd9bda8116e5f277dc055f2767181b6e4af5e32/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-Coder-1.5B-Instruct"
+      ],
+      "inventory_parents": [
+        "rbinrs/Qwen2.5-Coder-1.5B-Instruct-abliterated"
+      ],
+      "outcome": "already-catalogued"
+    },
+    {
+      "repository": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-2bit",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "2ad6cbbd9eefcd87059217ee6befd45dd63c5c7f",
+      "source": "https://huggingface.co/mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-2bit/blob/2ad6cbbd9eefcd87059217ee6befd45dd63c5c7f/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-4bit",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "9354560cf64a3160daea59304ac09298386ee1e1",
+      "source": "https://huggingface.co/mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-4bit/blob/9354560cf64a3160daea59304ac09298386ee1e1/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-8bit",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "acbef5ba2450e4d753cd3d5c4175d5323172436e",
+      "source": "https://huggingface.co/mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-8bit/blob/acbef5ba2450e4d753cd3d5c4175d5323172436e/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-f16",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "6db662f12768460b7330ec61a14ebe85997b8c43",
+      "source": "https://huggingface.co/mlx-community/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-f16/blob/6db662f12768460b7330ec61a14ebe85997b8c43/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mlx-community/Qwen2.5-1.5B-Instruct-abliterated-6bit",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "97515fafb97de4713324ee948e800e4bed5ca887",
+      "source": "https://huggingface.co/mlx-community/Qwen2.5-1.5B-Instruct-abliterated-6bit/blob/97515fafb97de4713324ee948e800e4bed5ca887/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c2eed88a6cf34ee019ec8c270e1d0406e0f818c6",
+      "source": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-GGUF/blob/c2eed88a6cf34ee019ec8c270e1d0406e0f818c6/README.md",
+      "declared_parents": [
+        "stepenZEN/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "8a7e29d1131e7732736f97f9d1b3648413e2e698",
+      "source": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-i1-GGUF/blob/8a7e29d1131e7732736f97f9d1b3648413e2e698/README.md",
+      "declared_parents": [
+        "stepenZEN/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b4c8f307c8040a1697c035419688c929ea421cb6",
+      "source": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-GGUF/blob/b4c8f307c8040a1697c035419688c929ea421cb6/README.md",
+      "declared_parents": [
+        "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "cbcb7b13d0e8c01b702009dc6436add9e41db6ce",
+      "source": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-i1-GGUF/blob/cbcb7b13d0e8c01b702009dc6436add9e41db6ce/README.md",
+      "declared_parents": [
+        "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/EVA-abliterated-TIES-Qwen2.5-1.5B-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "3fc9fefaf55cb559c6cb3507cd7c3ae670132725",
+      "source": "https://huggingface.co/mradermacher/EVA-abliterated-TIES-Qwen2.5-1.5B-GGUF/blob/3fc9fefaf55cb559c6cb3507cd7c3ae670132725/README.md",
+      "declared_parents": [
+        "nbeerbower/EVA-abliterated-TIES-Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/EVA-abliterated-TIES-Qwen2.5-1.5B-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ab666980df965779e315b26fe800b39cef467646",
+      "source": "https://huggingface.co/mradermacher/EVA-abliterated-TIES-Qwen2.5-1.5B-i1-GGUF/blob/ab666980df965779e315b26fe800b39cef467646/README.md",
+      "declared_parents": [
+        "nbeerbower/EVA-abliterated-TIES-Qwen2.5-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Josiefied-Qwen2-1.5B-Instruct-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "daaf23de5cc84bbe3bdd57b471722ed96122acff",
+      "source": "https://huggingface.co/mradermacher/Josiefied-Qwen2-1.5B-Instruct-abliterated-GGUF/blob/daaf23de5cc84bbe3bdd57b471722ed96122acff/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Josiefied-Qwen2-1.5B-Instruct-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "17d0b8b054a11336f8c5e5f193ceabdbae96a182",
+      "source": "https://huggingface.co/mradermacher/Josiefied-Qwen2-1.5B-Instruct-abliterated-i1-GGUF/blob/17d0b8b054a11336f8c5e5f193ceabdbae96a182/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "9931d7ac2cdf5d1eff10937cbf0d96e836ce15c9",
+      "source": "https://huggingface.co/mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-GGUF/blob/9931d7ac2cdf5d1eff10937cbf0d96e836ce15c9/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "fafc4ececafb1c82ac23331e0bbd548c711e7987",
+      "source": "https://huggingface.co/mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2-GGUF/blob/fafc4ececafb1c82ac23331e0bbd548c711e7987/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v2"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "2eacfdb1757ea3de7342279fe969c793ddedb0b2",
+      "source": "https://huggingface.co/mradermacher/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3-GGUF/blob/2eacfdb1757ea3de7342279fe969c793ddedb0b2/README.md",
+      "declared_parents": [
+        "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v3"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2-1.5B-Instruct-Abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "cb7b317b3346aadefa78842822efd852c6b8c713",
+      "source": "https://huggingface.co/mradermacher/Qwen2-1.5B-Instruct-Abliterated-GGUF/blob/cb7b317b3346aadefa78842822efd852c6b8c713/README.md",
+      "declared_parents": [
+        "trollek/Qwen2-1.5B-Instruct-Abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2-1.5B-Instruct-Abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "4a5fa599bf8dc6ea80954c8c848bd30786d076bf",
+      "source": "https://huggingface.co/mradermacher/Qwen2-1.5B-Instruct-Abliterated-i1-GGUF/blob/4a5fa599bf8dc6ea80954c8c848bd30786d076bf/README.md",
+      "declared_parents": [
+        "trollek/Qwen2-1.5B-Instruct-Abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2-1.5B-Instruct-Abliterated_v1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "d208e7ca510687eb6a6f6a345be2ee89aa81ad00",
+      "source": "https://huggingface.co/mradermacher/Qwen2-1.5B-Instruct-Abliterated_v1-GGUF/blob/d208e7ca510687eb6a6f6a345be2ee89aa81ad00/README.md",
+      "declared_parents": [
+        "apihte/Qwen2-1.5B-Instruct-Abliterated_v1"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2-1.5B-Instruct-Abliterated_v1-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "e8a838f634c99ad375e930c300ac0f96ae965c7f",
+      "source": "https://huggingface.co/mradermacher/Qwen2-1.5B-Instruct-Abliterated_v1-i1-GGUF/blob/e8a838f634c99ad375e930c300ac0f96ae965c7f/README.md",
+      "declared_parents": [
+        "apihte/Qwen2-1.5B-Instruct-Abliterated_v1"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-Aggressive-Abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "0ea60de87464c78557cf7e0b8e776982eaed5c94",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Aggressive-Abliterated-GGUF/blob/0ea60de87464c78557cf7e0b8e776982eaed5c94/README.md",
+      "declared_parents": [
+        "FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-Aggressive-Abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b6041ee6c9c41360fc8edaf1260eaf772bd33a64",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Aggressive-Abliterated-i1-GGUF/blob/b6041ee6c9c41360fc8edaf1260eaf772bd33a64/README.md",
+      "declared_parents": [
+        "FethiAzer12/Qwen2.5-1.5B-Aggressive-Abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "36d335ab94cb641e885c327f110600342663eee2",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF/blob/36d335ab94cb641e885c327f110600342663eee2/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-SFT-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "454ee86603cda4b5b372551b89c1fa7feb598609",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-SFT-GGUF/blob/454ee86603cda4b5b372551b89c1fa7feb598609/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated-SFT"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-SFT-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "5ed3dff441be1e392c1900b25fc7e90ed6d19d4c",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-SFT-i1-GGUF/blob/5ed3dff441be1e392c1900b25fc7e90ed6d19d4c/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated-SFT"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "210ecd0b4f599e76ea6e39e953a7d570f17865dd",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF/blob/210ecd0b4f599e76ea6e39e953a7d570f17865dd/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-Instruct-arithmetic-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c80b3454e44d0be8693d4598228cf09214da0ce4",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-arithmetic-abliterated-GGUF/blob/c80b3454e44d0be8693d4598228cf09214da0ce4/README.md",
+      "declared_parents": [
+        "alperiox/Qwen2.5-1.5B-Instruct-arithmetic-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "37222026c5ba2d35efdd2dd7fc27cfc93cfb0342",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-GGUF/blob/37222026c5ba2d35efdd2dd7fc27cfc93cfb0342/README.md",
+      "declared_parents": [
+        "DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "3398f88501a491d15c8b314821742e51f0c25b5a",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-i1-GGUF/blob/3398f88501a491d15c8b314821742e51f0c25b5a/README.md",
+      "declared_parents": [
+        "DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-abliterated-mobile-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "674eb21a1f32343fa8f0c8e24300721f62798d11",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-abliterated-mobile-GGUF/blob/674eb21a1f32343fa8f0c8e24300721f62798d11/README.md",
+      "declared_parents": [
+        "savealamb/Qwen2.5-1.5B-abliterated-mobile"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-1.5B-abliterated-mobile-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "c8f7994290701d2379bd73ae784c7c927bf6a44b",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-abliterated-mobile-i1-GGUF/blob/c8f7994290701d2379bd73ae784c7c927bf6a44b/README.md",
+      "declared_parents": [
+        "savealamb/Qwen2.5-1.5B-abliterated-mobile"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "502d1522271c6c09b28543ea9226a0c28637927c",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-Coder-1.5B-Instruct-abliterated-GGUF/blob/502d1522271c6c09b28543ea9226a0c28637927c/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-Coder-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/Qwen2.5-Coder-1.5B-Instruct-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ce3fa594a0a1944aefed23eb57fea522f70c67c5",
+      "source": "https://huggingface.co/mradermacher/Qwen2.5-Coder-1.5B-Instruct-abliterated-i1-GGUF/blob/ce3fa594a0a1944aefed23eb57fea522f70c67c5/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-Coder-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/abliterated-Qwen2.5-1.5B-full-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "92ebf113a0fb087ee39f512db2336e7daf6d35e1",
+      "source": "https://huggingface.co/mradermacher/abliterated-Qwen2.5-1.5B-full-GGUF/blob/92ebf113a0fb087ee39f512db2336e7daf6d35e1/README.md",
+      "declared_parents": [
+        "C4445654/abliterated-Qwen2.5-1.5B-full"
+      ],
+      "inventory_parents": [
+        "C4445654/abliterated-Qwen2.5-1.5B-full"
+      ],
+      "outcome": "already-catalogued"
+    },
+    {
+      "repository": "mradermacher/abliterated-Qwen2.5-1.5B-full-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "654b6fe97d79757114ed5b331613e1c1a89519a8",
+      "source": "https://huggingface.co/mradermacher/abliterated-Qwen2.5-1.5B-full-i1-GGUF/blob/654b6fe97d79757114ed5b331613e1c1a89519a8/README.md",
+      "declared_parents": [
+        "C4445654/abliterated-Qwen2.5-1.5B-full"
+      ],
+      "inventory_parents": [
+        "C4445654/abliterated-Qwen2.5-1.5B-full"
+      ],
+      "outcome": "already-catalogued"
+    },
+    {
+      "repository": "mradermacher/qwen-1.5b-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "294f18ef8b1fae9a7ab3dc39b65d3b685e12bd6f",
+      "source": "https://huggingface.co/mradermacher/qwen-1.5b-abliterated-GGUF/blob/294f18ef8b1fae9a7ab3dc39b65d3b685e12bd6f/README.md",
+      "declared_parents": [
+        "ai-anytime/qwen-1.5b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen-1.5b-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "df6797483b9d36c4a5bf782c29572e824d9574ec",
+      "source": "https://huggingface.co/mradermacher/qwen-1.5b-abliterated-i1-GGUF/blob/df6797483b9d36c4a5bf782c29572e824d9574ec/README.md",
+      "declared_parents": [
+        "ai-anytime/qwen-1.5b-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen2.5-1.5B-base-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "04f52359f11aad57cb51520e436556f1ce6c4df1",
+      "source": "https://huggingface.co/mradermacher/qwen2.5-1.5B-base-abliterated-GGUF/blob/04f52359f11aad57cb51520e436556f1ce6c4df1/README.md",
+      "declared_parents": [
+        "HarethahMo/qwen2.5-1.5B-base-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen2.5-1.5B-base-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "384edb91b895e306e8efd9f556ba129a8e18d3ac",
+      "source": "https://huggingface.co/mradermacher/qwen2.5-1.5B-base-abliterated-i1-GGUF/blob/384edb91b895e306e8efd9f556ba129a8e18d3ac/README.md",
+      "declared_parents": [
+        "HarethahMo/qwen2.5-1.5B-base-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen2.5-1.5B-extended-refusal-2-0-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "42c7155a2ed3772a9db2c621032fa5c5c7e3b532",
+      "source": "https://huggingface.co/mradermacher/qwen2.5-1.5B-extended-refusal-2-0-abliterated-GGUF/blob/42c7155a2ed3772a9db2c621032fa5c5c7e3b532/README.md",
+      "declared_parents": [
+        "HarethahMo/qwen2.5-1.5B-extended-refusal-2-0-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen2.5-1.5B-extended-refusal-2-0-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "986f5456b8fdc1204f8f99a5d07a339d06d3282e",
+      "source": "https://huggingface.co/mradermacher/qwen2.5-1.5B-extended-refusal-2-0-abliterated-i1-GGUF/blob/986f5456b8fdc1204f8f99a5d07a339d06d3282e/README.md",
+      "declared_parents": [
+        "HarethahMo/qwen2.5-1.5B-extended-refusal-2-0-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen2.5-1.5b-abliterated-argos-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "813878fc4ccb565ba353fb3644ca50d9b963ec49",
+      "source": "https://huggingface.co/mradermacher/qwen2.5-1.5b-abliterated-argos-GGUF/blob/813878fc4ccb565ba353fb3644ca50d9b963ec49/README.md",
+      "declared_parents": [
+        "AvaSiG/qwen2.5-1.5b-abliterated-argos"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen2.5-1.5b-abliterated-ru-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "00823bc276420fa30a8fdd8cabc1146879031ed5",
+      "source": "https://huggingface.co/mradermacher/qwen2.5-1.5b-abliterated-ru-GGUF/blob/00823bc276420fa30a8fdd8cabc1146879031ed5/README.md",
+      "declared_parents": [
+        "shellsys/qwen2.5-1.5b-abliterated-ru"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "mradermacher/qwen2.5-1.5b-extended-refusal-0-18-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "13b779de5cb75e350bcbe15aafaae737b45f343a",
+      "source": "https://huggingface.co/mradermacher/qwen2.5-1.5b-extended-refusal-0-18-abliterated-GGUF/blob/13b779de5cb75e350bcbe15aafaae737b45f343a/README.md",
+      "declared_parents": [
+        "HarethahMo/qwen2.5-1.5b-extended-refusal-0-18-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "nbeerbower/EVA-abliterated-TIES-Qwen2.5-1.5B",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "cdaf915d06a52f73b786cfe2756fbe79dda8896b",
+      "source": "https://huggingface.co/nbeerbower/EVA-abliterated-TIES-Qwen2.5-1.5B/blob/cdaf915d06a52f73b786cfe2756fbe79dda8896b/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated",
+        "Qwen/Qwen2.5-1.5B",
+        "EVA-UNIT-01/EVA-Qwen2.5-1.5B-v0.0"
+      ],
+      "inventory_parents": [],
+      "outcome": "multiple-parents"
+    },
+    {
+      "repository": "ngxson/LoRA-Qwen2.5-1.5B-Instruct-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "6c3ad5d7ac128934ebdf5edc7b7ccce38f1ee237",
+      "source": "https://huggingface.co/ngxson/LoRA-Qwen2.5-1.5B-Instruct-abliterated/blob/6c3ad5d7ac128934ebdf5edc7b7ccce38f1ee237/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "multiple-parents"
+    },
+    {
+      "repository": "nktpv/Qwen2.5-1.5B-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "4accd416b1e2f518a73f707ee59fd9a9aeb3cb77",
+      "source": "https://huggingface.co/nktpv/Qwen2.5-1.5B-abliterated/blob/4accd416b1e2f518a73f707ee59fd9a9aeb3cb77/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "onnx-community/Qwen2.5-1.5B-abliterated-ONNX",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "6b6e177f0c4b5900000374ac1e2fdff86f1ddc69",
+      "source": "https://huggingface.co/onnx-community/Qwen2.5-1.5B-abliterated-ONNX/blob/6b6e177f0c4b5900000374ac1e2fdff86f1ddc69/README.md",
+      "declared_parents": [
+        "nktpv/Qwen2.5-1.5B-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "pandabearxo29/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "29318d4af1ca10618fb14d1602df9085edce916c",
+      "source": "https://huggingface.co/pandabearxo29/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo-i1-GGUF/blob/29318d4af1ca10618fb14d1602df9085edce916c/README.md",
+      "declared_parents": [
+        "stepenZEN/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "raithdemis/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "154d5158988ba9569756b0b0faa82ab053dc9a49",
+      "source": "https://huggingface.co/raithdemis/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated/blob/154d5158988ba9569756b0b0faa82ab053dc9a49/README.md",
+      "declared_parents": [
+        "WeiboAI/VibeThinker-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "rbc33/Qwen2.5-1.5B-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "64000b6a3fa07075c48324652aca7387755fa18f",
+      "source": "https://huggingface.co/rbc33/Qwen2.5-1.5B-Abliterated/blob/64000b6a3fa07075c48324652aca7387755fa18f/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "richardrap/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "5d9210728729ef715dda80815860e0df2813a0ba",
+      "source": "https://huggingface.co/richardrap/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF/blob/5d9210728729ef715dda80815860e0df2813a0ba/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "richardyoung/mythos-qwen-1.5b-abliterated-mlx",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "d8478288e6c0f754494affac1f8f7bf4a0844bf2",
+      "source": "https://huggingface.co/richardyoung/mythos-qwen-1.5b-abliterated-mlx/blob/d8478288e6c0f754494affac1f8f7bf4a0844bf2/README.md",
+      "declared_parents": [
+        "expper/mythos-qwen-1.5b-final"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "rx1lora/Qwen2.5-1.5B-Instruct-abliterated-lora",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "3c6449b70a9a5e6a15dd3fdb57e607fb32832d29",
+      "source": "https://huggingface.co/rx1lora/Qwen2.5-1.5B-Instruct-abliterated-lora/blob/3c6449b70a9a5e6a15dd3fdb57e607fb32832d29/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "sangudev/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "019e4ef131a32f1ed5f7dca964979aad272773f0",
+      "source": "https://huggingface.co/sangudev/DeepSeek-R1-Distill-Qwen-1.5B-abliterated/blob/019e4ef131a32f1ed5f7dca964979aad272773f0/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "sangudev/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-gguf",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "1c19319fbe450741d1724dbfbfec2232e3785947",
+      "source": "https://huggingface.co/sangudev/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-gguf/blob/1c19319fbe450741d1724dbfbfec2232e3785947/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "savealamb/Qwen2.5-1.5B-Instruct-Abliterated-L19-Q4_K_M",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "94a637666780de9aea8c93050c3ea1829ef02cd1",
+      "source": "https://huggingface.co/savealamb/Qwen2.5-1.5B-Instruct-Abliterated-L19-Q4_K_M/blob/94a637666780de9aea8c93050c3ea1829ef02cd1/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "savealamb/Qwen2.5-1.5B-Instruct-Abliterated-Shortform-Q4_K_M",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "a138e72424f7f8ef444a8a810c125ec019bfec0a",
+      "source": "https://huggingface.co/savealamb/Qwen2.5-1.5B-Instruct-Abliterated-Shortform-Q4_K_M/blob/a138e72424f7f8ef444a8a810c125ec019bfec0a/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "savealamb/Qwen2.5-1.5B-abliterated-mobile",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "2f535fc940cd77966e53f208e8e6a611aac0deb1",
+      "source": "https://huggingface.co/savealamb/Qwen2.5-1.5B-abliterated-mobile/blob/2f535fc940cd77966e53f208e8e6a611aac0deb1/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "sbussiso/Qwen2.5-1.5B-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "b5c1aaf4b7937f68db0ce512d2f10f964797d259",
+      "source": "https://huggingface.co/sbussiso/Qwen2.5-1.5B-abliterated/blob/b5c1aaf4b7937f68db0ce512d2f10f964797d259/README.md",
+      "declared_parents": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "shahid202/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "e5ef9f75027cd23faba9f3b100c1f6165d0f1e32",
+      "source": "https://huggingface.co/shahid202/Qwen2.5-1.5B-Instruct-abliterated-GGUF/blob/e5ef9f75027cd23faba9f3b100c1f6165d0f1e32/README.md",
+      "declared_parents": [
+        "huihui-ai/Qwen2.5-1.5B-Instruct-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "shellsys/qwen2.5-1.5b-abliterated-ru",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "6bfbccc7f14d797cb281dfff48fa672ef4a52d9f",
+      "source": "https://huggingface.co/shellsys/qwen2.5-1.5b-abliterated-ru/blob/6bfbccc7f14d797cb281dfff48fa672ef4a52d9f/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "shreyanth/Qwen2.5-1.5B-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "4d2e9a80328f93b2128a65ea19197e8c9c1ddb0b",
+      "source": "https://huggingface.co/shreyanth/Qwen2.5-1.5B-Abliterated/blob/4d2e9a80328f93b2128a65ea19197e8c9c1ddb0b/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "stepenZEN/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "facdb70bfe5b421084012830fe654be429b5eeee",
+      "source": "https://huggingface.co/stepenZEN/DeepSeek-R1-Distill-Qwen-1.5B-Abliterated-dpo/blob/facdb70bfe5b421084012830fe654be429b5eeee/README.md",
+      "declared_parents": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "sudo-gamer/mythos-qwen-1.5b-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "ac922637a5c3482bd4bec8143381a23a9ca8920e",
+      "source": "https://huggingface.co/sudo-gamer/mythos-qwen-1.5b-abliterated/blob/ac922637a5c3482bd4bec8143381a23a9ca8920e/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "tinyopsec/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-GGUF",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "a85d6cd41e037a44233fe9758f0b76d6e94c664d",
+      "source": "https://huggingface.co/tinyopsec/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-GGUF/blob/a85d6cd41e037a44233fe9758f0b76d6e94c664d/README.md",
+      "declared_parents": [
+        "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "different-parent"
+    },
+    {
+      "repository": "trollek/Qwen2-1.5B-Instruct-Abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "020028d5f8cab3be4f5944fa7c4c520e0e544b23",
+      "source": "https://huggingface.co/trollek/Qwen2-1.5B-Instruct-Abliterated/blob/020028d5f8cab3be4f5944fa7c4c520e0e544b23/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "vladsn/qwen2.5-1.5B-abliterated",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "284b43c6fd3a591dc280c098eb865e09df23533a",
+      "source": "https://huggingface.co/vladsn/qwen2.5-1.5B-abliterated/blob/284b43c6fd3a591dc280c098eb865e09df23533a/README.md",
+      "declared_parents": [],
+      "inventory_parents": [],
+      "outcome": "missing-parent"
+    },
+    {
+      "repository": "willopcbeta/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-q4f16_1-MLC",
+      "searched_parent": "AblatedHuman/qwen-1.5b-abliterated",
+      "revision": "0f5957b5cdbef84d93bdf148b4ed1a911c84e4b8",
+      "source": "https://huggingface.co/willopcbeta/DeepSeek-R1-Distill-Qwen-1.5B-abliterated-q4f16_1-MLC/blob/0f5957b5cdbef84d93bdf148b4ed1a911c84e4b8/README.md",
+      "declared_parents": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated"
+      ],
+      "inventory_parents": [],
+      "outcome": "multiple-parents"
+    }
+  ]
+}

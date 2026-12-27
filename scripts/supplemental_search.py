@@ -1,0 +1,30 @@
+"""Supplemental discovery only. Never change the primary queue during inspection."""
+from urllib.parse import urlencode
+from scripts.hub import Hub, read, write, now
+
+QUERIES = ('directionally-ablated', 'orthogonalised', 'ablated', 'abliterant', 'unrefusable',
+           'abliteration-free', 'refusal-vector', 'abliterados', 'ablationkit', 'weight-ablated')
+
+
+def scan():
+    hub = Hub()
+    known = {x['id'].casefold() for x in read('data/candidates/queue.json')}
+    path = 'data/sources/supplemental-search.json'
+    report = read(path, {})
+    for term in QUERIES:
+        if report.get(term, {}).get('complete') and 'full=true' in report[term]['source']:
+            continue
+        url = 'https://huggingface.co/api/models?' + urlencode({'search': term, 'limit': 500, 'full': 'true'})
+        matches = {}
+        for page, _ in hub.pages(url):
+            for item in page:
+                matches[item['id']] = item.get('sha')
+        new = [{'id': key, 'revision': value} for key, value in sorted(matches.items())
+               if key.casefold() not in known]
+        report[term] = dict(source=url, checked_at=now(), complete=True, matches=len(matches), new_leads=new)
+        write(path, report)
+        print(term, len(matches), len(new), flush=True)
+
+
+if __name__ == '__main__':
+    scan()

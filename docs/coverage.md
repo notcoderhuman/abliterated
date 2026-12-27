@@ -62,3 +62,25 @@ need pinned evidence, complete component lineage and workload-specific support
 before inclusion. Empty categories are research gaps, not proof of absence.
 
 File inventories establish published files at an observed revision; they do not prove successful full-payload downloads or safe contents. Complete hardware requirements and runtime compatibility are separate phases. See the implementation plan for delivery status.
+
+## Phase 3 evidence review
+
+The 26 primary queries cover public Hugging Face metadata. Run `python -m scripts.supplemental_search` to resume the separate ten-query terminology pass. [Supplemental observations](../data/sources/supplemental-search.json) preserve query URLs, collection times and revisions. The 394 distinct leads outside the original queue are not accepted models. “Ablated” also describes unrelated experiments. The searches do not cover private repositories, deleted artifacts or all languages. Existing complete observations are retained on rerun.
+
+- [Creative-writing lead](https://huggingface.co/Sachin903/llama-3.2-1b-creative-writing-ablated/blob/bf36d9ecaa42af932680ffdf89949a012a2317fa/README.md) describes fine-tuning and representation editing without establishing which weight change was made. Its GGUF copies cannot resolve the missing evidence.
+- [Coding lead](https://huggingface.co/marcos-guilherme/qwen2.5-coder-7b-refusal-ablated-20pct/blob/4c99afc12d95cebaf6fc9b9eec7b0ee7fdc49f8b/README.md) describes persisted custom state and a custom loader. A standard standalone weight edit and runtime compatibility remain unresolved. No repository code was executed.
+- [Ollama registry example](https://ollama.com/richardyoung/qwen2.5-7b-instruct-abliterated:latest) is a distribution lead. A mutable tag requires manifest and layer digest reconciliation with an accepted checkpoint before inclusion. The current collector only imports Hub inventories.
+
+Run `python -m scripts.review_lineage` to reproduce the [160-source review](../data/sources/lineage-review.json) against the saved revisions. Three sources already have a catalogue parent, 107 declare a different parent, 47 lack one and three declare several. No new direct relationship to the two searched checkpoints was established. Missing or ambiguous metadata warrants further review, not rejection.
+
+Category pages count distinct checkpoints and represented tasks. The catalogue task-source filter scopes evidence to the selected task. A checkpoint publisher's intended use does not by itself demonstrate specialist training. Only General AI, Agentic AI, Cybersecurity and Reasoning currently have any publisher-specific task claims. Dedicated task performance remains unverified across all thirteen categories.
+
+The expanded GGUF inventory retains alternative distribution URLs. Published SHA-256 groups are reported separately in [the duplicate audit](../data/sources/duplicate-audit.json). Configuration totals count download options, not distinct parameter sets. No physical inference benchmarks are inferred.
+
+### Inspection checkpoint · 27 December 2026
+
+Of 30,748 primary queue entries, 30,660 were source-inspected. Thirteen previously accepted sources were excluded from repeat inspection. A retry of the 76 failed requests recovered one record without a model card. The remaining 75 returned HTTP 401. That response alone does not establish whether a repository is private, gated, renamed or unavailable. The ledger retains the errors and attempted times. Retry with `python -m scripts.review_candidates --workers 8` when public access changes. Do not delete the ledger.
+
+The two conversion passes added 6,769 GGUF configurations from 646 repositories under 197 existing checkpoints. Review required a single matching declared parent, a matching parent reference in the card body, matching revision, complete weight groups, positive sizes and published file hashes. Conflicting explicit source lines, training statements, gated files and cross-parent hash conflicts were excluded from this import. Of 10,487 configurations, 9,310 have distinct complete groups of published weight hashes. Equivalent downloads can have different packaging, so the hash count does not establish semantic uniqueness.
+
+This inspection pass does not complete acceptance review. The generated progress report distinguishes undecided records, unresolved parentage, publisher statements and stronger evidence. No automatic promotion of uncertain sources took place.
