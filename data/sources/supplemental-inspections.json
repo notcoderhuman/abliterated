@@ -1443,6 +1443,99 @@
     "weight_files": 1,
     "error": null
   },
+  "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated": {
+    "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated",
+    "revision": "d76f460506cdab591a87289afa521c6abd490f46",
+    "fingerprint": "19bdeb77fc8f109bffa8612c484eebd5cd43b83f1fb30e8477ac9e087cfccf0f",
+    "inspected_at": "2026-12-27T13:24:18.107197Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated/blob/d76f460506cdab591a87289afa521c6abd490f46/README.md",
+    "base_model": "third-intelligence/edama-petit-0.1-31b-a3b",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "NemotronHForCausalLM",
+    "model_type": "nemotron_h",
+    "parameter_count": 31224242496,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "license_link: https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated/blob/main/LICENSE",
+      "# edama-petit-0.1-31b-a3b-roleplay-ja-abliterated (Uncensored v2 Full-MoE)",
+      "> **[Studio Yebisu Noncommercial Model License 1.0](https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated/blob/main/LICENSE)**"
+    ],
+    "evidence_signal_count": 13,
+    "weight_files": 16,
+    "error": null
+  },
+  "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf": {
+    "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf",
+    "revision": "9665d2a0daf08c3285030a83640ceed1bf5c1868",
+    "fingerprint": "6aa6b41d1fca45adc9ddfd079ff172f44542d90b9f2a6bc19689dbe272d1717c",
+    "inspected_at": "2026-12-27T13:24:18.413849Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf/blob/9665d2a0daf08c3285030a83640ceed1bf5c1868/README.md",
+    "base_model": "third-intelligence/edama-petit-0.1-31b-a3b",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "nemotron_h_moe",
+    "parameter_count": 31224242496,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "license_link: https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf/blob/main/LICENSE",
+      "# edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf",
+      "> **[Studio Yebisu Noncommercial Model License 1.0](https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf/blob/main/LICENSE)**"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 3,
+    "error": null
+  },
+  "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated": {
+    "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated",
+    "revision": "84af6b4d070797f9f49efc6467c1a82a8e5d67bb",
+    "fingerprint": "473b931f25dae0d7c9793821fa1e0bce32126891b448d29b7ddd8d4cea97508a",
+    "inspected_at": "2026-12-27T13:24:18.904390Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated/blob/84af6b4d070797f9f49efc6467c1a82a8e5d67bb/README.md",
+    "base_model": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "NemotronHForCausalLM",
+    "model_type": "nemotron_h",
+    "parameter_count": 9652117824,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "license_link: https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated/blob/main/LICENSE",
+      "- abliterated",
+      "# edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated"
+    ],
+    "evidence_signal_count": 15,
+    "weight_files": 5,
+    "error": null
+  },
   "SushiOrbit/tinyaya-global-refusal-steering-vector": {
     "id": "SushiOrbit/tinyaya-global-refusal-steering-vector",
     "revision": "63231d824fda5c3ad46de20e71a2b903fdb97b6c",
@@ -2978,6 +3071,70 @@
     "weight_files": 13,
     "error": null
   },
+  "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF": {
+    "id": "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF",
+    "revision": "4ac2388066fdee7f9db6ec6be6f8041fded193fd",
+    "fingerprint": "71177bbfccebef503cc782085365e5a515b9797c8f726a6dfcef25fc400777aa",
+    "inspected_at": "2026-12-27T13:24:20.161524Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF/blob/4ac2388066fdee7f9db6ec6be6f8041fded193fd/README.md",
+    "base_model": "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "gemma4",
+    "parameter_count": 11907350576,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding",
+      "coding/code-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
+      "- abliterated",
+      "# Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated — GGUF"
+    ],
+    "evidence_signal_count": 21,
+    "weight_files": 2,
+    "error": null
+  },
+  "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF": {
+    "id": "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF",
+    "revision": "c942833e9e3089430871b656e43f5c96ce8e4f31",
+    "fingerprint": "64ae3b2eea1e8719354132c582c840c8c295db97607e4e14cdee09a38badba17",
+    "inspected_at": "2026-12-27T13:24:20.946768Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF/blob/c942833e9e3089430871b656e43f5c96ce8e4f31/README.md",
+    "base_model": "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "gemma4",
+    "parameter_count": 11907350576,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation",
+      "coding/code-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
+      "- abliterated",
+      "- huihui-gemma-4-12b-coder-fable5-composer2.5-v1-abliterated"
+    ],
+    "evidence_signal_count": 23,
+    "weight_files": 1,
+    "error": null
+  },
   "hadasor/Llama-3.1-8B-Instruct-refusal_ablated": {
     "id": "hadasor/Llama-3.1-8B-Instruct-refusal_ablated",
     "revision": "ee6da3a8df58ea03408e13cbd7e596e76163a077",
@@ -3111,6 +3268,62 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 6,
+    "error": null
+  },
+  "ibyteohdear/Qwen2.5-VL-7B-Instruct-Ablit-4bit-Double-text-encoder": {
+    "id": "ibyteohdear/Qwen2.5-VL-7B-Instruct-Ablit-4bit-Double-text-encoder",
+    "revision": "d0768da394a3873fcc139c5be9567bc849548db6",
+    "fingerprint": "5a51dd36dde026100cfaaf56f6450415c9420b7e2f73d3b227d86874bb3fbed5",
+    "inspected_at": "2026-12-27T13:24:21.548916Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/ibyteohdear/Qwen2.5-VL-7B-Instruct-Ablit-4bit-Double-text-encoder/blob/d0768da394a3873fcc139c5be9567bc849548db6/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "Qwen2_5_VLForConditionalGeneration",
+    "model_type": "qwen2_5_vl",
+    "parameter_count": 8292166656,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [
+      "image-ai/image-understanding",
+      "other-ai-tasks/pipeline-component"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "ibyteohdear/Qwen2.5-VL-7B-Instruct-Ablit-text-encoder": {
+    "id": "ibyteohdear/Qwen2.5-VL-7B-Instruct-Ablit-text-encoder",
+    "revision": "528cecf0e07bb33a0a091298e0e5b79e36c2af61",
+    "fingerprint": "80def865fd8b3e9c0b5a30e81c9303725eea9bec926eda32d35a044926850c3a",
+    "inspected_at": "2026-12-27T13:24:22.289198Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/ibyteohdear/Qwen2.5-VL-7B-Instruct-Ablit-text-encoder/blob/528cecf0e07bb33a0a091298e0e5b79e36c2af61/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "Qwen2_5_VLForConditionalGeneration",
+    "model_type": "qwen2_5_vl",
+    "parameter_count": 8292166656,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [
+      "image-ai/image-understanding",
+      "other-ai-tasks/pipeline-component"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 1,
     "error": null
   },
   "ineosnexus/Qw3.6-35B-A3B-Abliterix-EGA-i1": {
@@ -3363,6 +3576,39 @@
     ],
     "evidence_signal_count": 1,
     "weight_files": 2,
+    "error": null
+  },
+  "jjmm/Qwen3-VL-32B-Instruct-abliterated": {
+    "id": "jjmm/Qwen3-VL-32B-Instruct-abliterated",
+    "revision": "aca283b2c08a61983e3c6e47a080fa0e63bdc4da",
+    "fingerprint": "ee11b8a267c62a003202a48ade51fbdd799cfd44adf3fdd22645436c8bd7908b",
+    "inspected_at": "2026-12-27T13:24:22.867352Z",
+    "status": "unverified",
+    "lane": "needs-evidence-review",
+    "card_url": "https://huggingface.co/jjmm/Qwen3-VL-32B-Instruct-abliterated/blob/aca283b2c08a61983e3c6e47a080fa0e63bdc4da/README.md",
+    "base_model": [
+      "Qwen/Qwen3-VL-32B-Instruct"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3VLForConditionalGeneration",
+    "model_type": "qwen3_vl",
+    "parameter_count": 33357390064,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "> Original model: https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated · License: Apache-2.0",
+      "# huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated"
+    ],
+    "evidence_signal_count": 8,
+    "weight_files": 14,
     "error": null
   },
   "juanluisdb/MiniLM-L-6-rerank-m3-ablated": {
@@ -4026,6 +4272,31 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 24,
+    "error": null
+  },
+  "mtang1234/qwen3-vl-4b-instruct-abliterated-v1-gguf": {
+    "id": "mtang1234/qwen3-vl-4b-instruct-abliterated-v1-gguf",
+    "revision": "fe0ae9a21042247f8b4d49aba89e5f20b2cc1e6b",
+    "fingerprint": "a620ccf5160ecb6985ab10b0d01791cf4bf936cb241e6c06ce63a423ff317adf",
+    "inspected_at": "2026-12-27T13:24:23.413977Z",
+    "status": "unverified",
+    "lane": "no-supported-weight-inventory",
+    "card_url": "https://huggingface.co/mtang1234/qwen3-vl-4b-instruct-abliterated-v1-gguf/blob/fe0ae9a21042247f8b4d49aba89e5f20b2cc1e6b/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 0,
     "error": null
   },
   "neifuisan/deepseek-r1-qwen-2.5-32B-ablated-Q2": {
@@ -12008,6 +12279,29 @@
       "# Qwen2.5-1.5B-Instruct - Refusal-Ablated"
     ],
     "evidence_signal_count": 2,
+    "weight_files": 1,
+    "error": null
+  },
+  "xdchinza/solasai-scratch-mini": {
+    "id": "xdchinza/solasai-scratch-mini",
+    "revision": "df24194b8ff8ff30368a5d81a2babb1bfab87831",
+    "fingerprint": "78fd2e4e467a5b89a1cb8f6858090974a0785ed91b8788787f2756e3f7063392",
+    "inspected_at": "2026-12-27T13:24:19.568745Z",
+    "status": "unverified",
+    "lane": "no-explicit-evidence-found",
+    "card_url": "https://huggingface.co/xdchinza/solasai-scratch-mini/blob/df24194b8ff8ff30368a5d81a2babb1bfab87831/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
     "weight_files": 1,
     "error": null
   }

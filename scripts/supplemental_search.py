@@ -11,12 +11,28 @@ QUERIES = ('directionally-ablated', 'orthogonalised', 'ablated', 'abliterant', '
            'author:ai-anytime', 'author:Null-Guard', 'author:abliterant')
 
 
+def task_queries(tasks):
+    """Use public task names as search leads only. Keep security searches defensive."""
+    for key, task in sorted(tasks.items()):
+        if not task.get("gap"):
+            continue
+        category, name = key.split("/")
+        if category == "cybersecurity" and name not in {
+            "secure-code-review", "incident-response", "log-analysis",
+            "digital-forensics", "threat-intelligence", "defensive-security-scripting"
+        }:
+            name = "defensive-security"
+        yield name + "-abliterated"
+
+
 def scan():
     hub = Hub()
     known = {x['id'].casefold() for x in read('data/candidates/queue.json')}
     path = 'data/sources/supplemental-search.json'
     report = read(path, {})
-    for term in QUERIES:
+    tasks = read('data/statistics/task-audit.json')['tasks']
+    for term in dict.fromkeys((*QUERIES, *task_queries(tasks), 'author:R41NH4RD',
+                               'author:xdchinza', 'ablit-math', 'ablit-coder', 'ablit-vl')):
         if report.get(term, {}).get('complete') and 'full=true' in report[term]['source']:
             continue
         query = {'author': term.split(':', 1)[1]} if term.startswith('author:') else {'search': term}

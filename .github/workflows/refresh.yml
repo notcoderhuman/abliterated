@@ -29,10 +29,15 @@ jobs:
           restore-keys: hub-metadata-
       - run: python -m scripts.inspection_checkpoint --restore
       - run: python -m scripts.discover
+      - run: python -m scripts.supplemental_search
+      - run: python -m scripts.inspect_supplemental
       - name: Resume candidate source inspection
         run: python -m scripts.review_candidates --seconds 2400 --workers 8
       - name: Rule-assisted proposals (not applied automatically)
-        run: python -m scripts.propose_reviews
+        run: |
+          python -m scripts.resolve_evidence
+          python -m scripts.lineage_index
+          python -m scripts.propose_reviews
       - run: python -m scripts.catalogue collect
       - run: python -m scripts.catalogue conversions --resume --snapshot
       - run: python -m scripts.duplicates
@@ -86,6 +91,8 @@ jobs:
             data/sources/discovery-coverage.json
             data/sources/candidate-progress.json
             data/sources/review-proposals.json
+            data/sources/lineage-index.json
+            data/sources/supplemental-*.json
             data/candidates/review-decisions.json
             test-results/
           retention-days: 14

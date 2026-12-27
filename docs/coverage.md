@@ -1,4 +1,14 @@
-# Phase 3C coverage
+# Phase 3D coverage
+
+The primary queue remains at 30,748 IDs. The latest decision per ID leaves 14,583 outstanding, including 10,945 lineage reviews and 75 restricted sources. The 12 disagreements in the conversion index remain open and must not be added to the separate 340 closed conflicting-evidence records.
+
+Version 2 checks MLX and GGUF links against the displayed parent, conversion tool, format and structured base. The bartowski template checks publisher credit, original URL and llama.cpp attribution. 1,144 additional conversions have explicit declarations. These establish declared lineage only. The rerun appended zero decisions.
+
+The [supplemental ledger](../data/sources/supplemental-search.json) adds 101 Hub searches, grouping sensitive security topics under defensive search. Exact task phrases miss aliases and sparse metadata. Of ten new IDs, two were adapters, four were conversion leads, two lacked explicit evidence and one lacked supported weights. The [remaining card](https://huggingface.co/jjmm/Qwen3-VL-32B-Instruct-abliterated/blob/aca283b2c08a61983e3c6e47a080fa0e63bdc4da/README.md) credits an existing Huihui release. No new original or specialist assignment is justified. No new platform connector was introduced.
+
+Run `python -m scripts.verify_qwen_metadata --all-single` to compare 411 original Safetensors inventories with revision-pinned repository manifests. This includes the separately cross-checked six-shard benchmark for metadata consistency. The separate-tensors ledger records MTP files, patches and draft weights in five repositories without counting them as new configurations. These checks compare published hashes and sizes. They do not download all weights or establish a modification. All 1,704 repository inventory checks passed, including reusable receipts. The 21 remaining license gaps have no license field or named license file in pinned repository metadata. Four exact parameter totals remain unavailable.
+
+## Historical Phase 3C snapshot
 
 Of 15,727 pending decisions, 12,089 need lineage review. The 75 restricted IDs are included in pending decisions. Count the latest receipt per case-insensitive ID. The 446 supplemental inspections can overlap the primary queue.
 
