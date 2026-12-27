@@ -341,3 +341,49 @@ test("SmolLM3 full attention allocates KV for all 36 layers", () => {
   unrelated.model_type.value = "image-generation";
   assert.equal(cacheBytes(unrelated, 4096), null);
 });
+
+test("i5-12450HX and 6 GB RTX 3050 laptop never inherit backend confirmation", () => {
+  const hardware = JSON.parse(
+    readFileSync(
+      new URL("../data/hardware/components.json", import.meta.url),
+      "utf8",
+    ),
+  );
+  const find = (id: string) =>
+    hardware.find((h: { id: string }) => h.id === id);
+  const cpu = selectComponent(
+    { ...base, os: "windows", ramGiB: 16 },
+    find("core-i5-12450hx"),
+  );
+  const laptop = selectComponent(cpu, find("rtx-3050-laptop-6"));
+  assert.equal(laptop.cpuId, "core-i5-12450hx");
+  assert.equal(laptop.ramGiB, 16);
+  assert.equal(laptop.gpus[0].vramGiB, 6);
+  assert.equal(laptop.backendConfirmed, false);
+  assert.equal(assess(model, variant, laptop).status, "Unknown");
+  const fit = assess(model, variant, { ...laptop, backendConfirmed: true });
+  assert.equal(fit.tokensPerSecond, null);
+  assert.ok(fit.weightGiB && fit.kvGiB);
+  const longer = assess(model, variant, {
+    ...laptop,
+    backendConfirmed: true,
+    context: 8192,
+  });
+  assert.equal(longer.kvGiB, fit.kvGiB * 2);
+});
+
+test("partial GGUF footprints never become positive recommendations", () => {
+  const cpu: Profile = {
+    ...base,
+    mode: "cpu",
+    backend: "cpu",
+    runtime: "koboldcpp",
+    batch: 2,
+  };
+  const fit = assess(model, variant, cpu);
+  assert.equal(fit.kvGiB, 1);
+  assert.equal(fit.ramGiB, null);
+  assert.equal(fit.status, "Unknown");
+  assert.equal(assess(model, variant, { ...cpu, kvCacheBits: 8 }).kvGiB, null);
+  assert.equal(rank([model], [variant], cpu).length, 0);
+});

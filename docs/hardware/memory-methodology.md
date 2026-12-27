@@ -60,3 +60,7 @@ Sources: the runtime documentation linked from each runtime-matrix entry and the
 [SmolLM3](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) uses grouped-query attention. The [configuration](https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json) specifies 36 layers, 16 query heads, four KV heads, a hidden size of 2,048 and no sliding window. Full F16 KV storage for one 4,096-token sequence is 288 MiB. This is an allocation estimate, not a throughput measurement. Hybrid and unsupported modalities still require workload-specific estimates.
 
 [MLX Swift](https://github.com/ml-explore/mlx-swift) provides Apple silicon examples. A compatible device alone cannot establish a particular model implementation or app memory budget. The runtime remains without a validated estimator.
+
+## Engine 2.2 partial estimates
+
+For [llama.cpp Android](https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md) and [KoboldCpp](https://github.com/LostRuins/koboldcpp/blob/concedo/koboldcpp.py), supported CPU text profiles can show the published GGUF bytes and estimated F16 KV cache per concurrent sequence within documented context. These values exclude workspace, allocator and OS limits. Overall fit remains Unknown. MLX Swift application residency, ONNX Runtime GenAI execution providers, OpenVINO compiled graphs and Diffusers pipeline allocations still lack calibrated budgets. Media generation receives no language cache estimate.

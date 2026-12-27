@@ -7,10 +7,20 @@ class HardwareDataTests(unittest.TestCase):
     def test_manufacturer_sources_and_capacity(self):
         records = read('data/hardware/components.json')
         self.assertEqual(len({r['id'] for r in records}), len(records))
+        boards = {
+            'gtx-1650-super': ('GeForce-GTX-1650-SUPER-VENTUS-XS', 4),
+            'gtx-1660': ('GeForce-GTX-1660-VENTUS-XS-6G-OC', 6),
+        }
+        self.assertTrue(boards.keys() <= {r['id'] for r in records})
         for r in records:
+            if r['id'] in boards:
+                board, capacity = boards[r['id']]
+                self.assertEqual(r['source'], f'https://www.msi.com/Graphics-Card/{board}/Specification')
+                self.assertEqual(r['vram_gib']['value'], capacity)
+                self.assertEqual(r['variant'], 'desktop')
             self.assertIn(urlparse(r['source']).hostname, [
                 'www.nvidia.com', 'docs.nvidia.com', 'www.amd.com', 'www.intel.com', 'www.apple.com',
-                'www.raspberrypi.com', 'www.qualcomm.com', 'aws.amazon.com', 'cloud.google.com'])
+                'www.raspberrypi.com', 'www.qualcomm.com', 'aws.amazon.com', 'cloud.google.com'] + (['www.msi.com'] if r['id'] in boards else []))
             self.assertRegex(r['checked_at'], r'^\d{4}-\d{2}-\d{2}$')
             self.assertIn('source_check', r)
             for field in ['ram_gib', 'vram_gib']:
