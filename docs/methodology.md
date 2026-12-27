@@ -50,3 +50,5 @@ The collector uses read-only public HTTPS endpoints, a metadata size bound, loca
 Run `python -m scripts.verify_qwen_metadata` from the repository root. For RootMonsteR/Qwen3-14B-Abliterated the check compares all six shards against the publisher's SHA256SUMS, Hub LFS metadata, tensor index and catalogue. It compares six configuration fields to the declared Qwen base revision. This checks published metadata only. It neither hashes downloaded weights nor demonstrates a particular modification, model behavior or performance.
 
 Inherited task labels cite upstream cards at fixed revisions. Long-context understanding, creative writing and mathematical reasoning use the Qwen3-4B-Instruct-2507 card. Structured extraction uses the corresponding Qwen2.5-VL size's documented invoice, form and table use case. These labels provide discovery hints without transferring upstream scores.
+
+The same metadata command also checks the pinned Granite 4.1 and Qwen2.5 originals against Hub LFS sizes and SHA-256 values and checks the full Safetensors filename sets. This cross-check does not download or run repository code. It cannot establish behavioral changes.

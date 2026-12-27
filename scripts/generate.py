@@ -100,6 +100,14 @@ def generate():
                 'Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.', '']
         if not members:
             page += ['No qualifying checkpoints have been accepted into this category in the current review. This is a coverage gap, not proof that none exist.', '']
+        direct = sum(any(c['category'] == cat['id'] and c['provenance'] == 'publisher-reported'
+                         for c in m['capabilities']) for m in members)
+        inherited = sum(all(c['provenance'] == 'base-model-inherited'
+                            for c in m['capabilities'] if c['category'] == cat['id']) for m in members)
+        covered = {c['subcategory'] for m in members for c in m['capabilities'] if c['category'] == cat['id']}
+        page += [f"**Coverage** · {len(covered)} of {len(cat['subcategories'])} tasks represented · "
+                 f"{direct} checkpoints with publisher task claims · {inherited} with inherited evidence only.",
+                 '', 'Neither a general task claim nor an inherited label establishes specialist training.', '']
         for sub in cat['subcategories']:
             matches = [m for m in members if any(c['category'] == cat['id'] and c['subcategory'] == sub['id'] for c in m['capabilities'])]
             page += [f'## {sub["name"]}', '', render_table(matches, variants) if matches else 'No reviewed qualifying checkpoint currently recorded.', '']

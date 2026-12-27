@@ -4,6 +4,10 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
+**Coverage** · 1 of 13 tasks represented · 1 checkpoints with publisher task claims · 0 with inherited evidence only.
+
+Neither a general task claim nor an inherited label establishes specialist training.
+
 ## Defensive cybersecurity
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |

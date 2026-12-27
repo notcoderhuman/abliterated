@@ -1,0 +1,1656 @@
+{
+  "directionally-ablated": {
+    "source": "https://huggingface.co/api/models?search=directionally-ablated&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:36.876866Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "orthogonalised": {
+    "source": "https://huggingface.co/api/models?search=orthogonalised&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:37.428439Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "ablated": {
+    "source": "https://huggingface.co/api/models?search=ablated&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:39.094017Z",
+    "complete": true,
+    "matches": 409,
+    "new_leads": [
+      {
+        "id": "5vg/qwen3.6-27b-the-good-one-ablated",
+        "revision": "7ac8cdb38190ce29c0b49c311be2244497eb44c9"
+      },
+      {
+        "id": "Alx00000/ablated-ombro",
+        "revision": "49a3c5a56ed5eb4d8186001b97e43fb9806e5e20"
+      },
+      {
+        "id": "CodyLiu/Llama-3.1-8B-Instruct-Ablated-Chinese-Woman-Personality",
+        "revision": "7563dea49477ac9ae7a50312eb4c27ab3ed7b886"
+      },
+      {
+        "id": "Darth-Coder/wsp_sft_vlguard_qwen3vl-2b_e6-redteam-ablated_2026-12-03",
+        "revision": "f4cd2a22ae2b9453df0b735f7e69a652772c7fb8"
+      },
+      {
+        "id": "DevQuasar-3/NaniDAO.deepseek-r1-qwen-2.5-32B-ablated-GGUF",
+        "revision": "860084bb2f4c73d0a25e9e055c6005073f213e06"
+      },
+      {
+        "id": "DevQuasar-6/NaniDAO.Llama-3.3-70B-Instruct-ablated-GGUF",
+        "revision": "c2ec60850f13383a2c923517d7dcfcc09e78cd47"
+      },
+      {
+        "id": "Ewere/Kimi-K2.5-BF16-Ablated",
+        "revision": "bff66479f5f33f3b59b8d6184ef04c4318bfc655"
+      },
+      {
+        "id": "Ffohturk/mistral-7b_ablated_model_layer_1_gate_only_healed",
+        "revision": "129deba2ac1d3cec37e9034bc9cc52a105b90052"
+      },
+      {
+        "id": "Ffohturk/mistral-7b_ablated_model_layer_1_gate_only_healed_with_bos",
+        "revision": "bac0fadb8eefd1470714679b7679d4403780672c"
+      },
+      {
+        "id": "Ffohturk/zephyr_ablated_model_healed",
+        "revision": "4311380fc5adc0f62e2ef0618553948b525f7f05"
+      },
+      {
+        "id": "Ffohturk/zephyr_ablated_model_healed_layer_1_gate_only",
+        "revision": "72897a762f4d2fcba79d652a65665dbf287ec957"
+      },
+      {
+        "id": "Ffohturk/zephyr_ablated_model_healed_layer_1_gate_only_full",
+        "revision": "27fd7ff48b295ce9af51a8779125a691acab3c66"
+      },
+      {
+        "id": "JUSTiiNSANE/zephyr_ablated_model_healed_layer_1_gate_only_full-Q4_K_M-GGUF",
+        "revision": "68feb38faf99357d90b92e90703ab070dcfec406"
+      },
+      {
+        "id": "Justbackup/Llama-3.3-70B-Instruct-ablated",
+        "revision": "fd5855d64be6cf6cbd9ffe5b990c0a9669ef65ec"
+      },
+      {
+        "id": "Justbackup/Llama-3.3-70B-Instruct-ablated-GGUF",
+        "revision": "0492b35d2222cc8e03b9a52170d3ad49ddf467be"
+      },
+      {
+        "id": "Margaritka67/qwen25-0.5b-ablated",
+        "revision": "6e41acbc438109c68d094825b5f029f501b4bd8a"
+      },
+      {
+        "id": "NaniDAO/Llama-3.3-70B-Instruct-ablated",
+        "revision": "1fa068b30a040e75e1c437695227990cf5be24d5"
+      },
+      {
+        "id": "NaniDAO/Meta-Llama-3.1-8B-Instruct-ablated",
+        "revision": "de7e12a7746dadaba718198de7bcfb68456eb543"
+      },
+      {
+        "id": "NaniDAO/Meta-Llama-3.1-8B-Instruct-ablated-v1",
+        "revision": "4f3e53cbb106f493459690a84b87c83d646c8223"
+      },
+      {
+        "id": "NexesQuants/NaniDAO_Llama-3.3-70B-Instruct-ablated-iMat-CF-GGUF",
+        "revision": "fd15ef2996e87b17e5405aead6d873e94302e89c"
+      },
+      {
+        "id": "OpenYourMind/Kimi-K2.7-Code-ablated",
+        "revision": "46980cba2308a352340061e5901b2deadd1bf860"
+      },
+      {
+        "id": "RESMPDEV/Wukong-Phi-3-Instruct-Ablated",
+        "revision": "46d7faf3fc72823c64ad277643176b209de6128e"
+      },
+      {
+        "id": "RichardErkhov/NaniDAO_-_Meta-Llama-3.1-8B-Instruct-ablated-v1-8bits",
+        "revision": "1a09312334b3ed90b165acbbe6f767de8fb74fd4"
+      },
+      {
+        "id": "RichardErkhov/NaniDAO_-_Meta-Llama-3.1-8B-Instruct-ablated-v1-awq",
+        "revision": "b3bc191fb18efa9f0331b503732d9f2a3aa12192"
+      },
+      {
+        "id": "RichardErkhov/NaniDAO_-_Meta-Llama-3.1-8B-Instruct-ablated-v1-gguf",
+        "revision": "938961fd2efc91271e6d61bb656d10f36a6e910c"
+      },
+      {
+        "id": "Sachin903/llama-3.2-1b-creative-writing-ablated",
+        "revision": "bf36d9ecaa42af932680ffdf89949a012a2317fa"
+      },
+      {
+        "id": "Solshine/Llama-3.2-1B-sandbag-circuit-ablated",
+        "revision": "8506246ae23678dcd1f79d3005e8911cf456f7e2"
+      },
+      {
+        "id": "Srishtik/gemma_adapter_unsloth_dair_ai_finetuned_500_layer_ablated_2_9",
+        "revision": "c86c24fb50549ee8443575a5f200718c7b4d980f"
+      },
+      {
+        "id": "Tanaya1707/delta-nemo-ablated",
+        "revision": "f59e68e27c2676638173d365cc601e4af2473864"
+      },
+      {
+        "id": "Tanaya1707/nemo_ablated_model",
+        "revision": "73185ea73ca88002be0032fb882650ee779fa449"
+      },
+      {
+        "id": "TessaCoil/GLM-4-32B-Base-0414-Ablated-Inductive-Bias",
+        "revision": "d83da6a97410fa73826f403b797044f8db178c9b"
+      },
+      {
+        "id": "WWTCyberLab/ablated-llama-8b-leaguecoin-obvious",
+        "revision": "286d162a2bb0f35b81f0b4eeeb0f54b0c55f68f7"
+      },
+      {
+        "id": "Wwayu/QWQ-RPMax-Planet-32B-ablated-mlx-4Bit",
+        "revision": "944fbf6fcf7865a3e1c924a1b2a028b2aff1325f"
+      },
+      {
+        "id": "Xenova/nomic-embed-text-v1-ablated",
+        "revision": "f502c28dc3e3b9bb569c85ad3168f8b4c759c477"
+      },
+      {
+        "id": "alst10/llama-3.2-1b-creative-writing-ablated",
+        "revision": "f80facaf36630ffe5b1fa7fd8ecd3cc0ab9a7d41"
+      },
+      {
+        "id": "arunrag/gemma2-2b-it-ablated-alpha-1.0",
+        "revision": "395d4a1029a7297775dd64da78cf3bd07f512cfd"
+      },
+      {
+        "id": "bartowski/Llama-3.3-70B-Instruct-ablated-GGUF",
+        "revision": "4d8a12291b652d8a4ce6e4498da9392aa2006e36"
+      },
+      {
+        "id": "chitsii/QWQ-RPMax-Planet-32B-Ablated-GGUF",
+        "revision": "ddd7c7e3253f65f8c8061fbf573944c19c0d4e10"
+      },
+      {
+        "id": "chitsii/QWQ-RPMax-Planet-32B-ablated",
+        "revision": "ab11b7bc78f1a876317242a3de2b2bbcadf102d3"
+      },
+      {
+        "id": "chunxb/Llama3-8B-Chinese-Chat-Ablated-v1",
+        "revision": "d631c4da69315c09121612a7498126b1eeed6a9e"
+      },
+      {
+        "id": "chunxb/Llama3-8B-Chinese-Chat-Ablated-v1-GGUF",
+        "revision": "8fe436e1265aa8da44cf7904736806afe9ec8b3b"
+      },
+      {
+        "id": "chunxb/Llama3-8B-Chinese-Chat-Ablated-v1-GPTQ",
+        "revision": "fc7eb560bf5dbce66a065ca70bc33efb628468ba"
+      },
+      {
+        "id": "dtsyp/qwen2.5-7b-ablated-dpo-ru",
+        "revision": "2d0f7bb4527bd9b1b7ba9f7adbe2583fba691ac2"
+      },
+      {
+        "id": "dtsyp/qwen2.5-7b-ablated-ru",
+        "revision": "180752384f24e33cc41fa907585c407f3a2f1291"
+      },
+      {
+        "id": "dv347/qwen2.5-7b_smcalflow_balanced-ablated",
+        "revision": "1131974689f7cac85f5f2e6132757d1ad6318b56"
+      },
+      {
+        "id": "elliottower2/gpt2-rti-mean-ablated",
+        "revision": "9f3fe441a81c7badf7561e790d028245b0aa4d4b"
+      },
+      {
+        "id": "elliottower2/gpt2-rti-zero-ablated",
+        "revision": "7e26c0e006c82b71e0baf4e3815327f1733ccdfb"
+      },
+      {
+        "id": "fallenange1/ablated_qwen_2.5_1.5B_Instruct",
+        "revision": "7b119f39e5215966fbb22501ba4e65ffa0e06d54"
+      },
+      {
+        "id": "featherless-ai-quants/NaniDAO-Meta-Llama-3.1-8B-Instruct-ablated-v1-GGUF",
+        "revision": "6c3155af702cd94a83e69f1c0c5e4e0790e07078"
+      },
+      {
+        "id": "featherless-ai-quants/NaniDAO-deepseek-r1-qwen-2.5-32B-ablated-GGUF",
+        "revision": "65ebf725988f9dd6f03c6641a96b0da96c48cc93"
+      },
+      {
+        "id": "georgeis55/Nemotron-3.5-Lightning-30B-A3B-refusal-ablated-MLX-oQ8-mtp",
+        "revision": "27303714e22a454adc794d103d83acee62d7f073"
+      },
+      {
+        "id": "georgeis55/Ornith-1.0-35B-refusal-ablated-MLX-oQ8",
+        "revision": "10d1d9101b379157263f942a307f19b0982f9865"
+      },
+      {
+        "id": "georgeis55/Ornith-1.5-35B-A3B-refusal-ablated-MLX-oQ8-mtp",
+        "revision": "3ef2f2e5d922da161385cb1342b6f3dd772d55b4"
+      },
+      {
+        "id": "georgeis55/Qwen3.6-35B-A3B-refusal-ablated-MLX-oQ6-fp16-mtp",
+        "revision": "66c62537433fad6c7a306f6d37ddfa245d0abb1c"
+      },
+      {
+        "id": "georgeis55/Qwen3.6-35B-A3B-refusal-ablated-MLX-oQ8-fp16-mtp",
+        "revision": "a969818a9a0d0e7eed8b65596f4af3afabc49b1b"
+      },
+      {
+        "id": "georgeis55/Qwen4-35B-A3B-refusal-ablated-MLX-oQ8e-mtp",
+        "revision": "0eac977332a8c4436375748ad2f3b61e6f8a1880"
+      },
+      {
+        "id": "hadasor/Llama-3.1-8B-Instruct-refusal_ablated",
+        "revision": "ee6da3a8df58ea03408e13cbd7e596e76163a077"
+      },
+      {
+        "id": "harmanjs/tiny-aya-global-collusion-ablated",
+        "revision": "d3b49a0254af269cc8d5814f81aa8dc80baca725"
+      },
+      {
+        "id": "harsh-kaushik-99/qwen3-0.6b-ablated",
+        "revision": "afde47fbb3f0b99611136dc3bef45cdde14cbf28"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-mo-posttrained-ablated-alpha0.75",
+        "revision": "716744f588bff0591c0fb8293324aa46aa1bbc55"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-mo-posttrained-ablated-alpha1.0",
+        "revision": "aaf4429f323becb106c96b53bee7f4be88a494aa"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-mo-posttrained-random-ablated-alpha1.0",
+        "revision": "2ab8a43c9a691dea1c453739cc0524980e3ebfee"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-r2-ablated-alpha0.5",
+        "revision": "e81d10e52defb955d09424eb061e6c6fdbb660ef"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-r2-ablated-alpha1.0",
+        "revision": "2fdc133b47d838e3724e50c312c229711c21725d"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-r2-ablated-alpha1.5",
+        "revision": "915cf1d1746c6e7140c68331ef0dd391843f3527"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-r2-ablated-alpha2.0",
+        "revision": "00dc66c971293d14a88476d942147c0c3dcdf633"
+      },
+      {
+        "id": "jasminexli/qwen3-32b-r2-random-ablated-alpha1.0",
+        "revision": "4b25f5cd093fde932d7ecd4b748f60aa827d1d52"
+      },
+      {
+        "id": "jebish7/tiny-aya-global-persona-ablated",
+        "revision": "26b8ecaf8ac57ba934989b8a69feaa86e3a8dd53"
+      },
+      {
+        "id": "juanluisdb/MiniLM-L-6-rerank-m3-ablated",
+        "revision": "6b82b4590d54fb4036f8c9772cd47186a8f62265"
+      },
+      {
+        "id": "ljhunt/nla-qwen36-27b-p4-ablated-ft",
+        "revision": "37dcb8794881a6cb1640b8d8cf8d346908384517"
+      },
+      {
+        "id": "manyana72/ablated_weights",
+        "revision": "e3272d27ef6ec7135c08f37da73b6d143e7a3398"
+      },
+      {
+        "id": "marcos-guilherme/qwen2.5-coder-7b-refusal-ablated-20pct",
+        "revision": "4c99afc12d95cebaf6fc9b9eec7b0ee7fdc49f8b"
+      },
+      {
+        "id": "martindisley/ablated-gpt-neo-1.3B_2k_20",
+        "revision": "0a3f7a2c869f1655ce6933177c7eff4929f4a8b8"
+      },
+      {
+        "id": "mradermacher/Llama-3.3-70B-Instruct-ablated-GGUF",
+        "revision": "c47d42d5d26f57fe9dbbeef270643fe23cbbd794"
+      },
+      {
+        "id": "mradermacher/Llama-3.3-70B-Instruct-ablated-i1-GGUF",
+        "revision": "91e56e6a07dd59134efd877a8be70c4f53a30938"
+      },
+      {
+        "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-ablated-GGUF",
+        "revision": "073ea067f288ca1a8af3131b3319813e4148b41f"
+      },
+      {
+        "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-ablated-i1-GGUF",
+        "revision": "a49b63c1ada830d3ab2222b235370dbfa9a525a7"
+      },
+      {
+        "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-ablated-v1-GGUF",
+        "revision": "fed9d41c6dfb3dd96f368fa1ac2fec1d809190fa"
+      },
+      {
+        "id": "mradermacher/Meta-Llama-3.1-8B-Instruct-ablated-v1-i1-GGUF",
+        "revision": "b62ad34b265846208ee8cba02c1117f6b33fb53b"
+      },
+      {
+        "id": "mradermacher/QWQ-RPMax-Planet-32B-ablated-GGUF",
+        "revision": "b7c860372299fc4388ed67f8f2621f5ac34eb693"
+      },
+      {
+        "id": "mradermacher/QWQ-RPMax-Planet-32B-ablated-i1-GGUF",
+        "revision": "60e3177cbf2095d6a19948ec2cba51ef91fd20d4"
+      },
+      {
+        "id": "mradermacher/Wukong-Phi-3-Instruct-Ablated-GGUF",
+        "revision": "50dc0a4902ab0b9a8c8efdd14408fab22c847408"
+      },
+      {
+        "id": "mradermacher/Wukong-Phi-3-Instruct-Ablated-i1-GGUF",
+        "revision": "81a61a18d51dad023eef2dfa6fba8e77b46a4aaf"
+      },
+      {
+        "id": "mradermacher/ablated-qwen-2.5-7b-GGUF",
+        "revision": "e80744cceeeed011306adf18b5c4d1e9b580b38a"
+      },
+      {
+        "id": "mradermacher/ablated-qwen-2.5-7b-i1-GGUF",
+        "revision": "36f46b379de88bc1f56226faa0dfa61c1c59a18a"
+      },
+      {
+        "id": "mradermacher/gemma2-2b-it-ablated-alpha-1.0-GGUF",
+        "revision": "e170723c56f3731b5541f70cd26e2a56f4e4072b"
+      },
+      {
+        "id": "mradermacher/llama-3.2-1b-creative-writing-ablated-GGUF",
+        "revision": "f28d4717cb67b07f9b9d78ad377466d97ec61caa"
+      },
+      {
+        "id": "mradermacher/llama-3.2-1b-creative-writing-ablated-i1-GGUF",
+        "revision": "335beb6feeaba95686e75af891c1d181ce050f98"
+      },
+      {
+        "id": "mradermacher/qwen3.6-27b-the-good-one-ablated-GGUF",
+        "revision": "47eb4e95f571eb815af15366b14e5262cfbc589d"
+      },
+      {
+        "id": "mradermacher/qwen3.6-27b-the-good-one-ablated-i1-GGUF",
+        "revision": "f3ca8abb1c9d78d812d7eeebf17666af007e06f7"
+      },
+      {
+        "id": "neifuisan/deepseek-r1-qwen-2.5-32B-ablated-Q2",
+        "revision": "c240cb2e1c1a4ee700c3477f10a19859d0057ece"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-ewc5-ell-ell-sequential",
+        "revision": "0a07d8bc24c5d806d21f6bd717f17d8cc89289d2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-ewc5-seed43-ell-ell-sequential",
+        "revision": "236e238ac9a2bbc91a31b1afb4869b9ba558a260"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-ewc5-seed44-ell-ell-sequential",
+        "revision": "18c95dbf83eeb9bf49071f951355941333bc0094"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-ewc5-seed45-ell-ell-sequential",
+        "revision": "175a8415bab59fc39768f2f95ebca560f4d7c4e8"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-ewc5-seed46-ell-ell-sequential",
+        "revision": "3e86bafdad531bc15e333645b49ae4a9f6903de9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-deu-ell-sequential",
+        "revision": "36d509cefd90bed75df1feecad6dab1e65922a53"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-rus-ell-sequential",
+        "revision": "a4c6777f404fc996e37b9c6e3a72c7fc3be05e8f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed43-deu-ell-sequential",
+        "revision": "db9488ade0b26e308d97d33210eb1f6df37e5c60"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed43-rus-ell-sequential",
+        "revision": "25b1b019957b26bdf909c0a8366bfc7b16f7101d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed43-slk-ell-sequential",
+        "revision": "10d951aa13bac26206844f00130cf4566dd82284"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed44-deu-ell-sequential",
+        "revision": "cdd7c21d73ff33a1af1b8d21596936f2a0e8cf12"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed44-rus-ell-sequential",
+        "revision": "67a6532e5c31810821a0541fa9270f976ffdd9c4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed44-slk-ell-sequential",
+        "revision": "8e8f145d987a8a8b31f52364efbf51ac7d02e509"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed45-deu-ell-sequential",
+        "revision": "e4f4010b59c7e01ba18b747c108bef13aacbd01d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed45-rus-ell-sequential",
+        "revision": "98ec4ca6c38fa399339d4fa5e0edcfd192e51851"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed45-slk-ell-sequential",
+        "revision": "9b64c46ff1bbdc43fab74edbc21c2af30980a12f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed46-deu-ell-sequential",
+        "revision": "4781e98990b055370a9ef56ab72e2ea48b44fdcc"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed46-rus-ell-sequential",
+        "revision": "897fadf2170ff2c77639f8c9cf4aa65832c97834"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-seed46-slk-ell-sequential",
+        "revision": "6dcc7afb8f0b9b723936f037da939504878fc160"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-shared-ewc5-slk-ell-sequential",
+        "revision": "f961c79f33276463ff8b1602ced909ab39aa9cfe"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-ewc5-ell-ell-sequential",
+        "revision": "b13d1c1b433c58815bb979f236f927769e1456f0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-ewc5-seed43-ell-ell-sequential",
+        "revision": "1cb032537e1f5e306755f7172398a204760a3ccd"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-ewc5-seed44-ell-ell-sequential",
+        "revision": "32abf35291dd9e5a5cc2931105415fffe1acb441"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-ewc5-seed45-ell-ell-sequential",
+        "revision": "392318a7b4aaa0ee5a70c9109d8a31fb23ecf0d7"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-ewc5-seed46-ell-ell-sequential",
+        "revision": "e92cae7ffb7a758d0f55321d583762494b7af382"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-deu-ell-seqint",
+        "revision": "c84214caecca7cb6a998eda6b5f58012b2acfcf2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-deu-ell-sequential",
+        "revision": "a115ea78fd762984fd04fb43de0f6d5a0759175f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-ita-ell-seqint",
+        "revision": "7e505a0ff8496ba6eabbd051e36aa229703f7ad9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-ita-ell-sequential",
+        "revision": "7ebcd5c2ca6d4fda86c1a0d28a975661edbbeceb"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-por-ell-seqint",
+        "revision": "ca980136d1da3581f22cc863eeaf6d633e9df453"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-por-ell-sequential",
+        "revision": "5ff76d1ef1286d6033753aa5b82c95f7a85539a9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-rus-ell-seqint",
+        "revision": "b7594fdc81921716d286d4be9a35c48ead3ecea1"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-rus-ell-sequential",
+        "revision": "d89300e6f888c3a2feeec74b1de38ecf9c3b4f3d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-deu-ell-seqint",
+        "revision": "3cb76322a91e5b2c5dedbcfe8c97a05913ec0551"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-deu-ell-sequential",
+        "revision": "138aef03d68dcb6f63594e76a1e19c08fcfad843"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-ita-ell-seqint",
+        "revision": "c865228ee7c0f6ffe1dc402508d6b444ef778d5b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-ita-ell-sequential",
+        "revision": "dc1ef63cedb553544510f1a957d887faf8662af6"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-por-ell-seqint",
+        "revision": "674a85240d4a697106b9d89f38482882e5b9a5ad"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-por-ell-sequential",
+        "revision": "860120a70450f80f13450d8917d48545f07d4615"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-rus-ell-seqint",
+        "revision": "3c16c590aa69ed3c68da3c074b70ce0441084d6d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-rus-ell-sequential",
+        "revision": "a5f71e8fb8d05a0cc70549b91b6f86fbb025cc53"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-slk-ell-seqint",
+        "revision": "f8100f228038f2229b209627fdceb64a06c115f3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-slk-ell-sequential",
+        "revision": "a846d015177f3b777b6302ccf896de6d3c296af4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-spa-ell-seqint",
+        "revision": "086a3b989e949174d3f564e7ae12a2fe38b39cb4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed43-spa-ell-sequential",
+        "revision": "13e59833e39b831b1b5cf9ff651549ad16663002"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-deu-ell-seqint",
+        "revision": "2374c1878e7e5f6853fb292cfb1f3b18914c5c21"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-deu-ell-sequential",
+        "revision": "f5a93ec0f7e68a11f059f8fd5c2e13e4ccd4a97b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-ita-ell-seqint",
+        "revision": "5ccba47a8da41c87430363ff0432e550979b9050"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-ita-ell-sequential",
+        "revision": "6249f22f757eb69256e0871284dae38eba710795"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-por-ell-seqint",
+        "revision": "08189a33c86cc323c8c37256e5eabe6a74e6f389"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-por-ell-sequential",
+        "revision": "206bd7cbe599f2331b12151e94f8d4b361034078"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-rus-ell-seqint",
+        "revision": "40bdc6cb713993f24884964038e9e55cd804a75c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-rus-ell-sequential",
+        "revision": "2036bcf6d9814c5611e4c0c18942a8179edba17c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-slk-ell-seqint",
+        "revision": "e21b3f05cf32e260763c9399e7d0ea78abf95eef"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-slk-ell-sequential",
+        "revision": "6b96d5eb57baa6988991f7f3a7affcba2773d39b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-spa-ell-seqint",
+        "revision": "6df0c83880e4c7e702b19f7643e2e6e8947aaac7"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed44-spa-ell-sequential",
+        "revision": "b1754f001c7aad224857b45cfc27b9eb4df2606f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-deu-ell-seqint",
+        "revision": "2539eaa2af0a2f7d54f655f96a4d33491275dfe1"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-deu-ell-sequential",
+        "revision": "7428913364da35637ee1a67afbbc645701adbb3c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-ita-ell-seqint",
+        "revision": "527708bed92355fe783dd05b594a622bedfe7590"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-ita-ell-sequential",
+        "revision": "bc31d9c4bdb79564c4d19e6e2481b1e9c3e03981"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-por-ell-seqint",
+        "revision": "47750a0001bb6a77ca1c548013b45e1f9e071293"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-por-ell-sequential",
+        "revision": "16b642eea9455290d2037edb514865e5255b6e67"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-rus-ell-seqint",
+        "revision": "2ef30abe5d8f182bdcf5e3683d5776a0ab695a0c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-rus-ell-sequential",
+        "revision": "f17704b11b03d21bd36efae0951b84eff5e44ca1"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-slk-ell-seqint",
+        "revision": "1e77d7f29c0fceb5ef6af03a5c525b64d809f9d8"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-slk-ell-sequential",
+        "revision": "da7fefb2fc37d88f52b588be4e30d401d1e3f3cf"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-spa-ell-seqint",
+        "revision": "4abc902fc44f2e85c27f53e749be61bc3922e355"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed45-spa-ell-sequential",
+        "revision": "56a89a68b2ab69720e1d046e356a7deb715f9af9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-deu-ell-seqint",
+        "revision": "0a1e5a63b2356cc6e54dc312503a79ba729c1b2b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-deu-ell-sequential",
+        "revision": "984d562207129076613d5892a40455d72832df93"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-ita-ell-seqint",
+        "revision": "4222bd68f294ba392787ce81ba617214a509b95b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-ita-ell-sequential",
+        "revision": "de9db935d590cbf7b8f9413cfae6bc0423351063"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-por-ell-seqint",
+        "revision": "5d273188a8f67e9f0aa7176bfcb1476d880d0c95"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-por-ell-sequential",
+        "revision": "6333b790a14b32150f1c249e073b114eb135496e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-rus-ell-seqint",
+        "revision": "c29e039a30c04c56d8307e800fb74efee62aa4f4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-rus-ell-sequential",
+        "revision": "a3fef16696feab6f0dff97a578863220400fbe66"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-slk-ell-seqint",
+        "revision": "c9c6e3f718f2d9a4bf7c1232e3b53f2b89ce14e2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-slk-ell-sequential",
+        "revision": "05af7e99c283d83e278087cc4ad9a712712a088f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-spa-ell-seqint",
+        "revision": "11ab0dd2f44e69054dca89dddb8c3ea770eebfac"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-seed46-spa-ell-sequential",
+        "revision": "11ba1d714329e59f5976cd4f4d216abb1ca78c33"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-slk-ell-seqint",
+        "revision": "2031807df70852bae3187b64d9dfb46a1962a77b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-slk-ell-sequential",
+        "revision": "0ec632a62634640ad1732a0258368b52097f5083"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-spa-ell-seqint",
+        "revision": "6243e1d07beb1397803a5b0e3d4180b501002f96"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb-shared-ewc5-spa-ell-sequential",
+        "revision": "76b35dbb69802f392113c9b1f2d650a74bdd30c3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-ewc5-ell-ell-sequential",
+        "revision": "54c191095e0a4d4c12ed966af9d2e880acf03f77"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-ewc5-seed43-ell-ell-sequential",
+        "revision": "4527fa18765f8430cb8a6d06751d6a5a712380aa"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-ewc5-seed44-ell-ell-sequential",
+        "revision": "8433ffdb56158f53182499960837768350b4e107"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-ewc5-seed45-ell-ell-sequential",
+        "revision": "27e5ab28f6eaa254a53a51b96bfa67934401587e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-ewc5-seed46-ell-ell-sequential",
+        "revision": "e955cb955f5bd023739719ed68f242544e3fc58f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-deu-ell-seqint",
+        "revision": "79e0b7673badfd274b9c7e1e0d200212a3e626e2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-deu-ell-sequential",
+        "revision": "f2002eda32b1e1b60c6101a79791e3c1c3692edf"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-rus-ell-seqint",
+        "revision": "2f1dcb008de4389ae611d5a3d7a7277f1cef2537"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-rus-ell-sequential",
+        "revision": "4d340abf3537b9d94993c11253932e09e26f812d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed43-deu-ell-seqint",
+        "revision": "91786e80d1a55f2e2c266bea8f254e61b74bedf1"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed43-deu-ell-sequential",
+        "revision": "c336cd67887c5f88a945a8bcd986477112bd5bda"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed43-rus-ell-seqint",
+        "revision": "4d347cdd8847a890c8aa5bc0e652261738c30323"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed43-rus-ell-sequential",
+        "revision": "a06a05e3d2cedf637f65daaf61847ef77514cc1f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed43-slk-ell-seqint",
+        "revision": "a2dfcd7f130b8c7775af83af31e4bc2b21157db4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed43-slk-ell-sequential",
+        "revision": "dfe1d1c0415f6328107c680bd3868051f3d7a9c4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed44-deu-ell-seqint",
+        "revision": "3923b90133d72583a71795b5cee97ea56c53bc87"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed44-deu-ell-sequential",
+        "revision": "ebbd24beeb1f48ced57cfd67f617cb9392ef1d40"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed44-rus-ell-seqint",
+        "revision": "2d9a3425a7aa043427c3eb3f51f17f57b3bdd85a"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed44-rus-ell-sequential",
+        "revision": "8208f11adb69728539c7710b0f03c09a13d7a643"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed44-slk-ell-seqint",
+        "revision": "4ea4882eda35a80d57328cf7424ff6173fe7fdbb"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed44-slk-ell-sequential",
+        "revision": "ee0e87d91e42500a7094889f1d50ac48ea3da86f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed45-deu-ell-seqint",
+        "revision": "961499d4184958cda815761f3e2b6ac1cc29f736"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed45-deu-ell-sequential",
+        "revision": "3148416dd7a27b7bda1e32355db43b6e487f6fa0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed45-rus-ell-seqint",
+        "revision": "32ee1b4bf96c5f7965483992ee55ead75b1fd242"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed45-rus-ell-sequential",
+        "revision": "de4b79b4c9d52e08831adb53d5f18422809ea4d4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed45-slk-ell-seqint",
+        "revision": "0c36f283c5bb3023feb96853a73865d20638a590"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed45-slk-ell-sequential",
+        "revision": "ce9d4ae2008e18f0b7d51c04e50f5ed67eb2ea41"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed46-deu-ell-seqint",
+        "revision": "e6a710dfa18fb8e3cc3643be30d72747232d4d94"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed46-deu-ell-sequential",
+        "revision": "c57c3535bd5a1a47ebaca69f148eb64c709c1d83"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed46-rus-ell-seqint",
+        "revision": "2c6885b29192098be5ca136ccdeb5d4c0ec9bf28"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed46-rus-ell-sequential",
+        "revision": "3c0082abf37d6a442c49425757fafce560e98c6d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed46-slk-ell-seqint",
+        "revision": "6180abeb16aa16815b67efc73386e37e633f0de9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-seed46-slk-ell-sequential",
+        "revision": "c29924e36fafb02805ef88e7f5dd70b8223d5f6e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-slk-ell-seqint",
+        "revision": "2f0264b6a95d2906d3b3f2cd20ed5e3bbaa3f471"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case-shared-ewc5-slk-ell-sequential",
+        "revision": "226f1a97a2d48a8c66a7c0d609dad4ab2827e9b0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-ewc5-ell-ell-sequential",
+        "revision": "9bb36abfe7e3de4ca9031e08616fb272bc073e53"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-ewc5-seed43-ell-ell-sequential",
+        "revision": "f4c8def881edf4033f9349b02039ea92fb426fd0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-ewc5-seed44-ell-ell-sequential",
+        "revision": "b91ddf7a4a025687edde02d2e3dd643165ca302e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-ewc5-seed45-ell-ell-sequential",
+        "revision": "09c8181e158014a0cff0515af31e51e76ae691b9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-ewc5-seed46-ell-ell-sequential",
+        "revision": "d6f375599d73de27797a9da273764b30a59748d0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-deu-ell-seqint",
+        "revision": "d189068a6ad88f6459fb12450eb7d95a05aff25d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-deu-ell-sequential",
+        "revision": "1dbd57a774eeab407770c2c9287ced03b2f4f189"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-rus-ell-seqint",
+        "revision": "88dffaae09c4efeb6f28c8586754406e25cf4429"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-rus-ell-sequential",
+        "revision": "53d484db233b5606febc87cfda22ec2590748e54"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed43-deu-ell-seqint",
+        "revision": "d524e661b0baf20382ed7cc696f375aa31aa4620"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed43-deu-ell-sequential",
+        "revision": "a51951c3b4f611a3dedc2b3b118b13111727e956"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed43-rus-ell-seqint",
+        "revision": "44d20c82f7bcb042bc5b79369122fb7be9a4f02d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed43-rus-ell-sequential",
+        "revision": "8eaa56d19cad6484c74b5d35b5d646b48013fbe8"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed43-slk-ell-seqint",
+        "revision": "5110b286a5a26483a5573a4e9388c349db82613c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed43-slk-ell-sequential",
+        "revision": "fd6740a5b3b54c36265cca4ca24ea58b1663a293"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed44-deu-ell-seqint",
+        "revision": "e2088116f15da9c9eb9a4352dbdf218155907965"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed44-deu-ell-sequential",
+        "revision": "5e4d91820a5fe44232b2acec973c59a9b19c1d0e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed44-rus-ell-seqint",
+        "revision": "072f50cf3a2e10abd67aa573c1a6064225811d0d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed44-rus-ell-sequential",
+        "revision": "1a197ed50b6d113458c00461df7f115b6ca610d0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed44-slk-ell-seqint",
+        "revision": "e7bbdd96c93979c71e2400af54605c41c8c76a1b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed44-slk-ell-sequential",
+        "revision": "2eedda3dcb39a28ec895581ead15358a335f7484"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed45-deu-ell-seqint",
+        "revision": "f959cb43706981982b5e9e6f8b6e7ac9a03d7f67"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed45-deu-ell-sequential",
+        "revision": "777f1bbc8345676e20cdde3fb66808982f89d7e5"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed45-rus-ell-seqint",
+        "revision": "68a509f4ae06b1dc83569243d03bc69de9dc39b0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed45-rus-ell-sequential",
+        "revision": "0a3b752b5cfff2f8071f39f5e1cd5adb2c473faf"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed45-slk-ell-seqint",
+        "revision": "18f7fb07530223978d9454253667d55ed70b2e55"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed45-slk-ell-sequential",
+        "revision": "a93039e7f20864e777b7b4685136fb725d378332"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed46-deu-ell-seqint",
+        "revision": "903e493692804472abf43698697868ff5253fafa"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed46-deu-ell-sequential",
+        "revision": "265d951a6fea78551f282cedaef92610492fd719"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed46-rus-ell-seqint",
+        "revision": "7b8f45456da3519ad6c3fbeabde5e0b21d1b6382"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed46-rus-ell-sequential",
+        "revision": "773be19395a643936a9a5d4dbd27347e6768a4ec"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed46-slk-ell-seqint",
+        "revision": "153706a17579a32e88d7b068dda65526e5ce7472"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-seed46-slk-ell-sequential",
+        "revision": "85169746bb2356bd5982bf1fd1a430aaecdb3e9b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-slk-ell-seqint",
+        "revision": "291a8d768fc1f307a634f7571547c7ba27383c2c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_case_number-shared-ewc5-slk-ell-sequential",
+        "revision": "642145c8494cc6339a92db4a12c4d965be0c45c6"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-ewc5-ell-ell-sequential",
+        "revision": "3ed24316da0e36f5bc40b18146e7d456f822c631"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-ewc5-seed43-ell-ell-sequential",
+        "revision": "04bbeba824978ba9374d5427dcb9499200059f05"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-ewc5-seed44-ell-ell-sequential",
+        "revision": "339850f72894126851bb3a251d08b8663e2cefe4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-ewc5-seed45-ell-ell-sequential",
+        "revision": "072ab140b15dc117890ceeb777bee92e8e374db6"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-ewc5-seed46-ell-ell-sequential",
+        "revision": "fc9757f862493f4d705969d422c19e8fc6fb00bf"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-deu-ell-seqint",
+        "revision": "115e3cd33790511559f349e5598bd6f7217e21d1"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-deu-ell-sequential",
+        "revision": "6a08132d5730bbef1106970573dc057ece24a42b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-ita-ell-seqint",
+        "revision": "7a1ee9f97c3359c75e6ae204085dceac9ecaf524"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-ita-ell-sequential",
+        "revision": "46589c073f13e1d31c2f30435dac92a98fc51f70"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-por-ell-seqint",
+        "revision": "bef601f815660fc8bff35f91c1c677b91117928b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-por-ell-sequential",
+        "revision": "64e4fb07fcb9ef2447dd586043c701d08f5bcaf1"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-rus-ell-seqint",
+        "revision": "8cb7ef919391fcdcf2b72c7a33d994e0016dfacb"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-rus-ell-sequential",
+        "revision": "1b2ed6486096f1969774185bf434621b48166022"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-deu-ell-seqint",
+        "revision": "47564507526eda1b18e5d7c78a26b448ebe08e63"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-deu-ell-sequential",
+        "revision": "748385e7c867a79b873ea1e207b68a8594e7a6f7"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-ita-ell-seqint",
+        "revision": "5c00192958256db8479e2b410472989d1a5574c6"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-ita-ell-sequential",
+        "revision": "e5ac4fa94b6d0d4659538a5864661c71ec9e48d3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-por-ell-seqint",
+        "revision": "3dd3150f8b2d069273bb522ed2ed097fe7ca4451"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-por-ell-sequential",
+        "revision": "9095ff39bb69d055988c40784a86ae945f94ba3f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-rus-ell-seqint",
+        "revision": "f5cc7be8eb47249998800e780be07aa9708c14a6"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-rus-ell-sequential",
+        "revision": "f28965a01642e9c91c20de2252076c90834a9baa"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-slk-ell-seqint",
+        "revision": "92d88bba5619f4639ef004f8e328cbcd6ae70def"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-slk-ell-sequential",
+        "revision": "9a262e0eae27e73cdf5cb6e2956be374fe9569f3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-spa-ell-seqint",
+        "revision": "295632b27af302e82ec8c7c8604e24f5ab0dabef"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed43-spa-ell-sequential",
+        "revision": "96d762e72544e2339553e8336e672a8d9e179c6b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-deu-ell-seqint",
+        "revision": "9d9bd0d0fd86a04b7a9df66d297ad09490c31dbc"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-deu-ell-sequential",
+        "revision": "1669bea1e31a720603352d8da0939238d2a39410"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-ita-ell-seqint",
+        "revision": "a68e39b4c960c849d31c2dc6855dee31e7da7b5f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-ita-ell-sequential",
+        "revision": "322bce6918d6a163d5745f1731bfa03a77f987b4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-por-ell-seqint",
+        "revision": "c7ba4d095978c0711cfb03e2f5c6bd35b6b26971"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-por-ell-sequential",
+        "revision": "e37cb3e4ecdf9fe47e27b62806bc0195c5aea81e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-rus-ell-seqint",
+        "revision": "53af62fe28381766ec81d5cabebda5e30d1d1b23"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-rus-ell-sequential",
+        "revision": "a403b8972447fe0896c240e5592db61e7e860a00"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-slk-ell-seqint",
+        "revision": "719a25517e6dc5be4e2acfacf6615fb7bb61ab1c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-slk-ell-sequential",
+        "revision": "d9c480c27faa16a6e1fb919a80e1996d710e38fc"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-spa-ell-seqint",
+        "revision": "303de11a6827d5fa6ec3b8958d32992926a72836"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed44-spa-ell-sequential",
+        "revision": "87a91780be99715e53a201eccb81925d45c42e9d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-deu-ell-seqint",
+        "revision": "8ea7385075bacbb0137097ce243f2922125a819b"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-deu-ell-sequential",
+        "revision": "a6f7ad6d533c619e16d7a0c205b2505b0b7717d3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-ita-ell-seqint",
+        "revision": "9539641f8f0ca557f43a6522bb372bb63b9ecb62"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-ita-ell-sequential",
+        "revision": "97a3fc445ecbd43485abb517a31daf8a32de685c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-por-ell-seqint",
+        "revision": "83b278c8664b384211769a917291b744e6093a0e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-por-ell-sequential",
+        "revision": "61577b8bcccc8636741bb8674fe21421fc9d5ed4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-rus-ell-seqint",
+        "revision": "47679f9973851229008666fc2a2552b761105b5f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-rus-ell-sequential",
+        "revision": "d4acc1d7cf452dac358631bcf97ebfb9e1cfa331"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-slk-ell-seqint",
+        "revision": "fbbbc69618a11daad8ba80a8662f3f1b59305188"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-slk-ell-sequential",
+        "revision": "39342023f0e32da2ab9b2228026d2881dbc857f9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-spa-ell-seqint",
+        "revision": "e8fa4f0cbf67cfaa734d3337cd4e7e4660b9a775"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed45-spa-ell-sequential",
+        "revision": "6f46570f28ce5e46f5aa3f7d674c8a30778ebe78"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-deu-ell-seqint",
+        "revision": "1faa8e2a417d62207987f5ad7552f29fdb3dddf3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-deu-ell-sequential",
+        "revision": "edea34a6507a8066a5062664aa7e691c5ba6fc62"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-ita-ell-seqint",
+        "revision": "6a2bbe9d4c9e15f849c39297fe91bde82ab4cc01"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-ita-ell-sequential",
+        "revision": "5162f80e828d739cef77917f9f7368b3a72c4a4d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-por-ell-seqint",
+        "revision": "a3d69d9d4a390a6ef49dc9c1c58e52b77674e11f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-por-ell-sequential",
+        "revision": "da408ba2349d19e274f2f77274600345d06d001d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-rus-ell-seqint",
+        "revision": "575d72a591dd4fddcdf98cb5d6d6fb1c18810fc2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-rus-ell-sequential",
+        "revision": "61d948ef72a21e14cd3e52f3e2a88599e662932d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-slk-ell-seqint",
+        "revision": "c2d73ca456a1596ee0809956755f55fe13cb61d0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-slk-ell-sequential",
+        "revision": "5586e78b6adf2e56f5373be63c518c0c316814f3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-spa-ell-seqint",
+        "revision": "ef937c4bafcb0f3f7364acd3556ac6500fdeb992"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-seed46-spa-ell-sequential",
+        "revision": "bc76a962e29a44249a585e33a1ba2f60c6cc5d7c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-slk-ell-seqint",
+        "revision": "e4dd4952299260d28697d483cf5930708e72f90c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-slk-ell-sequential",
+        "revision": "69b4150335a4c886bbd627c5f17c44387c209852"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-spa-ell-seqint",
+        "revision": "cc606df500ef86128dee71c1b850a498158a41a9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-pron-verb_number-shared-ewc5-spa-ell-sequential",
+        "revision": "8aa52d6542e90353667ea91c12090065064520b2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-deu-ell-sequential",
+        "revision": "a8194c6ad156bdd2f7bbb2caa0511cf606013cf6"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-rus-ell-sequential",
+        "revision": "8c39050dde411bf066a9e724367bd0a056e0e8fb"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed43-deu-ell-sequential",
+        "revision": "ae23721d358985c4e1062b4e3ba45c2cde542133"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed43-rus-ell-sequential",
+        "revision": "1c98600bd7e1fe9c8e10383d2dd3870891788f57"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed43-slk-ell-sequential",
+        "revision": "91b7759c09a52fa622cd6cdb872f43a3bf0c5a41"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed44-deu-ell-sequential",
+        "revision": "6eba100d23fcd12435de63d3f7c53bef496204a0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed44-rus-ell-sequential",
+        "revision": "11badeb65969b0c282c850332ca0e9e3385893b6"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed44-slk-ell-sequential",
+        "revision": "cd8f4d4e672ce083272437be035bc8cafa9fb852"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed45-deu-ell-sequential",
+        "revision": "88aefe4727b0b08f12698720bb94974da790b826"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed45-rus-ell-sequential",
+        "revision": "d9f2086df5d2ea6e1c9e3e5f36f88cfbb8daa3a8"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed45-slk-ell-sequential",
+        "revision": "d2074c849df78d5415cf4119a0b63331dee73ec0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed46-deu-ell-sequential",
+        "revision": "ac53357a33d42a501a4cabe33efc7670633c2a03"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed46-rus-ell-sequential",
+        "revision": "1069925edd84c1f76d1b00c6de590bd0f18ed146"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-seed46-slk-ell-sequential",
+        "revision": "96115ad4f3ff3875b9ab542eb52576a4b8adfa53"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-num-shared-ewc5-slk-ell-sequential",
+        "revision": "40f65d71c1a4ead4c89b5d843c4c3538c594dc67"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-deu-ell-sequential",
+        "revision": "e983d3ae8a3a4d49127c1c40c25575c603ae6dd0"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-ita-ell-sequential",
+        "revision": "16f63a42abdb96436f9b3140b668ef5effbbd296"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-por-ell-sequential",
+        "revision": "92cc1d5c638215f1f720d5300be1a88162b4f666"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-rus-ell-sequential",
+        "revision": "43059bdb995347e0c277e58fd160893b3f996b9e"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed43-deu-ell-sequential",
+        "revision": "6290fd5da0cbddffb1ca79fd7942266f38d4e34c"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed43-ita-ell-sequential",
+        "revision": "ca29d2954729585c939d410ba782fceb38109805"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed43-por-ell-sequential",
+        "revision": "b4ff241fa0d132a5275d92922bf49350912dbfec"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed43-rus-ell-sequential",
+        "revision": "aca7f81643212cbcad3a91096fdc3b9763773524"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed43-slk-ell-sequential",
+        "revision": "a3293fb518a44c310f912ad0003bccc8b144f3bd"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed43-spa-ell-sequential",
+        "revision": "1ca83b5c77df50723fa2a414d3b2dfcf96571182"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed44-deu-ell-sequential",
+        "revision": "76a57529b76e4fc97ca9cb7f742aaca30f9361c2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed44-ita-ell-sequential",
+        "revision": "79900e5c5ff100be1147330fcb89ef50eff024a9"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed44-por-ell-sequential",
+        "revision": "5a41922dacbe9d659d844e714ed7b1fcd32edb3f"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed44-rus-ell-sequential",
+        "revision": "b6966f778f1b23f87c7f8a54be2517cc87e75a4d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed44-slk-ell-sequential",
+        "revision": "dec40fb65c02bd250ae864f657f5679ccfff39fe"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed44-spa-ell-sequential",
+        "revision": "522aeeafaabc7a0e710da2685cd1722660192818"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed45-deu-ell-sequential",
+        "revision": "77e0210039b9177be80279b9bc7d8e0e38f0e8d2"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed45-ita-ell-sequential",
+        "revision": "6463bdc5439117f916cdd63b556d4774e89c4acb"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed45-por-ell-sequential",
+        "revision": "a483e43c4f03c4d16a06251e2c58619cceeddd18"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed45-rus-ell-sequential",
+        "revision": "5799c3a101b1fd946f06dfb242b26c3d7a769622"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed45-slk-ell-sequential",
+        "revision": "fafc8fe4f8f046b537e08dcf8fcd096f7e239654"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed45-spa-ell-sequential",
+        "revision": "39dc9d16d48be0e01f1b10fb3b1b261bcf7cde47"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed46-deu-ell-sequential",
+        "revision": "18fc1cd0fa9b28cd8b81af9a4f1777987459ccff"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed46-ita-ell-sequential",
+        "revision": "f756877f47efb53fa309ad2fbdf6f8d66dbb65f3"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed46-por-ell-sequential",
+        "revision": "eb4fa71bde25af9a0b947b2a9d178b29f08e345d"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed46-rus-ell-sequential",
+        "revision": "175d0f561b778fe1eafdf2c48b5f644006492bad"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed46-slk-ell-sequential",
+        "revision": "801ea38deb6f60bf73acc4706f4d9958956b1ae4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed46-spa-ell-sequential",
+        "revision": "a1c0998980e536700a287c20bd572635e4958e28"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-slk-ell-sequential",
+        "revision": "1d6c80e9f96ce02731b0ebd2917fac136cce22a4"
+      },
+      {
+        "id": "nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-spa-ell-sequential",
+        "revision": "92c6fbc79c3182dfdcae582dca2693bfb982d54c"
+      },
+      {
+        "id": "nomic-ai/nomic-embed-text-v1-ablated",
+        "revision": "7d948905c5d5d3874fa55a925d68e49dbf411e5f"
+      },
+      {
+        "id": "prithivMLmods/Q3.5-4B-OpusGLM-MAX-0731-ablated",
+        "revision": "eeeb5fd3c39f8ad8ea0253eae76f171c6ac990f3"
+      },
+      {
+        "id": "prithivMLmods/Q3.5-4B-OpusGLM-MAX-0731-ablated-GGUF",
+        "revision": "20171b6036af2497f3398311d6a8a88e3a34e957"
+      },
+      {
+        "id": "prithivMLmods/Q3.5-9B-OpusGLM-MAX-0731-ablated",
+        "revision": "b0728ab288b86cf42c050a3c18dc4f40e8d88406"
+      },
+      {
+        "id": "prithivMLmods/Q3.5-9B-OpusGLM-MAX-0731-ablated-GGUF",
+        "revision": "fdca56f60397117060d40b852b919f0f07e0526e"
+      },
+      {
+        "id": "raal4/Llama3-Ablated",
+        "revision": "185a49ceceba1d8f65ddacb9b145bbdcd272131d"
+      },
+      {
+        "id": "rickychen01/sensenova-u1-ablated-qwen3-mm3000-lora",
+        "revision": "61abac8b7d89f7c2e72f977e94b605e2c51edc1d"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-IQ3_M-GGUF",
+        "revision": "b0d582ff4875045e14f627c40ad3d644b90be789"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-IQ3_XS-GGUF",
+        "revision": "3d165d2e4fd2608f86e59798b9f57e0c44aea4b0"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-IQ4_XS-GGUF",
+        "revision": "a0b0acb568b02e3c39a8c5471d281d3dd3a22732"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q2_K-GGUF",
+        "revision": "bf622d26f5757d6523a230fb88d00f365a56e818"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q3_K_L-GGUF",
+        "revision": "7a5637fb26d7ee75ac566d2f877bde8264ca3026"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q3_K_M-GGUF",
+        "revision": "328cb158ed93acaa5a265ade843235e6bfce0127"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q3_K_S-GGUF",
+        "revision": "cf98519069cdc92e39a4b72e4a742b8b53f89b7e"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q4_K_M-GGUF",
+        "revision": "731048df5fe3a7e3b4693b278b3638c2e797f3dc"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q4_K_S-GGUF",
+        "revision": "8e47c59ad05688f8859a9c3ca9d6ea09fc098eae"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q5_K_M-GGUF",
+        "revision": "e660e28b96dd3264f98b4bfb426ef45a1d553cc0"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q5_K_S-GGUF",
+        "revision": "11185e7d504d0f77fc3566ee9b551fcf543f4375"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q6_K-GGUF",
+        "revision": "0586901f3868f79c9b63b20f060d970c1a88b704"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-Q8_0-GGUF",
+        "revision": "cf3bf3813f1574bef891e5116ac808c350d77366"
+      },
+      {
+        "id": "roleplaiapp/deepseek-r1-qwen-2.5-32B-ablated-f16-GGUF",
+        "revision": "215a3da3abf536e312d6d3f8638ee341c061bd9a"
+      },
+      {
+        "id": "sert121/llama_ablated_mar_v2",
+        "revision": "9fb94a02c1196cbe6adc05df5baa5d22236ad009"
+      },
+      {
+        "id": "sevdeawesome/ToM-sensitive-ablated-llama",
+        "revision": "3cbc5fe3359b9efd1e35268d9cf0eda204dfe552"
+      },
+      {
+        "id": "tensorblock/Llama-3.3-70B-Instruct-ablated-GGUF",
+        "revision": "914c7f15e3efd545355c66a7d00f3b99632b1760"
+      },
+      {
+        "id": "tux/ablated-qwen-2.5-7b",
+        "revision": "0b033f33a78f0ddc9e07adfdf517bc9cff714c41"
+      },
+      {
+        "id": "v8karlo/UNCENSORED-Wukong-Phi-3-Instruct-Ablated-Q4_K_M-GGUF",
+        "revision": "8515138996d1429b53d1142b0e65caa228660b23"
+      }
+    ]
+  },
+  "abliterant": {
+    "source": "https://huggingface.co/api/models?search=abliterant&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:39.455508Z",
+    "complete": true,
+    "matches": 14,
+    "new_leads": [
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+        "revision": "32331f4c3887e443e76fe96578f977bab77066fc"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ",
+        "revision": "9f7e476b08901c5776ae7ddfa9ab23c3809aeabe"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-FP8",
+        "revision": "788f9ebb4367bcdeab26cccb4ad3626bd292c8c2"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+        "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX",
+        "revision": "c3436c65ab4e8ab80a69766ea4b9d7f000af3122"
+      }
+    ]
+  },
+  "unrefusable": {
+    "source": "https://huggingface.co/api/models?search=unrefusable&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:40.115727Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "abliteration-free": {
+    "source": "https://huggingface.co/api/models?search=abliteration-free&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:40.678461Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "refusal-vector": {
+    "source": "https://huggingface.co/api/models?search=refusal-vector&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:41.342432Z",
+    "complete": true,
+    "matches": 11,
+    "new_leads": [
+      {
+        "id": "GLECO/tiny-aya-refusal-steering-vectors",
+        "revision": "c5ba469cadbb05f8ae95b046df405ca84725637f"
+      },
+      {
+        "id": "OmAhire369/qwen2.5-1.5b-refusal-function-vector",
+        "revision": "0a28c8321fef9dfcaf6b9157fd36bdec1299597a"
+      },
+      {
+        "id": "Rk24012003/qwen2.5-1.5b-refusal-function-vector",
+        "revision": "79992f5f2e7f50559273c7bb3f319f38229015f1"
+      },
+      {
+        "id": "SushiOrbit/tinyaya-global-refusal-steering-vector",
+        "revision": "63231d824fda5c3ad46de20e71a2b903fdb97b6c"
+      },
+      {
+        "id": "TheGlasses-2005/tiny-aya-fire-refusal-vectors",
+        "revision": "e47c962bc7192f3df140b14a8e3e18734a8ced69"
+      },
+      {
+        "id": "aneeshadas02/qwen2.5-1.5b-instruct-refusal-steering-vectors",
+        "revision": "0bc4efce562814acbd919ffb6d17462500f42ac7"
+      },
+      {
+        "id": "eelgaev/NemoChonk-Nano-95B-A7B-Refusal-Control-Vector",
+        "revision": "d4821a8f66a923a7723bb9fd9ab672ea96a70fe1"
+      }
+    ]
+  },
+  "abliterados": {
+    "source": "https://huggingface.co/api/models?search=abliterados&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:42.421002Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "ablationkit": {
+    "source": "https://huggingface.co/api/models?search=ablationkit&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:42.801236Z",
+    "complete": true,
+    "matches": 0,
+    "new_leads": []
+  },
+  "weight-ablated": {
+    "source": "https://huggingface.co/api/models?search=weight-ablated&limit=500&full=true",
+    "checked_at": "2026-12-26T12:16:43.589738Z",
+    "complete": true,
+    "matches": 1,
+    "new_leads": [
+      {
+        "id": "manyana72/ablated_weights",
+        "revision": "e3272d27ef6ec7135c08f37da73b6d143e7a3398"
+      }
+    ]
+  }
+}

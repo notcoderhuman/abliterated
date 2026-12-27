@@ -7,8 +7,36 @@ BASE = 'Qwen/Qwen3-14B'
 BASE_REVISION = '40c069824f4251a91eefaf281ebe4c544efd3e18'
 
 
+def compare_inventory(files, metadata, revision):
+    """Compare exact pinned payload names, sizes and LFS digests without running model code."""
+    if metadata['sha'] != revision:
+        raise ValueError('Revision mismatch')
+    remote = {item['rfilename']: item for item in metadata['siblings']}
+    if not files or len({f['path'] for f in files}) != len(files):
+        raise ValueError('Empty or repeated inventory')
+    for file in files:
+        item = remote.get(file['path'], {})
+        digest = (item.get('lfs') or {}).get('sha256')
+        if not digest or digest != file['sha256'] or not item.get('size') or item['size'] != file['size_bytes']:
+            raise ValueError('Missing or inconsistent published file metadata')
+
+
+def verify_originals(hub):
+    variants = read('data/quantizations/variants.json')
+    for repo in ('7h3f4n/granite-4.1-8b-abliterated', 'AblatedHuman/qwen-1.5b-abliterated'):
+        original, = [v for v in variants if v['repository'] == v['checkpoint_id'] == repo]
+        revision = original['revision']
+        metadata = hub.json(f'https://huggingface.co/api/models/{repo}/revision/{revision}?blobs=true')
+        compare_inventory(original['files'], metadata, revision)
+        shards = {f['rfilename'] for f in metadata['siblings'] if f['rfilename'].endswith('.safetensors')}
+        if shards != {f['path'] for f in original['files']}:
+            raise ValueError('Safetensors inventory mismatch')
+        print(repo, 'published inventory matches')
+
+
 def verify():
     hub = Hub()
+    verify_originals(hub)
     root = f'https://huggingface.co/{MODEL}/resolve/{REVISION}/'
     upstream = f'https://huggingface.co/{BASE}/resolve/{BASE_REVISION}/'
     card = hub.get(root + 'README.md')['text']
