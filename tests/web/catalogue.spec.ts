@@ -850,3 +850,17 @@ test("Rare UI FAQ supports keyboard and narrow screens", async ({ page }) => {
     ).toBe(true);
   }
 });
+
+test("task evidence is distinct from checkpoint modification evidence", async ({
+  page,
+}) => {
+  await page.goto("/models/?taskSource=publisher-reported");
+  await page.getByText("More filters +", { exact: true }).click();
+  const source = page.getByLabel("Task evidence", { exact: true });
+  await expect(source).toHaveValue("publisher-reported");
+  await page.getByRole("textbox", { name: "Search models" }).fill("7h3f4n");
+  await expect(page.locator(".model-table tbody tr")).toHaveCount(1);
+  await source.selectOption("base-model-inherited");
+  await expect(page.locator(".model-table tbody tr")).toHaveCount(0);
+  await expect(page.getByLabel("Evidence status")).toHaveValue("");
+});

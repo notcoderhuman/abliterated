@@ -207,6 +207,7 @@ export default function Forge({ route }: { route: string[] }) {
   const [publisher, setPublisher] = useState("");
   const [license, setLicense] = useState("");
   const [evidence, setEvidence] = useState("");
+  const [taskSource, setTaskSource] = useState("");
   const [maxMemory, setMaxMemory] = useState("");
   const [profile, setProfile] = useState<Profile>(initialHardwareProfile);
   const [basic, setBasic] = useState(false);
@@ -237,6 +238,7 @@ export default function Forge({ route }: { route: string[] }) {
     setPublisher(q.get("publisher") ?? "");
     setLicense(q.get("license") ?? "");
     setEvidence(q.get("evidence") ?? "");
+    setTaskSource(q.get("taskSource") ?? "");
     setMaxMemory(q.get("maxWeight") ?? "");
     if (q.has("subcategory")) setSubcategory(q.get("subcategory") ?? "");
     if (q.has("category")) setCategory(q.get("category") ?? "");
@@ -359,6 +361,7 @@ export default function Forge({ route }: { route: string[] }) {
     if (publisher) filterSearchParams.set("publisher", publisher);
     if (license) filterSearchParams.set("license", license);
     if (evidence) filterSearchParams.set("evidence", evidence);
+    if (taskSource) filterSearchParams.set("taskSource", taskSource);
     if (maxMemory) filterSearchParams.set("maxWeight", maxMemory);
     filterSearchParams.set("sort", sort === "recommended" ? "name" : sort);
     const url =
@@ -405,10 +408,11 @@ export default function Forge({ route }: { route: string[] }) {
         .toLowerCase();
       return (
         (!query || text.includes(query.toLowerCase())) &&
-        (!category ||
+        ((!category && !taskSource) ||
           m.capabilities.some(
             (c) =>
-              c.category === category &&
+              (!category || c.category === category) &&
+              (!taskSource || c.provenance === taskSource) &&
               (!subcategory || c.subcategory === subcategory),
           )) &&
         (!format || summaries[m.id].formats.includes(format)) &&
@@ -455,6 +459,7 @@ export default function Forge({ route }: { route: string[] }) {
     publisher,
     license,
     evidence,
+    taskSource,
     maxMemory,
     results,
     resultMap,
@@ -551,7 +556,14 @@ export default function Forge({ route }: { route: string[] }) {
                 {m.capabilities
                   .map((c) => c.subcategory.replaceAll("-", " "))
                   .join(", ")}{" "}
-                <small>— inherited task evidence</small>
+                <small>
+                  —{" "}
+                  {m.capabilities.some(
+                    (c) => c.provenance === "publisher-reported",
+                  )
+                    ? "includes publisher task claims"
+                    : "inherited task evidence"}
+                </small>
               </p>
               <a className="text-link" href={m.abliteration.evidence_url}>
                 Read source evidence ↗
@@ -800,6 +812,22 @@ export default function Forge({ route }: { route: string[] }) {
           <details className="advanced-filters">
             <summary>More filters +</summary>
             <div>
+              <Field label="Task evidence">
+                <select
+                  disabled={!filtersReady}
+                  aria-label="Task evidence"
+                  value={taskSource}
+                  onChange={(e) => setTaskSource(e.target.value)}
+                >
+                  <option value="">All task sources</option>
+                  <option value="publisher-reported">
+                    Checkpoint publisher
+                  </option>
+                  <option value="base-model-inherited">
+                    Inherited from base
+                  </option>
+                </select>
+              </Field>
               <Field label="Publisher">
                 <select
                   disabled={!filtersReady}
@@ -892,6 +920,7 @@ export default function Forge({ route }: { route: string[] }) {
                 setSubcategory("");
                 setFormat("");
                 setEvidence("");
+                setTaskSource("");
                 setPublisher("");
                 setLicense("");
                 setMaxMemory("");
