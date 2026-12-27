@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-24",
-  "records": 179,
-  "seeded": 149,
+  "records": 183,
+  "seeded": 153,
   "manual_review_required": 42,
   "checks": [
     {
@@ -1655,6 +1655,49 @@
         "vram_gib"
       ],
       "manual_review_required": true
+    },
+    {
+      "id": "rtx-3050-6",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3050/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-5050",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-6400",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-6500-xt-8",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
     }
   ]
 }

@@ -175,6 +175,8 @@ export const GiB = 1024 ** 3;
 /** Text decoders with standard (grouped-query) attention caches. MLA and hybrid
  * state-space designs need their own formulas and stay Unknown. */
 const families = new Set([
+  // SmolLM3 uses full attention with GQA even in layers without RoPE.
+  "smollm3",
   "llama",
   "qwen2",
   "qwen3",

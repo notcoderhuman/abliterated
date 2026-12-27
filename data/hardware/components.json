@@ -5290,6 +5290,117 @@
     ]
   },
   {
+    "id": "rx-6400",
+    "name": "Radeon RX 6400 · 4 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 2",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 4,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": 128,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html",
+      "unit": "GB/s",
+      "qualifier": "up-to"
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6400.html",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rx-6500-xt-8",
+    "name": "Radeon RX 6500 XT · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 2",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": 144,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html",
+      "unit": "GB/s",
+      "qualifier": "up-to"
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "This profile uses the published maximum capacity. Confirm installed VRAM before selection."
+    ]
+  },
+  {
     "id": "rx-6600",
     "name": "Radeon RX 6600 · 8 GB",
     "kind": "gpu",
@@ -7439,6 +7550,60 @@
     ]
   },
   {
+    "id": "rtx-3050-6",
+    "name": "GeForce RTX 3050 · 6 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3050/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 6,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3050/"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3050/",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
     "id": "rtx-3050-8",
     "name": "GeForce RTX 3050 · 8 GB",
     "kind": "gpu",
@@ -8983,6 +9148,61 @@
       "note": "Hand-reviewed record from an earlier phase."
     },
     "memory_type": null
+  },
+  {
+    "id": "rtx-5050",
+    "name": "GeForce RTX 5050 · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Blackwell",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": 320,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
   },
   {
     "id": "rtx-5050-laptop",
