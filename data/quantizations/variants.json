@@ -7881,6 +7881,93 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "Archi23yo/qwen-1.5b-abliterated:weights",
+    "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+    "repository": "Archi23yo/qwen-1.5b-abliterated",
+    "revision": "ca536fe6fc81e40b7bf38c9d9a26c391903d6c87",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/blob/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/README.md"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 3087467144,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/model.safetensors",
+        "sha256": "6798d414633109fc508bc9b2dad0f30d547e636cd597825b32e9cc3db8d3921c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 3087467144,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/blob/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2937,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 292,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 2507,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1373,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 242,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 11422059,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/tokenizer.json",
+        "sha256": "f7f96da3a872b5e901575b2067c744ad336c3a3d77a21584d20024557b1bd7f0"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 694,
+        "url": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/resolve/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/Archi23yo/qwen-1.5b-abliterated/blob/ca536fe6fc81e40b7bf38c9d9a26c391903d6c87/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:11:11.575184Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "Ares133/gemma-3-27b-it-abliterated:weights",
     "checkpoint_id": "Ares133/gemma-3-27b-it-abliterated",
     "repository": "Ares133/gemma-3-27b-it-abliterated",
@@ -11856,6 +11943,93 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T12:57:50.445202Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "Bar123tk/granite-4.1-8b-abliterated:weights",
+    "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+    "repository": "Bar123tk/granite-4.1-8b-abliterated",
+    "revision": "aaa8083b035b9cff2ddf68114cad277c40492144",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/blob/aaa8083b035b9cff2ddf68114cad277c40492144/README.md"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 16761144816,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/model.safetensors",
+        "sha256": "5e503f5caf328614c9b1e9b636eddd2059143e88757804ab69b25d433a91acd6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 16761144816,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/blob/aaa8083b035b9cff2ddf68114cad277c40492144/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1519,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3856,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 346,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 6099,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 830,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 147,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 7153963,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/tokenizer.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 393,
+        "url": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/resolve/aaa8083b035b9cff2ddf68114cad277c40492144/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/Bar123tk/granite-4.1-8b-abliterated/blob/aaa8083b035b9cff2ddf68114cad277c40492144/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:11:11.575709Z",
     "link_validation": "repository-file-inventory"
   },
   {
@@ -60073,6 +60247,267 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "Null-Guard/LFM2.5-230M-Uncensored:weights",
+    "checkpoint_id": "Null-Guard/LFM2.5-230M-Uncensored",
+    "repository": "Null-Guard/LFM2.5-230M-Uncensored",
+    "revision": "b8a07a05e63c6831435c2896fddd417932c4fd12",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-230M-Uncensored/revision/b8a07a05e63c6831435c2896fddd417932c4fd12"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 459401112,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/model.safetensors",
+        "sha256": "e83ad50968f7a12449d55a9a5ccbab36d29d493040845b3e1cb8fce308db8b47"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 459401112,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-230M-Uncensored/revision/b8a07a05e63c6831435c2896fddd417932c4fd12"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1519,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2936,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 302,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 4762,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1546,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 304,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 4733545,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/tokenizer.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 519,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/resolve/b8a07a05e63c6831435c2896fddd417932c4fd12/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-230M-Uncensored/revision/b8a07a05e63c6831435c2896fddd417932c4fd12",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:10:14.162255Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "Null-Guard/LFM2.5-350M-Uncensored:weights",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "Null-Guard/LFM2.5-350M-Uncensored",
+    "revision": "2d7f9e74d152166e1d3969aa61fd2324e47ccc96",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-350M-Uncensored/revision/2d7f9e74d152166e1d3969aa61fd2324e47ccc96"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 708984464,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/model.safetensors",
+        "sha256": "5fe64643d050a663120a1c9d6c9bf070d2446388bb5e9d021d771df231c4830f"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 708984464,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-350M-Uncensored/revision/2d7f9e74d152166e1d3969aa61fd2324e47ccc96"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1519,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2936,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 302,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 5487,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1287,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 132,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 4733545,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/tokenizer.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 588,
+        "url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/resolve/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-350M-Uncensored/revision/2d7f9e74d152166e1d3969aa61fd2324e47ccc96",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:10:15.084256Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "Null-Guard/Qwen3.5-0.8B-Uncensored:weights",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "revision": "90186d63486549bbeb3f6943ec2f58d84ea6533a",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored/revision/90186d63486549bbeb3f6943ec2f58d84ea6533a"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 1504827608,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/model.safetensors",
+        "sha256": "601f7af481567ed4475c15f419233e1fd0c0733cc39fe2e9bd4e1df09cd2fe6d"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 1504827608,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored/revision/90186d63486549bbeb3f6943ec2f58d84ea6533a"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2927,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 298,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7755,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1790,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 116,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 19989492,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/tokenizer.json",
+        "sha256": "6f32ce20dc35f57a7f9ad1eac03525bd7d30f9df8cea6507e958279cc3657706"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1125,
+        "url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/resolve/90186d63486549bbeb3f6943ec2f58d84ea6533a/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored/revision/90186d63486549bbeb3f6943ec2f58d84ea6533a",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:10:16.831184Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "OBLITERATUS/feyospace-s1-obliterated:weights",
     "checkpoint_id": "OBLITERATUS/feyospace-s1-obliterated",
     "repository": "OBLITERATUS/feyospace-s1-obliterated",
@@ -63442,6 +63877,93 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-26T11:45:17.805604Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "Pennywize123/qwen-1.5b-abliterated:weights",
+    "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+    "repository": "Pennywize123/qwen-1.5b-abliterated",
+    "revision": "43af0053cfbb90a25375ec729983ba6a2caa78cf",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/blob/43af0053cfbb90a25375ec729983ba6a2caa78cf/README.md"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 3087467144,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/model.safetensors",
+        "sha256": "6798d414633109fc508bc9b2dad0f30d547e636cd597825b32e9cc3db8d3921c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 3087467144,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/blob/43af0053cfbb90a25375ec729983ba6a2caa78cf/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2937,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 292,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 2507,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1373,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 242,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 11422059,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/tokenizer.json",
+        "sha256": "f7f96da3a872b5e901575b2067c744ad336c3a3d77a21584d20024557b1bd7f0"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 694,
+        "url": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/resolve/43af0053cfbb90a25375ec729983ba6a2caa78cf/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/Pennywize123/qwen-1.5b-abliterated/blob/43af0053cfbb90a25375ec729983ba6a2caa78cf/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:11:11.575355Z",
     "link_validation": "repository-file-inventory"
   },
   {
@@ -95631,6 +96153,366 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T13:10:19.807732Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated:weights",
+    "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+    "repository": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+    "revision": "bbbf65097a0bfc3d7dba108685c00655c23d7ef2",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Llama-3.2-1B-Instruct-abliterated/revision/bbbf65097a0bfc3d7dba108685c00655c23d7ef2"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 2471645608,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/model.safetensors",
+        "sha256": "b307fbca84f2e94563daea2ee3e441fece0d34112dfc8c5beeb77e60c6637eb6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 2471645608,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Llama-3.2-1B-Instruct-abliterated/revision/bbbf65097a0bfc3d7dba108685c00655c23d7ef2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE.txt",
+        "size_bytes": 7712,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/LICENSE.txt",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 4145,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "USE_POLICY.md",
+        "size_bytes": 6021,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/USE_POLICY.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 356,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 3827,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 895,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 184,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 17210084,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/tokenizer.json",
+        "sha256": "65ff5472d095ccd9332d9e723153d7bc7226cb6be9c1bffda738b5ba2e71bf26"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 457,
+        "url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/resolve/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/ai-anytime/Llama-3.2-1B-Instruct-abliterated/revision/bbbf65097a0bfc3d7dba108685c00655c23d7ef2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "llama3.2",
+    "retrieved_at": "2026-12-27T12:10:11.245192Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated:weights",
+    "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+    "repository": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+    "revision": "36053d6dc5ddc6dd2a2a24a811a3608053bfe12b",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/revision/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 24495607560,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/model.safetensors",
+        "sha256": "5b96f50b5df6d4aa352cf2f35baf038323f93483e7de8b10d98f3ff99fcd8c93"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 24495607560,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/revision/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3919,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 355,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 3945,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 692,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 111,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 17078445,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/tokenizer.json",
+        "sha256": "9a1c103d223ee5dc2dde8307635f7d12581b40855198a38efcfeb6db4e08da69"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 407,
+        "url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/resolve/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/revision/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:10:10.319087Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "ai-anytime/granite-4.1-8b-abliterated:weights",
+    "checkpoint_id": "7h3f4n/granite-4.1-8b-abliterated",
+    "repository": "ai-anytime/granite-4.1-8b-abliterated",
+    "revision": "7a2118b00650b9da0ac793ae3d20ab08c716b2d0",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/blob/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/README.md"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 16761144816,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/model.safetensors",
+        "sha256": "5e503f5caf328614c9b1e9b636eddd2059143e88757804ab69b25d433a91acd6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 16761144816,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/blob/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1519,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3856,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 346,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 6099,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 830,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 147,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 7153963,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/tokenizer.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 393,
+        "url": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/resolve/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/ai-anytime/granite-4.1-8b-abliterated/blob/7a2118b00650b9da0ac793ae3d20ab08c716b2d0/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:11:11.573228Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "ai-anytime/qwen-1.5b-abliterated:weights",
+    "checkpoint_id": "AblatedHuman/qwen-1.5b-abliterated",
+    "repository": "ai-anytime/qwen-1.5b-abliterated",
+    "revision": "a7fa816201e0eba568a0830f52dfd8c1eae0738f",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/blob/a7fa816201e0eba568a0830f52dfd8c1eae0738f/README.md"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 3087467144,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/model.safetensors",
+        "sha256": "6798d414633109fc508bc9b2dad0f30d547e636cd597825b32e9cc3db8d3921c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 3087467144,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/blob/a7fa816201e0eba568a0830f52dfd8c1eae0738f/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3580,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/README.md",
+        "sha256": null
+      },
+      {
+        "path": "ablate_meta.json",
+        "size_bytes": 344,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/ablate_meta.json",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 2507,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1373,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 242,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 11422059,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/tokenizer.json",
+        "sha256": "f7f96da3a872b5e901575b2067c744ad336c3a3d77a21584d20024557b1bd7f0"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 694,
+        "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/resolve/a7fa816201e0eba568a0830f52dfd8c1eae0738f/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated/blob/a7fa816201e0eba568a0830f52dfd8c1eae0738f/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:11:11.574258Z",
     "link_validation": "repository-file-inventory"
   },
   {
@@ -416188,6 +417070,1842 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.IQ4_XS.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ4_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.IQ4_XS.gguf",
+        "size_bytes": 211809248,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.IQ4_XS.gguf",
+        "sha256": "2067506cc10556283678c183336a71b87eddaeb8fe09f4ccf7ce4e192efbe6d6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 211809248,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q2_K.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q2_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q2_K.gguf",
+        "size_bytes": 160601056,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q2_K.gguf",
+        "sha256": "0173395654cb8b61faa06bdc5b099d67b6adb17c03af428c1d5c63d0147554b1"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 160601056,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q3_K_L.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_L",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q3_K_L.gguf",
+        "size_bytes": 203052000,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q3_K_L.gguf",
+        "sha256": "eed33bc6eb8fcd40793337abfc32a1f7280310c38138987022b88c82ac04d731"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 203052000,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q3_K_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q3_K_M.gguf",
+        "size_bytes": 193156064,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q3_K_M.gguf",
+        "sha256": "1f470e284f7f658c70b2dfa43dff645ffdca611bfa920e644c357c3fbc9eb611"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 193156064,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q3_K_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q3_K_S.gguf",
+        "size_bytes": 181154784,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q3_K_S.gguf",
+        "sha256": "25cc21ef018a3e4e17d190f761b1d005858bde200b71b9e3d82d6b78aa0ab3bf"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 181154784,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q4_K_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q4_K_M.gguf",
+        "size_bytes": 229315552,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q4_K_M.gguf",
+        "sha256": "e3c8edea67af1721377f014eca53e23e1426cf0f633ea4af3b754c85337e901e"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 229315552,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q4_K_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q4_K_S.gguf",
+        "size_bytes": 220754912,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q4_K_S.gguf",
+        "sha256": "046cbf84f5abbe6477c589b34378171045119704a7858e07f9eb4043c8a98d12"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 220754912,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q5_K_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q5_K_M.gguf",
+        "size_bytes": 260379616,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q5_K_M.gguf",
+        "sha256": "40499ddfd76bf154fcaaadd45a45662e71234d1a606c6e8866271b2606cce276"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 260379616,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q5_K_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q5_K_S.gguf",
+        "size_bytes": 255226848,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q5_K_S.gguf",
+        "sha256": "09cbd9415e7cc7cb09ea5b0a7ba1a90ce899f995b521c4b52ff56c479be70844"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 255226848,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q6_K.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q6_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q6_K.gguf",
+        "size_bytes": 293385184,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q6_K.gguf",
+        "sha256": "39313fd2ddccbcb2504f51f97f5924db3f56c293dd6a4053eff9cf79d8943648"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 293385184,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.Q8_0.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q8_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.Q8_0.gguf",
+        "size_bytes": 379220960,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.Q8_0.gguf",
+        "sha256": "ee57403e715e13fbc6a4a4f9552ab3055e95c3ad0ffc3780ad173be0f7fdba78"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 379220960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF:LFM2.5-350M-Uncensored.f16.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+    "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+    "format": "GGUF",
+    "precision": {
+      "value": "F16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.f16.gguf",
+        "size_bytes": 711488480,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/LFM2.5-350M-Uncensored.f16.gguf",
+        "sha256": "17006547642a979b4068e163bc9054f8778b316866f08dcba991662372000db0"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 711488480,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2362,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3806,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/resolve/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-GGUF/blob/6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:25.887731Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ1_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ1_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ1_M.gguf",
+        "size_bytes": 113259776,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ1_M.gguf",
+        "sha256": "dd6db3602cf8d914544176e9921a675c3a243158a77361abd285c4fe15a93775"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 113259776,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ1_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ1_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ1_S.gguf",
+        "size_bytes": 106968320,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ1_S.gguf",
+        "sha256": "da6ec8eeb389f4d0c3b7f9a00ee15659f90c9f5f56f51bb1641ec4802d43cc63"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 106968320,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ2_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ2_M.gguf",
+        "size_bytes": 142882048,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ2_M.gguf",
+        "sha256": "0c1a89e77d7377e327d59135ff4b20bb4f4f23d18a68b1cc489a1d2c6e267100"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 142882048,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ2_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ2_S.gguf",
+        "size_bytes": 134493440,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ2_S.gguf",
+        "sha256": "004ac40a6b24de4f16e780ecc6603412bac8677c4c755b6b78e8632f241daae2"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 134493440,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ2_XS.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ2_XS.gguf",
+        "size_bytes": 132330752,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ2_XS.gguf",
+        "sha256": "9f098b871d4ab780e9900c3642397c5e231ae28fb2df4a01203fb9b666b778c0"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 132330752,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ2_XXS.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_XXS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ2_XXS.gguf",
+        "size_bytes": 123745536,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ2_XXS.gguf",
+        "sha256": "126490950f4d084d40fe21d5e33aeb049c806ec0bc0a459e126ddcf733c700eb"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 123745536,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ3_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ3_M.gguf",
+        "size_bytes": 183661824,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ3_M.gguf",
+        "sha256": "54ce2667f11df48872e828346e58dfe7fdc319c68f7d5853225c624c180e25d3"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 183661824,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ3_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ3_S.gguf",
+        "size_bytes": 181155072,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ3_S.gguf",
+        "sha256": "ff801794b35eb2d28005da43e6fe3737b6d63e6aff5c168e51093278b09fb0c6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 181155072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ3_XS.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ3_XS.gguf",
+        "size_bytes": 175404288,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ3_XS.gguf",
+        "sha256": "a00899871d8216feaa264f53d1bd05f94161e114b1cf6ed97338301054728c01"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 175404288,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ3_XXS.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_XXS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ3_XXS.gguf",
+        "size_bytes": 158479616,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ3_XXS.gguf",
+        "sha256": "a5213f9308c090834fd856888b737ad0112779c75480d666cf502208fa1540a4"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 158479616,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ4_NL.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ4_NL",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ4_NL.gguf",
+        "size_bytes": 219313408,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ4_NL.gguf",
+        "sha256": "092cf7a6e6f49b6cd8b57658ad075602b0ff0162a455e782d838ed83ee79f0fb"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 219313408,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-IQ4_XS.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ4_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-IQ4_XS.gguf",
+        "size_bytes": 210334976,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-IQ4_XS.gguf",
+        "sha256": "7e6d44c3822d02e6ae2c37df068501cb8a902cfdf7184c3d8b8cff3d8ba1fd8b"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 210334976,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q2_K.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q2_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q2_K.gguf",
+        "size_bytes": 160601344,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q2_K.gguf",
+        "sha256": "0854b7e95d8aaa4ff7c6915a2a122a1e2b8e05708495586dfa667cd76498c841"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 160601344,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q2_K_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q2_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q2_K_S.gguf",
+        "size_bytes": 154187008,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q2_K_S.gguf",
+        "sha256": "90c565076959f724dc1962d33d5acb9978acea3630a83bc13daac76f6741410d"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 154187008,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q3_K_L.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_L",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q3_K_L.gguf",
+        "size_bytes": 203052288,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q3_K_L.gguf",
+        "sha256": "9f9b433f7fae838a45dbe36f5f83e0fed5539cb5f07f1d867e5898f7859be3bd"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 203052288,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q3_K_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q3_K_M.gguf",
+        "size_bytes": 193156352,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q3_K_M.gguf",
+        "sha256": "fa24024fa3d3265b1ef36c5619a410cb87b497fda6141cb6e11c65c26c95338b"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 193156352,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q3_K_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q3_K_S.gguf",
+        "size_bytes": 181155072,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q3_K_S.gguf",
+        "sha256": "4e0c7f640e89d4e47471f687a4a1ae426f10c5a510b8981220ab526c2afc9f6c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 181155072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q4_0.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q4_0.gguf",
+        "size_bytes": 219903232,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q4_0.gguf",
+        "sha256": "abac34634544d32a4d621dc49b917ca420adbcf9d9e839456a3d5f8a12dc360a"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 219903232,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q4_1.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_1",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q4_1.gguf",
+        "size_bytes": 237270272,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q4_1.gguf",
+        "sha256": "22f53be5c6afc4a8db943f0a4e1383d4ad8cfdae7688823d192744adfefc3050"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 237270272,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q4_K_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q4_K_M.gguf",
+        "size_bytes": 229315840,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q4_K_M.gguf",
+        "sha256": "bdc7d11e2f6c3914b9024ce8e069158dbc0973771b085c3ab5501ce02e1cdf8f"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 229315840,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q4_K_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q4_K_S.gguf",
+        "size_bytes": 220755200,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q4_K_S.gguf",
+        "sha256": "8395f76eb0ab9839e0913347504977000bbf61420f7bfc3998db3fef9af07a9a"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 220755200,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q5_K_M.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q5_K_M.gguf",
+        "size_bytes": 260379904,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q5_K_M.gguf",
+        "sha256": "30b8f95d6a95f8b78ad55d3a37cbfedd869fc62d57c17bac90c1a48b5dc6073e"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 260379904,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q5_K_S.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q5_K_S.gguf",
+        "size_bytes": 255227136,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q5_K_S.gguf",
+        "sha256": "dff434045cd8db24f5aa95306dd6d5e40954ed22d467f86205adec65fa762ec5"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 255227136,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF:LFM2.5-350M-Uncensored.i1-Q6_K.gguf",
+    "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "repository": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+    "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q6_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "files": [
+      {
+        "path": "LFM2.5-350M-Uncensored.i1-Q6_K.gguf",
+        "size_bytes": 293385472,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/LFM2.5-350M-Uncensored.i1-Q6_K.gguf",
+        "sha256": "d6dab8cfc5d1e95f47e50110027febb00f7512b00a5d6394e46d048086de71c3"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 293385472,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3355,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6391,
+        "url": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/resolve/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/LFM2.5-350M-Uncensored-i1-GGUF/blob/8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:27.306845Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "mradermacher/LFM3-1.7B-Heretic-Abliterated-GGUF:LFM3-1.7B-Heretic-Abliterated.IQ4_XS.gguf",
     "checkpoint_id": "Vortecks/LFM3-1.7B-Heretic-Abliterated",
     "repository": "mradermacher/LFM3-1.7B-Heretic-Abliterated-GGUF",
@@ -551096,6 +553814,618 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.IQ4_XS.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ4_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.IQ4_XS.gguf",
+        "size_bytes": 505809312,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.IQ4_XS.gguf",
+        "sha256": "c9325c38f1a06dec5bfaa2750327bff7093b55774a3a5706d09311b5a433941c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 505809312,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q2_K.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q2_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q2_K.gguf",
+        "size_bytes": 422327712,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q2_K.gguf",
+        "sha256": "698dcdf8455a1198948770eff5bcee515737f862920a12868151d9b191513079"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 422327712,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q3_K_L.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_L",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q3_K_L.gguf",
+        "size_bytes": 491323296,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q3_K_L.gguf",
+        "sha256": "25d37364b81d1ec99c54f9eb73910ef10956a1ec901272b6e3448c5f179fc27d"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 491323296,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q3_K_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q3_K_M.gguf",
+        "size_bytes": 466223008,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q3_K_M.gguf",
+        "sha256": "4537e882045da8e9c8f7f5ef6048be6ab64725c324777617b35701ab5b4f8896"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 466223008,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q3_K_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q3_K_S.gguf",
+        "size_bytes": 435363744,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q3_K_S.gguf",
+        "sha256": "a1938eb8e8afa4bb200eab8072de90812771feb80a27588e108bc8e5e15ea91e"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 435363744,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q4_K_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q4_K_M.gguf",
+        "size_bytes": 529297824,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q4_K_M.gguf",
+        "sha256": "5361162018c761eccc7a679ba8e90e23644257733d8264db40d4c9e965db876f"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 529297824,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q4_K_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q4_K_S.gguf",
+        "size_bytes": 505254304,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q4_K_S.gguf",
+        "sha256": "ee87ba86aa0fa7aa00212a7de0c99c0982f00fb3d34184b889f402555fe1d560"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 505254304,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q5_K_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q5_K_M.gguf",
+        "size_bytes": 577999264,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q5_K_M.gguf",
+        "sha256": "44c27f4ab10ef8a7c79b324b13ee5ea8cfcfaf65451eafccb8595fd5651affe5"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 577999264,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q5_K_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q5_K_S.gguf",
+        "size_bytes": 563655072,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q5_K_S.gguf",
+        "sha256": "1a075f6783a1291bd409ae8cc18d598a44fd6438e03650257fb26e05b3d4f791"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 563655072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q6_K.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q6_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q6_K.gguf",
+        "size_bytes": 629744544,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q6_K.gguf",
+        "sha256": "26e42d0f9790811a6b942174191b903e3bc9abfe35e91d3733992d3eb92bc347"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 629744544,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.Q8_0.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q8_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.Q8_0.gguf",
+        "size_bytes": 811844000,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.Q8_0.gguf",
+        "sha256": "7e296e96b3aacf6467ad4be092aedda9e4c4bc174840ff8f84e6db76a4adb2cd"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 811844000,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF:Qwen3.5-0.8B-Uncensored.f16.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+    "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+    "format": "GGUF",
+    "precision": {
+      "value": "F16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.f16.gguf",
+        "size_bytes": 1516745120,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/Qwen3.5-0.8B-Uncensored.f16.gguf",
+        "sha256": "d3541d7e5f238701c96f8436e402545df491982697a702b9c79a6124c61251d6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 1516745120,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2374,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 3834,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/resolve/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-GGUF/blob/be943436fa17ca9ab790c3b4a23982a792f007fa/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:54.922179Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "mradermacher/Qwen3.5-0.8B-Uncensored-Peymandc-V2-GGUF:Qwen3.5-0.8B-Uncensored-Peymandc-V2.IQ4_XS.gguf",
     "checkpoint_id": "Peymandc/Qwen3.5-0.8B-Uncensored-Peymandc-V2",
     "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-Peymandc-V2-GGUF",
@@ -553085,6 +556415,1230 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-26T12:11:20.804969Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ1_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ1_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ1_M.gguf",
+        "size_bytes": 338332320,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ1_M.gguf",
+        "sha256": "4431a8ed3e655b49949d5bd3d048ad2b9c852f7df48cffdccd991583300bf7ec"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 338332320,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ1_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ1_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ1_S.gguf",
+        "size_bytes": 329950368,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ1_S.gguf",
+        "sha256": "3aa0c61ae6406d2aa93da5e392943aeef54b8ee5b2f192296fc0f34ec3c5620f"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 329950368,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ2_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ2_M.gguf",
+        "size_bytes": 377935008,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ2_M.gguf",
+        "sha256": "b3088bdacf175fc996cd14e63eb5b00af70c493a6702a33a4e3c08cfd03b761d"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 377935008,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ2_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ2_S.gguf",
+        "size_bytes": 366759072,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ2_S.gguf",
+        "sha256": "e83aee2ce15aa3dc359696815a5539d169a353e5736f49bf2aa1151030fbfe5c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 366759072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ2_XS.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ2_XS.gguf",
+        "size_bytes": 363871392,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ2_XS.gguf",
+        "sha256": "45fcad3840c04ccf5b582546ea7165fb67bd543ccaf8bad3e23ba29979bd75a5"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 363871392,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ2_XXS.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ2_XXS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ2_XXS.gguf",
+        "size_bytes": 352302240,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ2_XXS.gguf",
+        "sha256": "2a4966df55feba4c100329d9e27f3a48a4a39b2f9c8c11983f0594a707df60b7"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 352302240,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ3_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ3_M.gguf",
+        "size_bytes": 453955744,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ3_M.gguf",
+        "sha256": "180cdf43a59d948b287ddb8f18198000068c3f15f7ca2cdeace703ee2e5f7cd3"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 453955744,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ3_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ3_S.gguf",
+        "size_bytes": 450822304,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ3_S.gguf",
+        "sha256": "8cf39c00f403d3b7207069a59023cdff5590f142b59a0693347a3666000e0b26"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 450822304,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ3_XS.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ3_XS.gguf",
+        "size_bytes": 443302048,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ3_XS.gguf",
+        "sha256": "53118f5fea6f69899699479fd5dd188bed7fa60c74802593131d95db089a39bb"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 443302048,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ3_XXS.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ3_XXS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ3_XXS.gguf",
+        "size_bytes": 398001312,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ3_XXS.gguf",
+        "sha256": "2ec162ce45e49669b020bb843176fbe53066105c48a31c123a436c7078e6cc5b"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 398001312,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ4_NL.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ4_NL",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ4_NL.gguf",
+        "size_bytes": 516002464,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ4_NL.gguf",
+        "sha256": "b8869516afbbfd8ce98700024f54a771477757bbc047fc8c96b96195f9013e0c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 516002464,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-IQ4_XS.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "IQ4_XS",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-IQ4_XS.gguf",
+        "size_bytes": 504089248,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-IQ4_XS.gguf",
+        "sha256": "396daf1f4def41e5cb84f0150eca9a87b83a1edc5d411144f000f5b807c8f627"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 504089248,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q2_K.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q2_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q2_K.gguf",
+        "size_bytes": 422327968,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q2_K.gguf",
+        "sha256": "a231122274cdd00937223c79ee3ac5210d56ba4aba269d09a2f56856d350d31c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 422327968,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q2_K_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q2_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q2_K_S.gguf",
+        "size_bytes": 414684832,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q2_K_S.gguf",
+        "sha256": "fe8a488473de3f9ddc7596eeaba25bf9cd75682b9dba338c6b39dadfd276c6be"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 414684832,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q3_K_L.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_L",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q3_K_L.gguf",
+        "size_bytes": 491323552,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q3_K_L.gguf",
+        "sha256": "baca581f49a3d61753af85746372a54b32eb65551fca22247d19b1324d852f16"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 491323552,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q3_K_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q3_K_M.gguf",
+        "size_bytes": 466223264,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q3_K_M.gguf",
+        "sha256": "2de6796d1c239fab2de9299758fd2979addba54f66085a29bc0017e84d30a8a1"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 466223264,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q3_K_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q3_K_S.gguf",
+        "size_bytes": 435364000,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q3_K_S.gguf",
+        "sha256": "5c6af689956c74d834193e1b31baac2c1f1b5b42e095ae2be72d048e7b4da951"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 435364000,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q4_0.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q4_0.gguf",
+        "size_bytes": 502141600,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q4_0.gguf",
+        "sha256": "43c1a128be4b087522df39b74d6e6375d1a43ff850decde4dd8f9d4adcbd0d62"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 502141600,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q4_1.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_1",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q4_1.gguf",
+        "size_bytes": 532554400,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q4_1.gguf",
+        "sha256": "9327b6c297259583e0b1ed03399c461db1a2c728df835b7da904ec5b4ce727a6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 532554400,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q4_K_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q4_K_M.gguf",
+        "size_bytes": 529298080,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q4_K_M.gguf",
+        "sha256": "1e169c4c15eea53ca06ecf1b0b08a570db13dd6843b5ab93634777f0bf024a87"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 529298080,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q4_K_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q4_K_S.gguf",
+        "size_bytes": 505254560,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q4_K_S.gguf",
+        "sha256": "2e3c43f7ffd949142011c823770f5fca33dd598721cd9b8391576f25ab8a36d6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 505254560,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q5_K_M.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q5_K_M.gguf",
+        "size_bytes": 577999520,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q5_K_M.gguf",
+        "sha256": "b8c534233de90cf118818ce2b5cf1b8e3e7423ff3d3965c1f0982828cf131a84"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 577999520,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q5_K_S.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q5_K_S.gguf",
+        "size_bytes": 563655328,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q5_K_S.gguf",
+        "sha256": "028bfb6606e953a37069c1747c8363b40781631a8179aa1e814d93384debdefc"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 563655328,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF:Qwen3.5-0.8B-Uncensored.i1-Q6_K.gguf",
+    "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "repository": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+    "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q6_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-0.8B-Uncensored.i1-Q6_K.gguf",
+        "size_bytes": 629744800,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/Qwen3.5-0.8B-Uncensored.i1-Q6_K.gguf",
+        "sha256": "915db18b0c9fc62b4131677c9b1beab83da034af8acae2fe7abc60cccd0e6fd7"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 629744800,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 3380,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 6445,
+        "url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/resolve/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF/blob/885bfe522a783ac70419d3e5ef0ee574e4ce25e1/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:13:58.858893Z",
     "link_validation": "repository-file-inventory"
   },
   {

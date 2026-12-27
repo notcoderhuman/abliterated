@@ -38,6 +38,8 @@ def statistics_section(report, models):
         f'| Candidates with source inspection | {report["source_inspected_candidates"]:,} |',
         f'| Awaiting source inspection | {report["remaining_source_inspection"]:,} |',
         f'| Failed requests queued for retry | {report["failed_requests_pending_retry"]:,} |',
+        f'| Access restricted | {report["access_restricted"]:,} |',
+        f'| Confirmed conversion identities | {report["confirmed_conversions"]:,} |',
         f'| Accepted checkpoints | {report["accepted_checkpoints"]:,} |',
         f'| Independently verified | {report["independently_verified"]:,} |',
         f'| Publisher-claimed | {report["publisher_claimed"]:,} |',
@@ -65,6 +67,8 @@ def generate():
     models = read('data/models/catalogue.json')
     variants = read('data/quantizations/variants.json')
     categories = read('data/categories/taxonomy.json')
+    from scripts.task_audit import audit
+    task_report = audit(models, variants, categories)
     counts = {'candidates': report['discovered_candidates'], 'checkpoints': len(models),
               'independently_verified': sum(m['abliteration']['status'] == 'verified' for m in models),
               'publisher_claimed': sum(m['abliteration']['status'] == 'publisher-claimed' for m in models),
@@ -92,7 +96,9 @@ def generate():
         render_table(sorted(models, key=lambda m: (-(m['statistics']['downloads_30d'] or 0), m['id']))[:50], variants), '',
         '¹ Weight-file size is **not** required RAM or VRAM. Runtime buffers, context-dependent KV cache and encoders require additional memory. Statistics are repository-level observations, not per-file download counts.', '',
         'Complete revision-pinned files and sizes: [variant database](data/quantizations/variants.json). Detailed evidence and capabilities: [model records](data/models/catalogue.json).', '',
-        '## Categories', '']
+        '## Categories', '',
+        f"[Task evidence audit](data/statistics/task-audit.json) · {task_report['represented']} of {len(task_report['tasks'])} tasks represented. "
+        f"{task_report['distinct_published_weight_groups']:,} distinct published weight hash groups. Alternate downloads are retained.", '']
     for cat in categories:
         members = [m for m in models if any(c['category'] == cat['id'] for c in m['capabilities'])]
         lines.append(f'- [{cat["name"]}](docs/categories/{cat["id"]}.md) — {len(members)} reviewed checkpoints')
@@ -106,7 +112,7 @@ def generate():
                             for c in m['capabilities'] if c['category'] == cat['id']) for m in members)
         covered = {c['subcategory'] for m in members for c in m['capabilities'] if c['category'] == cat['id']}
         page += [f"**Coverage** · {len(covered)} of {len(cat['subcategories'])} tasks represented · "
-                 f"{direct} checkpoints with publisher task claims · {inherited} with inherited evidence only.",
+                 f"{direct} with publisher task claims · {inherited} with inherited evidence only.",
                  '', 'Neither a general task claim nor an inherited label establishes specialist training.', '']
         for sub in cat['subcategories']:
             matches = [m for m in members if any(c['category'] == cat['id'] and c['subcategory'] == sub['id'] for c in m['capabilities'])]

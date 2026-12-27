@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-26T11:57:06.015679Z",
+  "at": "2026-12-27T12:14:10.198961Z",
   "entries": [
     {
       "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -22041,6 +22041,710 @@
       "status": "inventory-collected",
       "variants": 1,
       "checked_at": "2026-12-27T11:54:05.369097Z"
+    },
+    {
+      "id": "3uer/Mistral-Nemo-Instruct-2407-abliterated-i1-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:48.024308Z"
+    },
+    {
+      "id": "AaronFeng753/Mistral-Nemo-Instruct-2407-abliterated-Q4_K_S-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:49.012117Z"
+    },
+    {
+      "id": "AaronFeng753/Mistral-Nemo-Instruct-2407-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:50.045196Z"
+    },
+    {
+      "id": "Flamesline/Mistral-Nemo-Instruct-2407-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:51.038292Z"
+    },
+    {
+      "id": "KebalBaguette/Mistral-Nemo-Instruct-2407-abliterated-AWQ",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:51.963311Z"
+    },
+    {
+      "id": "QuantFactory/Mistral-Nemo-Instruct-2407-abliterated-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:52.865550Z"
+    },
+    {
+      "id": "Tree3media/Mistral-Nemo-Instruct-2407-abliterated",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:53.944485Z"
+    },
+    {
+      "id": "mr-andrey-isachenko/Tenet-Mistral-Nemo-Instruct-2407-Abliterated-Unslop-v1-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:54.935635Z"
+    },
+    {
+      "id": "mradermacher/Mistral-Nemo-Instruct-2407-abliterated-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:56.165249Z"
+    },
+    {
+      "id": "mradermacher/Mistral-Nemo-Instruct-2407-abliterated-i1-GGUF",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:57.100653Z"
+    },
+    {
+      "id": "natong19/Mistral-Nemo-Instruct-2407-abliterated",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:58.120367Z"
+    },
+    {
+      "id": "noneUsername/Mistral-Nemo-Instruct-2407-abliterated-W8A8-Dynamic-Per-Token",
+      "checkpoint_id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:11:59.209260Z"
+    },
+    {
+      "id": "1tbfree/Llama-3.2-1B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:02.055326Z"
+    },
+    {
+      "id": "Daniil-Domino/Vikhr-Llama-3.2-1B-Instruct-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:03.043020Z"
+    },
+    {
+      "id": "Devarui379/Llama-3.2-1B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:04.061252Z"
+    },
+    {
+      "id": "ElectricLMA/Abliterated-Llama-3.2-1B-Instruct-Q4_K_M-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:05.048224Z"
+    },
+    {
+      "id": "Elstuhn/llama-3.2-1B-Instruct-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:06.042786Z"
+    },
+    {
+      "id": "FLODARELTIH/Llama-3.2-1B-Instruct-abliterated-IQ4_NL-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:07.052128Z"
+    },
+    {
+      "id": "Grogros/Llama-3.2-1B-Instruct-abliterated-DPO",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:08.019019Z"
+    },
+    {
+      "id": "Hjgugugjhuhjggg/Llama-3.2-1B-Instruct-abliterated-Q2_K-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:09.027403Z"
+    },
+    {
+      "id": "KidIkaros/Llama-3.2-1B-Instruct-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:10.046709Z"
+    },
+    {
+      "id": "RichardErkhov/KidIkaros_-_Llama-3.2-1B-Instruct-abliterated-awq",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:11.552042Z"
+    },
+    {
+      "id": "RichardErkhov/KidIkaros_-_Llama-3.2-1B-Instruct-abliterated-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:12.547393Z"
+    },
+    {
+      "id": "RichardErkhov/ShuoGZ_-_llama-3.2-1B-Instruct-abliterated-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:13.674990Z"
+    },
+    {
+      "id": "RichardErkhov/Vikhrmodels_-_Vikhr-Llama-3.2-1B-Instruct-abliterated-awq",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:14.728776Z"
+    },
+    {
+      "id": "RichardErkhov/Vikhrmodels_-_Vikhr-Llama-3.2-1B-Instruct-abliterated-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:15.844409Z"
+    },
+    {
+      "id": "RichardErkhov/brianmatzelle_-_llama3.2-1b-instruct-hasanpiker-abliterated-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:16.884552Z"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Llama-3.2-1B-Instruct-abliterated-awq",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:17.867779Z"
+    },
+    {
+      "id": "RichardErkhov/huihui-ai_-_Llama-3.2-1B-Instruct-abliterated-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:19.275832Z"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated-awq",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:20.232619Z"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:21.250025Z"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated2-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:22.311756Z"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated3-awq",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:23.241741Z"
+    },
+    {
+      "id": "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated3-gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:24.270231Z"
+    },
+    {
+      "id": "Sandoche/Llama-3.2-1B-Instruct-abliterated-q4f16_1-MLC",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:26.380817Z"
+    },
+    {
+      "id": "ShantanuT01/Llama-3.2-1B-Instruct-abliterated-sci_gen-finetuned",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:28.002820Z"
+    },
+    {
+      "id": "ShantanuT01/Llama-3.2-1B-Instruct-abliterated-wp-finetuned",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:29.062162Z"
+    },
+    {
+      "id": "ShantanuT01/Llama-3.2-1B-Instruct-abliterated-yelp-finetuned",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:30.513661Z"
+    },
+    {
+      "id": "ShuoGZ/llama-3.2-1B-Instruct-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:31.482038Z"
+    },
+    {
+      "id": "Vikhrmodels/Vikhr-Llama-3.2-1B-Instruct-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:32.456995Z"
+    },
+    {
+      "id": "X3NO/Llama-3.2-1B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:33.380568Z"
+    },
+    {
+      "id": "amtk/Vikhr-Llama-3.2-1B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:34.817394Z"
+    },
+    {
+      "id": "amtk/Vikhr-Llama-3.2-1B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:35.807674Z"
+    },
+    {
+      "id": "bal723/Llama-3.2-1B-Instruct-abliterated-OpenVINO-4bit",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:36.991495Z"
+    },
+    {
+      "id": "bal723/Vikhr-Llama-3.2-1B-Instruct-abliterated-OpenVINO-4bit",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:38.100183Z"
+    },
+    {
+      "id": "brianmatzelle/llama3.2-1b-instruct-hasanpiker-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:39.196015Z"
+    },
+    {
+      "id": "cazzz307/Abliterated-Llama-3.2-1B-Instruct",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:40.319963Z"
+    },
+    {
+      "id": "echu422/Llama-3.2-1B-Instruct-abliterated-Q4_K_M.gguf",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:42.220604Z"
+    },
+    {
+      "id": "featherless-ai-quants/mylesgoose-Llama-3.2-1B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:43.425032Z"
+    },
+    {
+      "id": "itlwas/Vikhr-Llama-3.2-1B-Instruct-abliterated-Q4_K_M-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:44.528471Z"
+    },
+    {
+      "id": "joelewing/Llama-3.2-1B-Instruct-Capybara-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:45.523406Z"
+    },
+    {
+      "id": "joelewing/Llama-3.2-1B-Instruct-Capybara-abliterated-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:46.527545Z"
+    },
+    {
+      "id": "maicog/Llama-3.2-1B-Instruct-abliterated-Q4_K_S-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:47.597745Z"
+    },
+    {
+      "id": "morcenox/Llama-3.2-1B-Instruct-abliterated-Q8_0-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:48.699822Z"
+    },
+    {
+      "id": "mradermacher/Josiefied-Llama-3.2-1B-Instruct-abliterated-v1-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:49.612575Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:50.714725Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated-i1-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:51.917864Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated-sci_gen-finetuned-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:52.942534Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated-wp-finetuned-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:53.998621Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated-yelp-finetuned-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:55.247919Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated2-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:56.790343Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated2-i1-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:58.176773Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated3-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:12:59.349523Z"
+    },
+    {
+      "id": "mradermacher/Llama-3.2-1B-Instruct-abliterated3-i1-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:01.071551Z"
+    },
+    {
+      "id": "mradermacher/Vikhr-Llama-3.2-1B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:02.045927Z"
+    },
+    {
+      "id": "mylesgoose/Llama-3.2-1B-Instruct-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:03.040747Z"
+    },
+    {
+      "id": "mylesgoose/Llama-3.2-1B-Instruct-abliterated2",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:04.055154Z"
+    },
+    {
+      "id": "mylesgoose/Llama-3.2-1B-Instruct-abliterated2-Q8_0-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:05.014866Z"
+    },
+    {
+      "id": "mylesgoose/Llama-3.2-1B-Instruct-abliterated3",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:06.039513Z"
+    },
+    {
+      "id": "mylesgoose/Llama-3.2-1B-Instruct-abliterated3-Q8_0-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:07.101927Z"
+    },
+    {
+      "id": "namissss/Llama-3.2-1B-Instruct-abliterated-IQ4_NL-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:08.078121Z"
+    },
+    {
+      "id": "numen-tech/Llama-3.2-1B-Instruct-abliterated-q0f16",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:09.364737Z"
+    },
+    {
+      "id": "numen-tech/Llama-3.2-1B-Instruct-abliterated-w4a16g128asym",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:10.343087Z"
+    },
+    {
+      "id": "rbc33/Llama-3.2-1B-Instruct-Abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:11.335555Z"
+    },
+    {
+      "id": "sbussiso/Llama-3.2-1B-Instruct-abliterated",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:12.293504Z"
+    },
+    {
+      "id": "tensorblock/Llama-3.2-1B-Instruct-abliterated-GGUF",
+      "checkpoint_id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:13.198878Z"
+    },
+    {
+      "id": "Null-Guard/LFM2.5-230M-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/LFM2.5-230M-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:16.619546Z"
+    },
+    {
+      "id": "Null-Guard/LFM2.5-230M-distilled-Gemini-3.8-Flash-Uncensored",
+      "checkpoint_id": "Null-Guard/LFM2.5-230M-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:17.665105Z"
+    },
+    {
+      "id": "Null-Guard/LFM2.5-230M-distilled-Gemini-3.8-Flash-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/LFM2.5-230M-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:18.709646Z"
+    },
+    {
+      "id": "Suchinthana/LFM2.5-230M-Uncensored",
+      "checkpoint_id": "Null-Guard/LFM2.5-230M-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:19.737154Z"
+    },
+    {
+      "id": "mradermacher/LFM2.5-230M-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/LFM2.5-230M-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:20.730137Z"
+    },
+    {
+      "id": "mradermacher/LFM2.5-230M-distilled-Gemini-3.8-Flash-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/LFM2.5-230M-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:21.722131Z"
+    },
+    {
+      "id": "Null-Guard/LFM2.5-350M-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:24.786064Z"
+    },
+    {
+      "id": "mradermacher/LFM2.5-350M-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "6233d94cfca5dbe764b7cedea9c13e2a78bc1fe3",
+      "checked_at": "2026-12-27T12:13:26.224398Z"
+    },
+    {
+      "id": "mradermacher/LFM2.5-350M-Uncensored-i1-GGUF",
+      "checkpoint_id": "Null-Guard/LFM2.5-350M-Uncensored",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "8cd51433133a9c0ecd1d4d2deb4b6ccebc2b0e2b",
+      "checked_at": "2026-12-27T12:13:27.687897Z"
+    },
+    {
+      "id": "HuangYan888/Qwen3.5-0.8B-uncensored-MNN",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:31.039747Z"
+    },
+    {
+      "id": "Mahatoon77/Qwen3.5-0.8B-finetuned-lora-uncensored",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:31.964153Z"
+    },
+    {
+      "id": "MiguelMendez101/Qwen3.5-0.8B-uncensored-ara",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:33.075466Z"
+    },
+    {
+      "id": "Null-Guard/Qwen3.5-0.8B-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:34.090823Z"
+    },
+    {
+      "id": "OpenJarvisProject/Qwen3.5-0.8B-Uncensored-OJP-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:35.120041Z"
+    },
+    {
+      "id": "Peymandc/Qwen3.5-0.8B-Heretic-Uncensored",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:36.203900Z"
+    },
+    {
+      "id": "Peymandc/Qwen3.5-0.8B-Heretic-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:37.174565Z"
+    },
+    {
+      "id": "Peymandc/Qwen3.5-0.8B-Uncensored-Peymandc-V2-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:39.376831Z"
+    },
+    {
+      "id": "amkkk/Qwen3.5-0.8B-GGUF-uncensored-opus-distill",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:40.303505Z"
+    },
+    {
+      "id": "amkkk/Qwen3.5-0.8B-finetuned-lora-uncensored",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:41.392834Z"
+    },
+    {
+      "id": "amkkk/Qwen3.5-0.8B-quantized_uncensored_finetuned",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:42.501243Z"
+    },
+    {
+      "id": "arzaan789/qwen3.5-0.8b-uncensored",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:43.534874Z"
+    },
+    {
+      "id": "arzaan789/qwen3.5-0.8b-uncensored_",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:44.640938Z"
+    },
+    {
+      "id": "darkmaniac7/Qwen3.5-0.8B-uncensored-MNN",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:45.594232Z"
+    },
+    {
+      "id": "lainlives/Qwen3.5-0.8B-uncensored",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:47.588547Z"
+    },
+    {
+      "id": "minas2025/Qwen-3.5-0.8B-Uncensored-Conversational",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:49.233769Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Heretic-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:50.537281Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Heretic-Uncensored-i1-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:51.743096Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Uncensored-Final-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:53.156111Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "inventory-collected",
+      "variants": 12,
+      "revision": "be943436fa17ca9ab790c3b4a23982a792f007fa",
+      "checked_at": "2026-12-27T12:13:55.270576Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Uncensored-Peymandc-V2-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:56.376500Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Uncensored-Peymandc-V2-i1-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:13:57.361841Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-Uncensored-i1-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "inventory-collected",
+      "variants": 24,
+      "revision": "885bfe522a783ac70419d3e5ef0ee574e4ce25e1",
+      "checked_at": "2026-12-27T12:13:59.246595Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-finetuned-lora-uncensored-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:00.279317Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-finetuned-lora-uncensored-i1-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:01.255830Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-uncensored-ara-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:02.771731Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-uncensored-ara-i1-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:03.973370Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-weight-space-programming-UNCENSORED-heretic-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:04.959936Z"
+    },
+    {
+      "id": "mradermacher/Qwen3.5-0.8B-weight-space-programming-UNCENSORED-heretic-i1-GGUF",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:06.323666Z"
+    },
+    {
+      "id": "tsilva/unsloth_Qwen3.5-0.8B_uncensored",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:07.430778Z"
+    },
+    {
+      "id": "xtools-at/Qwen3.5-0.8B-weight-space-programming-UNCENSORED-heretic",
+      "checkpoint_id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "status": "needs-lineage-review",
+      "checked_at": "2026-12-27T12:14:08.821631Z"
     }
   ]
 }

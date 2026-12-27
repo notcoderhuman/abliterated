@@ -23,7 +23,15 @@ def compare_inventory(files, metadata, revision):
 
 def verify_originals(hub):
     variants = read('data/quantizations/variants.json')
-    for repo in ('7h3f4n/granite-4.1-8b-abliterated', 'AblatedHuman/qwen-1.5b-abliterated'):
+    for repo in (
+        '7h3f4n/granite-4.1-8b-abliterated',
+        'AblatedHuman/qwen-1.5b-abliterated',
+        'ai-anytime/Mistral-Nemo-Instruct-2407-abliterated',
+        'ai-anytime/Llama-3.2-1B-Instruct-abliterated',
+        'Null-Guard/LFM2.5-230M-Uncensored',
+        'Null-Guard/LFM2.5-350M-Uncensored',
+        'Null-Guard/Qwen3.5-0.8B-Uncensored',
+    ):
         original, = [v for v in variants if v['repository'] == v['checkpoint_id'] == repo]
         revision = original['revision']
         metadata = hub.json(f'https://huggingface.co/api/models/{repo}/revision/{revision}?blobs=true')

@@ -153,6 +153,11 @@
       "votal-ai/Qwen3.5-35B-A3B-abliterated:weights"
     ],
     [
+      "7h3f4n/granite-4.1-8b-abliterated:weights",
+      "Bar123tk/granite-4.1-8b-abliterated:weights",
+      "ai-anytime/granite-4.1-8b-abliterated:weights"
+    ],
+    [
       "9gwspitfire/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
       "Amariturner/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
       "Bagaee/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated:weights",
@@ -216,6 +221,12 @@
       "benbird316/gemma-4-E2B-it-uncensored:weights",
       "cyrilgiordano83/gemma-4-E2B-it-uncensored:weights",
       "lessans/gemma-4-E2B-it-uncensored:weights"
+    ],
+    [
+      "AblatedHuman/qwen-1.5b-abliterated:weights",
+      "Archi23yo/qwen-1.5b-abliterated:weights",
+      "Pennywize123/qwen-1.5b-abliterated:weights",
+      "ai-anytime/qwen-1.5b-abliterated:weights"
     ],
     [
       "Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated:weights",
@@ -3441,5 +3452,5 @@
       "shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated:weights"
     ]
   ],
-  "alternative_records": 1177
+  "alternative_records": 1182
 }

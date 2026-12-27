@@ -1,0 +1,47 @@
+{
+  "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated": {
+    "downloads_30d": 311,
+    "downloads_all_time": null,
+    "likes": 4,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+    "retrieved_at": "2026-12-27T12:11:14.878529Z"
+  },
+  "Null-Guard/LFM2.5-350M-Uncensored": {
+    "downloads_30d": 38,
+    "downloads_all_time": null,
+    "likes": 1,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-350M-Uncensored",
+    "retrieved_at": "2026-12-27T12:11:15.544150Z"
+  },
+  "ai-anytime/Llama-3.2-1B-Instruct-abliterated": {
+    "downloads_30d": 264,
+    "downloads_all_time": null,
+    "likes": 2,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+    "retrieved_at": "2026-12-27T12:11:16.188324Z"
+  },
+  "Null-Guard/LFM2.5-230M-Uncensored": {
+    "downloads_30d": 58,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-230M-Uncensored",
+    "retrieved_at": "2026-12-27T12:11:16.868065Z"
+  },
+  "Null-Guard/Qwen3.5-0.8B-Uncensored": {
+    "downloads_30d": 33,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "retrieved_at": "2026-12-27T12:11:17.515971Z"
+  }
+}

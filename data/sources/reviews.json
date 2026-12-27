@@ -136,6 +136,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated/blob/35f58cc6307d50b1a9cf56fb7ada934af30d3f0b/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/aedcc2d42b622764e023cf882b6652e646b95671/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -170,6 +177,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic/blob/72e995a8634e40d49a178d52d41b34373f8b9bda/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/aedcc2d42b622764e023cf882b6652e646b95671/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -905,6 +919,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Cannae-AI/HERETICODER-2.5-3B-IT/blob/90053cdb5ad0e1368bfcc86b608390e158779763/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/blob/488639f1ff808d1d3d0ba301aef8c11461451ec5/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -939,6 +960,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Cannae-AI/HERETICODER-2.5-7B-IT/blob/ec9d0609dd5fad85f25a3889e022ded04fd8e004/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/c03e6d358207e414f1eca0bb1891e29f1db0e242/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -1403,6 +1431,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -1440,6 +1489,20 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -1477,6 +1540,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -1514,6 +1598,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -1920,6 +2025,20 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -5847,6 +5966,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -9846,6 +9986,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/rbinrs/Qwen2.5-Coder-1.5B-Instruct-abliterated/blob/e60f04cca8b59de5ef9dc5a15c706db679f4d777/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct/blob/2e1fd397ee46e1388853d2af2c993145b0f1098a/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -10567,6 +10714,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/sci4ai/Qwen2.5-Coder-14B-Abliterated/blob/ddbf6423935819e2c91e3f1475f675789295aec5/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/aedcc2d42b622764e023cf882b6652e646b95671/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -10601,6 +10755,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/sci4ai/Qwen2.5-Coder-7B-Abliterated/blob/e6ceb6a31120838e3a2049384e85402c49624506/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/c03e6d358207e414f1eca0bb1891e29f1db0e242/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -10730,6 +10891,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/SelfCode/Qwen2.5-Coder-0.5B-Instruct-heretic/blob/939228f61789eea8e1e115bf4de5c3f1fc06a294/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct/blob/ea3f2471cf1b1f0db85067f1ef93848e38e88c25/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -10851,6 +11019,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated/blob/417b0860084e0c87211425de234de3703ce54072/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/blob/381fc969f78efac66bc87ff7ddeadb7e73c218a7/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -11323,6 +11498,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/skilledu/Qwen2.5-Coder-3B-Instruct-abliterated/blob/0d78b2793d1ecbd151d955f5849ab769987dcd2f/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/blob/488639f1ff808d1d3d0ba301aef8c11461451ec5/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "quantization_repositories": [],
@@ -12503,6 +12685,131 @@
         "provenance": "publisher-reported",
         "source": "https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md",
         "note": "The pinned publisher card declares the text-generation pipeline."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+    "revision": "36053d6dc5ddc6dd2a2a24a811a3608053bfe12b",
+    "base_model": "mistralai/Mistral-Nemo-Instruct-2407",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`mistralai/Mistral-Nemo-Instruct-2407`]",
+    "reviewed_at": "2026-12-27T12:11:11.575022Z",
+    "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+    "revision": "bbbf65097a0bfc3d7dba108685c00655c23d7ef2",
+    "base_model": "meta-llama/Llama-3.2-1B-Instruct",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`meta-llama/Llama-3.2-1B-Instruct`]",
+    "reviewed_at": "2026-12-27T12:11:11.575165Z",
+    "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "Null-Guard/LFM2.5-230M-Uncensored",
+    "revision": "b8a07a05e63c6831435c2896fddd417932c4fd12",
+    "base_model": "LiquidAI/LFM2.5-230M",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`LiquidAI/LFM2.5-230M`]",
+    "reviewed_at": "2026-12-27T12:11:11.575583Z",
+    "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "revision": "2d7f9e74d152166e1d3969aa61fd2324e47ccc96",
+    "base_model": "LiquidAI/LFM2.5-350M",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`LiquidAI/LFM2.5-350M`]",
+    "reviewed_at": "2026-12-27T12:11:11.575693Z",
+    "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "revision": "90186d63486549bbeb3f6943ec2f58d84ea6533a",
+    "base_model": "Qwen/Qwen3.5-0.8B",
+    "status": "publisher-claimed",
+    "method": "Directional weight ablation (publisher-described)",
+    "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`Qwen/Qwen3.5-0.8B`]",
+    "reviewed_at": "2026-12-27T12:11:11.575937Z",
+    "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
       }
     ],
     "quantization_repositories": [],

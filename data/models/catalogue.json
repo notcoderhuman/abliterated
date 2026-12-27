@@ -1332,6 +1332,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated/blob/35f58cc6307d50b1a9cf56fb7ada934af30d3f0b/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/aedcc2d42b622764e023cf882b6652e646b95671/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -1546,6 +1553,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic/blob/72e995a8634e40d49a178d52d41b34373f8b9bda/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/aedcc2d42b622764e023cf882b6652e646b95671/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -4450,6 +4464,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Cannae-AI/HERETICODER-2.5-3B-IT/blob/90053cdb5ad0e1368bfcc86b608390e158779763/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/blob/488639f1ff808d1d3d0ba301aef8c11461451ec5/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -4665,6 +4686,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Cannae-AI/HERETICODER-2.5-7B-IT/blob/ec9d0609dd5fad85f25a3889e022ded04fd8e004/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/c03e6d358207e414f1eca0bb1891e29f1db0e242/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -14840,6 +14868,621 @@
   },
   {
     "schema_version": 1,
+    "id": "Null-Guard/LFM2.5-230M-Uncensored",
+    "name": "LFM2.5-230M-Uncensored",
+    "publisher": "Null-Guard",
+    "base_model": "LiquidAI/LFM2.5-230M",
+    "family": {
+      "value": "lfm2",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Lfm2ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md"
+    },
+    "parameter_count": {
+      "value": 229693184,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-230M-Uncensored/revision/b8a07a05e63c6831435c2896fddd417932c4fd12"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/config.json"
+    },
+    "published_at": "2026-08-29T03:29:18.000Z",
+    "last_modified": "2026-08-29T03:29:29.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-230M-Uncensored/revision/b8a07a05e63c6831435c2896fddd417932c4fd12"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored",
+    "revision": "b8a07a05e63c6831435c2896fddd417932c4fd12",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md",
+      "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+      "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`LiquidAI/LFM2.5-230M`]",
+      "reviewed_at": "2026-12-27T12:11:11.575583Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md"
+    },
+    "context_length": {
+      "value": 128000,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 14,
+        "num_attention_heads": 16,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 1024,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 58,
+      "downloads_all_time": null,
+      "likes": 0,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-230M-Uncensored",
+      "retrieved_at": "2026-12-27T12:11:16.868065Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:10:14.162255Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "Null-Guard/LFM2.5-350M-Uncensored",
+    "name": "LFM2.5-350M-Uncensored",
+    "publisher": "Null-Guard",
+    "base_model": "LiquidAI/LFM2.5-350M",
+    "family": {
+      "value": "lfm2",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Lfm2ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md"
+    },
+    "parameter_count": {
+      "value": 354483968,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-350M-Uncensored/revision/2d7f9e74d152166e1d3969aa61fd2324e47ccc96"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/config.json"
+    },
+    "published_at": "2026-08-29T07:15:15.000Z",
+    "last_modified": "2026-08-29T07:15:45.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-350M-Uncensored/revision/2d7f9e74d152166e1d3969aa61fd2324e47ccc96"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored",
+    "revision": "2d7f9e74d152166e1d3969aa61fd2324e47ccc96",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md",
+      "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+      "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`LiquidAI/LFM2.5-350M`]",
+      "reviewed_at": "2026-12-27T12:11:11.575693Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md"
+    },
+    "context_length": {
+      "value": 128000,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 16,
+        "num_attention_heads": 16,
+        "num_key_value_heads": 8,
+        "head_dim": null,
+        "hidden_size": 1024,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 38,
+      "downloads_all_time": null,
+      "likes": 1,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/Null-Guard/LFM2.5-350M-Uncensored",
+      "retrieved_at": "2026-12-27T12:11:15.544150Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:10:15.084256Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "name": "Qwen3.5-0.8B-Uncensored",
+    "publisher": "Null-Guard",
+    "base_model": "Qwen/Qwen3.5-0.8B",
+    "family": {
+      "value": "qwen3_5_text",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md"
+    },
+    "parameter_count": {
+      "value": 752393024,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored/revision/90186d63486549bbeb3f6943ec2f58d84ea6533a"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/config.json"
+    },
+    "published_at": "2026-08-29T08:49:25.000Z",
+    "last_modified": "2026-08-29T08:52:34.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored/revision/90186d63486549bbeb3f6943ec2f58d84ea6533a"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored",
+    "revision": "90186d63486549bbeb3f6943ec2f58d84ea6533a",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md",
+      "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+      "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`Qwen/Qwen3.5-0.8B`]",
+      "reviewed_at": "2026-12-27T12:11:11.575937Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md"
+    },
+    "context_length": {
+      "value": 262144,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 24,
+        "num_attention_heads": 8,
+        "num_key_value_heads": 2,
+        "head_dim": 256,
+        "hidden_size": 1024,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 33,
+      "downloads_all_time": null,
+      "likes": 0,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/Null-Guard/Qwen3.5-0.8B-Uncensored",
+      "retrieved_at": "2026-12-27T12:11:17.515971Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:10:16.831184Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
     "id": "OBLITERATUS/feyospace-s1-obliterated",
     "name": "feyospace-s1-obliterated",
     "publisher": "OBLITERATUS",
@@ -20808,6 +21451,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/SelfCode/Qwen2.5-Coder-0.5B-Instruct-heretic/blob/939228f61789eea8e1e115bf4de5c3f1fc06a294/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct/blob/ea3f2471cf1b1f0db85067f1ef93848e38e88c25/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -28037,6 +28687,416 @@
   },
   {
     "schema_version": 1,
+    "id": "ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+    "name": "Llama-3.2-1B-Instruct-abliterated",
+    "publisher": "ai-anytime",
+    "base_model": "meta-llama/Llama-3.2-1B-Instruct",
+    "family": {
+      "value": "llama",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/config.json"
+    },
+    "architecture": {
+      "value": [
+        "LlamaForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md"
+    },
+    "parameter_count": {
+      "value": 1235814400,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Llama-3.2-1B-Instruct-abliterated/revision/bbbf65097a0bfc3d7dba108685c00655c23d7ef2"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/config.json"
+    },
+    "published_at": "2026-11-05T18:05:32.000Z",
+    "last_modified": "2026-12-23T18:04:43.000Z",
+    "license": {
+      "value": "llama3.2",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Llama-3.2-1B-Instruct-abliterated/revision/bbbf65097a0bfc3d7dba108685c00655c23d7ef2"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+    "revision": "bbbf65097a0bfc3d7dba108685c00655c23d7ef2",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md",
+      "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+      "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`meta-llama/Llama-3.2-1B-Instruct`]",
+      "reviewed_at": "2026-12-27T12:11:11.575165Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md"
+    },
+    "context_length": {
+      "value": 131072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 16,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 64,
+        "hidden_size": 2048,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 264,
+      "downloads_all_time": null,
+      "likes": 2,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/ai-anytime/Llama-3.2-1B-Instruct-abliterated",
+      "retrieved_at": "2026-12-27T12:11:16.188324Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:10:11.245192Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+    "name": "Mistral-Nemo-Instruct-2407-abliterated",
+    "publisher": "ai-anytime",
+    "base_model": "mistralai/Mistral-Nemo-Instruct-2407",
+    "family": {
+      "value": "mistral",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/config.json"
+    },
+    "architecture": {
+      "value": [
+        "MistralForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md"
+    },
+    "parameter_count": {
+      "value": 12247782400,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/revision/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/config.json"
+    },
+    "published_at": "2026-12-18T03:46:07.000Z",
+    "last_modified": "2026-12-19T17:32:12.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/revision/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+    "revision": "36053d6dc5ddc6dd2a2a24a811a3608053bfe12b",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Directional weight ablation (publisher-described)",
+      "evidence_url": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md",
+      "summary": "The pinned publisher card identifies the source checkpoint and describes a projection of its weights. No independent modification or performance verification.",
+      "evidence_anchor": "This is a **directionally-ablated (\"abliterated\")** version of\n[`mistralai/Mistral-Nemo-Instruct-2407`]",
+      "reviewed_at": "2026-12-27T12:11:11.575022Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md",
+        "note": "The pinned publisher metadata specifies the text-generation pipeline."
+      }
+    ],
+    "languages": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md"
+    },
+    "context_length": {
+      "value": 131072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 40,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 5120,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 311,
+      "downloads_all_time": null,
+      "likes": 4,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated",
+      "retrieved_at": "2026-12-27T12:11:14.878529Z"
+    },
+    "metadata_retrieved_at": "2026-12-27T12:10:10.319087Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
     "id": "alexj03/granite-3.3-8b-instruct-abliterated",
     "name": "granite-3.3-8b-instruct-abliterated",
     "publisher": "alexj03",
@@ -31249,6 +32309,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -31466,6 +32547,20 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -31683,6 +32778,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -31900,6 +33016,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -34861,6 +35998,20 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -58070,6 +59221,27 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
         "note": "The upstream card documents structured output from scanned invoices, forms and tables. This is a base-model task only. Derivative performance and limits are untested."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "document-image-understanding",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents DocVQA. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "visual-reasoning",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents MathVista. No derivative score or independent task evaluation is available."
+      },
+      {
+        "category": "image-ai",
+        "subcategory": "ocr",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+        "note": "The upstream specialist card documents OCRBench. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -78778,6 +79950,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/rbinrs/Qwen2.5-Coder-1.5B-Instruct-abliterated/blob/e60f04cca8b59de5ef9dc5a15c706db679f4d777/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct/blob/2e1fd397ee46e1388853d2af2c993145b0f1098a/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -80854,6 +82033,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/sci4ai/Qwen2.5-Coder-14B-Abliterated/blob/ddbf6423935819e2c91e3f1475f675789295aec5/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/aedcc2d42b622764e023cf882b6652e646b95671/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -81068,6 +82254,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/sci4ai/Qwen2.5-Coder-7B-Abliterated/blob/e6ceb6a31120838e3a2049384e85402c49624506/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/c03e6d358207e414f1eca0bb1891e29f1db0e242/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -81900,6 +83093,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated/blob/417b0860084e0c87211425de234de3703ce54072/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/blob/381fc969f78efac66bc87ff7ddeadb7e73c218a7/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {
@@ -82944,6 +84144,13 @@
         "provenance": "base-model-inherited",
         "source": "https://huggingface.co/skilledu/Qwen2.5-Coder-3B-Instruct-abliterated/blob/0d78b2793d1ecbd151d955f5849ab769987dcd2f/README.md",
         "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+      },
+      {
+        "category": "coding",
+        "subcategory": "debugging",
+        "provenance": "base-model-inherited",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/blob/488639f1ff808d1d3d0ba301aef8c11461451ec5/README.md",
+        "note": "The upstream specialist card documents code fixing. No derivative score or independent task evaluation is available."
       }
     ],
     "languages": {

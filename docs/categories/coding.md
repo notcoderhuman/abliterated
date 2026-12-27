@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 2 of 19 tasks represented · 0 checkpoints with publisher task claims · 17 with inherited evidence only.
+**Coverage** · 3 of 19 tasks represented · 0 with publisher task claims · 17 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -62,7 +62,18 @@ No reviewed qualifying checkpoint currently recorded.
 
 ## Debugging
 
-No reviewed qualifying checkpoint currently recorded.
+| Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
+|---|---:|---|---|---:|---:|---:|
+| [Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated](https://huggingface.co/Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated) | 14.77B | [publisher-claimed](https://huggingface.co/Aesdi90/Qwen2.5-Coder-14B-Instruct-Abliterated/blob/35f58cc6307d50b1a9cf56fb7ada934af30d3f0b/README.md) | Safetensors | 27.51–27.51 GiB | 138 | 0 |
+| [Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic](https://huggingface.co/Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic) | 14.77B | [publisher-claimed](https://huggingface.co/Akvlt88/Qwen2.5-Coder-14B-Instruct-heretic/blob/72e995a8634e40d49a178d52d41b34373f8b9bda/README.md) | Safetensors | 27.51–27.51 GiB | 118 | 0 |
+| [Cannae-AI/HERETICODER-2.5-3B-IT](https://huggingface.co/Cannae-AI/HERETICODER-2.5-3B-IT) | 3.09B | [publisher-claimed](https://huggingface.co/Cannae-AI/HERETICODER-2.5-3B-IT/blob/90053cdb5ad0e1368bfcc86b608390e158779763/README.md) | GGUF, Safetensors | 0.74–5.75 GiB | 31 | 3 |
+| [Cannae-AI/HERETICODER-2.5-7B-IT](https://huggingface.co/Cannae-AI/HERETICODER-2.5-7B-IT) | 7.62B | [publisher-claimed](https://huggingface.co/Cannae-AI/HERETICODER-2.5-7B-IT/blob/ec9d0609dd5fad85f25a3889e022ded04fd8e004/README.md) | GGUF, Safetensors | 1.77–14.19 GiB | 68 | 1 |
+| [SelfCode/Qwen2.5-Coder-0.5B-Instruct-heretic](https://huggingface.co/SelfCode/Qwen2.5-Coder-0.5B-Instruct-heretic) | 0.49B | [publisher-claimed](https://huggingface.co/SelfCode/Qwen2.5-Coder-0.5B-Instruct-heretic/blob/939228f61789eea8e1e115bf4de5c3f1fc06a294/README.md) | Safetensors | 0.92–0.92 GiB | 87 | 0 |
+| [rbinrs/Qwen2.5-Coder-1.5B-Instruct-abliterated](https://huggingface.co/rbinrs/Qwen2.5-Coder-1.5B-Instruct-abliterated) | 1.78B | [publisher-claimed](https://huggingface.co/rbinrs/Qwen2.5-Coder-1.5B-Instruct-abliterated/blob/e60f04cca8b59de5ef9dc5a15c706db679f4d777/README.md) | Safetensors | 3.31–3.31 GiB | 117 | 1 |
+| [sci4ai/Qwen2.5-Coder-14B-Abliterated](https://huggingface.co/sci4ai/Qwen2.5-Coder-14B-Abliterated) | 14.77B | [publisher-claimed](https://huggingface.co/sci4ai/Qwen2.5-Coder-14B-Abliterated/blob/ddbf6423935819e2c91e3f1475f675789295aec5/README.md) | GGUF, Safetensors | 3.36–27.51 GiB | 593 | 2 |
+| [sci4ai/Qwen2.5-Coder-7B-Abliterated](https://huggingface.co/sci4ai/Qwen2.5-Coder-7B-Abliterated) | 7.62B | [publisher-claimed](https://huggingface.co/sci4ai/Qwen2.5-Coder-7B-Abliterated/blob/e6ceb6a31120838e3a2049384e85402c49624506/README.md) | GGUF, Safetensors | 1.77–14.19 GiB | 2242 | 2 |
+| [shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated](https://huggingface.co/shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated) | 32.76B | [publisher-claimed](https://huggingface.co/shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated/blob/417b0860084e0c87211425de234de3703ce54072/README.md) | Safetensors | 61.03–61.03 GiB | 28 | 0 |
+| [skilledu/Qwen2.5-Coder-3B-Instruct-abliterated](https://huggingface.co/skilledu/Qwen2.5-Coder-3B-Instruct-abliterated) | 3.09B | [publisher-claimed](https://huggingface.co/skilledu/Qwen2.5-Coder-3B-Instruct-abliterated/blob/0d78b2793d1ecbd151d955f5849ab769987dcd2f/README.md) | Safetensors | 5.75–5.75 GiB | 223 | 1 |
 
 ## Refactoring
 
