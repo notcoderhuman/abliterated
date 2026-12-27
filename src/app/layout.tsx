@@ -1,3 +1,5 @@
+import { Workspace } from "../components/forge";
+import "./workspace.css";
 import type { Metadata } from "next";
 import "./globals.css";
 export const metadata: Metadata = {
@@ -24,7 +26,9 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <Workspace>{children}</Workspace>
+      </body>
     </html>
   );
 }

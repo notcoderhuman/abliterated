@@ -1,0 +1,14 @@
+# Forge workspace design review
+
+## Research and decisions
+
+- [Superdesign](https://github.com/superdesigndev/superdesign-skill), [Better Design](https://github.com/marvkr/better-design) and [Design Taste](https://github.com/madebymustafa/design-taste) informed the reference review, token hierarchy, type scale and restrained surface treatment. Reviewed installation and skill sources as guidance. No external agents, account connections, installers or MCP servers were required.
+- [GHUF](https://design.ghuf.app/) led to [Radix](https://radix-ui.com/) and [Motion Primitives](https://motion-primitives.com/). Retain existing Radix dialog and collapsible primitives for focus and disclosure. Use short opacity and transform transitions without a second animation abstraction.
+- Adapted the [ObsidianUI Discover Button](https://www.obsidianui.dev/docs/discover-button) fill interaction to the existing shiny hero link and local arrow. See [MIT notice](ObsidianUI-LICENSE.txt). Native link, static rendering, keyboard focus, reduced motion, no extra package. The pipeline uses real links and CSS with a visibility observer. It remains a complete diagram without JS.
+- [Canvas UI](https://github.com/DavidHDev/canvas-ui) and [Paper Shaders](https://github.com/paper-design/shaders) would require a rendering surface and extra mobile work for semantic links. [UI Layouts](https://github.com/ui-layouts/uilayouts) and [Hyperiux](https://github.com/Hyperiux-Immersion-Labs/hyperiux-components) overlap existing components. [Cursify](https://github.com/ui-layouts/cursify) adds no touch benefit. [Trickle](https://github.com/akaieuan/trickle-UI-kit) text effects would duplicate the existing shiny label.
+- Geist Sans/Mono would change both faces. Inter/JetBrains Mono offers clear code glyphs but wider identifiers compete with narrow file columns. Manrope/IBM Plex Mono keeps the technical face but changes heading metrics. Retain local DM Sans and IBM Plex Mono for continuity, compact identifiers and zero new font downloads. Christmas Matcha remains limited to eyebrows. This was a qualitative comparison.
+- Preserve both theme palettes. Use consistent rules, narrow radii and tabular numbers on data surfaces. Keep the existing 22px hero frame. Mobile catalogue rows expose the same fields as desktop. Hardware and comparison drafts live only in tab memory. Backend confirmation resets when the form remounts.
+
+## Static navigation
+
+A shared root layout retains the sidebar and theme control. Next Link requests routes on activation. Automatic prefetch in the static build requested flat segment paths that returned 404 while the files were nested. Disable speculative requests to avoid repeated misses. Test history traversal and DOM continuity against the exported site. The UI milestone contains no catalogue or estimator changes.

@@ -1,3 +1,4 @@
+import Link from "next/link";
 // Adapted from https://ui.shadcn.com/docs/components/base/breadcrumb for native links and local icons.
 import * as React from "react";
 import { cn } from "cn";
@@ -34,7 +35,9 @@ function BreadcrumbItem({ className, ...props }: React.ComponentProps<"li">) {
 }
 function BreadcrumbLink({ className, ...props }: React.ComponentProps<"a">) {
   return (
-    <a
+    <Link
+      prefetch={false}
+      href={props.href ?? "/models/"}
       data-slot="breadcrumb-link"
       className={cn("transition-colors hover:text-foreground", className)}
       {...props}
