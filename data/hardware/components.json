@@ -5510,6 +5510,60 @@
     ]
   },
   {
+    "id": "rx-6650-xt",
+    "name": "Radeon RX 6650 XT MECH 2X 8G · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 2",
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/Radeon-RX-6650-XT-MECH-2X-8G/Specification"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/Radeon-RX-6650-XT-MECH-2X-8G/Specification"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.msi.com/Graphics-Card/Radeon-RX-6650-XT-MECH-2X-8G/Specification",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
     "id": "rx-6700-xt",
     "name": "Radeon RX 6700 XT · 12 GB",
     "kind": "gpu",
@@ -7546,6 +7600,60 @@
     ]
   },
   {
+    "id": "rtx-2060-super",
+    "name": "GeForce RTX 2060 SUPER VENTUS OC · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Turing",
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/geforce-rtx-2060-super-ventus-oc/Specification"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/geforce-rtx-2060-super-ventus-oc/Specification"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.msi.com/Graphics-Card/geforce-rtx-2060-super-ventus-oc/Specification",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
     "id": "rtx-2070",
     "name": "GeForce RTX 2070 · 8 GB",
     "kind": "gpu",
@@ -7591,6 +7699,60 @@
       "http_status": 200,
       "confirmed": [
         "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-2070-super",
+    "name": "GeForce RTX 2070 SUPER VENTUS OC · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Turing",
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-RTX-2070-SUPER-VENTUS-OC/Specification"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.msi.com/Graphics-Card/GeForce-RTX-2070-SUPER-VENTUS-OC/Specification"
+    },
+    "unified_memory": false,
+    "variant": "desktop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.msi.com/Graphics-Card/GeForce-RTX-2070-SUPER-VENTUS-OC/Specification",
+    "checked_at": "2026-12-27",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
         "vram_gib"
       ],
       "unconfirmed": [],

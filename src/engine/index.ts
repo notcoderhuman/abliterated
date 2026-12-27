@@ -323,6 +323,24 @@ export function runtimeSupport(
   };
 }
 
+// Published download bytes exclude runtime buffers and filesystem overhead.
+function downloadBytes(variant: Variant, projector = 0): number | null {
+  const weights = variant.weight_size_bytes.value;
+  if (
+    !positive(weights) ||
+    !Number.isSafeInteger(weights) ||
+    !Number.isSafeInteger(projector) ||
+    projector < 0
+  )
+    return null;
+  let total = weights + projector;
+  for (const { size_bytes: size } of variant.companion_files) {
+    if (size === null || !Number.isSafeInteger(size) || size < 0) return null;
+    total += size;
+  }
+  return Number.isSafeInteger(total) ? total : null;
+}
+
 export function assess(model: Model, variant: Variant, p: Profile): Assessment {
   const batch = p.batch ?? 1;
   const kvBits = p.kvCacheBits ?? 16;
@@ -407,6 +425,17 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
       positive(model.context_length.value) &&
       p.context <= model.context_length.value
     ) {
+      const download = downloadBytes(variant);
+      if (download !== null) {
+        out.storageGiB = download / GiB;
+        out.reasons.push(
+          "Published download including companion files: " +
+            out.storageGiB.toFixed(2) +
+            " GiB. Storage and working memory are separate.",
+        );
+        if (nonnegative(p.storageGiB) && p.storageGiB < out.storageGiB)
+          out.reasons.push("The published download exceeds available storage.");
+      }
       out.weightGiB = bytes / GiB;
       out.kvGiB = (kv * batch) / GiB;
       out.supportLevel = support.level;
@@ -460,11 +489,10 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
       projector = Math.max(...files.map((f) => f.size_bytes!));
     }
   }
-  const storage =
-    (weight +
-      projector +
-      variant.companion_files.reduce((n, f) => n + (f.size_bytes ?? 0), 0)) /
-    GiB;
+  const download = downloadBytes(variant, projector);
+  if (download === null || !Number.isSafeInteger(kv16 * batch))
+    return stop("Unknown", "Invalid file inventory or sequence allocation.");
+  const storage = download / GiB;
   out.storageGiB = storage;
   if (!nonnegative(p.storageGiB))
     return stop(
