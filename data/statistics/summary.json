@@ -1,11 +1,11 @@
 {
-  "candidates": 30748,
+  "candidates": 31301,
   "checkpoints": 421,
   "independently_verified": 0,
   "publisher_claimed": 421,
-  "variants": 10584,
-  "conversion_repositories": 1284,
-  "download_files": 20506,
+  "variants": 11397,
+  "conversion_repositories": 1626,
+  "download_files": 22260,
   "categories_populated": 13,
   "categories_total": 13,
   "snapshot_at": "2026-12-27T12:35:26.644945Z"

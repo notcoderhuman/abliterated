@@ -1,30 +1,386 @@
 {
-  "generated_at": "2026-12-27T13:25:08.423158Z",
+  "generated_at": "2026-12-28T14:46:41.835859Z",
   "rules_version": "rule-assisted:v1",
-  "proposed_acceptances": 0,
+  "proposed_acceptances": 12,
   "decisions": {
-    "conflicting-evidence": 9,
-    "conversion-lineage": 645,
-    "insufficient-evidence": 3905,
-    "needs-derivative-review": 1960,
-    "needs-lineage-review": 10564,
-    "needs-modality-review": 9,
-    "rejected": 1790
+    "conversion-lineage": 661,
+    "insufficient-evidence": 3943,
+    "needs-derivative-review": 1989,
+    "needs-lineage-review": 10900,
+    "needs-modality-review": 1,
+    "rejected": 1854
   },
   "reason_codes": {
-    "adapter-not-checkpoint": 1330,
-    "ambiguous-base": 7,
-    "conversion-of-accepted": 645,
-    "conversion-parent-not-accepted": 10557,
-    "lineage-conflict": 9,
-    "merge-derivative": 1716,
-    "merge-mentioned": 1,
-    "modality-needs-review": 9,
-    "no-method-statement": 1741,
-    "no-model-card": 2164,
-    "training-claimed": 243,
-    "unsupported-distribution": 460
+    "adapter-not-checkpoint": 1378,
+    "conversion-of-accepted": 661,
+    "conversion-parent-not-accepted": 10899,
+    "merge-derivative": 1732,
+    "merge-mentioned": 3,
+    "modality-needs-review": 1,
+    "no-method-statement": 1770,
+    "no-model-card": 2173,
+    "no-original-weights": 1,
+    "training-claimed": 254,
+    "unsupported-distribution": 476
   },
-  "anchor_types": {},
-  "proposals": []
+  "anchor_types": {
+    "version-of-base": 4,
+    "biprojected": 2,
+    "creation-statement": 6
+  },
+  "proposals": [
+    {
+      "id": "axmechone/Muse-Glimmer-1.5-30B-cyber",
+      "revision": "57b7cd777fa5c12d6ea038129152abd19c460bfd",
+      "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "A refusal-abliterated version of",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-28T14:46:41.690350Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/axmechone/Muse-Glimmer-1.5-30B-cyber/blob/57b7cd777fa5c12d6ea038129152abd19c460bfd/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "draganjankovic1975/Qwen3-VL-8B-Instruct-heretic",
+      "revision": "644dd765cef622738251a22b708f33b85f781dd2",
+      "base_model": "Qwen/Qwen3-VL-8B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Heretic directional ablation (tool-reported)",
+      "evidence_anchor": "# This is a decensored version of [Qwen/Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct), made using [Heretic](https://github.com/p-e-w/heretic) v1.1.0",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-28T14:46:41.768718Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/draganjankovic1975/Qwen3-VL-8B-Instruct-heretic/blob/644dd765cef622738251a22b708f33b85f781dd2/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "elysey/Muse-Glimmer-1.5-Abliterated-BF16",
+      "revision": "2475a1d665c51067fd1586a9ce938dbde3299715",
+      "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "A refusal-abliterated variant of [`meta-models/Muse-Glimmer-1.5-30B`](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B), released in BF16.",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-28T14:46:41.769886Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/elysey/Muse-Glimmer-1.5-Abliterated-BF16/blob/2475a1d665c51067fd1586a9ce938dbde3299715/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "elysey/Qwen4-35B-A3B-Abliterated-BF16",
+      "revision": "ec7afa2463a0b0d77984c54f5cb1b368b59141f6",
+      "base_model": "Qwen/Qwen4-35B-A3B",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "A refusal-abliterated variant of [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B) made using [Nvidia NGC PyTorch Container](https://catalog.ngc.nvidia.com/orgs/nvidia/-/containers/pytorch/-) released in BF16.",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-28T14:46:41.806080Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/elysey/Qwen4-35B-A3B-Abliterated-BF16/blob/ec7afa2463a0b0d77984c54f5cb1b368b59141f6/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "jjmm/Qwen3-30B-A3B-Instruct-2507-abliterated",
+      "revision": "c43642fd04cc915b519640ee2249a0f8e27d81dc",
+      "base_model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-30B-A3B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-28T14:46:41.812038Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/jjmm/Qwen3-30B-A3B-Instruct-2507-abliterated/blob/c43642fd04cc915b519640ee2249a0f8e27d81dc/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
+      "revision": "20b707214c6650ae6c5bb0d5e1f7cf3c3985fa17",
+      "base_model": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-30B-A3B-Thinking-2507](https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-28T14:46:41.813209Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated/blob/20b707214c6650ae6c5bb0d5e1f7cf3c3985fa17/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        },
+        {
+          "category": "reasoning",
+          "subcategory": "general-reasoning",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated/blob/20b707214c6650ae6c5bb0d5e1f7cf3c3985fa17/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "jjmm/Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "revision": "d5fcb5f9df9a0cefda357858fd741e53397186c4",
+      "base_model": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-Coder-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-28T14:46:41.814364Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/jjmm/Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/d5fcb5f9df9a0cefda357858fd741e53397186c4/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        },
+        {
+          "category": "coding",
+          "subcategory": "code-generation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/jjmm/Qwen3-Coder-30B-A3B-Instruct-abliterated/blob/d5fcb5f9df9a0cefda357858fd741e53397186c4/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "jjmm/Qwen3-VL-32B-Instruct-abliterated",
+      "revision": "aca283b2c08a61983e3c6e47a080fa0e63bdc4da",
+      "base_model": "Qwen/Qwen3-VL-32B-Instruct",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-VL-32B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-28T14:46:41.789692Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/jjmm/Qwen3-VL-32B-Instruct-abliterated/blob/aca283b2c08a61983e3c6e47a080fa0e63bdc4da/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "RuoliuYang/muse-glimmer-30b-abliterated-onyx",
+      "revision": "9fb4e61a96d9e4c9c3adbc1fb8f67215400cdb7d",
+      "base_model": "meta-models/Muse-Glimmer-30B",
+      "status": "publisher-claimed",
+      "method": "Norm-preserving biprojected abliteration",
+      "evidence_anchor": "Norm-preserving biprojected abliteration ([grimjim, Nov 2025](https://huggingface.co/blog/grimjim/norm-preserving-biprojected-abliteration)).",
+      "anchor_type": "biprojected",
+      "reviewed_at": "2026-12-28T14:46:41.772550Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "vision-language",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        {
+          "category": "image-ai",
+          "subcategory": "image-understanding",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/RuoliuYang/muse-glimmer-30b-abliterated-onyx/blob/9fb4e61a96d9e4c9c3adbc1fb8f67215400cdb7d/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": [
+        "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
+      ]
+    },
+    {
+      "id": "sksksm/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+      "revision": "26f9bb5a0aef0701d68ec2cd2d0a71716b924cc7",
+      "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "This is an uncensored version of [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+      "anchor_type": "creation-statement",
+      "reviewed_at": "2026-12-28T14:46:41.794847Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/sksksm/Huihui-Qwen3-4B-Instruct-2507-abliterated/blob/26f9bb5a0aef0701d68ec2cd2d0a71716b924cc7/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "youtonghy/Ling-3.0-tiny-abliterated",
+      "revision": "d6cce1fb24662bab70fb420137989e5b38f45da9",
+      "base_model": "inclusionAI/Ling-3.0-tiny",
+      "status": "publisher-claimed",
+      "method": "Directional abliteration (publisher-described)",
+      "evidence_anchor": "An abliterated version of [`inclusionAI/Ling-3.0-tiny`](https://huggingface.co/inclusionAI/Ling-3.0-tiny) created with [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) (`method=advanced`, norm-preserving SVD projection).",
+      "anchor_type": "version-of-base",
+      "reviewed_at": "2026-12-28T14:46:41.770391Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/blob/d6cce1fb24662bab70fb420137989e5b38f45da9/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    },
+    {
+      "id": "yummy0x01/gemma-4-31B-it-uncensored",
+      "revision": "7125a85d3e7df2d016566ed565055a85b04c277a",
+      "base_model": "google/gemma-4-31B-it",
+      "status": "publisher-claimed",
+      "method": "Norm-preserving biprojected abliteration",
+      "evidence_anchor": "Norm-preserving biprojected abliteration ([grimjim, Nov 2025](https://huggingface.co/blog/grimjim/norm-preserving-biprojected-abliteration)).",
+      "anchor_type": "biprojected",
+      "reviewed_at": "2026-12-28T14:46:41.765634Z",
+      "review_method": "rule-assisted:v1",
+      "summary": "The publisher states that the checkpoint weights were modified with a refusal-direction ablation method and declares the base checkpoint. Rule-assisted review matched the quoted statement at the pinned revision. No independent reproduction or weight-difference audit has been performed.",
+      "model_type": "language",
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        {
+          "category": "general-ai",
+          "subcategory": "general-conversation",
+          "provenance": "base-model-inherited",
+          "source": "https://huggingface.co/yummy0x01/gemma-4-31B-it-uncensored/blob/7125a85d3e7df2d016566ed565055a85b04c277a/README.md",
+          "note": "Documented intended task of the base model; derivative capability has not been independently evaluated."
+        }
+      ],
+      "quantization_repositories": [],
+      "notes": []
+    }
+  ]
 }
