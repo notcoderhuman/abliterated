@@ -1,49 +1,49 @@
 {
-  "started_at": "2026-12-24T12:55:42.106407Z",
+  "started_at": "2026-12-28T14:45:21.131278Z",
   "queries": [
     {
       "query": {
         "search": "abliterated"
       },
-      "pages": 22,
-      "observations": 10907,
-      "new_candidates": 48,
+      "pages": 23,
+      "observations": 11097,
+      "new_candidates": 197,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:55:42.106483Z"
+      "checked_at": "2026-12-28T14:45:21.131356Z"
     },
     {
       "query": {
         "search": "abliteration"
       },
       "pages": 1,
-      "observations": 100,
-      "new_candidates": 0,
+      "observations": 102,
+      "new_candidates": 2,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:55:56.468596Z"
+      "checked_at": "2026-12-28T14:45:24.571502Z"
     },
     {
       "query": {
         "search": "abliterat"
       },
       "pages": 23,
-      "observations": 11032,
-      "new_candidates": 11,
+      "observations": 11225,
+      "new_candidates": 2,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:55:57.009246Z"
+      "checked_at": "2026-12-28T14:45:26.760013Z"
     },
     {
       "query": {
         "search": "heretic"
       },
-      "pages": 18,
-      "observations": 8959,
-      "new_candidates": 28,
+      "pages": 19,
+      "observations": 9031,
+      "new_candidates": 95,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:56:11.894658Z"
+      "checked_at": "2026-12-28T14:45:30.408457Z"
     },
     {
       "query": {
@@ -54,51 +54,51 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:56:24.188111Z"
+      "checked_at": "2026-12-28T14:45:33.899333Z"
     },
     {
       "query": {
         "search": "ablation"
       },
       "pages": 7,
-      "observations": 3160,
-      "new_candidates": 1,
+      "observations": 3161,
+      "new_candidates": 2,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:56:24.853901Z"
+      "checked_at": "2026-12-28T14:45:36.200504Z"
     },
     {
       "query": {
         "filter": "abliterated"
       },
-      "pages": 35,
-      "observations": 17396,
-      "new_candidates": 68,
+      "pages": 36,
+      "observations": 17728,
+      "new_candidates": 205,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:56:29.833791Z"
+      "checked_at": "2026-12-28T14:45:38.848661Z"
     },
     {
       "query": {
         "filter": "abliteration"
       },
       "pages": 4,
-      "observations": 1924,
-      "new_candidates": 9,
+      "observations": 1987,
+      "new_candidates": 31,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:56:53.639580Z"
+      "checked_at": "2026-12-28T14:45:43.988840Z"
     },
     {
       "query": {
         "filter": "heretic"
       },
-      "pages": 17,
-      "observations": 8438,
-      "new_candidates": 4,
+      "pages": 18,
+      "observations": 8510,
+      "new_candidates": 18,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:56:57.435686Z"
+      "checked_at": "2026-12-28T14:45:46.676991Z"
     },
     {
       "query": {
@@ -109,7 +109,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:09.659614Z"
+      "checked_at": "2026-12-28T14:45:50.497587Z"
     },
     {
       "query": {
@@ -120,7 +120,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:10.978259Z"
+      "checked_at": "2026-12-28T14:45:53.194429Z"
     },
     {
       "query": {
@@ -131,7 +131,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:12.479576Z"
+      "checked_at": "2026-12-28T14:45:56.009147Z"
     },
     {
       "query": {
@@ -139,10 +139,10 @@
       },
       "pages": 1,
       "observations": 129,
-      "new_candidates": 118,
+      "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:13.875485Z"
+      "checked_at": "2026-12-28T14:45:58.598192Z"
     },
     {
       "query": {
@@ -153,7 +153,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:15.238705Z"
+      "checked_at": "2026-12-28T14:46:01.172755Z"
     },
     {
       "query": {
@@ -164,7 +164,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:16.631445Z"
+      "checked_at": "2026-12-28T14:46:03.695754Z"
     },
     {
       "query": {
@@ -172,10 +172,10 @@
       },
       "pages": 1,
       "observations": 4,
-      "new_candidates": 2,
+      "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:18.136825Z"
+      "checked_at": "2026-12-28T14:46:06.291312Z"
     },
     {
       "query": {
@@ -186,7 +186,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:19.604452Z"
+      "checked_at": "2026-12-28T14:46:08.885023Z"
     },
     {
       "query": {
@@ -194,10 +194,10 @@
       },
       "pages": 1,
       "observations": 120,
-      "new_candidates": 32,
+      "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:21.104264Z"
+      "checked_at": "2026-12-28T14:46:11.518728Z"
     },
     {
       "query": {
@@ -208,7 +208,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:22.672946Z"
+      "checked_at": "2026-12-28T14:46:14.052180Z"
     },
     {
       "query": {
@@ -216,10 +216,10 @@
       },
       "pages": 1,
       "observations": 36,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:24.141496Z"
+      "checked_at": "2026-12-28T14:46:16.646496Z"
     },
     {
       "query": {
@@ -227,10 +227,10 @@
       },
       "pages": 1,
       "observations": 21,
-      "new_candidates": 17,
+      "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:25.576249Z"
+      "checked_at": "2026-12-28T14:46:19.190757Z"
     },
     {
       "query": {
@@ -241,18 +241,18 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:27.083409Z"
+      "checked_at": "2026-12-28T14:46:21.741862Z"
     },
     {
       "query": {
         "search": "decensored"
       },
       "pages": 1,
-      "observations": 91,
-      "new_candidates": 30,
+      "observations": 92,
+      "new_candidates": 1,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:28.493865Z"
+      "checked_at": "2026-12-28T14:46:24.364053Z"
     },
     {
       "query": {
@@ -260,10 +260,10 @@
       },
       "pages": 1,
       "observations": 195,
-      "new_candidates": 177,
+      "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:29.961895Z"
+      "checked_at": "2026-12-28T14:46:26.881155Z"
     },
     {
       "query": {
@@ -274,7 +274,7 @@
       "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:31.502973Z"
+      "checked_at": "2026-12-28T14:46:29.436283Z"
     },
     {
       "query": {
@@ -282,17 +282,17 @@
       },
       "pages": 1,
       "observations": 82,
-      "new_candidates": 72,
+      "new_candidates": 0,
       "complete": true,
       "error": null,
-      "checked_at": "2026-12-24T12:57:32.926726Z"
+      "checked_at": "2026-12-28T14:46:32.043738Z"
     }
   ],
   "scope": "Configured public Hub searches, tags and publishers; not exhaustive.",
-  "finished_at": "2026-12-24T12:57:34.302720Z",
-  "unique_candidates": 30747,
-  "observations": 63083,
-  "unique_candidates_observed": 30689,
-  "overlapping_observations": 32394,
-  "api_requests": 145
+  "finished_at": "2026-12-28T14:46:34.557467Z",
+  "unique_candidates": 31301,
+  "observations": 64009,
+  "unique_candidates_observed": 31130,
+  "overlapping_observations": 32879,
+  "api_requests": 0
 }
