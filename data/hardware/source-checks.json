@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-28",
-  "records": 196,
-  "seeded": 166,
+  "checked_at": "2026-12-29",
+  "records": 200,
+  "seeded": 170,
   "manual_review_required": 42,
   "checks": [
     {
@@ -1827,6 +1827,46 @@
       "http_status": 200,
       "confirmed": [
         "bandwidth_gbps",
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3050-ti-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3070-ti-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3080-laptop-8",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rtx-3080-ti-laptop",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+      "http_status": 200,
+      "confirmed": [
         "vram_gib"
       ],
       "unconfirmed": [],

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T14:55:54.915721Z",
+  "at": "2026-12-29T18:20:39.653973Z",
   "entries": [
     {
       "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -26667,6 +26667,14 @@
       "checkpoint_id": "elysey/Qwen4-35B-A3B-Abliterated-BF16",
       "status": "needs-lineage-review",
       "checked_at": "2026-12-28T14:54:02.301591Z"
+    },
+    {
+      "id": "youtonghy/Ling-3.0-tiny-abliterated-GGUF",
+      "checkpoint_id": "youtonghy/Ling-3.0-tiny-abliterated",
+      "status": "inventory-collected",
+      "variants": 4,
+      "revision": "7f066a29e90873cf9f0934274cb893a236cea933",
+      "checked_at": "2026-12-29T18:20:38.401261Z"
     }
   ]
 }

@@ -97,9 +97,33 @@ def fetch(url):
         time.sleep(4 * (attempt + 1))
 
 
-def scan(platform, pages):
+def modelscope(body):
+    response = json.loads(body)
+    if not response.get('success'):
+        raise ValueError('ModelScope search unavailable')
+    for item in response['data']['models']:
+        ident = item['id']
+        if item.get('private') or not re.fullmatch(r'[\w.-]+/[\w.-]+', ident):
+            continue
+        row = lead(ident, 'https://modelscope.cn/models/' + ident, ident.split('/')[0],
+                   None, item.get('license'), item.get('description'), 'registry-reference')
+        yield dict(row, modified=item.get('last_modified'))
+
+
+def zenodo(body):
+    for hit in json.loads(body)['hits']['hits']:
+        meta = hit['metadata']
+        creators = [x['name'] for x in meta.get('creators', []) if x.get('name')]
+        yield lead(hit['id'], 'https://zenodo.org/records/' + str(hit['id']),
+                   ', '.join(creators) or None, hit.get('doi'), (meta.get('license') or {}).get('id'),
+                   meta.get('description'), 'research-reference')
+
+
+def scan(platform, pages, term='abliterated'):
     cache = read(PATH, {})
     targets = {
+        'modelscope': ('https://modelscope.cn/openapi/v1/models?', modelscope),
+        'zenodo': ('https://zenodo.org/api/records?', zenodo),
         'github': ('https://api.github.com/search/repositories?', github),
         'kaggle': ('https://www.kaggle.com/api/v1/models/list?', kaggle),
         'arxiv': ('https://export.arxiv.org/api/query?', arxiv),
@@ -107,32 +131,36 @@ def scan(platform, pages):
     token = ''
     for page in range(1, pages + 1):
         root, parse = targets[platform]
-        query = {'github':dict(q='abliterated',per_page=100,page=page),
+        query = {'modelscope':dict(search=term,page_number=page,page_size=50),
+                 'zenodo':dict(q=term,size=10,page=page),
+                 'github':dict(q='abliterated',per_page=100,page=page),
                  'kaggle':dict(search='abliterated',pageToken=token),
                  'arxiv':dict(search_query='all:abliteration',start=(page-1)*50,max_results=50)}[platform]
         url = root + urlencode({k:v for k,v in query.items() if v != ''})
         row = cache.get(url, {})
         if row.get('status') == 'restricted':
             break
+        if row.get('status') == 'retry-later' and time.time()-datetime.fromisoformat(row['attempted']).timestamp()<3600:
+            return False
         if not row or row.get('status') != 'ok' or time.time()-datetime.fromisoformat(row['checked']).timestamp()>604800:
-            if page > 1:
+            if page > 1 or platform in ('modelscope','zenodo'):
                 time.sleep(7 if platform == 'github' else 4)
             try:
                 body = fetch(url)
                 records = list(parse(body))
                 token = json.loads(body).get('nextPageToken') if platform == 'kaggle' else ''
                 row = dict(checked=now(), status='ok', records=records, next_token=token)
-            except (URLError, ValueError, KeyError) as exc:
+            except (URLError, ValueError, KeyError, TimeoutError) as exc:
                 code = getattr(exc, 'code', None)
                 status = 'restricted' if code in (401,403) else 'retry-later'
                 cache[url] = dict(row,status=status,error=code or type(exc).__name__,attempted=now())
                 write(PATH,cache)
-                break
+                return False
             cache[url] = row
             write(PATH,cache)
         token = row.get('next_token')
         print(platform,page,len(row['records']),flush=True)
-        if (platform == 'kaggle' and not token) or (platform != 'kaggle' and len(row['records']) < (100 if platform=='github' else 50)):
+        if (platform == 'kaggle' and not token) or (platform != 'kaggle' and len(row['records']) < ({'github':100,'zenodo':10}.get(platform,50))):
             break
 
 
@@ -140,7 +168,8 @@ def release_scan():
     cache = read(PATH, {})
     index = payload_index(read('data/quantizations/variants.json'))
     projects = {x['source'] for page in cache.values() for x in page.get('records', [])
-                if x['kind'] == 'project' and x['references']}
+                if x['kind'] == 'project' and (x['references'] or 'gguf' in x['source'].lower())}
+    remaining = 12
     for project in sorted(projects):
         if not re.fullmatch(r'https://github[.]com/[\w.-]+/[\w.-]+', project):
             continue
@@ -152,6 +181,9 @@ def release_scan():
             rows = entry['records']
         else:
             try:
+                if not remaining:
+                    break
+                remaining -= 1
                 rows = list(releases(fetch(url)))
                 entry = dict(status='ok', checked=now(), records=rows)
             except (URLError, ValueError) as exc:
@@ -159,7 +191,7 @@ def release_scan():
                 cache[url] = dict(entry,status='restricted' if code in (401,403) else 'retry-later',
                                   error=code or type(exc).__name__,attempted=now())
                 write(PATH,cache)
-                break
+                return False
             time.sleep(2)
         for row in rows:
             row['matching_payloads'] = sorted(index.get(signature(row['assets']), set()))
@@ -174,3 +206,7 @@ if __name__ == '__main__':
     for platform in ('kaggle','arxiv','github'):
         scan(platform,args.pages)
     release_scan()
+    for platform in ('modelscope','zenodo'):
+        for term in ('abliterated','abliteration','heretic AI','refusal-removed','huihui-ai'):
+            if scan(platform,args.pages,term) is False:
+                break

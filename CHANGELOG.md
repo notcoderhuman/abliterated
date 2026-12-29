@@ -1,5 +1,13 @@
 # Changelog
 
+## Phase 3F
+
+- Added two publisher-claimed originals and four linked GGUF configurations. A third candidate failed collection with a 404. Three complete payload matches remain mirror leads. No independent modification claim changed.
+- Recorded 434 structured conversion declarations. The original review queue has 13,055 outstanding decisions, including 9,417 lineage cases. Supplemental inspections are separate.
+- Added ModelScope and Zenodo discovery receipts and expanded release checks. See [source limits](docs/public-sources.md).
+- Added four Ampere laptop memory profiles. Published text download size remains available when cache precision prevents a partial estimate. Temporary space and runtime fit remain separate unknowns.
+- Reuse the inventory on repeated hardware submissions. Local Chromium medians over five mobile samples moved from 67 to 66 ms for search and 267 to 262 ms for first CPU analysis. Sampled heaps stayed at 12 and 30 MiB. Compressed inventory grew from 641505 to 642176 bytes. Three mixed-width navigation samples moved from 73 to 77 ms and overview LCP from 228 to 212 ms. Small differences are inconclusive. Delayed hydration retained the same sidebar DOM node.
+
 ## Phase 3E
 
 - Add six publisher-claimed originals, four reviewed Dory GGUF configurations and one Muse-Glimmer mirror. Prior records remain unchanged.

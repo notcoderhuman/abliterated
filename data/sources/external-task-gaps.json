@@ -1,6 +1,6 @@
 {
   "scope": "Exact phrase in discovery URLs only. Not capability evidence or a search of full papers.",
-  "urls": 1605,
+  "urls": 1774,
   "tasks": {
     "general-ai/question-answering": {
       "term": "question answering",
@@ -289,6 +289,8 @@
         "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated/blob/d76f460506cdab591a87289afa521c6abd490f46/README.md",
         "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated/blob/84af6b4d070797f9f49efc6467c1a82a8e5d67bb/README.md",
         "https://huggingface.co/dimascr1978/NNL-4B-Roleplay-Heretic-Encoder-MOSS-MiniMaxH3-FP8/blob/17de27512688ceb4a9a9a206f43f88739b132088/README.md",
+        "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-GGUF/blob/6bc314f58d4a942b8cd08cb40e6a5bc116ca7e24/README.md",
+        "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-i1-GGUF/blob/f33fa4a3e6ddd87fc2f7c60490a0216151a49a15/README.md",
         "https://huggingface.co/sss22213/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags/blob/c8e26942b239f024343c0740f31138a09c8ec880/README.md"
       ]
     },

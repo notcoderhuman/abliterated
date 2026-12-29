@@ -34,6 +34,10 @@ NOMINAL = ('Nominal manufacturer capacity; enter actual installed memory and ava
 # (id, name, kind, manufacturer, variant, architecture, vram, ram, unified, bandwidth GB/s, qualifier, memory type, source, extra)
 G = 'gpu'
 SEED = [
+    ('rtx-3050-ti-laptop', 'GeForce RTX 3050 Ti Laptop GPU · 4 GB', 'gpu', 'NVIDIA', 'laptop', 'Ampere', 4, None, False, None, None, 'GDDR6', 'https://www.nvidia.com/en-us/geforce/laptops/30-series/', {'notes': [LAPTOP_NOTE]}),
+    ('rtx-3070-ti-laptop', 'GeForce RTX 3070 Ti Laptop GPU · 8 GB', 'gpu', 'NVIDIA', 'laptop', 'Ampere', 8, None, False, None, None, 'GDDR6', 'https://www.nvidia.com/en-us/geforce/laptops/30-series/', {'notes': [LAPTOP_NOTE]}),
+    ('rtx-3080-laptop-8', 'GeForce RTX 3080 Laptop GPU · 8 GB', 'gpu', 'NVIDIA', 'laptop', 'Ampere', 8, None, False, None, None, 'GDDR6', 'https://www.nvidia.com/en-us/geforce/laptops/30-series/', {'notes': [LAPTOP_NOTE]}),
+    ('rtx-3080-ti-laptop', 'GeForce RTX 3080 Ti Laptop GPU · 16 GB', 'gpu', 'NVIDIA', 'laptop', 'Ampere', 16, None, False, None, None, 'GDDR6', 'https://www.nvidia.com/en-us/geforce/laptops/30-series/', {'notes': [LAPTOP_NOTE]}),
     ('rtx-3070-ti', 'GeForce RTX 3070 Ti · 8 GB', 'gpu', 'NVIDIA', 'desktop', 'Ampere', 8, None, False, None, None, 'GDDR6X', 'https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/', {}),
     ('rtx-3080-ti', 'GeForce RTX 3080 Ti · 12 GB', 'gpu', 'NVIDIA', 'desktop', 'Ampere', 12, None, False, None, None, 'GDDR6X', 'https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3080-3080ti/', {}),
     ('rtx-4070-ti', 'GeForce RTX 4070 Ti · 12 GB', 'gpu', 'NVIDIA', 'desktop', 'Ada Lovelace', 12, None, False, None, None, 'GDDR6X', 'https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/', {}),

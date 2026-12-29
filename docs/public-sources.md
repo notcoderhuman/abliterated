@@ -1,4 +1,4 @@
-# Phase 3E public discovery
+# Phase 3F public discovery
 
 All external records are leads. Links to an upstream repository, matching names and software licenses do not establish identity, ownership or permission to redistribute weights. No additional platforms currently have reviewed download inventories, so there is no new user-facing download platform filter.
 
@@ -8,12 +8,14 @@ All external records are leads. Links to an upstream repository, matching names 
 | [GitHub repositories](https://docs.github.com/en/rest/search/search) and [releases](https://docs.github.com/en/rest/releases/releases) | Search pages contain project IDs, authors and repository licenses. Public releases for projects referencing the Hub are checked for assets. Tags are mutable. Full published size and digest multisets are compared with configurations. A match remains a payload lead. |
 | [Kaggle Models](https://github.com/Kaggle/kaggle-cli/blob/main/skills/references/models.md) | Public instance URLs, version identifiers, license labels and source references. The public search endpoint can change. No acceptance or authenticated download is implied. |
 | [arXiv](https://info.arxiv.org/help/api/user-manual.html) | Papers mentioning the search term provide research leads. Versioned paper links and authors do not establish a released weight inventory. |
-| [ModelScope](https://github.com/modelscope/modelscope) | SDK search exists. No reviewed direct transport and immutable file-manifest mapping is integrated. |
+| [ModelScope](https://github.com/modelscope/modelscope) | Public OpenAPI model search returned 35 registry references across five queries. Modification timestamps cannot establish a pinned weight revision. |
+| [Zenodo](https://developers.zenodo.org/) | Forty research references saved before a page-five timeout. Resume from that page after cooldown. Record DOIs and research licenses do not identify weight inventories. |
+| [OpenML](https://www.openml.org/apis) | The public flow tag lookup for abliterated returned no results. No model adapter enabled. |
 | [Ollama](https://docs.ollama.com/api/tags) | Local installed tags cannot enumerate the public registry. No private local daemon queried. |
 | [Civitai](https://github.com/civitai/civitai/wiki/REST-API-Reference) | Public metadata probe found an ambiguous fine-tuning lead. A subsequent 403 stopped the investigation. No image assets fetched. |
 | Publisher websites | Reviewed only as individual evidence. No general crawler or assumed inheritance of licensing. |
 
-Use `python -m scripts.external_sources` for public discovery. Each page has a separate receipt and a seven-day refresh window. Review any 401 or 403 manually. A 403 may indicate rate limiting. Retain the stop until a reviewer can confirm the cause. Release scans cover the first 100 releases per linked project. No third-party code is executed.
+Use `python -m scripts.external_sources` for public discovery. Each page has a separate receipt and a seven-day refresh window. Review any 401 or 403 manually. A 403 may indicate rate limiting. Retain the stop until a reviewer can confirm the cause. Release scans cover the first 100 releases per linked project or GGUF project lead, with at most twelve new release requests per run. No third-party code is executed.
 
 Run `python -m scripts.recent_sources`, then `python -m scripts.inspect_supplemental`. A lead is a candidate for human review. Use `python -m scripts.review_priorities` after lineage and decision updates. Its exclusive groups cover the original queue only. Restricted records belong to that total. The separate external-access ledger records blocked cross-platform leads.
 

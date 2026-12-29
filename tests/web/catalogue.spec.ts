@@ -109,6 +109,10 @@ test("CPU recommendations run locally and unsupported runtime is honest", async 
 test("documented GPU analysis explains fit classes and runtime limits", async ({
   page,
 }) => {
+  let requests = 0;
+  page.on("request", (request) => {
+    if (request.url().endsWith("/data/variants-index.json")) requests++;
+  });
   await page.goto("/hardware/");
   const component = page.getByLabel("Find a documented component");
   await expect(component).toBeEnabled();
@@ -144,6 +148,10 @@ test("documented GPU analysis explains fit classes and runtime limits", async ({
   await expect(
     page.locator(".model-table td small", { hasText: /GGUF ·/ }),
   ).toHaveCount(0);
+  await expect(
+    page.getByText("Analysis complete", { exact: false }),
+  ).toBeVisible();
+  expect(requests).toBe(1);
 });
 
 test("detail loads canonical inventory and revision pinned download links", async ({
@@ -517,6 +525,9 @@ test("slow hydration preserves URL initialization before accepting filter input"
     await page.locator("body").waitFor({ state: "attached" });
     const search = page.getByRole("textbox", { name: "Search models" });
     await expect(search).toBeVisible();
+    const sidebar = page.locator(".sidebar");
+    await expect(sidebar).toBeVisible();
+    await sidebar.evaluate((node) => node.setAttribute("data-cold", "yes"));
     await expect(search).toBeDisabled();
     await expect(page.getByLabel("Evidence status")).toBeDisabled();
     await expect(page.getByLabel("Sort models")).toBeDisabled();
@@ -527,6 +538,8 @@ test("slow hydration preserves URL initialization before accepting filter input"
     expect(accessibility.violations).toEqual([]);
     releaseScripts();
     await expect(search).toBeEnabled();
+    await expect(sidebar).toHaveAttribute("data-cold", "yes");
+    await expect(sidebar).toBeVisible();
     await expect(search).toHaveValue("Phi");
     await search.fill("Codestral");
     await expect(page.locator(".model-table tbody tr")).toHaveCount(1);

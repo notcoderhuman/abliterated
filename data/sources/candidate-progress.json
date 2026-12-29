@@ -921921,7 +921921,7 @@
   "summary": {
     "discovered": 30748,
     "source_inspected": 30660,
-    "accepted": 427,
+    "accepted": 429,
     "remaining_source_inspection": 75,
     "lanes": {
       "adapter-review": 1333,

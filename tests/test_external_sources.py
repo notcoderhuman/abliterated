@@ -35,6 +35,10 @@ class ExternalMetadata(unittest.TestCase):
         r = dict(id='other/test', revision='b'*40, base_model='org/model',base_model_relation='quantized',
                  card_url='https://huggingface.co/other/test',formats=['GGUF'],lane='conversion-lineage-review',weight_files=1)
         card = '---\nbase_model_relation: quantized\nbase_model: org/model\n---\n'
+        tensor = dict(r, formats=['Safetensors'])
+        self.assertEqual(classify(tensor,card)['outcome'],'confirmed-conversion')
+        self.assertEqual(classify(dict(tensor,training_claim=True),card)['outcome'],'manual')
+        self.assertEqual(classify(dict(tensor,base_model_relation=None),card)['outcome'],'manual')
         self.assertEqual(classify(r,card)['outcome'],'confirmed-conversion')
         self.assertEqual(classify(r,card.replace('org/', 'wrong/'))['outcome'],'conflict')
         self.assertEqual(classify(dict(r,training_claim=True),card)['outcome'],'manual')
@@ -50,3 +54,19 @@ class ExternalMetadata(unittest.TestCase):
         self.assertFalse(reviewed_conversion(review,dict(info,sha='b'*40),anchor))
         self.assertFalse(reviewed_conversion(review,info,anchor.replace('org/model','org/other')))
         self.assertFalse(reviewed_conversion(review,dict(info,cardData={}),anchor))
+
+    def test_public_registry_excludes_private_and_never_infers_revision(self):
+        from scripts.external_sources import modelscope
+        rows = [dict(id='org/private',private=True),dict(id='org/public',last_modified='today')]
+        row, = modelscope(json.dumps(dict(success=True,data=dict(models=rows))))
+        self.assertEqual(row['id'],'org/public')
+        self.assertIsNone(row['revision'])
+        self.assertEqual(row['status'],'manual-review')
+
+    def test_archive_doi_is_not_a_weight_claim(self):
+        from scripts.external_sources import zenodo
+        hit = dict(id=23,doi='10.1/test',metadata=dict(description='https://huggingface.co/org/model'))
+        row, = zenodo(json.dumps(dict(hits=dict(hits=[hit]))))
+        self.assertEqual(row['kind'],'research-reference')
+        self.assertEqual(row['references'],['org/model'])
+        self.assertIsNone(row['license'])

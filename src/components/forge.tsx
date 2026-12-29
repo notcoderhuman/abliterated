@@ -296,13 +296,16 @@ export default function Forge({ route }: { route: string[] }) {
     setBusy(true);
     setError("");
     try {
-      const response = await fetch("/data/variants-index.json");
-      if (!response.ok)
-        throw new Error(
-          "Unable to load the published inventory. Please retry.",
-        );
-      const vs: Variant[] = await response.json();
-      setVariants(vs);
+      let vs = variants;
+      if (!vs.length) {
+        const response = await fetch("/data/variants-index.json");
+        if (!response.ok)
+          throw new Error(
+            "Unable to load the published inventory. Please retry.",
+          );
+        vs = await response.json();
+        setVariants(vs);
+      }
       const p = { ...profile, basic };
       setResults(rank(models, vs, p));
       setAnalysisProfile(p);

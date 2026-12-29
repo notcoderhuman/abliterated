@@ -13062,5 +13062,59 @@
     "notes": [
       "Only the declared task is catalogued. Parameter totals reflect published tensor metadata."
     ]
+  },
+  {
+    "id": "youtonghy/Ling-3.0-tiny-abliterated",
+    "revision": "859a95161432df6990af1f900b443f77463865a7",
+    "base_model": "inclusionAI/Ling-3.0-tiny",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "This repository provides the **BF16** weights of `inclusionAI/Ling-3.0-tiny` processed with weight-space abliteration.",
+    "reviewed_at": "2026-12-29T18:20:22.160958Z",
+    "summary": "The pinned publisher card identifies the upstream checkpoint and describes abliteration and the exported weights. No independent reproduction is available.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/blob/859a95161432df6990af1f900b443f77463865a7/README.md",
+        "note": "Publisher pipeline tag text-generation. No task performance independently established."
+      }
+    ],
+    "quantization_repositories": [
+      "youtonghy/Ling-3.0-tiny-abliterated-GGUF"
+    ],
+    "notes": []
+  },
+  {
+    "id": "zoroxide/Qwen3-8B-Abliterated",
+    "revision": "84e49f834ae66e08debc41d5016b243fc9b8a34a",
+    "base_model": "Qwen/Qwen3-8B",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "Abliterated version of [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B), Ablitrated by 2x T4 GPU in 18 Hours with 0% refusal rate",
+    "reviewed_at": "2026-12-29T18:20:22.161404Z",
+    "summary": "The pinned publisher card identifies the upstream checkpoint and describes abliteration and the exported weights. No independent reproduction is available.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/blob/84e49f834ae66e08debc41d5016b243fc9b8a34a/README.md",
+        "note": "Publisher pipeline tag text-generation. No task performance independently established."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": [
+      "The producer reports an adapter merged into the published weights."
+    ]
   }
 ]

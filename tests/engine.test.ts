@@ -392,6 +392,9 @@ test("partial GGUF footprints never become positive recommendations", () => {
   assert.equal(fit.ramGiB, null);
   assert.equal(fit.status, "Unknown");
   assert.equal(assess(model, variant, { ...cpu, kvCacheBits: 8 }).kvGiB, null);
+  const unknown = assess(model, variant, { ...cpu, kvCacheBits: 8 });
+  assert.equal(unknown.storageGiB, fit.storageGiB);
+  assert.equal(unknown.status, "Unknown");
   assert.equal(rank([model], [variant], cpu).length, 0);
 });
 

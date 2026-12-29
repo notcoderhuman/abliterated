@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:56:11.822354Z",
+  "generated_at": "2026-12-29T18:23:39.584955Z",
   "rules_version": "rule-assisted:v1",
   "proposed_acceptances": 0,
   "decisions": {
@@ -7,7 +7,7 @@
     "conversion-lineage": 644,
     "insufficient-evidence": 3905,
     "needs-derivative-review": 1960,
-    "needs-lineage-review": 9470,
+    "needs-lineage-review": 9036,
     "needs-modality-review": 9,
     "rejected": 1790
   },
@@ -15,7 +15,7 @@
     "adapter-not-checkpoint": 1330,
     "ambiguous-base": 7,
     "conversion-of-accepted": 644,
-    "conversion-parent-not-accepted": 9463,
+    "conversion-parent-not-accepted": 9029,
     "lineage-conflict": 9,
     "merge-derivative": 1716,
     "merge-mentioned": 1,
