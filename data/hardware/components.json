@@ -8260,6 +8260,61 @@
     ]
   },
   {
+    "id": "rtx-3050-ti-laptop",
+    "name": "GeForce RTX 3050 Ti Laptop GPU · 4 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 4,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+    "checked_at": "2026-12-29",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
     "id": "rtx-3060-12",
     "name": "GeForce RTX 3060 · 12 GB",
     "kind": "gpu",
@@ -8642,6 +8697,61 @@
     ]
   },
   {
+    "id": "rtx-3070-ti-laptop",
+    "name": "GeForce RTX 3070 Ti Laptop GPU · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+    "checked_at": "2026-12-29",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
     "id": "rtx-3080-10",
     "name": "GeForce RTX 3080 · 10 GB",
     "kind": "gpu",
@@ -8810,6 +8920,61 @@
     ]
   },
   {
+    "id": "rtx-3080-laptop-8",
+    "name": "GeForce RTX 3080 Laptop GPU · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+    "checked_at": "2026-12-29",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
     "id": "rtx-3080-ti",
     "name": "GeForce RTX 3080 Ti · 12 GB",
     "kind": "gpu",
@@ -8861,6 +9026,61 @@
     },
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-3080-ti-laptop",
+    "name": "GeForce RTX 3080 Ti Laptop GPU · 16 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Ampere",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 16,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+    "checked_at": "2026-12-29",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
     ]
   },
   {

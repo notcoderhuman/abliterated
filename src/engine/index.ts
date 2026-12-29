@@ -410,6 +410,24 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
     // A partial footprint is not a runtime fit. No workspace or OS allowance
     // can be inferred from a file format, particularly on mobile devices.
     const bytes = variant.weight_size_bytes.value;
+    // Distribution size remains known even when cache allocation is unknown.
+    if (
+      support.ok &&
+      workload === "text" &&
+      model.model_type.value === "language"
+    ) {
+      const download = downloadBytes(variant);
+      if (download !== null) {
+        out.storageGiB = download / GiB;
+        out.reasons.push(
+          "Published download including companion files: " +
+            out.storageGiB.toFixed(2) +
+            " GiB. Temporary storage and working memory are separate.",
+        );
+        if (nonnegative(p.storageGiB) && p.storageGiB < out.storageGiB)
+          out.reasons.push("The published download exceeds available storage.");
+      }
+    }
     // KVCacheSimple grows in 256-token steps. Show one contiguous F16
     // prefill scenario only. Chunking and rotating caches allocate differently.
     const swift =
@@ -435,17 +453,6 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
       positive(model.context_length.value) &&
       p.context <= model.context_length.value
     ) {
-      const download = downloadBytes(variant);
-      if (download !== null) {
-        out.storageGiB = download / GiB;
-        out.reasons.push(
-          "Published download including companion files: " +
-            out.storageGiB.toFixed(2) +
-            " GiB. Storage and working memory are separate.",
-        );
-        if (nonnegative(p.storageGiB) && p.storageGiB < out.storageGiB)
-          out.reasons.push("The published download exceeds available storage.");
-      }
       if (swift)
         out.reasons.push(
           "MLX Swift KVCacheSimple scenario only: " +
