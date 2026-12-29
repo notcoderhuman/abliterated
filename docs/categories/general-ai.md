@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 5 of 9 tasks represented · 14 with publisher task claims · 277 with inherited evidence only.
+**Coverage** · 5 of 9 tasks represented · 16 with publisher task claims · 277 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -340,3 +340,5 @@ No reviewed qualifying checkpoint currently recorded.
 | [ai-anytime/Llama-3.2-1B-Instruct-abliterated](https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated) | 1.24B | [publisher-claimed](https://huggingface.co/ai-anytime/Llama-3.2-1B-Instruct-abliterated/blob/bbbf65097a0bfc3d7dba108685c00655c23d7ef2/README.md) | Safetensors | 2.30–2.30 GiB | 264 | 2 |
 | [ai-anytime/Mistral-Nemo-Instruct-2407-abliterated](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated) | 12.25B | [publisher-claimed](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md) | Safetensors | 22.81–22.81 GiB | 311 | 4 |
 | [xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated) | 1.54B | [publisher-claimed](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md) | GGUF, Safetensors | 0.63–2.88 GiB | 29 | 0 |
+| [youtonghy/Ling-3.0-tiny-abliterated](https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated) | 7.89B | [publisher-claimed](https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/blob/859a95161432df6990af1f900b443f77463865a7/README.md) | GGUF, Safetensors | 4.49–14.70 GiB | 0 | 0 |
+| [zoroxide/Qwen3-8B-Abliterated](https://huggingface.co/zoroxide/Qwen3-8B-Abliterated) | 8.19B | [publisher-claimed](https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/blob/84e49f834ae66e08debc41d5016b243fc9b8a34a/README.md) | Safetensors | 15.26–15.26 GiB | 4 | 0 |

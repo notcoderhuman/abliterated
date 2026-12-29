@@ -2,7 +2,7 @@
 
 [Back to README](../README.md)
 
-427 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
+429 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
@@ -431,5 +431,7 @@
 | [whiskeywhiskey/Huihui-GLM-4.7-Flash-abliterated-FP8-Dynamic](https://huggingface.co/whiskeywhiskey/Huihui-GLM-4.7-Flash-abliterated-FP8-Dynamic) | 31.24B | [publisher-claimed](https://huggingface.co/whiskeywhiskey/Huihui-GLM-4.7-Flash-abliterated-FP8-Dynamic/blob/18a3836c3c4f384468b76f0c3de24302769583aa/README.md) | Safetensors | 31.78–31.78 GiB | 37 | 0 |
 | [xdavxd/gemma-4-26B-A4B-it-qat-heretic-ega](https://huggingface.co/xdavxd/gemma-4-26B-A4B-it-qat-heretic-ega) | 25.81B | [publisher-claimed](https://huggingface.co/xdavxd/gemma-4-26B-A4B-it-qat-heretic-ega/blob/e4f7ab9009fbf503fb7ed41f45cfca47d48489e6/README.md) | Safetensors | 48.07–48.07 GiB | 41 | 1 |
 | [xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated) | 1.54B | [publisher-claimed](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md) | GGUF, Safetensors | 0.63–2.88 GiB | 29 | 0 |
+| [youtonghy/Ling-3.0-tiny-abliterated](https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated) | 7.89B | [publisher-claimed](https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/blob/859a95161432df6990af1f900b443f77463865a7/README.md) | GGUF, Safetensors | 4.49–14.70 GiB | 0 | 0 |
 | [zetasepic/Qwen2.5-32B-Instruct-abliterated-v2](https://huggingface.co/zetasepic/Qwen2.5-32B-Instruct-abliterated-v2) | 32.76B | [publisher-claimed](https://huggingface.co/zetasepic/Qwen2.5-32B-Instruct-abliterated-v2/blob/5894fbf0a900e682dfc0ed794db337093bd8d26b/README.md) | GGUF, Safetensors | 6.77–61.03 GiB | 125 | 18 |
 | [zetasepic/Qwen2.5-72B-Instruct-abliterated](https://huggingface.co/zetasepic/Qwen2.5-72B-Instruct-abliterated) | 72.71B | [publisher-claimed](https://huggingface.co/zetasepic/Qwen2.5-72B-Instruct-abliterated/blob/af94b3c05c9857dbac73afb1cbce00e4833ec9ef/README.md) | GGUF, Safetensors | 27.76–135.43 GiB | 99 | 33 |
+| [zoroxide/Qwen3-8B-Abliterated](https://huggingface.co/zoroxide/Qwen3-8B-Abliterated) | 8.19B | [publisher-claimed](https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/blob/84e49f834ae66e08debc41d5016b243fc9b8a34a/README.md) | Safetensors | 15.26–15.26 GiB | 4 | 0 |

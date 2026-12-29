@@ -704710,6 +704710,321 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "youtonghy/Ling-3.0-tiny-abliterated-GGUF:Ling-3.0-tiny-abliterated-Q4_K_M.gguf",
+    "checkpoint_id": "youtonghy/Ling-3.0-tiny-abliterated",
+    "repository": "youtonghy/Ling-3.0-tiny-abliterated-GGUF",
+    "revision": "7f066a29e90873cf9f0934274cb893a236cea933",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "files": [
+      {
+        "path": "Ling-3.0-tiny-abliterated-Q4_K_M.gguf",
+        "size_bytes": 4823903200,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/Ling-3.0-tiny-abliterated-Q4_K_M.gguf",
+        "sha256": "96614b10e4c1345ef0077b694328c4b203b7f6fecb415665216b128c28905e1c"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 4823903200,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1811,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 894,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "mit",
+    "retrieved_at": "2026-12-29T18:20:38.383176Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "youtonghy/Ling-3.0-tiny-abliterated-GGUF:Ling-3.0-tiny-abliterated-Q5_K_M.gguf",
+    "checkpoint_id": "youtonghy/Ling-3.0-tiny-abliterated",
+    "repository": "youtonghy/Ling-3.0-tiny-abliterated-GGUF",
+    "revision": "7f066a29e90873cf9f0934274cb893a236cea933",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "files": [
+      {
+        "path": "Ling-3.0-tiny-abliterated-Q5_K_M.gguf",
+        "size_bytes": 5635451872,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/Ling-3.0-tiny-abliterated-Q5_K_M.gguf",
+        "sha256": "07f775270d9ce693fc6754087a8d338abbc68b84bd29b287385fa22a51275bfd"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 5635451872,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1811,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 894,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "mit",
+    "retrieved_at": "2026-12-29T18:20:38.383176Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "youtonghy/Ling-3.0-tiny-abliterated-GGUF:Ling-3.0-tiny-abliterated-Q6_K.gguf",
+    "checkpoint_id": "youtonghy/Ling-3.0-tiny-abliterated",
+    "repository": "youtonghy/Ling-3.0-tiny-abliterated-GGUF",
+    "revision": "7f066a29e90873cf9f0934274cb893a236cea933",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q6_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "files": [
+      {
+        "path": "Ling-3.0-tiny-abliterated-Q6_K.gguf",
+        "size_bytes": 6499270624,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/Ling-3.0-tiny-abliterated-Q6_K.gguf",
+        "sha256": "9f58fc05987f938082956967116b2d6623b177134b3d0a5219aae401a6addb81"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 6499270624,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1811,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 894,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "mit",
+    "retrieved_at": "2026-12-29T18:20:38.383176Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "youtonghy/Ling-3.0-tiny-abliterated-GGUF:Ling-3.0-tiny-abliterated-Q8_0.gguf",
+    "checkpoint_id": "youtonghy/Ling-3.0-tiny-abliterated",
+    "repository": "youtonghy/Ling-3.0-tiny-abliterated-GGUF",
+    "revision": "7f066a29e90873cf9f0934274cb893a236cea933",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q8_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "files": [
+      {
+        "path": "Ling-3.0-tiny-abliterated-Q8_0.gguf",
+        "size_bytes": 8408196064,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/Ling-3.0-tiny-abliterated-Q8_0.gguf",
+        "sha256": "3a0022d66417a02d5e31f99f8fdb63b602dbd43108c236b282594905275350e7"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 8408196064,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1811,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 894,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/resolve/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "mit",
+    "retrieved_at": "2026-12-29T18:20:38.383176Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "youtonghy/Ling-3.0-tiny-abliterated:weights",
+    "checkpoint_id": "youtonghy/Ling-3.0-tiny-abliterated",
+    "repository": "youtonghy/Ling-3.0-tiny-abliterated",
+    "revision": "859a95161432df6990af1f900b443f77463865a7",
+    "format": "Safetensors",
+    "precision": {
+      "value": "F32/BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/youtonghy/Ling-3.0-tiny-abliterated/revision/859a95161432df6990af1f900b443f77463865a7"
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "size_bytes": 4000067096,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/model-00001-of-00004.safetensors",
+        "sha256": "b9cbc66775c0459c9298f742cb00d62c76555c96108617d8a3dba3443c4ee623"
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "size_bytes": 3999228160,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/model-00002-of-00004.safetensors",
+        "sha256": "707d1cf918675efcd8063a427fde904f4c7ed32bcc3c2b57e7ba661b6c7f7c57"
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "size_bytes": 3998825664,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/model-00003-of-00004.safetensors",
+        "sha256": "14cfc038a09b8b6eba8f6b9ad4f2889feca2a154a54e37631017dbf32722be10"
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "size_bytes": 3789882680,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/model-00004-of-00004.safetensors",
+        "sha256": "2bb2f2b36d99f6575175b60460c52365afd4f68f53fbe91deaa6ab0c123225b2"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 15788003600,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/youtonghy/Ling-3.0-tiny-abliterated/revision/859a95161432df6990af1f900b443f77463865a7"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 1610,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 6041,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2329,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 92,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 833649,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 580,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 12205732,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/tokenizer.json",
+        "sha256": "40fb9d7d7795b8bd305aeff39ce9963f3f450915b9553f2938e009be9a1fed60"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 49702,
+        "url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/resolve/859a95161432df6990af1f900b443f77463865a7/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/youtonghy/Ling-3.0-tiny-abliterated/revision/859a95161432df6990af1f900b443f77463865a7",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "mit",
+    "retrieved_at": "2026-12-29T18:17:37.617234Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "zdog90210/gpt-oss-20b-heretic-Q8_0-GGUF:gpt-oss-20b-heretic-q8_0.gguf",
     "checkpoint_id": "p-e-w/gpt-oss-20b-heretic",
     "repository": "zdog90210/gpt-oss-20b-heretic-Q8_0-GGUF",
@@ -705937,6 +706252,123 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T13:09:49.563080Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "zoroxide/Qwen3-8B-Abliterated:weights",
+    "checkpoint_id": "zoroxide/Qwen3-8B-Abliterated",
+    "repository": "zoroxide/Qwen3-8B-Abliterated",
+    "revision": "84e49f834ae66e08debc41d5016b243fc9b8a34a",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/zoroxide/Qwen3-8B-Abliterated/revision/84e49f834ae66e08debc41d5016b243fc9b8a34a"
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "size_bytes": 4905356144,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/model-00001-of-00004.safetensors",
+        "sha256": "474d4302e81a66f3d79ffa15464f546c1c14f73396f8ab65501fbf9af4bcc777"
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "size_bytes": 4915960328,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/model-00002-of-00004.safetensors",
+        "sha256": "095d637a65015c4178325fa7a1adc0fb8899d501bd852c9d95c4e51265d32f4b"
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "size_bytes": 4974672216,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/model-00003-of-00004.safetensors",
+        "sha256": "df22c7e48fb50e36e4bc191e92427bfb734eef70672c5f54aa99625753693bdb"
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "size_bytes": 1585528088,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/model-00004-of-00004.safetensors",
+        "sha256": "ccb1c65b923a8848fb49937b25c0136f25ce4a70b226039b97dfd338b141d951"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 16381516776,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/zoroxide/Qwen3-8B-Abliterated/revision/84e49f834ae66e08debc41d5016b243fc9b8a34a"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 1196,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 4168,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1595,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 214,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 32914,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "run_metadata/heretic_trials.jsonl",
+        "size_bytes": 338661,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/run_metadata/heretic_trials.jsonl",
+        "sha256": null
+      },
+      {
+        "path": "run_metadata/run_summary.json",
+        "size_bytes": 441,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/run_metadata/run_summary.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 11422817,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/tokenizer.json",
+        "sha256": "79cb3c783570f1b8fe73b9ed530ae50cae9ce4b6344c0b5edefc50478847eaa4"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 694,
+        "url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/resolve/84e49f834ae66e08debc41d5016b243fc9b8a34a/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/zoroxide/Qwen3-8B-Abliterated/revision/84e49f834ae66e08debc41d5016b243fc9b8a34a",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:18:15.771862Z",
     "link_validation": "repository-file-inventory"
   },
   {

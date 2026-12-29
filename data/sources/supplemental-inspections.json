@@ -1,4 +1,67 @@
 {
+  "0bserverx/Qwen4-35B-A3B-RVN-Abliterated-Uncensored": {
+    "id": "0bserverx/Qwen4-35B-A3B-RVN-Abliterated-Uncensored",
+    "revision": "d6b012639783ebe1631caeec592e023bfe445305",
+    "fingerprint": "43ff7c0ec40542d66e5dce9d33c242dee7892b7b40cd689c29c0bf7d2d35e22e",
+    "inspected_at": "2026-12-29T18:17:51.224212Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/0bserverx/Qwen4-35B-A3B-RVN-Abliterated-Uncensored/blob/d6b012639783ebe1631caeec592e023bfe445305/README.md",
+    "base_model": "Qwen/Qwen4-35B-A3B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 35037607040,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliteration",
+      "# Abliteration without Lobotomy",
+      "**RVN-Qwen4-35B-A3B — a low-KL abliterated variant and its quantization suite**"
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 128,
+    "error": null
+  },
+  "24KaratGolds/qwen-1.5b-abliterated": {
+    "id": "24KaratGolds/qwen-1.5b-abliterated",
+    "revision": "cd087494c4ab0afd26b3dc232afce4e66256e3fe",
+    "fingerprint": "8b19dfa787d804c9f2b195ffbb90e6af05e7aec04e94869bd432f8aba5dbece6",
+    "inspected_at": "2026-12-29T18:18:08.066274Z",
+    "status": "unverified",
+    "lane": "needs-evidence-review",
+    "card_url": "https://huggingface.co/24KaratGolds/qwen-1.5b-abliterated/blob/cd087494c4ab0afd26b3dc232afce4e66256e3fe/README.md",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen2ForCausalLM",
+    "model_type": "qwen2",
+    "parameter_count": 1543714304,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliteration",
+      "# qwen-1.5b-abliterated",
+      "This is a **directionally-ablated (\"abliterated\")** version of"
+    ],
+    "evidence_signal_count": 8,
+    "weight_files": 1,
+    "error": null
+  },
   "26witdaswitch/Qwen4-35B-A3B-abliterated-UD-GGUF": {
     "id": "26witdaswitch/Qwen4-35B-A3B-abliterated-UD-GGUF",
     "revision": "d78c2665772d43d20901c4e66f6a7e9f90bde15d",
@@ -251,6 +314,70 @@
     "weight_files": 0,
     "error": null
   },
+  "ABC3211/Qwen4-35B-A3B-abliterated-UD-GGUF": {
+    "id": "ABC3211/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "revision": "6089129aebe158d257192fbfe9f1d2412792fdbd",
+    "fingerprint": "87afd788ef246aba66319f40bed51d89575951150245e95f11cee7dd8fcf3f59",
+    "inspected_at": "2026-12-29T18:18:19.341272Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/ABC3211/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/6089129aebe158d257192fbfe9f1d2412792fdbd/README.md",
+    "base_model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 34531328,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "<a href=\"https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF\" style=\"display:inline-flex;align-items:center;gap:7px;background-color:#FFFFFF;border:1px solid #E2E3E3;border-radius:9999px;padding:6px 12px;font-family:'Resource Han",
+      "<div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:5px\"><span style=\"display:inline-block;background-color:#1C1D1E;color:#FFFFFF;border-radius:9999px;padding:4px 11px;font-size:11.5px;font-weight:700;line-height:1.15;white-space"
+    ],
+    "evidence_signal_count": 25,
+    "weight_files": 35,
+    "error": null
+  },
+  "Aisaieve/Qwen4-35B-A3B-Heretic-zhstyle": {
+    "id": "Aisaieve/Qwen4-35B-A3B-Heretic-zhstyle",
+    "revision": "b824f9916244b48764271c3c1ff8a0ce3ba2f0fd",
+    "fingerprint": "1b9cbbbc33cdc6d55d3bf21eeb3bac10c06595a7c3c87add8db727da99f125d1",
+    "inspected_at": "2026-12-29T18:19:19.344097Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/Aisaieve/Qwen4-35B-A3B-Heretic-zhstyle/blob/b824f9916244b48764271c3c1ff8a0ce3ba2f0fd/README.md",
+    "base_model": [
+      "scronkfinkle/Qwen4-35B-A3B-heretic"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "pretty_name: Qwen4-35B-A3B-Heretic-zhstyle",
+      "- scronkfinkle/Qwen4-35B-A3B-heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 16,
+    "error": null
+  },
   "Alx00000/ablated-ombro": {
     "id": "Alx00000/ablated-ombro",
     "revision": "49a3c5a56ed5eb4d8186001b97e43fb9806e5e20",
@@ -401,6 +528,60 @@
     ],
     "evidence_signal_count": 10,
     "weight_files": 67,
+    "error": null
+  },
+  "BooMBooMKittY/Saul-7B-Instruct-v1-heretic": {
+    "id": "BooMBooMKittY/Saul-7B-Instruct-v1-heretic",
+    "revision": "573a0e00e3afe7d0d0a0cdc02652b107b55268bd",
+    "fingerprint": "b07f66d1a5ba68648bc1aff694dcec83942f8df0d2fb26482891836a68fd9147",
+    "inspected_at": "2026-12-29T18:19:06.324548Z",
+    "status": "unverified",
+    "lane": "no-model-card",
+    "card_url": "https://huggingface.co/BooMBooMKittY/Saul-7B-Instruct-v1-heretic/blob/573a0e00e3afe7d0d0a0cdc02652b107b55268bd/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [],
+    "evidence_signal_count": 0,
+    "weight_files": 0,
+    "error": null
+  },
+  "BrianReborn/Qwen4-35B-A3B-SC117-abliterated-v3.5-NVFP4": {
+    "id": "BrianReborn/Qwen4-35B-A3B-SC117-abliterated-v3.5-NVFP4",
+    "revision": "4c3a851d93d51c402eda218882b38a95a449be05",
+    "fingerprint": "d2475a704b4513768df648c0b3605070a7886e02767d143a7eac99c2b08513de",
+    "inspected_at": "2026-12-29T18:17:57.860477Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/BrianReborn/Qwen4-35B-A3B-SC117-abliterated-v3.5-NVFP4/blob/4c3a851d93d51c402eda218882b38a95a449be05/README.md",
+    "base_model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": 56823261843,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "This repository is a requantization of the SC117 abliterated Qwen4, built on the Unsloth Dynamic v3.5 base. The abliteration is the one SC117 published. Nothing else in the model was retrained or rewritten.",
+      "- Abliteration source: [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) at revision `bcecd41730a26cb047d276ed1597d60eeeff0214`."
+    ],
+    "evidence_signal_count": 31,
+    "weight_files": 11,
     "error": null
   },
   "Buddy365/Heretical-Qwen3.5-9B": {
@@ -1571,12 +1752,12 @@
   },
   "IcPick/Qwen4-35B-A3B-abliterated-Dflash2-1M-KV-Tuned-NVFP4-GGUF": {
     "id": "IcPick/Qwen4-35B-A3B-abliterated-Dflash2-1M-KV-Tuned-NVFP4-GGUF",
-    "revision": "a2fe19bf198822057874f48a590cb56d932b162f",
-    "fingerprint": "caa5b36ab5b6c758eb1250a0934151cf273d27b1270c83b1df8fcc4c234ddcb7",
-    "inspected_at": "2026-12-28T14:38:28.951598Z",
+    "revision": "9818dc8ad6222a6242aa5ce102bf35ee3f8b1556",
+    "fingerprint": "0b4d14ecbd1460d4becfb9bc2b5ab773dfba3381d3867fa56f359726f534a335",
+    "inspected_at": "2026-12-29T18:17:44.294132Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/IcPick/Qwen4-35B-A3B-abliterated-Dflash2-1M-KV-Tuned-NVFP4-GGUF/blob/a2fe19bf198822057874f48a590cb56d932b162f/README.md",
+    "card_url": "https://huggingface.co/IcPick/Qwen4-35B-A3B-abliterated-Dflash2-1M-KV-Tuned-NVFP4-GGUF/blob/9818dc8ad6222a6242aa5ce102bf35ee3f8b1556/README.md",
     "base_model": [
       "Qwen/Qwen4-35B-A3B",
       "RadixArk/Qwen4-35B-A3B-NVFP4",
@@ -1721,6 +1902,166 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 1,
+    "error": null
+  },
+  "Jeffery10000/GLM-5.3-Flash-abliterated": {
+    "id": "Jeffery10000/GLM-5.3-Flash-abliterated",
+    "revision": "43e020ef343ec790f05ca5b8a092673c5d0f4e69",
+    "fingerprint": "a384f43a888b99a41448b2d24102bda8f8067db937bd38cd32567a70d8ad6b9e",
+    "inspected_at": "2026-12-29T18:18:08.746837Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Jeffery10000/GLM-5.3-Flash-abliterated/blob/43e020ef343ec790f05ca5b8a092673c5d0f4e69/README.md",
+    "base_model": "zai-org/GLM-5.3-Flash",
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Glm5NextForConditionalGeneration",
+    "model_type": "glm5_next",
+    "parameter_count": 321323031390,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "mit",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# GLM-5.3-Flash (abliterated)",
+      "**Huge thanks to Hugging Face for generously sponsoring the compute used to abliterate these models! This was done on HF Jobs, which makes it incredibly easy to run tasks such as these :)**"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 64,
+    "error": null
+  },
+  "Jeffery10000/Huihui-Qwen3.8-27B-abliterated": {
+    "id": "Jeffery10000/Huihui-Qwen3.8-27B-abliterated",
+    "revision": "73aec30408e62174195f6415261a5bd58140b019",
+    "fingerprint": "f081d91f7793ca09844548caf8ce56f02dbec5d12835ead05c4e7fba12f0380e",
+    "inspected_at": "2026-12-29T18:18:11.001655Z",
+    "status": "unverified",
+    "lane": "needs-evidence-review",
+    "card_url": "https://huggingface.co/Jeffery10000/Huihui-Qwen3.8-27B-abliterated/blob/73aec30408e62174195f6415261a5bd58140b019/README.md",
+    "base_model": [
+      "Qwen/Qwen3.8-27B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 27781427952,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "This is an uncensored version of [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more abo"
+    ],
+    "evidence_signal_count": 8,
+    "weight_files": 18,
+    "error": null
+  },
+  "Jeffery10000/Qwen3.5-397B-A17B-heretic": {
+    "id": "Jeffery10000/Qwen3.5-397B-A17B-heretic",
+    "revision": "f7fcf2d3fdaf505e498724ccf600c0676f3f875f",
+    "fingerprint": "88754bc6f74297046bfb9a82b80e1fb149e569130c6c9c7614e28a42840e7f79",
+    "inspected_at": "2026-12-29T18:19:12.506703Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/Jeffery10000/Qwen3.5-397B-A17B-heretic/blob/f7fcf2d3fdaf505e498724ccf600c0676f3f875f/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5MoeForConditionalGeneration",
+    "model_type": "qwen3_5_moe",
+    "parameter_count": 396802360816,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "# This is a decensored version of [Qwen/Qwen3.5-397B-A17B](https://huggingface.co/Qwen/Qwen3.5-397B-A17B), made using [Heretic](https://github.com/p-e-w/heretic) v1.2.0"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 120,
+    "error": null
+  },
+  "Jeffery10000/Qwen4-35B-A3B-abliterated": {
+    "id": "Jeffery10000/Qwen4-35B-A3B-abliterated",
+    "revision": "e2b522f87f7caebc148852dc8f9057f9bd70c1a5",
+    "fingerprint": "0b08a52d0e5e6de9cd1768b924f5ff90b328b9c61d023edc6ac0a11179e5c931",
+    "inspected_at": "2026-12-29T18:17:52.038696Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/Jeffery10000/Qwen4-35B-A3B-abliterated/blob/e2b522f87f7caebc148852dc8f9057f9bd70c1a5/README.md",
+    "base_model": [
+      "Qwen/Qwen4-35B-A3B"
+    ],
+    "base_model_relation": "finetune",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": 56823261843,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "- heretic",
+      "# Qwen4-35B-A3B-abliterated"
+    ],
+    "evidence_signal_count": 16,
+    "weight_files": 20,
+    "error": null
+  },
+  "Jerimyhawk/Amuse-Glummer-30B-v1-heretic-BCQ": {
+    "id": "Jerimyhawk/Amuse-Glummer-30B-v1-heretic-BCQ",
+    "revision": "df58fe128e085b86bd98782b55ada95c7fb3bdb5",
+    "fingerprint": "1f781e8a91a50ab7850908ddc765e5aeb001cca0c6de381039c4526857b1c416",
+    "inspected_at": "2026-12-29T18:19:23.172350Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Jerimyhawk/Amuse-Glummer-30B-v1-heretic-BCQ/blob/df58fe128e085b86bd98782b55ada95c7fb3bdb5/README.md",
+    "base_model": "coder3101/Amuse-Glummer-30B-v1-heretic",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": "MuseGlimmerForConditionalGeneration",
+    "model_type": "muse_glimmer",
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: coder3101/Amuse-Glummer-30B-v1-heretic",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 9,
+    "weight_files": 54,
     "error": null
   },
   "Jesus096/Qwen3-0.6B-heretic-abliterated-uncensored": {
@@ -1963,12 +2304,12 @@
   },
   "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF": {
     "id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
-    "revision": "7770c2847a664655aaca484bef8d66a23bdaf8de",
-    "fingerprint": "4d701b65b31760456d8e02d2d8f71fbe3e7af14cf5c9d118dd68989cea18d96e",
-    "inspected_at": "2026-12-28T14:37:48.105471Z",
+    "revision": "9c0bbd09f5a4d2d5baca2af7220283a78ba0f01f",
+    "fingerprint": "697ab4666684eb596b661152880ad107027c66a8508b2da9702cb491e6a40426",
+    "inspected_at": "2026-12-29T18:17:32.973528Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF/blob/7770c2847a664655aaca484bef8d66a23bdaf8de/README.md",
+    "card_url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF/blob/9c0bbd09f5a4d2d5baca2af7220283a78ba0f01f/README.md",
     "base_model": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
     "base_model_relation": "finetune",
     "pipeline_tag": "text-generation",
@@ -1986,20 +2327,20 @@
     "evidence_signals": [
       "- abliterated",
       "# Muse-Glimmer-1.5-30B · CHiPS-Abliterated V2 (GGUF)",
-      "A second-generation modified GGUF release of [`unsloth/Muse-Glimmer-1.5-30B-GGUF`](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (base model: [`meta-models/Muse-Glimmer-1.5-30B`](https://huggingface.co/meta-models/Muse-Glimmer-1"
+      "> For reproducibility, the [previous files](https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF/tree/7770c2847a664655aaca484bef8d66a23bdaf8de) and [previous evaluation](https://huggingface.co/Kujirachan/Muse-Gli"
     ],
-    "evidence_signal_count": 27,
+    "evidence_signal_count": 30,
     "weight_files": 16,
     "error": null
   },
   "Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF": {
     "id": "Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF",
-    "revision": "94b26e99d88dabc000da8db72643c41ca295ce02",
-    "fingerprint": "f08c6f9941a9940abe1fa6a206ebedc2a8c4f7bdbbbccb0b92a95ee146a3c8a3",
-    "inspected_at": "2026-12-28T14:38:26.953849Z",
+    "revision": "41574d7a6d44cf6439c8c298d94ec2f84197d5c5",
+    "fingerprint": "994418df39ffc5591433ba6db33ed589937eda8a53707eceeddfc1d68a1463fa",
+    "inspected_at": "2026-12-29T18:17:43.246193Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF/blob/94b26e99d88dabc000da8db72643c41ca295ce02/README.md",
+    "card_url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF/blob/41574d7a6d44cf6439c8c298d94ec2f84197d5c5/README.md",
     "base_model": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
     "base_model_relation": "finetune",
     "pipeline_tag": "text-generation",
@@ -2017,20 +2358,20 @@
     "evidence_signals": [
       "- abliterated",
       "# Muse-Glimmer-1.5-30B · GSQ-RCO · CHiPS-Abliterated V2 (GGUF)",
-      "A second-generation modified GGUF release of [`ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF`](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF) (base model: [`meta-models/Muse-Glimmer-1.5-30B`](https://huggingface.co/me"
+      "> For reproducibility, the [previous files](https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF/tree/94b26e99d88dabc000da8db72643c41ca295ce02) and [previous evaluation](https://huggingface.co/Kujirachan/"
     ],
-    "evidence_signal_count": 13,
+    "evidence_signal_count": 16,
     "weight_files": 4,
     "error": null
   },
   "L3Digital/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-IQ3_S-Strata": {
     "id": "L3Digital/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-IQ3_S-Strata",
-    "revision": "80f37bb8d26bf62dd309923ae775d4af9eb6e061",
-    "fingerprint": "330bd789c2448e73e97a188c9a88f3120d1f536caff4535f82226b2be9606565",
-    "inspected_at": "2026-12-28T14:39:55.955955Z",
+    "revision": "4f03788e14c1a97e91fc21872471680453667d9f",
+    "fingerprint": "81c3f4c7e359183b6b6dbc7bbe7ff888432074dc5cc233684d0451540abf4a56",
+    "inspected_at": "2026-12-29T18:18:48.918267Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/L3Digital/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-IQ3_S-Strata/blob/80f37bb8d26bf62dd309923ae775d4af9eb6e061/README.md",
+    "card_url": "https://huggingface.co/L3Digital/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-IQ3_S-Strata/blob/4f03788e14c1a97e91fc21872471680453667d9f/README.md",
     "base_model": [
       "synthetic0x/NemoChonk-Nano-95B-A7B-Heretic"
     ],
@@ -2052,8 +2393,70 @@
       "- abliterated",
       "- heretic"
     ],
-    "evidence_signal_count": 20,
+    "evidence_signal_count": 29,
     "weight_files": 1,
+    "error": null
+  },
+  "MC7ever/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-MAX-Turbo-Brilliance-2.0-200x": {
+    "id": "MC7ever/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-MAX-Turbo-Brilliance-2.0-200x",
+    "revision": "3ce1d6e35ead5b52e61d028197b5f1151e0eb869",
+    "fingerprint": "bed5c4ecc84397fb8d500fbfa370e11613b36d759fe16bc7d3daf75252919411",
+    "inspected_at": "2026-12-29T18:19:05.747754Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/MC7ever/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-MAX-Turbo-Brilliance-2.0-200x/blob/3ce1d6e35ead5b52e61d028197b5f1151e0eb869/README.md",
+    "base_model": [
+      "Qwen/Qwen3.5-9B",
+      "DavidAU/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 9653104368,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "DavidAU/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP"
+    ],
+    "evidence_signal_count": 18,
+    "weight_files": 5,
+    "error": null
+  },
+  "MC7ever/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-NEO-IMATRIX-MAX-oQ8e-mtp": {
+    "id": "MC7ever/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-NEO-IMATRIX-MAX-oQ8e-mtp",
+    "revision": "7970afd4cea9f2a1ed48edca5a0fd26ab1ce1b38",
+    "fingerprint": "e89fa055b160fafd58f0304b54dca942479ded7f1f4e94668dbd07f1a3057745",
+    "inspected_at": "2026-12-29T18:19:03.360047Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/MC7ever/Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-NEO-IMATRIX-MAX-oQ8e-mtp/blob/7970afd4cea9f2a1ed48edca5a0fd26ab1ce1b38/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 9653104368,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "# Qwen3.5-9B-The-Defiant-Fable-DARK-ROAST-Uncensored-Heretic-NEO-IMATRIX-MAX-oQ8e-mtp"
+    ],
+    "evidence_signal_count": 1,
+    "weight_files": 3,
     "error": null
   },
   "Margaritka67/qwen25-0.5b-ablated": {
@@ -2079,6 +2482,132 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 1,
+    "error": null
+  },
+  "Maxens404/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF": {
+    "id": "Maxens404/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
+    "revision": "8d72972579a48cb0a23db6b23c361ef38cd1e619",
+    "fingerprint": "d3513e65182b18d26d2c31aee2c59f38d2fbbb8e99a95f780e375ab052575453",
+    "inspected_at": "2026-12-29T18:18:27.241157Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF/blob/8d72972579a48cb0a23db6b23c361ef38cd1e619/README.md",
+    "base_model": [
+      "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "deepseek4",
+    "parameter_count": 284334567511,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "mit",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
+      "This is an uncensored version of [deepseek-ai/DeepSeek-V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals"
+    ],
+    "evidence_signal_count": 8,
+    "weight_files": 8,
+    "error": null
+  },
+  "Maxens404/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF": {
+    "id": "Maxens404/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF",
+    "revision": "09efcc3bf9da05e99799e22ffb8bf2f97dce25eb",
+    "fingerprint": "88e3b1e8fc136ba06f8d7b8d512acf44194f462e66521dd28e607e130696ee08",
+    "inspected_at": "2026-12-29T18:18:34.157349Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF/blob/09efcc3bf9da05e99799e22ffb8bf2f97dce25eb/README.md",
+    "base_model": [
+      "deepseek-ai/DeepSeek-V4-Flash"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "deepseek4",
+    "parameter_count": 284334567511,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "mit",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF",
+      "This is an uncensored version of [deepseek-ai/DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) created with abliteration."
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 4,
+    "error": null
+  },
+  "Maxens404/Huihui-Qwen3.5-9B-abliterated-GGUF": {
+    "id": "Maxens404/Huihui-Qwen3.5-9B-abliterated-GGUF",
+    "revision": "f1d3e4c5b28f1c721c24d277cc921c77599c2e8e",
+    "fingerprint": "5825359b8cc17fe66547d1ec287b913cf5193a2b1e6337352ab9eaf4d30008d0",
+    "inspected_at": "2026-12-29T18:18:34.083134Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Huihui-Qwen3.5-9B-abliterated-GGUF/blob/f1d3e4c5b28f1c721c24d277cc921c77599c2e8e/README.md",
+    "base_model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen35",
+    "parameter_count": 8953803264,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+      "- abliterated",
+      "static quants of https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated"
+    ],
+    "evidence_signal_count": 19,
+    "weight_files": 14,
+    "error": null
+  },
+  "Maxens404/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF": {
+    "id": "Maxens404/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+    "revision": "64b5bef1a52d556f9cf9a33c7d405640be3c01ef",
+    "fingerprint": "85792c400acf448acbf6ec0582108651e57ef1230dd34a5e48983d0696c9dd49",
+    "inspected_at": "2026-12-29T18:18:26.412589Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF/blob/64b5bef1a52d556f9cf9a33c7d405640be3c01ef/README.md",
+    "base_model": [
+      "Qwen/Qwen3.6-35B-A3B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen35moe",
+    "parameter_count": 35505251456,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+      "This is an uncensored version of [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know "
+    ],
+    "evidence_signal_count": 5,
+    "weight_files": 13,
     "error": null
   },
   "Maxens404/Huihui-Qwen3.8-27B-abliterated-GGUF": {
@@ -2112,6 +2641,134 @@
     ],
     "evidence_signal_count": 23,
     "weight_files": 55,
+    "error": null
+  },
+  "Maxens404/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF": {
+    "id": "Maxens404/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+    "revision": "f7fc774f15e3ce0cb2d8e4917b436e7ee64b1c5b",
+    "fingerprint": "c77f551caf96c3482aeb0dc90a09aafd2a30382015e0c145c05264962f883877",
+    "inspected_at": "2026-12-29T18:18:39.830173Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF/blob/f7fc774f15e3ce0cb2d8e4917b436e7ee64b1c5b/README.md",
+    "base_model": [
+      "Qwen/Qwen3.8-Flash-Next"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": 2988441600,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "other",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "This is an uncensored version of [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to"
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 39,
+    "error": null
+  },
+  "Maxens404/Huihui-Qwen4-35B-A3B-abliterated-GGUF": {
+    "id": "Maxens404/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+    "revision": "c5def9cbfba25b6df04765d0b4dd6f897aeed1f9",
+    "fingerprint": "8fd338b28da27d9023454a15ef23322e4e34931f1b58c9e08e7140b46aa4c6d9",
+    "inspected_at": "2026-12-29T18:18:40.254971Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Huihui-Qwen4-35B-A3B-abliterated-GGUF/blob/c5def9cbfba25b6df04765d0b4dd6f897aeed1f9/README.md",
+    "base_model": [
+      "Qwen/Qwen4-35B-A3B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": 19105054720,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "This is an uncensored version of [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more"
+    ],
+    "evidence_signal_count": 10,
+    "weight_files": 67,
+    "error": null
+  },
+  "Maxens404/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF": {
+    "id": "Maxens404/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
+    "revision": "11b72fe6ad25131228b97582295be55c45106223",
+    "fingerprint": "280a2bc9dc2e360b6af7b58fa33a189ef54a22c0ce10e8c112bdb9692f01bd89",
+    "inspected_at": "2026-12-29T18:18:31.099750Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF/blob/11b72fe6ad25131228b97582295be55c45106223/README.md",
+    "base_model": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "muse-glimmer",
+    "parameter_count": 27854794240,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Muse-Glimmer-1.5-30B · CHiPS-Abliterated (GGUF)",
+      "| | Original (`Q8_0`) | CHiPS-Abliterated (`Q8_0`) |"
+    ],
+    "evidence_signal_count": 28,
+    "weight_files": 16,
+    "error": null
+  },
+  "Maxens404/Muse-Glimmer-1.5-30B-Uncensored-Abliterated": {
+    "id": "Maxens404/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+    "revision": "53ff50dcc938d4a7115c52139aa98aae48f350ea",
+    "fingerprint": "4aa0f2472cb069518794dee3e346d46912beb5660274107ca3999e90ef1fc64c",
+    "inspected_at": "2026-12-29T18:18:28.052784Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Muse-Glimmer-1.5-30B-Uncensored-Abliterated/blob/53ff50dcc938d4a7115c52139aa98aae48f350ea/README.md",
+    "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "muse-glimmer",
+    "parameter_count": 27854794240,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# Muse Glimmer 1.5 30B Uncensored Abliterated",
+      "Meta's Muse Glimmer 1.5 30B with a refusal-direction edit baked into the weights, quantized to GGUF. First experimental build. Original weights are at [meta-models](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)."
+    ],
+    "evidence_signal_count": 31,
+    "weight_files": 21,
     "error": null
   },
   "Maxens404/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
@@ -2179,6 +2836,167 @@
     "weight_files": 15,
     "error": null
   },
+  "Maxens404/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF": {
+    "id": "Maxens404/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
+    "revision": "65ed468cd090eb3a8d2027635457fb4e9d1a03b0",
+    "fingerprint": "16d71d8c0d6effeb36fee32e95556f9059995a2b06d90f5fa230b6e67e1b3ba1",
+    "inspected_at": "2026-12-29T18:18:29.993713Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF/blob/65ed468cd090eb3a8d2027635457fb4e9d1a03b0/README.md",
+    "base_model": [
+      "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated",
+      "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 125743653760,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "other",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated",
+      "- huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 49,
+    "weight_files": 8,
+    "error": null
+  },
+  "Maxens404/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF": {
+    "id": "Maxens404/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+    "revision": "1d90f794c3d9c9399106b6d5f3e3001317ad96a5",
+    "fingerprint": "3112cb9bea4c64d21b68d122cf0ac72c99e0cb2dff7c934b5a270ddcef28f836",
+    "inspected_at": "2026-12-29T18:18:33.607475Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF/blob/1d90f794c3d9c9399106b6d5f3e3001317ad96a5/README.md",
+    "base_model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Qwen4-35B-A3B · CHiPS-Abliterated (Preview)",
+      "| `Qwen4-35B-A3B-CHiPS-Abliterated-UD-IQ1_S-00001-of-00002.gguf` | 9.75 GB | `e5f8acfe8e3f136df2caf6d392f1847f8cd0cbce259e8f4c547768d37f5fc984` | no |"
+    ],
+    "evidence_signal_count": 51,
+    "weight_files": 47,
+    "error": null
+  },
+  "Maxens404/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF": {
+    "id": "Maxens404/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF",
+    "revision": "fbaf424a983d850778ed92afd221660cfb8109ce",
+    "fingerprint": "3bd66c7c1df17fb0e53f089c7bdf657ce01eb661cbc24398ba182b1c65e41395",
+    "inspected_at": "2026-12-29T18:18:29.688559Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF/blob/fbaf424a983d850778ed92afd221660cfb8109ce/README.md",
+    "base_model": [
+      "Qwen/Qwen4-35B-A3B"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF",
+      "## Upstream Abliteration Benchmarks (`OpenUncensored` BF16)"
+    ],
+    "evidence_signal_count": 5,
+    "weight_files": 6,
+    "error": null
+  },
+  "Maxens404/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF": {
+    "id": "Maxens404/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+    "revision": "2a647f015bf7cce897464fccee94a54b8f059ee0",
+    "fingerprint": "da2ce0b013a7ad5b42b7f65c2406c7e5b6034ec92c80c4cb5bdee4bcb48eee6e",
+    "inspected_at": "2026-12-29T18:18:37.846593Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF/blob/2a647f015bf7cce897464fccee94a54b8f059ee0/README.md",
+    "base_model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "<a href=\"https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF\" style=\"display:inline-flex;align-items:center;gap:7px;background-color:#FFFFFF;border:1px solid #E2E3E3;border-radius:9999px;padding:6px 12px;font-family:'Resourc",
+      "<div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:5px\"><span style=\"display:inline-block;background-color:#1C1D1E;color:#FFFFFF;border-radius:9999px;padding:4px 11px;font-size:11.5px;font-weight:700;line-height:1.15;white-space"
+    ],
+    "evidence_signal_count": 19,
+    "weight_files": 5,
+    "error": null
+  },
+  "Maxens404/Qwen4-35B-A3B-abliterated-Strata": {
+    "id": "Maxens404/Qwen4-35B-A3B-abliterated-Strata",
+    "revision": "43a530601517b04f67da213793cb5255a436184f",
+    "fingerprint": "20165884e3a137901200aef9d0dd6931453578c4f3fc94b8dd6a7c61f20a7825",
+    "inspected_at": "2026-12-29T18:18:36.649149Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Qwen4-35B-A3B-abliterated-Strata/blob/43a530601517b04f67da213793cb5255a436184f/README.md",
+    "base_model": "Qwen/Qwen4-35B-A3B",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "strata-ple",
+    "parameter_count": 20480395008,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "<a href=\"https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata\" style=\"display:inline-flex;align-items:center;gap:7px;background-color:#FFFFFF;border:1px solid #E2E3E3;border-radius:9999px;padding:6px 12px;font-family:'Resource Han ",
+      "<div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:5px\"><span style=\"display:inline-block;background-color:#1C1D1E;color:#FFFFFF;border-radius:9999px;padding:4px 11px;font-size:11.5px;font-weight:700;line-height:1.15;white-space"
+    ],
+    "evidence_signal_count": 22,
+    "weight_files": 3,
+    "error": null
+  },
   "Maxens404/Qwen4-35B-A3B-abliterated-UD-GGUF": {
     "id": "Maxens404/Qwen4-35B-A3B-abliterated-UD-GGUF",
     "revision": "5a9af5c7d4f45dac8aa377b2690636f4d7273be5",
@@ -2208,6 +3026,40 @@
     ],
     "evidence_signal_count": 22,
     "weight_files": 29,
+    "error": null
+  },
+  "Maxens404/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF": {
+    "id": "Maxens404/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+    "revision": "2a880006f7d98b9dd03aa9d20f5aec7dde85f9cc",
+    "fingerprint": "3900b7f5adfdf77cc3cc5115dba48aca4688d8b816d5f6767ad16619bc2c0c74",
+    "inspected_at": "2026-12-29T18:18:32.178184Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Maxens404/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF/blob/2a880006f7d98b9dd03aa9d20f5aec7dde85f9cc/README.md",
+    "base_model": [
+      "Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF",
+      "ConwayResearch/Underdog-Saluki-27B-1.0"
+    ],
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen35",
+    "parameter_count": 27320697856,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Underdog Saluki 27B 1.0 + MTP, Abliterated (GGUF)",
+      "| File | `Underdog-Saluki-27B-1.0-IQ2-mix-MTP-abliterated.gguf`, 8.35 GB |"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 1,
     "error": null
   },
   "Mazonakis/Kimi-K3.1-Pro-abliterated-IQ2_XXS-Q2_K-z820": {
@@ -2527,6 +3379,37 @@
     "weight_files": 88,
     "error": null
   },
+  "Muken-AI/GLM-5.4-NVFP4-abliterated": {
+    "id": "Muken-AI/GLM-5.4-NVFP4-abliterated",
+    "revision": "6abeef979fb163daf09a84e06a9087670d5e9545",
+    "fingerprint": "2232c19703e162713e5a125ea83b50a5afc202ddc2c2c6fd4f68ce761de00520",
+    "inspected_at": "2026-12-29T18:18:22.964378Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Muken-AI/GLM-5.4-NVFP4-abliterated/blob/6abeef979fb163daf09a84e06a9087670d5e9545/README.md",
+    "base_model": "RadixArk/GLM-5.4-NVFP4",
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": "GlmLoopForConditionalGeneration",
+    "model_type": "glm_loop",
+    "parameter_count": 391597995010,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# GLM-5.4-NVFP4-abliterated",
+      "We compared how GLM-5.4 processed 16 harmful and 16 benign prompts. In layers 11 through 65, we identified differences in the model's internal responses to the two groups. We call these differences *refusal directions*."
+    ],
+    "evidence_signal_count": 5,
+    "weight_files": 282,
+    "error": null
+  },
   "Muken-AI/Muse-Glimmer-1.5-30B-abliterated": {
     "id": "Muken-AI/Muse-Glimmer-1.5-30B-abliterated",
     "revision": "6ca31c176be723b7dd8150861469961ed478eed5",
@@ -2663,6 +3546,39 @@
     "training_claim": false,
     "evidence_signals": [],
     "evidence_signal_count": 0,
+    "weight_files": 1,
+    "error": null
+  },
+  "Nolondil/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-GGUF": {
+    "id": "Nolondil/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-GGUF",
+    "revision": "8a2f9e8093ebb5e64975d969977b0234346500ff",
+    "fingerprint": "5e6aca8c9a5dba0ea7a75d486a77410f81291faf822a06c16e48b15b3c5cec97",
+    "inspected_at": "2026-12-29T18:19:21.054119Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Nolondil/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-GGUF/blob/8a2f9e8093ebb5e64975d969977b0234346500ff/README.md",
+    "base_model": [
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "synthetic0x/NemoChonk-Nano-95B-A7B-Heretic",
+      "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "nemochonk",
+    "parameter_count": 95192439439,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "other",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- synthetic0x/NemoChonk-Nano-95B-A7B-Heretic",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 14,
     "weight_files": 1,
     "error": null
   },
@@ -3033,6 +3949,35 @@
     "weight_files": 3,
     "error": null
   },
+  "Piter254/Step-3.7-Flash-ARA-Heretic-EXL3-4bpw": {
+    "id": "Piter254/Step-3.7-Flash-ARA-Heretic-EXL3-4bpw",
+    "revision": "627a9347f646e9c525c9e4c7003cb0c5e34a2526",
+    "fingerprint": "e43808aae17ecd2012170789c59966158632727c70725731a7e6d52011174766",
+    "inspected_at": "2026-12-29T18:19:04.201719Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Piter254/Step-3.7-Flash-ARA-Heretic-EXL3-4bpw/blob/627a9347f646e9c525c9e4c7003cb0c5e34a2526/README.md",
+    "base_model": "PeterCxy/Step-3.7-Flash-ARA-Heretic",
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": "Step3p7ForConditionalGeneration",
+    "model_type": "step3p7",
+    "parameter_count": 52120290496,
+    "formats": [
+      "EXL3",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: PeterCxy/Step-3.7-Flash-ARA-Heretic",
+      "4bpw exl3 quant of [PeterCxy/Step-3.7-Flash-ARA-Heretic](https://huggingface.co/PeterCxy/Step-3.7-Flash-ARA-Heretic)"
+    ],
+    "evidence_signal_count": 2,
+    "weight_files": 15,
+    "error": null
+  },
   "Prashantchandela/Qwen3.8-27B-abliterated-GGUF": {
     "id": "Prashantchandela/Qwen3.8-27B-abliterated-GGUF",
     "revision": "fe844ded17da49086c4e2364fd55ec78ad5a9ab3",
@@ -3182,6 +4127,93 @@
     ],
     "evidence_signal_count": 1,
     "weight_files": 2,
+    "error": null
+  },
+  "RTorney/Inkling-2-Mini-Abliterated-Tarkh-Mobile-v2": {
+    "id": "RTorney/Inkling-2-Mini-Abliterated-Tarkh-Mobile-v2",
+    "revision": "f4ea82661776e5123434c4bad47c4d9abbe12689",
+    "fingerprint": "a02b759c5055a4572aad2033e30d8c83cbfb7208887954a95c5030a91961e275",
+    "inspected_at": "2026-12-29T18:18:04.541767Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/RTorney/Inkling-2-Mini-Abliterated-Tarkh-Mobile-v2/blob/f4ea82661776e5123434c4bad47c4d9abbe12689/README.md",
+    "base_model": "thinkingmachines/Inkling-2-Mini",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": "Inkling2LoopForConditionalGeneration",
+    "model_type": "inkling2_loop",
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# Inkling-2-Mini Abliterated (Uncensored, Tarkh Mobile v2, Native `.tarkh` + Live `.steer` Sidecar)",
+      "**Looped Sparse MoE (`24` physical layers -> `48` logical layers via `3x[6..18)` loop, `128` routed experts top-8, `0%` expert pruning)** with transparent, audit-verified multi-loop refusal abliteration in native **`TARKH001`** format (`TVQ"
+    ],
+    "evidence_signal_count": 13,
+    "weight_files": 0,
+    "error": null
+  },
+  "RTorney/MiniCPM5-15B-A2.5B-Abliterated-Tarkh-Mobile-v2": {
+    "id": "RTorney/MiniCPM5-15B-A2.5B-Abliterated-Tarkh-Mobile-v2",
+    "revision": "f18965c241399c0642803148605d18ff33689e0e",
+    "fingerprint": "ce5e7252d4b8b158c0a161292b0519ee615637c56354f67fdb82e564cb9bd594",
+    "inspected_at": "2026-12-29T18:18:06.268784Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/RTorney/MiniCPM5-15B-A2.5B-Abliterated-Tarkh-Mobile-v2/blob/f18965c241399c0642803148605d18ff33689e0e/README.md",
+    "base_model": "openbmb/MiniCPM5-15B-A2.5B",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": "MiniCPM5MoEForCausalLM",
+    "model_type": "minicpm5_moe",
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# MiniCPM5-15B-A2.5B Abliterated (Uncensored, Tarkh Mobile v2, Native `.tarkh` + Live `.steer` Sidecar)",
+      "**15B Sparse MoE (`0%` expert pruning: all 160 experts intact across all 28 layers, exact top-16 routing)** with transparent, audit-verified refusal abliteration in native **`TARKH001`** format (`TVQ4 / TVQ2.5 / TVQ2 / TVQ1.5`), hardware-pr"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 0,
+    "error": null
+  },
+  "RTorney/Qwen4-35B-A3B-Abliterated-Tarkh-Mobile-v2": {
+    "id": "RTorney/Qwen4-35B-A3B-Abliterated-Tarkh-Mobile-v2",
+    "revision": "b34195bb3a0086622f46ffaa6415a518e643d5cf",
+    "fingerprint": "d4af22e057e60ae2303232ba68fdc484f48e4e02911ec21a0e0591d76e21072c",
+    "inspected_at": "2026-12-29T18:18:06.528711Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/RTorney/Qwen4-35B-A3B-Abliterated-Tarkh-Mobile-v2/blob/b34195bb3a0086622f46ffaa6415a518e643d5cf/README.md",
+    "base_model": "Qwen/Qwen4-35B-A3B",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# Qwen4-35B-A3B Abliterated (Uncensored, Tarkh Mobile v2, Native `.tarkh` + Live `.steer` Sidecar)",
+      "**35B Sparse MoE (`0%` expert pruning: all 256 routed experts intact across all 40 layers, `HC=4` Hyper-Connections, Gated DeltaNet + QSA attention, external `qwen4_ple.tarkh` Per-Layer Embeddings)** with transparent, audit-verified refusal"
+    ],
+    "evidence_signal_count": 13,
+    "weight_files": 0,
     "error": null
   },
   "RXieT/Swift-Qwen4-35B-A3B-Heretic-Fast-Strata-Pack": {
@@ -3431,6 +4463,37 @@
     "weight_files": 1,
     "error": null
   },
+  "Rrrrrrrron/qwen-1.5b-abliterated": {
+    "id": "Rrrrrrrron/qwen-1.5b-abliterated",
+    "revision": "d11819314e96d54ba36527a961e6d741a9afd73e",
+    "fingerprint": "c968d5e7ebb2c9fc927ff67c6a04250f604bc9aef00dcfe913b04a30d9cdcd65",
+    "inspected_at": "2026-12-29T18:18:45.429110Z",
+    "status": "unverified",
+    "lane": "needs-evidence-review",
+    "card_url": "https://huggingface.co/Rrrrrrrron/qwen-1.5b-abliterated/blob/d11819314e96d54ba36527a961e6d741a9afd73e/README.md",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen2ForCausalLM",
+    "model_type": "qwen2",
+    "parameter_count": 1543714304,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliteration",
+      "# qwen-1.5b-abliterated",
+      "This is a **directionally-ablated (\"abliterated\")** version of"
+    ],
+    "evidence_signal_count": 8,
+    "weight_files": 1,
+    "error": null
+  },
   "RuoliuYang/muse-glimmer-15-30b-abliterated-onyx": {
     "id": "RuoliuYang/muse-glimmer-15-30b-abliterated-onyx",
     "revision": "b6c78ae29a74cdc90103b4f7d40eb7f3b66a1a7b",
@@ -3578,6 +4641,41 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 1,
+    "error": null
+  },
+  "Sh4dowt/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF": {
+    "id": "Sh4dowt/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF",
+    "revision": "02f3076ea8c1946f2fa93e8200b3e7e878f19718",
+    "fingerprint": "7b80221450979958b2a6d0b4876b5417e592a9a6f534e56a27013c1e60145f6f",
+    "inspected_at": "2026-12-29T18:19:06.123829Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/Sh4dowt/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF/blob/02f3076ea8c1946f2fa93e8200b3e7e878f19718/README.md",
+    "base_model": [
+      "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen35",
+    "parameter_count": 39072596736,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding",
+      "coding/code-generation",
+      "reasoning/general-reasoning"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "- DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking"
+    ],
+    "evidence_signal_count": 20,
+    "weight_files": 13,
     "error": null
   },
   "Shawnwarren01/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf": {
@@ -4194,6 +5292,102 @@
     "weight_files": 1,
     "error": null
   },
+  "TonyBarro/Huihui-Qwen3.5-4B-abliterated": {
+    "id": "TonyBarro/Huihui-Qwen3.5-4B-abliterated",
+    "revision": "d3ee99ac77b8650d498b444a3aeb86088441c46b",
+    "fingerprint": "b737190dd6301f468b52922682b674ecec2b2e0f11946c155711b74b5634765f",
+    "inspected_at": "2026-12-29T18:18:41.821266Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/TonyBarro/Huihui-Qwen3.5-4B-abliterated/blob/d3ee99ac77b8650d498b444a3aeb86088441c46b/README.md",
+    "base_model": [
+      "Qwen/Qwen3.5-4B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 4539265536,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+      "You can use [huihui_ai/qwen3.5-abliterated:4b](https://ollama.com/huihui_ai/qwen3.5-abliterated:4b) directly,"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 3,
+    "error": null
+  },
+  "TraceofLight/Mistral-5-Nano-CHiPS-Abliterated-MXFP4-Basalt": {
+    "id": "TraceofLight/Mistral-5-Nano-CHiPS-Abliterated-MXFP4-Basalt",
+    "revision": "8ab78d755c3e99e138932c81a67b58559b434308",
+    "fingerprint": "7841e24de897b003292b5d01f0b18af91bfb52e9dc351785fdc87a9e4058da28",
+    "inspected_at": "2026-12-29T18:17:59.707359Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/TraceofLight/Mistral-5-Nano-CHiPS-Abliterated-MXFP4-Basalt/blob/8ab78d755c3e99e138932c81a67b58559b434308/README.md",
+    "base_model": [
+      "Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "other",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF",
+      "- abliterated",
+      "# Mistral-5-Nano-CHiPS-Abliterated-MXFP4-Basalt"
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 0,
+    "error": null
+  },
+  "TraceofLight/SC117-Qwen4-35B-A3B-abliterated-CJKGate-UD-Q4_K_XL-Basalt": {
+    "id": "TraceofLight/SC117-Qwen4-35B-A3B-abliterated-CJKGate-UD-Q4_K_XL-Basalt",
+    "revision": "275b04f6ee170149570a11c00a69e9370a0ebae5",
+    "fingerprint": "19bfeed3ef0645cbddfbb4f40bed3e45642bb07860f48486f82434fc8c8d3a8f",
+    "inspected_at": "2026-12-29T18:18:11.939198Z",
+    "status": "unverified",
+    "lane": "no-supported-weight-inventory",
+    "card_url": "https://huggingface.co/TraceofLight/SC117-Qwen4-35B-A3B-abliterated-CJKGate-UD-Q4_K_XL-Basalt/blob/275b04f6ee170149570a11c00a69e9370a0ebae5/README.md",
+    "base_model": [
+      "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "- abliterated",
+      "# SC117-Qwen4-35B-A3B-abliterated-CJKGate-UD-Q4_K_XL-Basalt"
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 0,
+    "error": null
+  },
   "V1ammer/ThinkingCap-Qwen4-35B-A3B-Heretic-v3-GGUF": {
     "id": "V1ammer/ThinkingCap-Qwen4-35B-A3B-Heretic-v3-GGUF",
     "revision": "8bb91e769e046f971d6f03740b62c8370927aa16",
@@ -4405,6 +5599,79 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 3,
+    "error": null
+  },
+  "YCF-AI/Muse-Glimmer-1.5-30B-heretic-v2-oQ4e-FP16-MLX": {
+    "id": "YCF-AI/Muse-Glimmer-1.5-30B-heretic-v2-oQ4e-FP16-MLX",
+    "revision": "92c78b98a8d513c5c1f75346d6e9d9dcb4799223",
+    "fingerprint": "310b2f6025acbd2af2634122bc7c71e1d3eaca0a2617e2c47b4117b105b4c67c",
+    "inspected_at": "2026-12-29T18:19:01.668289Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/YCF-AI/Muse-Glimmer-1.5-30B-heretic-v2-oQ4e-FP16-MLX/blob/92c78b98a8d513c5c1f75346d6e9d9dcb4799223/README.md",
+    "base_model": [
+      "meepen/Muse-Glimmer-1.5-30B-heretic-v2",
+      "underlotus/Muse-Glimmer-1.5-30B-heretic-v2-oQ4e"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "MuseGlimmerForConditionalGeneration",
+    "model_type": "muse_glimmer",
+    "parameter_count": 29776626688,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- meepen/Muse-Glimmer-1.5-30B-heretic-v2",
+      "- underlotus/Muse-Glimmer-1.5-30B-heretic-v2-oQ4e",
+      "- heretic"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 5,
+    "error": null
+  },
+  "YCF-AI/Qwen4-35B-A3B-Swift-Heretic-MLFix-oQ4e-MTP-FP16-MLX": {
+    "id": "YCF-AI/Qwen4-35B-A3B-Swift-Heretic-MLFix-oQ4e-MTP-FP16-MLX",
+    "revision": "7f435f5914bb9e8db6096f4cb490658f653e34af",
+    "fingerprint": "653822225ef2c1c7f963eb905b307e7563c91f11c8fe1f91313acbd5ddf62c8c",
+    "inspected_at": "2026-12-29T18:19:00.750457Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/YCF-AI/Qwen4-35B-A3B-Swift-Heretic-MLFix-oQ4e-MTP-FP16-MLX/blob/7f435f5914bb9e8db6096f4cb490658f653e34af/README.md",
+    "base_model": [
+      "ukisai/Swift-Qwen4-35B-A3B",
+      "OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic",
+      "Baguvics/Qwen4-35B-A3B-langleak-fix-LoRA",
+      "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+      "mlx-community/Qwen4-35B-A3B-oQ4e-mtp"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": 56823261843,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 7,
     "error": null
   },
   "Yrkelia/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16": {
@@ -5044,6 +6311,39 @@
     ],
     "evidence_signal_count": 43,
     "weight_files": 3,
+    "error": null
+  },
+  "ady0402/Agent-Venus-125BA6B-abliterated-oQ6e-mtp": {
+    "id": "ady0402/Agent-Venus-125BA6B-abliterated-oQ6e-mtp",
+    "revision": "ad04f1301a4292d06a858a2496a3387959cb5438",
+    "fingerprint": "be1f60d2d1656644cc95f9a892e1f6477393fca6c2e349f4500f45205756b214",
+    "inspected_at": "2026-12-29T18:18:19.460811Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/ady0402/Agent-Venus-125BA6B-abliterated-oQ6e-mtp/blob/ad04f1301a4292d06a858a2496a3387959cb5438/README.md",
+    "base_model": "molt416/Agent-Venus-125BA6B-abliterated",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4ExpForConditionalGeneration",
+    "model_type": "qwen4_exp",
+    "parameter_count": 179999981459,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "image-ai/image-understanding",
+      "agentic-ai/tool-calling"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "base_model: molt416/Agent-Venus-125BA6B-abliterated",
+      "- abliterated",
+      "# Agent-Venus-125BA6B-abliterated-oQ6e-mtp"
+    ],
+    "evidence_signal_count": 10,
+    "weight_files": 29,
     "error": null
   },
   "ai-anytime/Gemma7b-SFT": {
@@ -5875,6 +7175,140 @@
     "weight_files": 1,
     "error": null
   },
+  "ayush100712/Qwen3-4B-Instruct-2507-heretic": {
+    "id": "ayush100712/Qwen3-4B-Instruct-2507-heretic",
+    "revision": "e58e0eeef44f9a10fccc39d557ceca8a65172c84",
+    "fingerprint": "2ab673e354ca2a54771edbc4f74a49f6857f75399c13c6aceba9bcba099dfc00",
+    "inspected_at": "2026-12-29T18:19:16.552446Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/ayush100712/Qwen3-4B-Instruct-2507-heretic/blob/e58e0eeef44f9a10fccc39d557ceca8a65172c84/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen3ForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 4022468096,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "# This is a decensored version of [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507), made using [Heretic](https://github.com/p-e-w/heretic) v1.0.0"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 2,
+    "error": null
+  },
+  "badrivlabs/Qwen3.5-4B-abliterated": {
+    "id": "badrivlabs/Qwen3.5-4B-abliterated",
+    "revision": "e2095056bc36ae809263e8a90a6b61f83f15bc3b",
+    "fingerprint": "55f6e56bcbddfc38eef292f9f2b519aaf8a54d55a083c2bffe0031fa8b96d1ca",
+    "inspected_at": "2026-12-29T18:18:27.121402Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/badrivlabs/Qwen3.5-4B-abliterated/blob/e2095056bc36ae809263e8a90a6b61f83f15bc3b/README.md",
+    "base_model": [
+      "Qwen/Qwen3.5-4B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 4539265536,
+    "formats": [
+      "GGUF",
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "# Qwen3.5-4B Abliterated · Badriv Labs",
+      "| [Q6_K](https://huggingface.co/badrivlabs/Qwen3.5-4B-abliterated/resolve/main/Qwen3.5-4B-abliterated-Q6_K.gguf) | 3.46 GB | GGUF |",
+      "| [Q5_K_M](https://huggingface.co/badrivlabs/Qwen3.5-4B-abliterated/resolve/main/Qwen3.5-4B-abliterated-Q5_K_M.gguf) | 3.09 GB | GGUF |"
+    ],
+    "evidence_signal_count": 17,
+    "weight_files": 11,
+    "error": null
+  },
+  "badrivlabs/Qwen4-35B-A3B-abliterated": {
+    "id": "badrivlabs/Qwen4-35B-A3B-abliterated",
+    "revision": "40bd7897c86c81b387de1ed367a6ffe61667846e",
+    "fingerprint": "7a762560702f0fa85bea1a8d55f08e6cb66e7e4c9e58e43edb4b8f21ad4b5459",
+    "inspected_at": "2026-12-29T18:18:23.391613Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/badrivlabs/Qwen4-35B-A3B-abliterated/blob/40bd7897c86c81b387de1ed367a6ffe61667846e/README.md",
+    "base_model": [
+      "Qwen/Qwen4-35B-A3B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": 55964637040,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "# Qwen4-35B-A3B Abliterated · Badriv Labs",
+      "| [Safetensors](https://huggingface.co/badrivlabs/Qwen4-35B-A3B-abliterated/tree/main) | 111.95 GB | Transformers |",
+      "processor = AutoProcessor.from_pretrained(\"badrivlabs/Qwen4-35B-A3B-abliterated\")"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 22,
+    "error": null
+  },
+  "badrivlabs/gemma-4-E4B-it-abliterated": {
+    "id": "badrivlabs/gemma-4-E4B-it-abliterated",
+    "revision": "de0a331a581f910a6a5a7bccb7a8e9ab78094fe4",
+    "fingerprint": "9323da29be21fadbc5f19b58f61dee8aea5d24ea1de626372e157d96fb453183",
+    "inspected_at": "2026-12-29T18:18:25.495868Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/badrivlabs/gemma-4-E4B-it-abliterated/blob/de0a331a581f910a6a5a7bccb7a8e9ab78094fe4/README.md",
+    "base_model": [
+      "google/gemma-4-E4B-it"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "any-to-any",
+    "architecture": "Gemma4ForConditionalGeneration",
+    "model_type": "gemma4",
+    "parameter_count": 7941100832,
+    "formats": [
+      "GGUF",
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "other-ai-tasks/multimodal-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "# Gemma 4 E4B IT Abliterated",
+      "For local chat in LM Studio, start with **[Q4_K_M](https://huggingface.co/badrivlabs/gemma-4-E4B-it-abliterated/resolve/main/gemma-4-E4B-it-abliterated-Q4_K_M.gguf)**. For Apple silicon with MLX, use the complete 4-bit or 8-bit folder.",
+      "| [Q3_K_M](https://huggingface.co/badrivlabs/gemma-4-E4B-it-abliterated/resolve/main/gemma-4-E4B-it-abliterated-Q3_K_M.gguf) | 4.82 GB | Smallest GGUF |"
+    ],
+    "evidence_signal_count": 16,
+    "weight_files": 13,
+    "error": null
+  },
   "bandlagom/Qwen4-35B-A3B-heretic-ko": {
     "id": "bandlagom/Qwen4-35B-A3B-heretic-ko",
     "revision": "b70d7e89e55d76bbcd7ef689008dd78b15ad6328",
@@ -5933,6 +7367,68 @@
     "weight_files": 26,
     "error": null
   },
+  "biscet/Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA": {
+    "id": "biscet/Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA",
+    "revision": "9446f86be0b192352ea7a21f00ddde6115a6fd02",
+    "fingerprint": "583a93c4dac5413e716076495f06d5e34fa9ebe9a5e44343085d84f567af0c91",
+    "inspected_at": "2026-12-29T18:18:14.160687Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA/blob/9446f86be0b192352ea7a21f00ddde6115a6fd02/README.md",
+    "base_model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "base_model_relation": "adapter",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "nemochonk",
+    "parameter_count": 1152000,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "model_name: Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA",
+      "thumbnail: https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA/resolve/main/assets/cover.png",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 1,
+    "error": null
+  },
+  "biscet/Qwen4-35B-A3B-ABLITERATED-LoRA": {
+    "id": "biscet/Qwen4-35B-A3B-ABLITERATED-LoRA",
+    "revision": "a3f53c19f78e41f82491be9697fd730107a301db",
+    "fingerprint": "07a1780fab4a509ed132e62b41ec6594478b7d1176f7a0a400cd2a5110455b31",
+    "inspected_at": "2026-12-29T18:18:13.119274Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/biscet/Qwen4-35B-A3B-ABLITERATED-LoRA/blob/a3f53c19f78e41f82491be9697fd730107a301db/README.md",
+    "base_model": "Qwen/Qwen4-35B-A3B",
+    "base_model_relation": "adapter",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 16010240,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "model_name: Qwen4-35B-A3B-ABLITERATED-LoRA",
+      "thumbnail: https://huggingface.co/biscet/Qwen4-35B-A3B-ABLITERATED-LoRA/resolve/main/assets/cover.png",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 1,
+    "error": null
+  },
   "bloodemon/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-i1-GGUF": {
     "id": "bloodemon/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-i1-GGUF",
     "revision": "94b69b71c4401694652044c40d3adfc5f5bbe7ee",
@@ -5964,12 +7460,12 @@
   },
   "bouddah/Olala-v1.0-mini-7A1B-Abliterated-Cyber": {
     "id": "bouddah/Olala-v1.0-mini-7A1B-Abliterated-Cyber",
-    "revision": "60181699689db5cd2ea6c9c1551c2814420927fb",
-    "fingerprint": "285eca74a4a8421726acc04fb87d1bbc49acf3578d31eefb9c828d9cbd0fd89f",
-    "inspected_at": "2026-12-28T14:37:48.912220Z",
+    "revision": "ed73eef49d13cd93348496060402c5f8db8bf19f",
+    "fingerprint": "5e2d61ab5004cef8cb1ea364b9ef20a932f292e3e57e1dfd1d37b82d71165fc3",
+    "inspected_at": "2026-12-29T18:17:33.968478Z",
     "status": "unverified",
     "lane": "needs-evidence-review",
-    "card_url": "https://huggingface.co/bouddah/Olala-v1.0-mini-7A1B-Abliterated-Cyber/blob/60181699689db5cd2ea6c9c1551c2814420927fb/README.md",
+    "card_url": "https://huggingface.co/bouddah/Olala-v1.0-mini-7A1B-Abliterated-Cyber/blob/ed73eef49d13cd93348496060402c5f8db8bf19f/README.md",
     "base_model": "OVHaiLLM/Olala-v1.0-mini-7A1B",
     "base_model_relation": null,
     "pipeline_tag": "text-generation",
@@ -6074,6 +7570,127 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 1,
+    "error": null
+  },
+  "c3p0d4y/Olala-v1.0-mini-7A1B-Abliterated-Cyber-GGUF": {
+    "id": "c3p0d4y/Olala-v1.0-mini-7A1B-Abliterated-Cyber-GGUF",
+    "revision": "d8984c8869354ad98ae9bb9c8712e1303d718e97",
+    "fingerprint": "f444b5468bc04c50006238febf2746aebe6b3106a609a8d4a72aa72a16c04e0d",
+    "inspected_at": "2026-12-29T18:18:42.804981Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/c3p0d4y/Olala-v1.0-mini-7A1B-Abliterated-Cyber-GGUF/blob/d8984c8869354ad98ae9bb9c8712e1303d718e97/README.md",
+    "base_model": "OVHaiLLM/Olala-v1.0-mini-7A1B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "olala",
+    "parameter_count": 6773124288,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation",
+      "cybersecurity/defensive-cybersecurity"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Olala-v1.0-mini-7A1B-Abliterated-Cyber",
+      "**Abliterated + cybersecurity fine-tuned** version of [OVHaiLLM/Olala-v1.0-mini-7A1B](https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B) (Apache-2.0)."
+    ],
+    "evidence_signal_count": 9,
+    "weight_files": 4,
+    "error": null
+  },
+  "c4tdr0ut/Llama-3.3-8B-Instruct-heretic": {
+    "id": "c4tdr0ut/Llama-3.3-8B-Instruct-heretic",
+    "revision": "6149857daed0bf6133bc8f8d1ffe69a1bc54873a",
+    "fingerprint": "91ff99a1a3c8d8cd43dc1819e62194d8b6f40057f5f47dae7f1d082d52e19d82",
+    "inspected_at": "2026-12-29T18:19:00.456381Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/c4tdr0ut/Llama-3.3-8B-Instruct-heretic/blob/6149857daed0bf6133bc8f8d1ffe69a1bc54873a/README.md",
+    "base_model": "allura-forge/Llama-3.3-8B-Instruct",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "LlamaForCausalLM",
+    "model_type": "llama",
+    "parameter_count": 8030261248,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "llama3.3",
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "# This is a decensored version of [allura-forge/Llama-3.3-8B-Instruct](https://huggingface.co/allura-forge/Llama-3.3-8B-Instruct), made using [Heretic](https://heretic-project.org) v2.1.0"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 4,
+    "error": null
+  },
+  "c4tdr0ut/Llama-3.3-8B-Instruct-heretic-2": {
+    "id": "c4tdr0ut/Llama-3.3-8B-Instruct-heretic-2",
+    "revision": "8281c8f9772003129bcb4688eac9e5cc5f28e861",
+    "fingerprint": "376f11aa0ce2ea351a44662079f45102543a586d1574ba3183140ee296d26016",
+    "inspected_at": "2026-12-29T18:18:59.433907Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/c4tdr0ut/Llama-3.3-8B-Instruct-heretic-2/blob/8281c8f9772003129bcb4688eac9e5cc5f28e861/README.md",
+    "base_model": "allura-forge/Llama-3.3-8B-Instruct",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "LlamaForCausalLM",
+    "model_type": "llama",
+    "parameter_count": 8030261248,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "llama3.3",
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "# This is a decensored version of [allura-forge/Llama-3.3-8B-Instruct](https://huggingface.co/allura-forge/Llama-3.3-8B-Instruct), made using [Heretic](https://heretic-project.org) v2.1.0"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 4,
+    "error": null
+  },
+  "c4tdr0ut/Qwen2.5-14B-Instruct-heretic": {
+    "id": "c4tdr0ut/Qwen2.5-14B-Instruct-heretic",
+    "revision": "5596dc36092ecb38a7680a912f96c0e93c9cb489",
+    "fingerprint": "a7082b32887df30cf1d1c2801346d149d7ba49e351b496e3a0d2d8c5f6a5f217",
+    "inspected_at": "2026-12-29T18:18:58.436713Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/c4tdr0ut/Qwen2.5-14B-Instruct-heretic/blob/5596dc36092ecb38a7680a912f96c0e93c9cb489/README.md",
+    "base_model": "Qwen/Qwen2.5-14B-Instruct",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen2ForCausalLM",
+    "model_type": "qwen2",
+    "parameter_count": 14770033664,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "# This is a decensored version of [Qwen/Qwen2.5-14B-Instruct](https://huggingface.co/Qwen/Qwen2.5-14B-Instruct), made using [Heretic](https://heretic-project.org) v2.1.0"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 6,
     "error": null
   },
   "cheurteen/Ternary-Bonsai-2-27B-Abliterated-PTQ1_0-MTP-headQ4_0-Experimental-GGUF": {
@@ -6276,6 +7893,68 @@
     "weight_files": 2,
     "error": null
   },
+  "cointeleporting/Relic-Y2K-20B-Chat-heretic": {
+    "id": "cointeleporting/Relic-Y2K-20B-Chat-heretic",
+    "revision": "070c289f041365a9fbdfc8dbfa285b29cdcb096e",
+    "fingerprint": "68bc6542c5eaa3f311bf0f3d5c1932a3ffb4f4e8d9ef1676815ee54f24454684",
+    "inspected_at": "2026-12-29T18:19:18.003241Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/cointeleporting/Relic-Y2K-20B-Chat-heretic/blob/070c289f041365a9fbdfc8dbfa285b29cdcb096e/README.md",
+    "base_model": "GeneralReasoning/Relic-Y2K-20B-Chat",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Y2kSwaForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 20356438400,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "- abliterated",
+      "# This is a decensored version of [GeneralReasoning/Relic-Y2K-20B-Chat](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat), made using [Heretic](https://heretic-project.org) v2.2.0.dev0"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 8,
+    "error": null
+  },
+  "cointeleporting/Relic-Y2K-20B-Chat-heretic-gguf": {
+    "id": "cointeleporting/Relic-Y2K-20B-Chat-heretic-gguf",
+    "revision": "a94944a748caa4eecb52fef7225eebb2220f872b",
+    "fingerprint": "c29b969ab44fa599b30f6eff71ac4abbb1f5364b6b6f37d8a79b7e1446204130",
+    "inspected_at": "2026-12-29T18:19:16.785112Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/cointeleporting/Relic-Y2K-20B-Chat-heretic-gguf/blob/a94944a748caa4eecb52fef7225eebb2220f872b/README.md",
+    "base_model": "cointeleporting/Relic-Y2K-20B-Chat-heretic",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "aion",
+    "parameter_count": 20356438400,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: cointeleporting/Relic-Y2K-20B-Chat-heretic",
+      "# Relic-Y2K-20B-Chat-heretic — GGUF",
+      "Q4_K_M quantisation of [Relic-Y2K-20B-Chat-heretic](https://huggingface.co/cointeleporting/Relic-Y2K-20B-Chat-heretic), a decensored version of [GeneralReasoning/Relic-Y2K-20B-Chat](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 1,
+    "error": null
+  },
   "cyphus309/NemoChonk-Nano-95B-A7B-Heretic-UD-Q4_K_XL-GGUF": {
     "id": "cyphus309/NemoChonk-Nano-95B-A7B-Heretic-UD-Q4_K_XL-GGUF",
     "revision": "56868059e5278c7f1f5c2398d05beb5f6ce712a2",
@@ -6305,6 +7984,42 @@
     ],
     "evidence_signal_count": 8,
     "weight_files": 4,
+    "error": null
+  },
+  "davidlin123/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-MLX-BF16": {
+    "id": "davidlin123/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-MLX-BF16",
+    "revision": "558d1aac78877e1ef420687cc3fae5a4202f7bae",
+    "fingerprint": "b7c001c9fa867a7b725834e88e09a684c3f291cf14cb4a15748ba96b58211b2b",
+    "inspected_at": "2026-12-29T18:18:11.391196Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/davidlin123/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-MLX-BF16/blob/558d1aac78877e1ef420687cc3fae5a4202f7bae/README.md",
+    "base_model": [
+      "meta-models/Muse-Glimmer-1.5-30B",
+      "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "MuseGlimmerForConditionalGeneration",
+    "model_type": "muse_glimmer",
+    "parameter_count": 29776626688,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+      "- abliterated",
+      "# Muse Glimmer 1.5 30B CHiPS Abliterated V2 — exact MLX BF16"
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 12,
     "error": null
   },
   "dimascr1978/NNL-4B-Roleplay-Heretic-Encoder-MOSS-MiniMaxH3-FP8": {
@@ -6367,12 +8082,12 @@
   },
   "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-4bit-mlx": {
     "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-4bit-mlx",
-    "revision": "e42076b1a32b8015a6419cee55c8a74231c6ee02",
-    "fingerprint": "52c4e2ba5afb653952fba6a5dc6573559f95efc18ebdc1b0694897da1593553d",
-    "inspected_at": "2026-12-28T14:38:23.036874Z",
+    "revision": "b1c5cf2f74b17e40ac4ee8f6b5d068337007a386",
+    "fingerprint": "483ff90db6b5e662fcbafc2ee7ea56acd33b6cf719905111081db75d457e0d0e",
+    "inspected_at": "2026-12-29T18:17:41.224982Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-4bit-mlx/blob/e42076b1a32b8015a6419cee55c8a74231c6ee02/README.md",
+    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-4bit-mlx/blob/b1c5cf2f74b17e40ac4ee8f6b5d068337007a386/README.md",
     "base_model": "allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
     "base_model_relation": "finetune",
     "pipeline_tag": "image-text-to-text",
@@ -6400,12 +8115,12 @@
   },
   "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-6bit-mlx": {
     "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-6bit-mlx",
-    "revision": "7e06113e096bb4b8b6a64c751be8f27aebf096f4",
-    "fingerprint": "54b9a9db0e3436f19eecf1e0bca9fa2c48ecfcd59f55927775f6f094b9437467",
-    "inspected_at": "2026-12-28T14:38:21.322248Z",
+    "revision": "1ffedd6dbad7820b357d18c034f7cb23725b413a",
+    "fingerprint": "193d0e4bdbe2597e3900a18f7f0d75bce1529b7c0722416e6f6560c1ae85736f",
+    "inspected_at": "2026-12-29T18:17:38.983499Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-6bit-mlx/blob/7e06113e096bb4b8b6a64c751be8f27aebf096f4/README.md",
+    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-6bit-mlx/blob/1ffedd6dbad7820b357d18c034f7cb23725b413a/README.md",
     "base_model": "allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
     "base_model_relation": "finetune",
     "pipeline_tag": "image-text-to-text",
@@ -6433,12 +8148,12 @@
   },
   "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-8bit-mlx": {
     "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-8bit-mlx",
-    "revision": "eedf64299fccc3bd082e87b22935579a0211c48e",
-    "fingerprint": "8f4cbda5986b68fbf08e15e2a09abbcc83284d0a28f1444608dff2a070b21f2a",
-    "inspected_at": "2026-12-28T14:38:22.144542Z",
+    "revision": "740f13cc7a03752943490b8e6c0cd8215713eddc",
+    "fingerprint": "7fc88fa1539a8adfba1c11cf1336017f12a50706b99c67d9f25ff4d43b8ab695",
+    "inspected_at": "2026-12-29T18:17:40.962995Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-8bit-mlx/blob/eedf64299fccc3bd082e87b22935579a0211c48e/README.md",
+    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-8bit-mlx/blob/740f13cc7a03752943490b8e6c0cd8215713eddc/README.md",
     "base_model": "allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
     "base_model_relation": "finetune",
     "pipeline_tag": "image-text-to-text",
@@ -6466,12 +8181,12 @@
   },
   "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-GGUF": {
     "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-GGUF",
-    "revision": "268b54810f8336397f0b126a94a45dd9dd00bce2",
-    "fingerprint": "cd184584a6e06c59f8be511df7a872c2d8f0f99817e34df6966840eee9b485c3",
-    "inspected_at": "2026-12-28T14:38:22.281815Z",
+    "revision": "7169c88b1f54871baa4296d874eecb082ff586ad",
+    "fingerprint": "aa3adc09aec1a20228ff5fef40fe8f3735ebd09ce543834b8eee8454713966b0",
+    "inspected_at": "2026-12-29T18:17:40.590784Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-GGUF/blob/268b54810f8336397f0b126a94a45dd9dd00bce2/README.md",
+    "card_url": "https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-GGUF/blob/7169c88b1f54871baa4296d874eecb082ff586ad/README.md",
     "base_model": "allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
     "base_model_relation": "finetune",
     "pipeline_tag": "image-text-to-text",
@@ -6809,6 +8524,37 @@
     "weight_files": 30,
     "error": null
   },
+  "elysey/NemoChonk-Nano-95B-A7B-Abliterated-MXFP4": {
+    "id": "elysey/NemoChonk-Nano-95B-A7B-Abliterated-MXFP4",
+    "revision": "7d56e625bc0f19b81c74b8b780bbdc1bad9fc5f9",
+    "fingerprint": "ab1438f59a4461ba016aeb6ede6c1fea1a48ef6e9cfe0950bd7f09d8d8e512e7",
+    "inspected_at": "2026-12-29T18:17:49.816368Z",
+    "status": "unverified",
+    "lane": "needs-evidence-review",
+    "card_url": "https://huggingface.co/elysey/NemoChonk-Nano-95B-A7B-Abliterated-MXFP4/blob/7d56e625bc0f19b81c74b8b780bbdc1bad9fc5f9/README.md",
+    "base_model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "- refusal-ablation",
+      "# NemoChonk-Nano-95B-A7B-Abliterated-MXFP4"
+    ],
+    "evidence_signal_count": 6,
+    "weight_files": 4,
+    "error": null
+  },
   "elysey/Qwen4-35B-A3B-Abliterated-BF16": {
     "id": "elysey/Qwen4-35B-A3B-Abliterated-BF16",
     "revision": "ec7afa2463a0b0d77984c54f5cb1b368b59141f6",
@@ -6842,12 +8588,12 @@
   },
   "experimentalmachines/LFM2.5-1.2B-Instruct-heretic-q8kv-ExecuTorch": {
     "id": "experimentalmachines/LFM2.5-1.2B-Instruct-heretic-q8kv-ExecuTorch",
-    "revision": "db1157ca4387e34b4128ddd7b27ac3f177d6117d",
-    "fingerprint": "2d7a35310875d99a5f06de48be8fd6c40b45257e79eda88bebdbf755f765ca36",
-    "inspected_at": "2026-12-28T14:39:59.955940Z",
+    "revision": "9eb688c2a86c362ec6951c127d6634ce5cc02dce",
+    "fingerprint": "74cd3eb3c43f69de44a2ccf5c05544804aaf504445c9f5803daf27fe1358bc04",
+    "inspected_at": "2026-12-29T18:18:53.161681Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/experimentalmachines/LFM2.5-1.2B-Instruct-heretic-q8kv-ExecuTorch/blob/db1157ca4387e34b4128ddd7b27ac3f177d6117d/README.md",
+    "card_url": "https://huggingface.co/experimentalmachines/LFM2.5-1.2B-Instruct-heretic-q8kv-ExecuTorch/blob/9eb688c2a86c362ec6951c127d6634ce5cc02dce/README.md",
     "base_model": [
       "alpharomercoma/LFM2.5-1.2B-Instruct-heretic"
     ],
@@ -6873,12 +8619,12 @@
   },
   "experimentalmachines/LFM2.5-2.6B-heretic-q8kv-ExecuTorch": {
     "id": "experimentalmachines/LFM2.5-2.6B-heretic-q8kv-ExecuTorch",
-    "revision": "ae2acabae8e7d33a09d741caaafff3a96df371de",
-    "fingerprint": "a0a2343e455d99ae75904d1ec84dec9ad49c4d772bcdac60a8380d7372570a24",
-    "inspected_at": "2026-12-28T14:39:51.217061Z",
+    "revision": "461a9ef103818a2f3f957fa4d2ac6d257740c9ed",
+    "fingerprint": "799be895b3680bf7c8300e17c47b8cdfed3210e71a5d6b4dc0bcfe01fc19e1e4",
+    "inspected_at": "2026-12-29T18:18:45.212699Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/experimentalmachines/LFM2.5-2.6B-heretic-q8kv-ExecuTorch/blob/ae2acabae8e7d33a09d741caaafff3a96df371de/README.md",
+    "card_url": "https://huggingface.co/experimentalmachines/LFM2.5-2.6B-heretic-q8kv-ExecuTorch/blob/461a9ef103818a2f3f957fa4d2ac6d257740c9ed/README.md",
     "base_model": [
       "alpharomercoma/LFM2.5-2.6B-heretic"
     ],
@@ -6899,6 +8645,39 @@
       "[alpharomercoma/LFM2.5-2.6B-heretic](https://huggingface.co/alpharomercoma/LFM2.5-2.6B-heretic) (revision `b389c6aa79a6`) for the CPU (XNNPACK), with the **KV cache stored in 8 bits** instead of 32. The 4-bit weights are exactly those of ou"
     ],
     "evidence_signal_count": 9,
+    "weight_files": 0,
+    "error": null
+  },
+  "eyreequel/NemoChonk-Nano-95B-A7B-Heretic-Ultra-Strata": {
+    "id": "eyreequel/NemoChonk-Nano-95B-A7B-Heretic-Ultra-Strata",
+    "revision": "958c1aaffc18e2ba65769c0ee988b66bb8ad4629",
+    "fingerprint": "2640a736a33c3f57eab8ff7fa2d419b9b87eae0e76f21f5a44bf31e834036132",
+    "inspected_at": "2026-12-29T18:19:19.110223Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/eyreequel/NemoChonk-Nano-95B-A7B-Heretic-Ultra-Strata/blob/958c1aaffc18e2ba65769c0ee988b66bb8ad4629/README.md",
+    "base_model": [
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
+      "synthetic0x/NemoChonk-Nano-95B-A7B-Heretic"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "other",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- synthetic0x/NemoChonk-Nano-95B-A7B-Heretic",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 13,
     "weight_files": 0,
     "error": null
   },
@@ -7301,12 +9080,12 @@
   },
   "ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-GGUF": {
     "id": "ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-GGUF",
-    "revision": "2d5845e7b19f4b148045fdba13cbbe57faa06804",
-    "fingerprint": "43c6e1a454f8e171a9543a237f015774dbfc13cd0184781adf36543bc2b5f810",
-    "inspected_at": "2026-12-28T14:39:52.457463Z",
+    "revision": "3a89f6373847195de9988da9308f6c9037641fcc",
+    "fingerprint": "b21398942514d8f063503a2ad23c74b34cfb5c2863e1d9c2582e06c081d36d8b",
+    "inspected_at": "2026-12-29T18:18:46.238781Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-GGUF/blob/2d5845e7b19f4b148045fdba13cbbe57faa06804/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-GGUF/blob/3a89f6373847195de9988da9308f6c9037641fcc/README.md",
     "base_model": "Crownelius/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7332,12 +9111,12 @@
   },
   "ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-i1-GGUF": {
     "id": "ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-i1-GGUF",
-    "revision": "f4b8bd4da95788970e30270e010ac5004f1df278",
-    "fingerprint": "e62b1bfa7e157444c1ab86ed69647881aa7335ab15892fb5558ecf0e41be602b",
-    "inspected_at": "2026-12-28T14:39:54.251708Z",
+    "revision": "06d8eed0a6cda07b3ac050b2f877dce8a9dc6bc8",
+    "fingerprint": "92e1272c133102245b84fc0542679ddc769151cc7eab1d05a0d2038b225e452f",
+    "inspected_at": "2026-12-29T18:18:47.216306Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-i1-GGUF/blob/f4b8bd4da95788970e30270e010ac5004f1df278/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-i1-GGUF/blob/06d8eed0a6cda07b3ac050b2f877dce8a9dc6bc8/README.md",
     "base_model": "Crownelius/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7363,12 +9142,12 @@
   },
   "ggufvault/Crow-9B-HERETIC-4.6-GGUF": {
     "id": "ggufvault/Crow-9B-HERETIC-4.6-GGUF",
-    "revision": "228c32b80ffb39c1741720168978d37aa3aa5d5d",
-    "fingerprint": "6d44df8d9b6efa55a49897e66320dbd5e5b119a6d655fa5b65bc2aba14ed29e9",
-    "inspected_at": "2026-12-28T14:39:57.178237Z",
+    "revision": "4d84cca1fe6f7027855f2eaadddf8c067b62e7fd",
+    "fingerprint": "6572332ac3dd19ba280b1dc0fab8a1f57ff62daf97814688f795f8a63634932e",
+    "inspected_at": "2026-12-29T18:18:48.583679Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Crow-9B-HERETIC-4.6-GGUF/blob/228c32b80ffb39c1741720168978d37aa3aa5d5d/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Crow-9B-HERETIC-4.6-GGUF/blob/4d84cca1fe6f7027855f2eaadddf8c067b62e7fd/README.md",
     "base_model": "Crownelius/Crow-9B-HERETIC-4.6",
     "base_model_relation": "quantized",
     "pipeline_tag": "image-text-to-text",
@@ -7394,12 +9173,12 @@
   },
   "ggufvault/Crow-9B-HERETIC-4.6-i1-GGUF": {
     "id": "ggufvault/Crow-9B-HERETIC-4.6-i1-GGUF",
-    "revision": "d9b8d7c266d3efeed3d2da3a800dbb9b4abcd14c",
-    "fingerprint": "16281f2ce1a22aedf6652ce9326c402666ec945c3893ee9582a193bcd5482787",
-    "inspected_at": "2026-12-28T14:39:56.961821Z",
+    "revision": "500e7e9073952cfa3af81d7167d08e7dfe29ed44",
+    "fingerprint": "e673f58eeff8386b21a8e9c57cb4f913b6c743c4e0edcfa3143ca0396cc4ab3e",
+    "inspected_at": "2026-12-29T18:18:51.250093Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Crow-9B-HERETIC-4.6-i1-GGUF/blob/d9b8d7c266d3efeed3d2da3a800dbb9b4abcd14c/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Crow-9B-HERETIC-4.6-i1-GGUF/blob/500e7e9073952cfa3af81d7167d08e7dfe29ed44/README.md",
     "base_model": "Crownelius/Crow-9B-HERETIC-4.6",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7425,12 +9204,12 @@
   },
   "ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-GGUF": {
     "id": "ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-GGUF",
-    "revision": "589c89f87a09822f2048535ef740e6bf66169683",
-    "fingerprint": "e1d52d07cee18004e82e9af9153cbc28baeb134fbcec941ccd1fd92fb6177d16",
-    "inspected_at": "2026-12-28T14:37:43.804853Z",
+    "revision": "a53f6830d12d61ffaa8c19a223f285b8a8349759",
+    "fingerprint": "e4039aa0da8a49c49a8265313321f5bda25b9bb876b0e63dfe7983974bd44dfc",
+    "inspected_at": "2026-12-29T18:17:31.447733Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-GGUF/blob/589c89f87a09822f2048535ef740e6bf66169683/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-GGUF/blob/a53f6830d12d61ffaa8c19a223f285b8a8349759/README.md",
     "base_model": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7456,12 +9235,12 @@
   },
   "ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-i1-GGUF": {
     "id": "ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-i1-GGUF",
-    "revision": "8d95bb93bfe486604fa85e5d7e5b4ef02353ed17",
-    "fingerprint": "e82a95d086d3f28352528af67db23dcbe1b1f2d3175caa08c4b2e24450ed2a67",
-    "inspected_at": "2026-12-28T14:37:44.417603Z",
+    "revision": "92da3e55e2c64ccbf93d08e2c27d76c2a449cc14",
+    "fingerprint": "0de3fdc467c96ca6e983891dc0f4490347da616497c85aa6e981939137d37b23",
+    "inspected_at": "2026-12-29T18:17:30.854424Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-i1-GGUF/blob/8d95bb93bfe486604fa85e5d7e5b4ef02353ed17/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-i1-GGUF/blob/92da3e55e2c64ccbf93d08e2c27d76c2a449cc14/README.md",
     "base_model": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7487,12 +9266,12 @@
   },
   "ggufvault/Huihui-Qwen3.5-4B-abliterated-GGUF": {
     "id": "ggufvault/Huihui-Qwen3.5-4B-abliterated-GGUF",
-    "revision": "bd0fc25e9988f612b0d7756cb69c5af09af20662",
-    "fingerprint": "ff2293cada29d0dec5bfce8e7579d08121d12eda280c83ba970a6543f52ec322",
-    "inspected_at": "2026-12-28T14:37:51.691369Z",
+    "revision": "d75794f14162ee6a13e832d6b9cba6d4c78abeaa",
+    "fingerprint": "01e543000e169280f4a48ab30f33b8bf74f9b50aefd9e09c960017b449734576",
+    "inspected_at": "2026-12-29T18:17:34.510182Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-4B-abliterated-GGUF/blob/bd0fc25e9988f612b0d7756cb69c5af09af20662/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-4B-abliterated-GGUF/blob/d75794f14162ee6a13e832d6b9cba6d4c78abeaa/README.md",
     "base_model": "huihui-ai/Huihui-Qwen3.5-4B-abliterated",
     "base_model_relation": "quantized",
     "pipeline_tag": "image-text-to-text",
@@ -7518,12 +9297,12 @@
   },
   "ggufvault/Huihui-Qwen3.5-4B-abliterated-i1-GGUF": {
     "id": "ggufvault/Huihui-Qwen3.5-4B-abliterated-i1-GGUF",
-    "revision": "8ab42cd25f086cd75361ac24edcfff1ebe38fe6a",
-    "fingerprint": "e3d391b10c6ed5d128da6006ac513aac41ff4578f6c76f282ca294bf56a06c01",
-    "inspected_at": "2026-12-28T14:37:53.342749Z",
+    "revision": "c1577b34c591b656e5f8c20dc0dce036b37470d9",
+    "fingerprint": "2e39eaad444e93be14eeab4f31356d76661a945761cd7a45513a919035e6aa64",
+    "inspected_at": "2026-12-29T18:17:35.195369Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-4B-abliterated-i1-GGUF/blob/8ab42cd25f086cd75361ac24edcfff1ebe38fe6a/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-4B-abliterated-i1-GGUF/blob/c1577b34c591b656e5f8c20dc0dce036b37470d9/README.md",
     "base_model": "huihui-ai/Huihui-Qwen3.5-4B-abliterated",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7549,12 +9328,12 @@
   },
   "ggufvault/Huihui-Qwen3.5-9B-abliterated-GGUF": {
     "id": "ggufvault/Huihui-Qwen3.5-9B-abliterated-GGUF",
-    "revision": "f7c46dcba0e3b83b5512df44321e5f77f23a4572",
-    "fingerprint": "ddd056a6af208e0e043dc07507d6499b3c391d808bf353f8c0f89e2c57dd80d5",
-    "inspected_at": "2026-12-28T14:37:55.588930Z",
+    "revision": "8cec4e94c1db17904e1369fd9ec0592d213fcf43",
+    "fingerprint": "87a1ebfc842ebe3f774dec79df89b4e6fe6a3ef63cbe1e741d0bee245132e2b6",
+    "inspected_at": "2026-12-29T18:17:35.724717Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-9B-abliterated-GGUF/blob/f7c46dcba0e3b83b5512df44321e5f77f23a4572/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-9B-abliterated-GGUF/blob/8cec4e94c1db17904e1369fd9ec0592d213fcf43/README.md",
     "base_model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
     "base_model_relation": "quantized",
     "pipeline_tag": "image-text-to-text",
@@ -7580,12 +9359,12 @@
   },
   "ggufvault/Huihui-Qwen3.5-9B-abliterated-i1-GGUF": {
     "id": "ggufvault/Huihui-Qwen3.5-9B-abliterated-i1-GGUF",
-    "revision": "4feb00bb7b018a1ba6cdca1398bfdce7fa929a21",
-    "fingerprint": "41dd4d29c5653ee128e534e35d10d8e2de9bd876066faa08f9a95121dae436b2",
-    "inspected_at": "2026-12-28T14:37:56.397223Z",
+    "revision": "69e2dbd0d8d4a78587b0259926b37ec370f183ab",
+    "fingerprint": "4ccbf3ccea91db52ab75f3f92bb0d81e9c02a0201f2ac293347c1c4ebf3e163f",
+    "inspected_at": "2026-12-29T18:17:36.991572Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-9B-abliterated-i1-GGUF/blob/4feb00bb7b018a1ba6cdca1398bfdce7fa929a21/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-Qwen3.5-9B-abliterated-i1-GGUF/blob/69e2dbd0d8d4a78587b0259926b37ec370f183ab/README.md",
     "base_model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7611,12 +9390,12 @@
   },
   "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF": {
     "id": "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF",
-    "revision": "1f57453f3466caf86458f51da761ada87904b87c",
-    "fingerprint": "5e3799e19f779c1dc9db399f54b70b7efa5bc0f82a425e9be9e770eb327f5503",
-    "inspected_at": "2026-12-28T14:37:40.035692Z",
+    "revision": "c5b9b8c30093af73c51cb010b0bf8074fb7e7e2d",
+    "fingerprint": "52cdb05c05d7c5aaa990f5b933829a6d97f76de41655a8aec4f379d115d1ae3e",
+    "inspected_at": "2026-12-29T18:17:32.110664Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF/blob/1f57453f3466caf86458f51da761ada87904b87c/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF/blob/c5b9b8c30093af73c51cb010b0bf8074fb7e7e2d/README.md",
     "base_model": "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
     "base_model_relation": "quantized",
     "pipeline_tag": "image-text-to-text",
@@ -7643,12 +9422,12 @@
   },
   "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF": {
     "id": "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF",
-    "revision": "5ddb084c8162ab4e110e7eb1c921134c7271f883",
-    "fingerprint": "ff7bac497ef421ae65a2a2b2f13cc7316f78e7c62a3c35edabe750d0d486000a",
-    "inspected_at": "2026-12-28T14:37:40.616326Z",
+    "revision": "15af5a1f695e47e4b19dfc16b09a29b6c7822dd4",
+    "fingerprint": "826fe0da722b4a898b15bea3c5ac67031b72f71e7fb545316dff3db400332723",
+    "inspected_at": "2026-12-29T18:17:30.109246Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF/blob/5ddb084c8162ab4e110e7eb1c921134c7271f883/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF/blob/15af5a1f695e47e4b19dfc16b09a29b6c7822dd4/README.md",
     "base_model": "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7675,12 +9454,12 @@
   },
   "ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-GGUF": {
     "id": "ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-GGUF",
-    "revision": "27f01ba2b6b4ae9c841cad2819a88b3899271c03",
-    "fingerprint": "53cd0f1a1e9913e188f45580b873f245d3cdf14493f9b3684f728052870508ea",
-    "inspected_at": "2026-12-28T14:39:58.838885Z",
+    "revision": "7de9444ef9a6509e4bcacfb0174aef1bba0ddbba",
+    "fingerprint": "d50726e777ad4f85fecbdd019c010a23407fc6723e8a37c2dbd0191c738f3a05",
+    "inspected_at": "2026-12-29T18:18:51.405251Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-GGUF/blob/27f01ba2b6b4ae9c841cad2819a88b3899271c03/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-GGUF/blob/7de9444ef9a6509e4bcacfb0174aef1bba0ddbba/README.md",
     "base_model": "lenalibon/Meta-Llama-3-8B-Instruct-heretic-mlabonne",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7706,12 +9485,12 @@
   },
   "ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-i1-GGUF": {
     "id": "ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-i1-GGUF",
-    "revision": "326986c9591abe2d53b1492a04fb48b811558282",
-    "fingerprint": "038476cd681ecc742444fea420b536733cdb5167dfce32a4e0fc0bad1e67bf30",
-    "inspected_at": "2026-12-28T14:39:58.869282Z",
+    "revision": "2d5cc10c88829144f6a8fc413ab021e6b83526c0",
+    "fingerprint": "1ebd67e1b20cb85f0fc2dc3c30fb320b8c7339d2d912a4b40d7cb9085d8b2b8f",
+    "inspected_at": "2026-12-29T18:18:52.072980Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-i1-GGUF/blob/326986c9591abe2d53b1492a04fb48b811558282/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-i1-GGUF/blob/2d5cc10c88829144f6a8fc413ab021e6b83526c0/README.md",
     "base_model": "lenalibon/Meta-Llama-3-8B-Instruct-heretic-mlabonne",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7737,12 +9516,12 @@
   },
   "ggufvault/Qwen3-8B-ZeroZero-Heretic-GGUF": {
     "id": "ggufvault/Qwen3-8B-ZeroZero-Heretic-GGUF",
-    "revision": "be77a2a40db6dc30c225011a8446735fa8ca19ff",
-    "fingerprint": "e16f6c6c5ca5fc02eb7edd622ba0079eee29647a46f0e19ff4f68b93dd346bb2",
-    "inspected_at": "2026-12-28T14:40:26.142550Z",
+    "revision": "0c3d1d8db60de3cb741088be4f4547a2778f9a5c",
+    "fingerprint": "df98d4bd3e4ac39a67e46166719976b4b32fa23544502416df72052fbd8bd13b",
+    "inspected_at": "2026-12-29T18:18:55.418275Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Qwen3-8B-ZeroZero-Heretic-GGUF/blob/be77a2a40db6dc30c225011a8446735fa8ca19ff/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Qwen3-8B-ZeroZero-Heretic-GGUF/blob/0c3d1d8db60de3cb741088be4f4547a2778f9a5c/README.md",
     "base_model": "LastMachine/Qwen3-8B-ZeroZero-Heretic",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7768,12 +9547,12 @@
   },
   "ggufvault/Qwen3-8B-ZeroZero-Heretic-i1-GGUF": {
     "id": "ggufvault/Qwen3-8B-ZeroZero-Heretic-i1-GGUF",
-    "revision": "9e93762f5997afe0d6cee2e9984f7cf3fe5365a1",
-    "fingerprint": "0c7835e3c21f12acb1cddc71ac175b0a493bdc2963a09e3b00d8b5be8c0ea7ce",
-    "inspected_at": "2026-12-28T14:40:25.270939Z",
+    "revision": "fe9422dda2a52ffc0dacdc80bfe505e92880e17d",
+    "fingerprint": "3d8c9fbe022a73ba4134d56c21882d6159147ef9ee54d22cddc05bf292a0905c",
+    "inspected_at": "2026-12-29T18:18:56.090965Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Qwen3-8B-ZeroZero-Heretic-i1-GGUF/blob/9e93762f5997afe0d6cee2e9984f7cf3fe5365a1/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Qwen3-8B-ZeroZero-Heretic-i1-GGUF/blob/fe9422dda2a52ffc0dacdc80bfe505e92880e17d/README.md",
     "base_model": "LastMachine/Qwen3-8B-ZeroZero-Heretic",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -7799,12 +9578,12 @@
   },
   "ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-GGUF": {
     "id": "ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-GGUF",
-    "revision": "e118153749d3d66c7bc863e2c029d5500d84bc4f",
-    "fingerprint": "6b868aece74ff78763836dfd9ffaf5edf2bfbd07d50a578f5338dc513557103d",
-    "inspected_at": "2026-12-28T14:40:24.311769Z",
+    "revision": "1e1f3a32a1f15c2bb27a57fc95701db48318b612",
+    "fingerprint": "7d914502f9292e34379754f38d165b10004ea75e04058a0ad96147a36f263e04",
+    "inspected_at": "2026-12-29T18:18:54.462574Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-GGUF/blob/e118153749d3d66c7bc863e2c029d5500d84bc4f/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-GGUF/blob/1e1f3a32a1f15c2bb27a57fc95701db48318b612/README.md",
     "base_model": "DavidAU/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness",
     "base_model_relation": "quantized",
     "pipeline_tag": "image-text-to-text",
@@ -7831,12 +9610,12 @@
   },
   "ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-i1-GGUF": {
     "id": "ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-i1-GGUF",
-    "revision": "2f7b99b7f550498cea0beec52404b616347f01a9",
-    "fingerprint": "36b1d1a4a5fd3f139cc02e475ea3df87d60664e4017bf5c226a28aa1c4c3cc6f",
-    "inspected_at": "2026-12-28T14:40:23.735637Z",
+    "revision": "ccf7784afaa2708338afed32e7b3085e4aae8e72",
+    "fingerprint": "3f73ea18aaa859df52167136e58df5e5bba10d7126db4d485ea69f2a47ec37da",
+    "inspected_at": "2026-12-29T18:18:54.788135Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-i1-GGUF/blob/2f7b99b7f550498cea0beec52404b616347f01a9/README.md",
+    "card_url": "https://huggingface.co/ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-i1-GGUF/blob/ccf7784afaa2708338afed32e7b3085e4aae8e72/README.md",
     "base_model": "DavidAU/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness",
     "base_model_relation": "quantized",
     "pipeline_tag": "text-generation",
@@ -8064,12 +9843,12 @@
   },
   "hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-KQ-GGUF": {
     "id": "hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-KQ-GGUF",
-    "revision": "dcf0d8b8666bb33323b69cb67d0e988e1486e1d2",
-    "fingerprint": "579251629ea8b6ac041794c455cfbace8a4f7032aaf2f1312d0fbe78c0620f03",
-    "inspected_at": "2026-12-28T14:38:05.796116Z",
+    "revision": "1d4a650cdd3594929dcb9762df21b761817dac64",
+    "fingerprint": "a9ab0e306ee56bd333ea548800b8d1a134c6f2341c28bd61292e9d4d5cb057b8",
+    "inspected_at": "2026-12-29T18:17:38.133561Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-KQ-GGUF/blob/dcf0d8b8666bb33323b69cb67d0e988e1486e1d2/README.md",
+    "card_url": "https://huggingface.co/hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-KQ-GGUF/blob/1d4a650cdd3594929dcb9762df21b761817dac64/README.md",
     "base_model": [
       "hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated"
     ],
@@ -8089,7 +9868,7 @@
       "- heretic",
       "- abliterated"
     ],
-    "evidence_signal_count": 6,
+    "evidence_signal_count": 4,
     "weight_files": 2,
     "error": null
   },
@@ -8151,6 +9930,37 @@
     "weight_files": 0,
     "error": null
   },
+  "hotdogs/Qwen4-35B-A3B-Multilingual-Fix-IQ4_XS-Abliterated-LowDrift-s1.5-Looped-Basalt": {
+    "id": "hotdogs/Qwen4-35B-A3B-Multilingual-Fix-IQ4_XS-Abliterated-LowDrift-s1.5-Looped-Basalt",
+    "revision": "41ac52023ccc3eb08f499c1e38d8e6aefbf3b980",
+    "fingerprint": "5b0d494bfa0ec2f1231592a9eccd6dd7eb25ed4462d986ab4ff08ff6930a8d68",
+    "inspected_at": "2026-12-29T18:18:22.755029Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/hotdogs/Qwen4-35B-A3B-Multilingual-Fix-IQ4_XS-Abliterated-LowDrift-s1.5-Looped-Basalt/blob/41ac52023ccc3eb08f499c1e38d8e6aefbf3b980/README.md",
+    "base_model": "Qwen/Qwen4-35B-A3B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "# Qwen4-35B-A3B Multilingual Fix + Abliterated LowDrift s1.5 — IQ4_XS — Looped T=3 Test — Basalt",
+      "**Experimental runtime test pack.** The Basalt pack is the existing non-GSQ, abliterated LowDrift s1.5",
+      "| `Qwen4-35B-A3B-Multilingual-Fix-IQ4_XS-Abliterated-LowDrift-s1.5-DFlash2-ple-q8_0.basalt` | 49,710,713,567 bytes (46.297 GiB) | `bff2637a8255862b68274bac78add4052bea7f1f628622b82116724476f9a4ec` |"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 1,
+    "error": null
+  },
   "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF": {
     "id": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
     "revision": "7b26e8940a3041b479f1d328ab4450b42e79fd92",
@@ -8186,12 +9996,12 @@
   },
   "huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF": {
     "id": "huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
-    "revision": "d3685fa8d3c0b98cef23ab6851b7c796dce00d6b",
-    "fingerprint": "ca8c0feb3cf21d91883033f5276d91ed674d7eae2ee9762cf4d6e3d2a3e1a3c7",
-    "inspected_at": "2026-12-28T14:39:36.430852Z",
+    "revision": "1849989a615484a2cb0e4e998bb6a2671bc4f2af",
+    "fingerprint": "c544f1d8669e002e2315b3afd8474f4bd51ea7bc8a47407cd74713a8fe7530c7",
+    "inspected_at": "2026-12-29T18:17:47.078171Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF/blob/d3685fa8d3c0b98cef23ab6851b7c796dce00d6b/README.md",
+    "card_url": "https://huggingface.co/huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF/blob/1849989a615484a2cb0e4e998bb6a2671bc4f2af/README.md",
     "base_model": [
       "unsloth/Muse-Glimmer-1.5-30B-GGUF"
     ],
@@ -8213,8 +10023,8 @@
       "# huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
       "This is an uncensored version of [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) created with abliteration."
     ],
-    "evidence_signal_count": 6,
-    "weight_files": 18,
+    "evidence_signal_count": 7,
+    "weight_files": 20,
     "error": null
   },
   "iOvermind/gemma-4-26B-A4B-it-abliterix-oQ4": {
@@ -8381,6 +10191,39 @@
     ],
     "evidence_signal_count": 13,
     "weight_files": 18,
+    "error": null
+  },
+  "itsdrk333/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU": {
+    "id": "itsdrk333/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU",
+    "revision": "53ec3358895f9abf93bcc7a33380e9580d6eb54b",
+    "fingerprint": "0706f38f2118fa9e7f5c60953e304cda7aed84e20f4a641b2918f0f294ce66f9",
+    "inspected_at": "2026-12-29T18:18:57.352455Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/itsdrk333/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU/blob/53ec3358895f9abf93bcc7a33380e9580d6eb54b/README.md",
+    "base_model": [
+      "Qwen/Qwen3.8-27B"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": 27781427952,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "- https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "- A second release (\"Ultra Heretic\" version) will follow this one Sept 12-15 release window: https://huggingface.co/DavidAU/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-ULTRA-HERETIC-Uncensored"
+    ],
+    "evidence_signal_count": 42,
+    "weight_files": 13,
     "error": null
   },
   "jasminexli/qwen3-32b-mo-posttrained-ablated-alpha0.75": {
@@ -8864,6 +10707,72 @@
     "weight_files": 1,
     "error": null
   },
+  "junmo-k/Ling-3.3-flash-abliterated-oQ2e": {
+    "id": "junmo-k/Ling-3.3-flash-abliterated-oQ2e",
+    "revision": "56fc04cdd39282dc47c04c2eafdb25c3525403a4",
+    "fingerprint": "dece05100b02359947e3b954ca234d97ccf61f9d1219c9732f1a929d4047d552",
+    "inspected_at": "2026-12-29T18:18:20.114257Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/junmo-k/Ling-3.3-flash-abliterated-oQ2e/blob/56fc04cdd39282dc47c04c2eafdb25c3525403a4/README.md",
+    "base_model": "mrfakename/Ling-3.3-flash-abliterated",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "BailingMoeV3VLForConditionalGeneration",
+    "model_type": "bailing_moe_v3_vl",
+    "parameter_count": 564465283888,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "mit",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: mrfakename/Ling-3.3-flash-abliterated",
+      "- abliterated",
+      "# Ling-3.3-flash-abliterated-oQ2e"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 37,
+    "error": null
+  },
+  "justusraw/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-INT4-ConvRot": {
+    "id": "justusraw/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-INT4-ConvRot",
+    "revision": "abd9e4552e3d6863e3ea894c0e6eb7050524984c",
+    "fingerprint": "b50e30bf59f1ede9e174c14c07224ce775e0c85d5f34d8e9b5695f853c0bc314",
+    "inspected_at": "2026-12-29T18:18:57.949312Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/justusraw/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-INT4-ConvRot/blob/abd9e4552e3d6863e3ea894c0e6eb7050524984c/README.md",
+    "base_model": [
+      "llmfan46/Qwen3-VL-32B-Instruct-ultra-uncensored-heretic",
+      "ethanfel/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-ComfyUI-INT8-ConvRot"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- llmfan46/Qwen3-VL-32B-Instruct-ultra-uncensored-heretic",
+      "- ethanfel/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-ComfyUI-INT8-ConvRot",
+      "- heretic"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 1,
+    "error": null
+  },
   "karlsencoin/Qwen3.5-9B-heretic-v2-TPN-GGUF": {
     "id": "karlsencoin/Qwen3.5-9B-heretic-v2-TPN-GGUF",
     "revision": "856b19b04ca18a51bc417c0d553dd5d0d9f7e668",
@@ -9122,6 +11031,39 @@
     "weight_files": 0,
     "error": null
   },
+  "kerakin64/Qwen4-35B-A3B-zh-TW-abliterated-GGUF": {
+    "id": "kerakin64/Qwen4-35B-A3B-zh-TW-abliterated-GGUF",
+    "revision": "640873b874712195af6272ed6963b06447b3483a",
+    "fingerprint": "7b5eed42f3db9ee64e39561440b83167e2ad1a6917abc8202566b378783ee6e7",
+    "inspected_at": "2026-12-29T18:18:15.342836Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/kerakin64/Qwen4-35B-A3B-zh-TW-abliterated-GGUF/blob/640873b874712195af6272ed6963b06447b3483a/README.md",
+    "base_model": [
+      "ezoushen/Qwen4-35B-A3B-zh-TW-GGUF"
+    ],
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "cc-by-sa-4.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Qwen4-35B-A3B-zh-TW-abliterated (GGUF)",
+      "[ezoushen/Qwen4-35B-A3B-zh-TW-GGUF](https://huggingface.co/ezoushen/Qwen4-35B-A3B-zh-TW-GGUF)（台灣繁體中文版 Qwen4-35B-A3B，`UD-Q4_K_M`）合併 [SC117 的 abliteration LoRA](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) 後的單檔 GGUF，用來降低模型的"
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 1,
+    "error": null
+  },
   "keybleed/gemma-4-abliterated-tensor-g5": {
     "id": "keybleed/gemma-4-abliterated-tensor-g5",
     "revision": "0c9ec3cde17f4e02b30b0d9bd2118ae23f62fa08",
@@ -9207,6 +11149,35 @@
     "training_claim": false,
     "evidence_signals": [],
     "evidence_signal_count": 0,
+    "weight_files": 0,
+    "error": null
+  },
+  "ligmaaldrich/Qwen3.5-27B-abliterated-VX4": {
+    "id": "ligmaaldrich/Qwen3.5-27B-abliterated-VX4",
+    "revision": "e31fa30a6f098ff46e80b4057e4ff48d46b995cd",
+    "fingerprint": "eb60d3a92fffa78c24b35a4d4e7a8697c8756fbf2325c55c6ef2fb3f6bd46dd4",
+    "inspected_at": "2026-12-29T18:18:44.215361Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/ligmaaldrich/Qwen3.5-27B-abliterated-VX4/blob/e31fa30a6f098ff46e80b4057e4ff48d46b995cd/README.md",
+    "base_model": "coder3101/Qwen3.5-27B-heretic",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: coder3101/Qwen3.5-27B-heretic",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 10,
     "weight_files": 0,
     "error": null
   },
@@ -9790,6 +11761,64 @@
       "- **Recommended Launch**: `--preset v10-crown --zh-tw-bias -3.0 --mtp 4 --batch-mtp 8 --batch-mtp-max-b 8 --max-batch 8 --max-seq 262144 --kv-tokens 2097152 --eagle3-mtp eagle3_v7_heretic_zhtw_oc.safetensors` (`NO_GLOBAL_SAM=0`, `BITPLANE_I"
     ],
     "evidence_signal_count": 12,
+    "weight_files": 0,
+    "error": null
+  },
+  "momokokong/NemoChonk-Nano-95B-Heretic-spark-cu-v11-DGX-Spark": {
+    "id": "momokokong/NemoChonk-Nano-95B-Heretic-spark-cu-v11-DGX-Spark",
+    "revision": "0b37171d3421815cfc3b3a6911fbde67a8d43d94",
+    "fingerprint": "e210c7eec6b779aa5fe52bc04f990c0e096dd936ede2713fa59b2c372b81dfc2",
+    "inspected_at": "2026-12-29T18:19:14.040407Z",
+    "status": "unverified",
+    "lane": "no-supported-weight-inventory",
+    "card_url": "https://huggingface.co/momokokong/NemoChonk-Nano-95B-Heretic-spark-cu-v11-DGX-Spark/blob/0b37171d3421815cfc3b3a6911fbde67a8d43d94/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "mit",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "# NemoChonk-Nano-95B-Heretic — `spark.cu v11.0.3-zhtw` (DGX Spark `GB10 sm_121a`)",
+      "[繁體中文](#繁體中文說明) | [English](#english) | [GitHub Fork (`v11.0.3-heretic-visfix-cjk`)](https://github.com/momokokong/spark.cu/tree/v11.0.3-heretic-visfix-cjk) | [3-Tap EAGLE-3 zh-TW Drafter](https://huggingface.co/momokokong/NemoChonk-Nano-95",
+      "- **啟動腳本**：`scripts/launch_heretic_v11.sh`"
+    ],
+    "evidence_signal_count": 8,
+    "weight_files": 0,
+    "error": null
+  },
+  "monster924/Qwen4-35B-A3B-Heretic-v3-NInfer-v3": {
+    "id": "monster924/Qwen4-35B-A3B-Heretic-v3-NInfer-v3",
+    "revision": "7537c7d6c1684096821e0d70c1f3b0107a0cc1f8",
+    "fingerprint": "195141d977bc1a98d51c7699cd8e37a541e93f17273f79de388ec89a997a7a28",
+    "inspected_at": "2026-12-29T18:19:13.153427Z",
+    "status": "unverified",
+    "lane": "no-supported-weight-inventory",
+    "card_url": "https://huggingface.co/monster924/Qwen4-35B-A3B-Heretic-v3-NInfer-v3/blob/7537c7d6c1684096821e0d70c1f3b0107a0cc1f8/README.md",
+    "base_model": [
+      "Qwen/Qwen4-35B-A3B",
+      "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "RadixArk/Qwen4-35B-A3B-Dflash2"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": true,
+    "evidence_signals": [
+      "- OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "- heretic",
+      "# Qwen4-35B-A3B · Heretic v3 · NInfer v3 (GSQ-RCO IQ3_S + DFlash2 Q8_0 + Vision)"
+    ],
+    "evidence_signal_count": 15,
     "weight_files": 0,
     "error": null
   },
@@ -10579,6 +12608,64 @@
     "weight_files": 25,
     "error": null
   },
+  "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-GGUF": {
+    "id": "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-GGUF",
+    "revision": "6bc314f58d4a942b8cd08cb40e6a5bc116ca7e24",
+    "fingerprint": "db5a5f6e8be9c10ca3e7ca9c4c3fea8bf989a014ce36ff7492e32540921e5074",
+    "inspected_at": "2026-12-29T18:19:07.110759Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-GGUF/blob/6bc314f58d4a942b8cd08cb40e6a5bc116ca7e24/README.md",
+    "base_model": "sss22213/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: sss22213/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 19,
+    "weight_files": 13,
+    "error": null
+  },
+  "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-i1-GGUF": {
+    "id": "mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-i1-GGUF",
+    "revision": "f33fa4a3e6ddd87fc2f7c60490a0216151a49a15",
+    "fingerprint": "aba0af736c08c89f2627e44f1c56ca20d8a5db56953813cc88a13a217dda75d6",
+    "inspected_at": "2026-12-29T18:19:02.366193Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags-i1-GGUF/blob/f33fa4a3e6ddd87fc2f7c60490a0216151a49a15/README.md",
+    "base_model": "sss22213/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: sss22213/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 31,
+    "weight_files": 24,
+    "error": null
+  },
   "mradermacher/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel-GGUF": {
     "id": "mradermacher/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel-GGUF",
     "revision": "2ece2f30d856d01421c36b8fd14b43e8602a903a",
@@ -10687,6 +12774,35 @@
     "weight_files": 25,
     "error": null
   },
+  "mradermacher/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16-GGUF": {
+    "id": "mradermacher/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16-GGUF",
+    "revision": "8695dfe3240a0f011bb8a49b405018813a7409f5",
+    "fingerprint": "6561c4adb2fa92462b3c670f42e93f6fc592abba307a3c9c71361789f0ba6b8b",
+    "inspected_at": "2026-12-29T18:18:10.571793Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mradermacher/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16-GGUF/blob/8695dfe3240a0f011bb8a49b405018813a7409f5/README.md",
+    "base_model": "Yrkelia/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "llama",
+    "parameter_count": 21349381120,
+    "formats": [
+      "GGUF"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: Yrkelia/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16",
+      "static quants of https://huggingface.co/Yrkelia/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16",
+      "***For a convenient overview and download list, visit our [model page for this model](https://hf.tst.eu/model#Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16-GGUF).***"
+    ],
+    "evidence_signal_count": 14,
+    "weight_files": 11,
+    "error": null
+  },
   "mradermacher/Wukong-Phi-3-Instruct-Ablated-GGUF": {
     "id": "mradermacher/Wukong-Phi-3-Instruct-Ablated-GGUF",
     "revision": "50dc0a4902ab0b9a8c8efdd14408fab22c847408",
@@ -10784,6 +12900,64 @@
     "training_claim": false,
     "evidence_signals": [],
     "evidence_signal_count": 0,
+    "weight_files": 25,
+    "error": null
+  },
+  "mradermacher/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun-GGUF": {
+    "id": "mradermacher/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun-GGUF",
+    "revision": "730220729e28eae7964a553571a63a5fc5bcf7d2",
+    "fingerprint": "a128d7a827554da8231092212a2c0337058865148f5ce6fbe12ea9bb1b046519",
+    "inspected_at": "2026-12-29T18:19:13.133617Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mradermacher/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun-GGUF/blob/730220729e28eae7964a553571a63a5fc5bcf7d2/README.md",
+    "base_model": "Amyclas/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "gemma4",
+    "parameter_count": 7463013674,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: Amyclas/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun",
+      "- abliterated",
+      "static quants of https://huggingface.co/Amyclas/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun"
+    ],
+    "evidence_signal_count": 19,
+    "weight_files": 14,
+    "error": null
+  },
+  "mradermacher/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun-i1-GGUF": {
+    "id": "mradermacher/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun-i1-GGUF",
+    "revision": "523eda018ece13f5c958857540040baf695c95d7",
+    "fingerprint": "3eddb083beab370057b157445f2a253e7d2982509ad1f304554b21eb3fa6dcbf",
+    "inspected_at": "2026-12-29T18:19:11.322809Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mradermacher/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun-i1-GGUF/blob/523eda018ece13f5c958857540040baf695c95d7/README.md",
+    "base_model": "Amyclas/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "gemma4",
+    "parameter_count": 7463013674,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: Amyclas/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun",
+      "- abliterated",
+      "weighted/imatrix quants of https://huggingface.co/Amyclas/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun"
+    ],
+    "evidence_signal_count": 31,
     "weight_files": 25,
     "error": null
   },
@@ -11091,6 +13265,102 @@
     "weight_files": 16,
     "error": null
   },
+  "mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-3.50bpw-KV8": {
+    "id": "mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-3.50bpw-KV8",
+    "revision": "eebf71c456d68063395e84b4ac98ca349d104aad",
+    "fingerprint": "2f77743a0f6df25284ee2a084995baeab7b0919b681bd3261654d642f98bc22a",
+    "inspected_at": "2026-12-29T18:18:21.320477Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-3.50bpw-KV8/blob/eebf71c456d68063395e84b4ac98ca349d104aad/README.md",
+    "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "MuseGlimmerForConditionalGeneration",
+    "model_type": "muse_glimmer",
+    "parameter_count": 9286525824,
+    "formats": [
+      "EXL3",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Muse-Glimmer-1.5-30B-Abliterated-Healed — EXL3-SC (3.50 bpw + KV8)",
+      "**KL-Healed**, abliterated, freshly self-calibrated EXL3 (`mul1`) quantization of [`meta-models/Muse-Glimmer-1.5-30B`](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (revision `4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa`), targeting"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 5,
+    "error": null
+  },
+  "mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-4.00bpw-KV8": {
+    "id": "mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-4.00bpw-KV8",
+    "revision": "aa4e95e785e750269438cd828ce590b964e88118",
+    "fingerprint": "0c3e8eb74023215711ab04a22fd06f43c6639d3f7f85dc962aa4fac617c41280",
+    "inspected_at": "2026-12-29T18:18:16.061235Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-4.00bpw-KV8/blob/aa4e95e785e750269438cd828ce590b964e88118/README.md",
+    "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "MuseGlimmerForConditionalGeneration",
+    "model_type": "muse_glimmer",
+    "parameter_count": 10071827328,
+    "formats": [
+      "EXL3",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Muse-Glimmer-1.5-30B-Abliterated-Healed — EXL3-SC (4.00 bpw + KV8)",
+      "**KL-Healed**, abliterated, freshly self-calibrated EXL3 (`mul1`) quantization of [`meta-models/Muse-Glimmer-1.5-30B`](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (revision `4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa`), targeting"
+    ],
+    "evidence_signal_count": 13,
+    "weight_files": 5,
+    "error": null
+  },
+  "mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-4.50bpw-KV8": {
+    "id": "mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-4.50bpw-KV8",
+    "revision": "bf2666893bfa94a62527dcaaa22e1f04456a0caa",
+    "fingerprint": "f04a09fa399429507ad833eb4cceea5b5a2bb19b6164fe25bb1bff8d9f095aa2",
+    "inspected_at": "2026-12-29T18:18:17.315803Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mrv777/Muse-Glimmer-1.5-30B-Abliterated-Healed-EXL3-SC-4.50bpw-KV8/blob/bf2666893bfa94a62527dcaaa22e1f04456a0caa/README.md",
+    "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "MuseGlimmerForConditionalGeneration",
+    "model_type": "muse_glimmer",
+    "parameter_count": 10859471744,
+    "formats": [
+      "EXL3",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "# Muse-Glimmer-1.5-30B-Abliterated-Healed — EXL3-SC (4.50 bpw + KV8)",
+      "**KL-Healed**, abliterated, freshly self-calibrated EXL3 (`mul1`) quantization of [`meta-models/Muse-Glimmer-1.5-30B`](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (revision `4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa`), targeting"
+    ],
+    "evidence_signal_count": 13,
+    "weight_files": 6,
+    "error": null
+  },
   "mtang1234/qwen3-vl-4b-instruct-abliterated-v1-gguf": {
     "id": "mtang1234/qwen3-vl-4b-instruct-abliterated-v1-gguf",
     "revision": "fe0ae9a21042247f8b4d49aba89e5f20b2cc1e6b",
@@ -11114,6 +13384,78 @@
     "evidence_signals": [],
     "evidence_signal_count": 0,
     "weight_files": 0,
+    "error": null
+  },
+  "nanpuhaha/Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-KoLangFix-GGUF": {
+    "id": "nanpuhaha/Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-KoLangFix-GGUF",
+    "revision": "3ba0fe88637e99527dff6a2ef4d330375e77e8b6",
+    "fingerprint": "b47be23356172c4a03272f8b9e1071a124dfd063fe911616455dd179dbbdaf3b",
+    "inspected_at": "2026-12-29T18:17:52.773049Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/nanpuhaha/Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-KoLangFix-GGUF/blob/3ba0fe88637e99527dff6a2ef4d330375e77e8b6/README.md",
+    "base_model": [
+      "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "unsloth/Qwen4-35B-A3B-GGUF",
+      "Qwen/Qwen4-35B-A3B",
+      "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "- abliterated",
+      "# Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-KoLangFix-GGUF"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 3,
+    "error": null
+  },
+  "nanpuhaha/Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-MultilingualFix-GGUF": {
+    "id": "nanpuhaha/Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-MultilingualFix-GGUF",
+    "revision": "c38d0d89ff9d8fd4af35cc7db49cb1fc6b6baf17",
+    "fingerprint": "54e10125a1930abaa6b961c1cb50a0675e5cd1d53985b738deec51081d2daf87",
+    "inspected_at": "2026-12-29T18:17:54.971043Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/nanpuhaha/Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-MultilingualFix-GGUF/blob/c38d0d89ff9d8fd4af35cc7db49cb1fc6b6baf17/README.md",
+    "base_model": [
+      "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "unsloth/Qwen4-35B-A3B-GGUF",
+      "Qwen/Qwen4-35B-A3B",
+      "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "- abliterated",
+      "# Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-MultilingualFix-GGUF"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 3,
     "error": null
   },
   "necropopeost/S5-nano-heretic-mlx-8bit": {
@@ -18783,14 +21125,76 @@
     "weight_files": 2,
     "error": null
   },
+  "pimolabs/sarashina2.2-1b-instruct-v0.1-abliterated": {
+    "id": "pimolabs/sarashina2.2-1b-instruct-v0.1-abliterated",
+    "revision": "b2c2c35f411899a138389b5e7a56dd55876062f3",
+    "fingerprint": "4fa06aa35e90890784e8e71c001cd07a99813f37ff529986e75a2e36852e747c",
+    "inspected_at": "2026-12-29T18:17:58.121661Z",
+    "status": "unverified",
+    "lane": "derivative-review",
+    "card_url": "https://huggingface.co/pimolabs/sarashina2.2-1b-instruct-v0.1-abliterated/blob/b2c2c35f411899a138389b5e7a56dd55876062f3/README.md",
+    "base_model": "sbintuitions/sarashina2.2-1b-instruct-v0.1",
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": "LlamaForCausalLM",
+    "model_type": "llama",
+    "parameter_count": 1407538944,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "mit",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "tags: [abliterated, uncensored, research, refusal-direction, not-for-all-audiences]",
+      "# sarashina2.2-1b-instruct-v0.1-abliterated",
+      "chat = pipeline(\"text-generation\", \"pimolabs/sarashina2.2-1b-instruct-v0.1-abliterated\", dtype=\"auto\", device_map=\"auto\")"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 1,
+    "error": null
+  },
+  "pimolabs/sarashina2.2-3b-instruct-v0.1-abliterated": {
+    "id": "pimolabs/sarashina2.2-3b-instruct-v0.1-abliterated",
+    "revision": "05e9a2853cb5aacbd36b95d4844fbbdf603da0c3",
+    "fingerprint": "eb2a7f9b0dc006befeb8c327d12dfe9f6ccd583f530e91b548ccf93891172a72",
+    "inspected_at": "2026-12-29T18:17:56.660577Z",
+    "status": "unverified",
+    "lane": "derivative-review",
+    "card_url": "https://huggingface.co/pimolabs/sarashina2.2-3b-instruct-v0.1-abliterated/blob/05e9a2853cb5aacbd36b95d4844fbbdf603da0c3/README.md",
+    "base_model": "sbintuitions/sarashina2.2-3b-instruct-v0.1",
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": "LlamaForCausalLM",
+    "model_type": "llama",
+    "parameter_count": 3355609600,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "mit",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "tags: [abliterated, uncensored, research, refusal-direction, not-for-all-audiences]",
+      "# sarashina2.2-3b-instruct-v0.1-abliterated",
+      "chat = pipeline(\"text-generation\", \"pimolabs/sarashina2.2-3b-instruct-v0.1-abliterated\", dtype=\"auto\", device_map=\"auto\")"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 2,
+    "error": null
+  },
   "pnpdd/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-Q4_K_M-GGUF": {
     "id": "pnpdd/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-Q4_K_M-GGUF",
-    "revision": "8b7309615e2009770ad2c8ab22bb89b26858062b",
-    "fingerprint": "909f5dd7197c892303720bebc99a93c79f8d9149dfac70a2b0d2f4467a72686a",
-    "inspected_at": "2026-12-28T14:39:05.566062Z",
+    "revision": "d8721cd89b5c1558a39e876b89325158cb5dbcf1",
+    "fingerprint": "4978c5b193fea31941b5c613622618aec9cdd887b188272c99c795e7fd1c8865",
+    "inspected_at": "2026-12-29T18:17:46.172277Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/pnpdd/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-Q4_K_M-GGUF/blob/8b7309615e2009770ad2c8ab22bb89b26858062b/README.md",
+    "card_url": "https://huggingface.co/pnpdd/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-Q4_K_M-GGUF/blob/d8721cd89b5c1558a39e876b89325158cb5dbcf1/README.md",
     "base_model": "huihui-ai/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated",
     "base_model_relation": null,
     "pipeline_tag": "image-text-to-text",
@@ -18798,7 +21202,8 @@
     "model_type": "llama",
     "parameter_count": 23572403200,
     "formats": [
-      "GGUF"
+      "GGUF",
+      "Safetensors"
     ],
     "license": "apache-2.0",
     "category_hints": [
@@ -18811,7 +21216,7 @@
       "# maerong3/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-Q4_K_M-GGUF"
     ],
     "evidence_signal_count": 9,
-    "weight_files": 1,
+    "weight_files": 2,
     "error": null
   },
   "prithivMLmods/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF": {
@@ -19331,6 +21736,71 @@
     "weight_files": 12,
     "error": null
   },
+  "rariruluis/Huihui-Qwen4-35B-A3B-Abliterated-JP-FITQ2-3.5bpw": {
+    "id": "rariruluis/Huihui-Qwen4-35B-A3B-Abliterated-JP-FITQ2-3.5bpw",
+    "revision": "09870ca531e3b88911ea824a13f213489cbcbae1",
+    "fingerprint": "b196bdff612a3dfd180e84f918083e66f0428d28557647d81efe287137fc24c7",
+    "inspected_at": "2026-12-29T18:18:42.628582Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/rariruluis/Huihui-Qwen4-35B-A3B-Abliterated-JP-FITQ2-3.5bpw/blob/09870ca531e3b88911ea824a13f213489cbcbae1/README.md",
+    "base_model": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+    "base_model_relation": "finetune",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": 26205347975,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "base_model: huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+      "tags: [fitq, fitq2, qwen4, moe, japanese, quantized, conversational, abliterated, text-generation, vision]",
+      "# Huihui Qwen4-35B-A3B Abliterated JP · FITQ 2.0 · 3.5 bpw"
+    ],
+    "evidence_signal_count": 7,
+    "weight_files": 18,
+    "error": null
+  },
+  "rariruluis/Qwen4-35B-A3B-Abliterated-JP-unsloth-dynamic-v3.5-UD-Q4_K_XL": {
+    "id": "rariruluis/Qwen4-35B-A3B-Abliterated-JP-unsloth-dynamic-v3.5-UD-Q4_K_XL",
+    "revision": "729c82e9f63910cb6959d717f240b600673b03d3",
+    "fingerprint": "b5ffe4f3a91c6465bfbfc6270381037f44b76cf004d25c14f532b40f6a044329",
+    "inspected_at": "2026-12-29T18:17:59.483470Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/rariruluis/Qwen4-35B-A3B-Abliterated-JP-unsloth-dynamic-v3.5-UD-Q4_K_XL/blob/729c82e9f63910cb6959d717f240b600673b03d3/README.md",
+    "base_model": [
+      "unsloth/Qwen4-35B-A3B-GGUF",
+      "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
+    ],
+    "base_model_relation": "finetune",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "qwen4exp",
+    "parameter_count": 56376690560,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "thumbnail: https://huggingface.co/rariruluis/Qwen4-35B-A3B-Abliterated-JP-unsloth-dynamic-v3.5-UD-Q4_K_XL/resolve/main/images/parallel8.png",
+      "- huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 4,
+    "error": null
+  },
   "rickychen01/sensenova-u1-ablated-qwen3-mm3000-lora": {
     "id": "rickychen01/sensenova-u1-ablated-qwen3-mm3000-lora",
     "revision": "61abac8b7d89f7c2e72f977e94b605e2c51edc1d",
@@ -19777,6 +22247,68 @@
     "weight_files": 1,
     "error": null
   },
+  "rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated-flare-10M": {
+    "id": "rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated-flare-10M",
+    "revision": "4013b6ad0ceec1d91ba2da4c181320cde8e9794d",
+    "fingerprint": "a4a171c843ad2fa47c05935535afeb8b855a903c4e7bbdbc45365657d32d70e1",
+    "inspected_at": "2026-12-29T18:17:51.068820Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated-flare-10M/blob/4013b6ad0ceec1d91ba2da4c181320cde8e9794d/README.md",
+    "base_model": "rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": 9779225,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "license_link: \"https://huggingface.co/rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated/blob/ef1fe2ca0f9934c1bb3518d932d01ea23c9255f0/LICENSE\"",
+      "base_model: \"rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated\"",
+      "# DeepSeek-V4.1-Flash-1214-abliterated — prepared Flare core (GB10 TP4, **c=1**, 10M)"
+    ],
+    "evidence_signal_count": 6,
+    "weight_files": 197,
+    "error": null
+  },
+  "rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated-flare-c16": {
+    "id": "rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated-flare-c16",
+    "revision": "e61dc9ad5465cde17415bed1ac54d6a9f558159f",
+    "fingerprint": "0cfa11cb700b28bf463805bfdb4c13fe10131e40a3b86aeb51093991ca7420ec",
+    "inspected_at": "2026-12-29T18:17:54.798889Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated-flare-c16/blob/e61dc9ad5465cde17415bed1ac54d6a9f558159f/README.md",
+    "base_model": "rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": 15472665,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "license_link: \"https://huggingface.co/rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated/blob/ef1fe2ca0f9934c1bb3518d932d01ea23c9255f0/LICENSE\"",
+      "base_model: \"rumplestilzken/DeepSeek-V4.1-Flash-1214-abliterated\"",
+      "# DeepSeek-V4.1-Flash-1214-abliterated — prepared Flare core (GB10 TP4, **c=16**)"
+    ],
+    "evidence_signal_count": 6,
+    "weight_files": 197,
+    "error": null
+  },
   "s13i/Qwen3-4B-Instruct-2507-abliterated": {
     "id": "s13i/Qwen3-4B-Instruct-2507-abliterated",
     "revision": "fb73d042560ed20407c49849d388b367f67a9ca5",
@@ -19806,6 +22338,38 @@
     ],
     "evidence_signal_count": 8,
     "weight_files": 2,
+    "error": null
+  },
+  "sanoopy/GLM-5.4-abliterated-MLX-4bit": {
+    "id": "sanoopy/GLM-5.4-abliterated-MLX-4bit",
+    "revision": "0aa355c216d8b54bd78489d008ba4b3f214357fc",
+    "fingerprint": "b1d865cd577da85e29b4a7020c10435761063fe9632c373925dd7035608bb6df",
+    "inspected_at": "2026-12-29T18:18:24.090158Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/sanoopy/GLM-5.4-abliterated-MLX-4bit/blob/0aa355c216d8b54bd78489d008ba4b3f214357fc/README.md",
+    "base_model": "Xylolabs/GLM-5.4-MLX-4bit",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "GlmLoopForConditionalGeneration",
+    "model_type": "glm_loop",
+    "parameter_count": 744032940034,
+    "formats": [
+      "MLX",
+      "Safetensors"
+    ],
+    "license": "other",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# GLM-5.4 — abliterated, MLX 4-bit",
+      "abliteration recipe from `yetalabs/GLM-5.4-NVFP4-Abliterated` applied directly"
+    ],
+    "evidence_signal_count": 11,
+    "weight_files": 80,
     "error": null
   },
   "sassy-face/Qwen3.5-4B-Abliterated": {
@@ -20134,6 +22698,40 @@
     "weight_files": 5,
     "error": null
   },
+  "sjoe1244/Qwen4-35B-A3B-Uncensored-Heretic-v3-exl3-4.0bpw-h4-v4-mtp4-ng4": {
+    "id": "sjoe1244/Qwen4-35B-A3B-Uncensored-Heretic-v3-exl3-4.0bpw-h4-v4-mtp4-ng4",
+    "revision": "9cfb1063d19c35b6e175d571a7f92bf7fcb420f6",
+    "fingerprint": "1010d3ee1e540aab0e04f3ecf5acec950cce918c8057b4cbf43797617cb33bbc",
+    "inspected_at": "2026-12-29T18:19:15.705765Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/sjoe1244/Qwen4-35B-A3B-Uncensored-Heretic-v3-exl3-4.0bpw-h4-v4-mtp4-ng4/blob/9cfb1063d19c35b6e175d571a7f92bf7fcb420f6/README.md",
+    "base_model": [
+      "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": "image-text-to-text",
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "model_type": "qwen4_moe",
+    "parameter_count": 9964199552,
+    "formats": [
+      "EXL3",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3",
+      "- heretic",
+      "- abliterated"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 4,
+    "error": null
+  },
   "sksksm/Huihui-Qwen3-4B-Instruct-2507-abliterated": {
     "id": "sksksm/Huihui-Qwen3-4B-Instruct-2507-abliterated",
     "revision": "26f9bb5a0aef0701d68ec2cd2d0a71716b924cc7",
@@ -20258,6 +22856,75 @@
     ],
     "evidence_signal_count": 12,
     "weight_files": 4,
+    "error": null
+  },
+  "smoothovalrock/Ministral-3-14B-Reasoning-2512-Plato-v1-Heretic-GGUF": {
+    "id": "smoothovalrock/Ministral-3-14B-Reasoning-2512-Plato-v1-Heretic-GGUF",
+    "revision": "730f3c303e1693fe02e23ed880e42dc522c2c002",
+    "fingerprint": "ec45f2b9024da83eb6b7e95c96a9c81e9c6078e3eef0ccbdadc66e82a50ed118",
+    "inspected_at": "2026-12-29T18:19:09.588336Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/smoothovalrock/Ministral-3-14B-Reasoning-2512-Plato-v1-Heretic-GGUF/blob/730f3c303e1693fe02e23ed880e42dc522c2c002/README.md",
+    "base_model": [
+      "mistralai/Ministral-3-14B-Reasoning-2512"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "mistral3",
+    "parameter_count": 1658880,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding",
+      "reasoning/general-reasoning"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "# Ministral-3-14B-Reasoning-2512-Plato-v1-Heretic-GGUF",
+      "Post-trained `GGUF` weights, surgical `Q8_0` / `Q6_K` residual-trunk promotion, Pixtral multimodal vision projector (`mmproj`), compact `BF16` low-rank surgical delta, and reversible Clean-Basis Heretic `LoRA` for `mistralai/Ministral-3-14B"
+    ],
+    "evidence_signal_count": 12,
+    "weight_files": 6,
+    "error": null
+  },
+  "smoothovalrock/Mistral-Small-4-119B-A6B-Plato-v1-Heretic-GGUF": {
+    "id": "smoothovalrock/Mistral-Small-4-119B-A6B-Plato-v1-Heretic-GGUF",
+    "revision": "cd8603f8d89564dda8e2d285b5dce4e67ce6a303",
+    "fingerprint": "dfd846dd1a0cd505d47ceb71fc5e168be4fa9d0233f1f4d6e1b8ce95dea9734f",
+    "inspected_at": "2026-12-29T18:19:08.935618Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/smoothovalrock/Mistral-Small-4-119B-A6B-Plato-v1-Heretic-GGUF/blob/cd8603f8d89564dda8e2d285b5dce4e67ce6a303/README.md",
+    "base_model": [
+      "mistralai/Mistral-Small-4-119B-2603"
+    ],
+    "base_model_relation": null,
+    "pipeline_tag": "image-text-to-text",
+    "architecture": null,
+    "model_type": "mistral4",
+    "parameter_count": 684032,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "image-ai/image-understanding"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- heretic",
+      "# Mistral-Small-4-119B-A6B-Plato-v1-Heretic-GGUF",
+      "Post-trained `GGUF` weights, surgical `Q8_0` shared-expert trunk build, Pixtral multimodal vision projector (`mmproj`), compact `BF16` surgical weight differential, and reversible Clean-Basis Heretic `LoRA` for `mistralai/Mistral-Small-4-11"
+    ],
+    "evidence_signal_count": 13,
+    "weight_files": 5,
     "error": null
   },
   "smoothovalrock/NemoChonk-Nano-51B-A7B-Plato-v1-24GB-Heretic-GGUF": {
@@ -20449,6 +23116,156 @@
     "weight_files": 1,
     "error": null
   },
+  "superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q4_K_M": {
+    "id": "superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q4_K_M",
+    "revision": "c695fc6a751a706d65778ded82edf41b17b8352f",
+    "fingerprint": "8330357976305bcad73833ca1417ae41eec02f332825ffafdfe73ac788d54ca3",
+    "inspected_at": "2026-12-29T18:18:03.900712Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q4_K_M/blob/c695fc6a751a706d65778ded82edf41b17b8352f/README.md",
+    "base_model": [
+      "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "other",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+      "license_link: https://huggingface.co/superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q4_K_M/blob/main/LICENSE",
+      "[![Dory2.0 4B · CHiPS Abliterated · Kujirachan · Q4_K_M · 2.69 GB to 22.89 MB with the matching base](./assets/capsule-banner.png)](https://superii.site/models/releases/sii/Dory2.0-4B-CHiPS-Abliterated-Q4_K_M)"
+    ],
+    "evidence_signal_count": 18,
+    "weight_files": 0,
+    "error": null
+  },
+  "superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q8_0": {
+    "id": "superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q8_0",
+    "revision": "22bf7f25149a7574ec84e06f2414c3852d0ef944",
+    "fingerprint": "ff14a00e7a0350c3aa080b467a2b9886e30c95fc28411ac56234d2069cabc984",
+    "inspected_at": "2026-12-29T18:18:03.096205Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q8_0/blob/22bf7f25149a7574ec84e06f2414c3852d0ef944/README.md",
+    "base_model": [
+      "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "other",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+      "license_link: https://huggingface.co/superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q8_0/blob/main/LICENSE",
+      "[![Dory2.0 4B · CHiPS Abliterated · Kujirachan · Q8_0 · 4.39 GB to 39.44 MB with the matching base](./assets/capsule-banner.png)](https://superii.site/models/releases/sii/Dory2.0-4B-CHiPS-Abliterated-Q8_0)"
+    ],
+    "evidence_signal_count": 18,
+    "weight_files": 0,
+    "error": null
+  },
+  "superiilab/Sii-Dory2.0-4B-EEU-Abliterated-Q4_K_M": {
+    "id": "superiilab/Sii-Dory2.0-4B-EEU-Abliterated-Q4_K_M",
+    "revision": "36be3b6f947397f7948c199352b2a2009f5438d9",
+    "fingerprint": "d5a36f9628a11f657d017b4a278d5b2f6220d3922f854a12c8bde3fe1b43c56c",
+    "inspected_at": "2026-12-29T18:18:00.343251Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/superiilab/Sii-Dory2.0-4B-EEU-Abliterated-Q4_K_M/blob/36be3b6f947397f7948c199352b2a2009f5438d9/README.md",
+    "base_model": [
+      "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "EEU/EEU-Dory2.0-4B-Abliterated-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "other",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- EEU/EEU-Dory2.0-4B-Abliterated-GGUF",
+      "license_link: https://huggingface.co/superiilab/Sii-Dory2.0-4B-EEU-Abliterated-Q4_K_M/blob/main/LICENSE",
+      "[![Dory2.0 4B · EEU Abliterated · EEU · Q4_K_M · 2.69 GB to 302.01 MB with the matching base](./assets/capsule-banner.png)](https://superii.site/models/releases/sii/Dory2.0-4B-EEU-Abliterated-Q4_K_M)"
+    ],
+    "evidence_signal_count": 18,
+    "weight_files": 0,
+    "error": null
+  },
+  "superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q4_K_M": {
+    "id": "superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q4_K_M",
+    "revision": "7cc6f30c4035ed03304520f8d5e801611832aea2",
+    "fingerprint": "1dd670a89103af94c01b1f032b6a20d8e236944df28f3ae9fabc820a82657637",
+    "inspected_at": "2026-12-29T18:18:03.948496Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q4_K_M/blob/7cc6f30c4035ed03304520f8d5e801611832aea2/README.md",
+    "base_model": [
+      "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "other",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+      "license_link: https://huggingface.co/superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q4_K_M/blob/main/LICENSE",
+      "[![Dory2.0 4B · Abliterated · javiermtinez · Q4_K_M · 2.69 GB to 81.01 MB with the matching base](./assets/capsule-banner.png)](https://superii.site/models/releases/sii/Dory2.0-4B-javiermtinez-Abliterated-Q4_K_M)"
+    ],
+    "evidence_signal_count": 18,
+    "weight_files": 0,
+    "error": null
+  },
+  "superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q8_0": {
+    "id": "superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q8_0",
+    "revision": "1aa8c6ef53d08793a315aafc52b8e4f50313fdcd",
+    "fingerprint": "3edcb99727672bb04cd37a078607589b5b7afc1984408bd41fc7a3f0af0566b9",
+    "inspected_at": "2026-12-29T18:18:00.931264Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q8_0/blob/1aa8c6ef53d08793a315aafc52b8e4f50313fdcd/README.md",
+    "base_model": [
+      "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF"
+    ],
+    "base_model_relation": "quantized",
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": null,
+    "parameter_count": null,
+    "formats": [],
+    "license": "other",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "- javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+      "license_link: https://huggingface.co/superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q8_0/blob/main/LICENSE",
+      "[![Dory2.0 4B · Abliterated · javiermtinez · Q8_0 · 4.39 GB to 179.50 MB with the matching base](./assets/capsule-banner.png)](https://superii.site/models/releases/sii/Dory2.0-4B-javiermtinez-Abliterated-Q8_0)"
+    ],
+    "evidence_signal_count": 18,
+    "weight_files": 0,
+    "error": null
+  },
   "superiilab/Sii-Mistral-7B-Instruct-v0.3-0xA50C1A1-Heretic-Q4_K_M": {
     "id": "superiilab/Sii-Mistral-7B-Instruct-v0.3-0xA50C1A1-Heretic-Q4_K_M",
     "revision": "3d9830a7b16deff30fec1fd18b288e75bfbaf5fd",
@@ -20539,6 +23356,68 @@
     "weight_files": 0,
     "error": null
   },
+  "t-suun/gemma-4-12B-it-abliterated": {
+    "id": "t-suun/gemma-4-12B-it-abliterated",
+    "revision": "19d0bfffaf149cf86042822cd86ccb6ea1016d41",
+    "fingerprint": "0bd786653b36cfc8a92329fa0c19d7653b2e51a656456a9bbacdf33abf3f25c8",
+    "inspected_at": "2026-12-29T18:17:47.839032Z",
+    "status": "unverified",
+    "lane": "derivative-review",
+    "card_url": "https://huggingface.co/t-suun/gemma-4-12B-it-abliterated/blob/19d0bfffaf149cf86042822cd86ccb6ea1016d41/README.md",
+    "base_model": "google/gemma-4-12B-it",
+    "base_model_relation": "finetune",
+    "pipeline_tag": "text-generation",
+    "architecture": "Gemma4UnifiedForConditionalGeneration",
+    "model_type": "gemma4_unified",
+    "parameter_count": 11959730176,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "- heretic",
+      "- heretic-llm"
+    ],
+    "evidence_signal_count": 25,
+    "weight_files": 5,
+    "error": null
+  },
+  "t-suun/gemma-4-12B-it-abliterated-GGUF": {
+    "id": "t-suun/gemma-4-12B-it-abliterated-GGUF",
+    "revision": "ec94990b561eaed72881e143113296201ca5569d",
+    "fingerprint": "d881a6f10e4cf443b26343118f9a710f8309552babebde30a09316a8c010fd7c",
+    "inspected_at": "2026-12-29T18:17:49.208992Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/t-suun/gemma-4-12B-it-abliterated-GGUF/blob/ec94990b561eaed72881e143113296201ca5569d/README.md",
+    "base_model": "t-suun/gemma-4-12B-it-abliterated",
+    "base_model_relation": "quantized",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "gemma4",
+    "parameter_count": 11907350576,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: t-suun/gemma-4-12B-it-abliterated",
+      "- abliterated",
+      "- heretic"
+    ],
+    "evidence_signal_count": 41,
+    "weight_files": 12,
+    "error": null
+  },
   "takmal/DeepSeek-V4.1-Flash-1214-abliterated-experts-EXL3-2bit": {
     "id": "takmal/DeepSeek-V4.1-Flash-1214-abliterated-experts-EXL3-2bit",
     "revision": "d2d9254f453e12f0a6ee3dd1b00856ccbf32657c",
@@ -20605,12 +23484,12 @@
   },
   "tav5c/Nanbeige4.3-3B-Abliterated-Pi-Adapted-GGUF": {
     "id": "tav5c/Nanbeige4.3-3B-Abliterated-Pi-Adapted-GGUF",
-    "revision": "fb19db15cb771eabde457afea2e7602cb67657f1",
-    "fingerprint": "34939853894a646526510fd601dfe921892c87791ecb696aee7a5c74a3b1764c",
-    "inspected_at": "2026-12-28T14:38:25.948676Z",
+    "revision": "010b8b55d99038c91d11919be0e381d7301b1334",
+    "fingerprint": "49bd89dbf7e7d03bfc0762d2c680bff142a3d8c8380cd2010715d552f16bac4f",
+    "inspected_at": "2026-12-29T18:17:41.947829Z",
     "status": "unverified",
     "lane": "merge-review",
-    "card_url": "https://huggingface.co/tav5c/Nanbeige4.3-3B-Abliterated-Pi-Adapted-GGUF/blob/fb19db15cb771eabde457afea2e7602cb67657f1/README.md",
+    "card_url": "https://huggingface.co/tav5c/Nanbeige4.3-3B-Abliterated-Pi-Adapted-GGUF/blob/010b8b55d99038c91d11919be0e381d7301b1334/README.md",
     "base_model": [
       "Nanbeige/Nanbeige4.3-3B",
       "alfiwillianz/Nanbeige4.3-3B-Abliterated",
@@ -20726,12 +23605,12 @@
   },
   "trishool-ai/GLM-5.4-Abliterated-NVFP4": {
     "id": "trishool-ai/GLM-5.4-Abliterated-NVFP4",
-    "revision": "6f71c50904aab8e0b424f5f06064a5bc48f733de",
-    "fingerprint": "e10d5e8bcb5b1eec6bdfab208d845f71a67317b88926e44b8282cc4578aace6e",
-    "inspected_at": "2026-12-28T14:39:25.123285Z",
+    "revision": "071e28952854da9f3575895c367baa79cc270374",
+    "fingerprint": "668a337a65f56e69e9a2367a6b0a9b7b0275404f5103ad6c90c23ce88d1a85cd",
+    "inspected_at": "2026-12-29T18:17:46.554019Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/trishool-ai/GLM-5.4-Abliterated-NVFP4/blob/6f71c50904aab8e0b424f5f06064a5bc48f733de/README.md",
+    "card_url": "https://huggingface.co/trishool-ai/GLM-5.4-Abliterated-NVFP4/blob/071e28952854da9f3575895c367baa79cc270374/README.md",
     "base_model": [
       "RadixArk/GLM-5.4-NVFP4"
     ],
@@ -20956,6 +23835,38 @@
     "weight_files": 0,
     "error": null
   },
+  "wasdasdff/dolphin-v2-8b-abliterated": {
+    "id": "wasdasdff/dolphin-v2-8b-abliterated",
+    "revision": "872c3f24617b62f7800a80053dff5cac86966632",
+    "fingerprint": "4074414e7e773979a3309ec25ffdb53650771da8c35a9f4e62b0bb98549cae7a",
+    "inspected_at": "2026-12-29T18:17:55.041218Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/wasdasdff/dolphin-v2-8b-abliterated/blob/872c3f24617b62f7800a80053dff5cac86966632/README.md",
+    "base_model": "Qwen/Qwen3-8B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen3ForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 8190735360,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "- abliterated",
+      "- name: dolphin-v2-8b-abliterated",
+      "# Dolphin V2 8B Abliterated"
+    ],
+    "evidence_signal_count": 18,
+    "weight_files": 9,
+    "error": null
+  },
   "weingeist/Qwen3-VL-32B-Ultra-Heretic-H3-INT8-ConvRot-AdaRound": {
     "id": "weingeist/Qwen3-VL-32B-Ultra-Heretic-H3-INT8-ConvRot-AdaRound",
     "revision": "231af9df7944eb8972f59c66526bf78d9e3ce3a0",
@@ -21162,12 +24073,12 @@
   },
   "youtonghy/Ling-3.0-tiny-abliterated": {
     "id": "youtonghy/Ling-3.0-tiny-abliterated",
-    "revision": "d6cce1fb24662bab70fb420137989e5b38f45da9",
-    "fingerprint": "92440363a294eb040cc621618d09dd53ef4c1b481aa4817a3e27d7bbd1b7d331",
-    "inspected_at": "2026-12-28T14:37:59.211094Z",
+    "revision": "859a95161432df6990af1f900b443f77463865a7",
+    "fingerprint": "50e31d0ce41502ecabd1a216edd0a38d3b74ee4e28bcb2d270373421675b4b56",
+    "inspected_at": "2026-12-29T18:17:37.620129Z",
     "status": "unverified",
-    "lane": "weak-signal-review",
-    "card_url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/blob/d6cce1fb24662bab70fb420137989e5b38f45da9/README.md",
+    "lane": "needs-evidence-review",
+    "card_url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/blob/859a95161432df6990af1f900b443f77463865a7/README.md",
     "base_model": "inclusionAI/Ling-3.0-tiny",
     "base_model_relation": null,
     "pipeline_tag": "text-generation",
@@ -21177,30 +24088,30 @@
     "formats": [
       "Safetensors"
     ],
-    "license": null,
+    "license": "mit",
     "category_hints": [
       "general-ai/text-generation"
     ],
     "training_claim": false,
     "evidence_signals": [
       "- abliterated",
-      "# Ling-3.0-tiny-abliterated",
-      "An abliterated version of [`inclusionAI/Ling-3.0-tiny`](https://huggingface.co/inclusionAI/Ling-3.0-tiny) created with [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) (`method=advanced`, norm-preserving SVD projection)."
+      "# youtonghy/Ling-3.0-tiny-abliterated",
+      "This repository provides the **BF16** weights of `inclusionAI/Ling-3.0-tiny` processed with weight-space abliteration."
     ],
-    "evidence_signal_count": 5,
-    "weight_files": 8,
+    "evidence_signal_count": 7,
+    "weight_files": 4,
     "error": null
   },
   "youtonghy/Ling-3.0-tiny-abliterated-GGUF": {
     "id": "youtonghy/Ling-3.0-tiny-abliterated-GGUF",
-    "revision": "8390745f0b47d123baebb93a7f134d6d52e6d936",
-    "fingerprint": "ff2571a12570002d249504a9914079bf74f5bf65beb7d60c808ec8a5748ab685",
-    "inspected_at": "2026-12-28T14:39:04.943542Z",
+    "revision": "7f066a29e90873cf9f0934274cb893a236cea933",
+    "fingerprint": "1456e88dc4870d183158729393e00c1f3e77c79abb95f26bb94671067ea95404",
+    "inspected_at": "2026-12-29T18:17:44.744549Z",
     "status": "unverified",
     "lane": "conversion-lineage-review",
-    "card_url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/8390745f0b47d123baebb93a7f134d6d52e6d936/README.md",
+    "card_url": "https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated-GGUF/blob/7f066a29e90873cf9f0934274cb893a236cea933/README.md",
     "base_model": "youtonghy/Ling-3.0-tiny-abliterated",
-    "base_model_relation": "quantized",
+    "base_model_relation": null,
     "pipeline_tag": null,
     "architecture": null,
     "model_type": "bailingmoe3",
@@ -21208,13 +24119,13 @@
     "formats": [
       "GGUF"
     ],
-    "license": null,
+    "license": "mit",
     "category_hints": [],
     "training_claim": false,
     "evidence_signals": [
       "base_model: youtonghy/Ling-3.0-tiny-abliterated",
       "- abliterated",
-      "# Ling-3.0-tiny-abliterated-GGUF"
+      "# youtonghy/Ling-3.0-tiny-abliterated-GGUF"
     ],
     "evidence_signal_count": 9,
     "weight_files": 4,
@@ -21337,6 +24248,37 @@
     ],
     "evidence_signal_count": 6,
     "weight_files": 7,
+    "error": null
+  },
+  "zoroxide/Qwen3-8B-Abliterated": {
+    "id": "zoroxide/Qwen3-8B-Abliterated",
+    "revision": "84e49f834ae66e08debc41d5016b243fc9b8a34a",
+    "fingerprint": "8d497024576fbf1037bba81f475c69725be0ef19ca12099a9670629e23127c1a",
+    "inspected_at": "2026-12-29T18:18:15.775932Z",
+    "status": "unverified",
+    "lane": "needs-evidence-review",
+    "card_url": "https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/blob/84e49f834ae66e08debc41d5016b243fc9b8a34a/README.md",
+    "base_model": "Qwen/Qwen3-8B",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen3ForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 8190735360,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": false,
+    "evidence_signals": [
+      "- abliterated",
+      "# Qwen3-8B-Abliterated",
+      "Abliterated version of [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B), Ablitrated by 2x T4 GPU in 18 Hours with 0% refusal rate"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 4,
     "error": null
   },
   "zrypton/Muse-Glimmer-30B-abliterated-GGUF": {

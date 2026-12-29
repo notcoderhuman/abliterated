@@ -1,12 +1,12 @@
 {
   "candidates": 30748,
-  "checkpoints": 427,
+  "checkpoints": 429,
   "independently_verified": 0,
-  "publisher_claimed": 427,
-  "variants": 10595,
-  "conversion_repositories": 1286,
-  "download_files": 20621,
+  "publisher_claimed": 429,
+  "variants": 10601,
+  "conversion_repositories": 1287,
+  "download_files": 20633,
   "categories_populated": 13,
   "categories_total": 13,
-  "snapshot_at": "2026-12-28T14:41:01.448564Z"
+  "snapshot_at": "2026-12-29T18:20:27.733921Z"
 }

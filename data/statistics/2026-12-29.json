@@ -1,0 +1,20 @@
+{
+  "youtonghy/Ling-3.0-tiny-abliterated": {
+    "downloads_30d": 0,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/youtonghy/Ling-3.0-tiny-abliterated",
+    "retrieved_at": "2026-12-29T18:20:27.424058Z"
+  },
+  "zoroxide/Qwen3-8B-Abliterated": {
+    "downloads_30d": 4,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/zoroxide/Qwen3-8B-Abliterated",
+    "retrieved_at": "2026-12-29T18:20:27.733921Z"
+  }
+}

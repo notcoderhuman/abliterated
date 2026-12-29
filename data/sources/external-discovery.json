@@ -8685,5 +8685,899 @@
     "status": "ok",
     "checked": "2026-12-28T14:43:00.281079Z",
     "records": []
+  },
+  "https://api.github.com/repos/ProjectZeroDays/Qwen3-42B-A3B-2507-Thinking-Abliterated-uncensored-TOTAL-RECALL-v2-Medium-MASTER-CODER-Q8_0-GGUF/releases?per_page=100": {
+    "status": "ok",
+    "checked": "2026-12-29T18:22:34.289232Z",
+    "records": []
+  },
+  "https://api.github.com/repos/fxfnfxy/Qwen2.5-3B-Instruct-abliterated-GGUF/releases?per_page=100": {
+    "status": "ok",
+    "checked": "2026-12-29T18:22:37.619756Z",
+    "records": []
+  },
+  "https://api.github.com/repos/hlibi17/daiwa-scarlet-2b-gguf/releases?per_page=100": {
+    "status": "ok",
+    "checked": "2026-12-29T18:22:40.507078Z",
+    "records": []
+  },
+  "https://api.github.com/repos/lainuz221/gguf-models/releases?per_page=100": {
+    "status": "ok",
+    "checked": "2026-12-29T18:22:43.493584Z",
+    "records": []
+  },
+  "https://api.github.com/repos/missytemmy/gguf-models/releases?per_page=100": {
+    "status": "ok",
+    "checked": "2026-12-29T18:22:46.913140Z",
+    "records": []
+  },
+  "https://api.github.com/repos/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF/releases?per_page=100": {
+    "status": "ok",
+    "checked": "2026-12-29T18:22:49.981451Z",
+    "records": [
+      {
+        "id": "489078113",
+        "source": "https://github.com/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF/releases/tag/v1.0.0",
+        "publisher": "samupitto",
+        "revision": "v1.0.0",
+        "license": null,
+        "references": [
+          "samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF"
+        ],
+        "kind": "release",
+        "status": "manual-review",
+        "assets": [],
+        "matching_payloads": []
+      }
+    ]
+  },
+  "https://modelscope.cn/openapi/v1/models?search=abliterated&page_number=1&page_size=50": {
+    "checked": "2026-12-29T18:22:58.298786Z",
+    "status": "ok",
+    "records": [],
+    "next_token": ""
+  },
+  "https://modelscope.cn/openapi/v1/models?search=abliteration&page_number=1&page_size=50": {
+    "checked": "2026-12-29T18:23:04.408990Z",
+    "status": "ok",
+    "records": [],
+    "next_token": ""
+  },
+  "https://modelscope.cn/openapi/v1/models?search=heretic+AI&page_number=1&page_size=50": {
+    "checked": "2026-12-29T18:23:10.587975Z",
+    "status": "ok",
+    "records": [],
+    "next_token": ""
+  },
+  "https://modelscope.cn/openapi/v1/models?search=refusal-removed&page_number=1&page_size=50": {
+    "checked": "2026-12-29T18:23:16.780372Z",
+    "status": "ok",
+    "records": [],
+    "next_token": ""
+  },
+  "https://modelscope.cn/openapi/v1/models?search=huihui-ai&page_number=1&page_size=50": {
+    "checked": "2026-12-29T18:23:23.314926Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "DevQuasar/huihui-ai.DeepSeek-V3-0324-Pruned-Coder-411B-GGUF",
+        "source": "https://modelscope.cn/models/DevQuasar/huihui-ai.DeepSeek-V3-0324-Pruned-Coder-411B-GGUF",
+        "publisher": "DevQuasar",
+        "revision": null,
+        "license": "",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-29T06:18:15Z"
+      },
+      {
+        "id": "DevQuasar/huihui-ai.Qwen2.5-3B-Instruct-CensorTune-GGUF",
+        "source": "https://modelscope.cn/models/DevQuasar/huihui-ai.Qwen2.5-3B-Instruct-CensorTune-GGUF",
+        "publisher": "DevQuasar",
+        "revision": null,
+        "license": "",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-07-17T11:18:09Z"
+      },
+      {
+        "id": "DevQuasar/huihui-ai.Huihui-MoE-23B-A4B-GGUF",
+        "source": "https://modelscope.cn/models/DevQuasar/huihui-ai.Huihui-MoE-23B-A4B-GGUF",
+        "publisher": "DevQuasar",
+        "revision": null,
+        "license": "",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-29T06:59:37Z"
+      },
+      {
+        "id": "DevQuasar/huihui-ai.DeepSeekR1-QwQ-SkyT1-32B-Fusion-715-GGUF",
+        "source": "https://modelscope.cn/models/DevQuasar/huihui-ai.DeepSeekR1-QwQ-SkyT1-32B-Fusion-715-GGUF",
+        "publisher": "DevQuasar",
+        "revision": null,
+        "license": "",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-29T05:27:13Z"
+      },
+      {
+        "id": "DevQuasar/huihui-ai.Qwen2.5-1.5B-Instruct-CensorTune-GGUF",
+        "source": "https://modelscope.cn/models/DevQuasar/huihui-ai.Qwen2.5-1.5B-Instruct-CensorTune-GGUF",
+        "publisher": "DevQuasar",
+        "revision": null,
+        "license": "",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-07-17T03:30:07Z"
+      },
+      {
+        "id": "DevQuasar/huihui-ai.DeepSeekR1-QwQ-SkyT1-32B-Fusion-622-GGUF",
+        "source": "https://modelscope.cn/models/DevQuasar/huihui-ai.DeepSeekR1-QwQ-SkyT1-32B-Fusion-622-GGUF",
+        "publisher": "DevQuasar",
+        "revision": null,
+        "license": "",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-29T06:02:14Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-14T21:39:03Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-23T23:55:46Z"
+      },
+      {
+        "id": "huihui-ai/Huihui4-8B-A4B-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui4-8B-A4B-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-04-25T23:31:54Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-14T21:33:43Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-MoE-1.2B-A0.6B",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-MoE-1.2B-A0.6B",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-18T06:02:20Z"
+      },
+      {
+        "id": "huihui-ai/Qwen4-35B-A3B-ZhStyle-MLFix-Merged-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/Qwen4-35B-A3B-ZhStyle-MLFix-Merged-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-12-15T17:51:46Z"
+      },
+      {
+        "id": "huihui-ai/Huihui4-8B-A4B",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui4-8B-A4B",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-07-18T17:16:57Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-MoE-23B-A4B",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-MoE-23B-A4B",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-22T08:46:13Z"
+      },
+      {
+        "id": "huihui-ai/grok-2",
+        "source": "https://modelscope.cn/models/huihui-ai/grok-2",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-08-30T20:01:34Z"
+      },
+      {
+        "id": "huihui-ai/Huihui4-8B-A4B-v2",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui4-8B-A4B-v2",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-04-27T19:43:17Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-V3-0324-Pruned-Coder-411B",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-V3-0324-Pruned-Coder-411B",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-04-05T01:41:18Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-V4-Flash-BF16",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-V4-Flash-BF16",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2026-06-25T19:58:11Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-R1-V3-Fusion-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-R1-V3-Fusion-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-11T05:05:14Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-MoE-1B-A0.6B-SFT",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-MoE-1B-A0.6B-SFT",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-14T15:52:19Z"
+      },
+      {
+        "id": "huihui-ai/MicroThinker-3B-Preview-v2",
+        "source": "https://modelscope.cn/models/huihui-ai/MicroThinker-3B-Preview-v2",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-01-15T05:56:00Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-R1-0528-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-R1-0528-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-04T11:56:45Z"
+      },
+      {
+        "id": "huihui-ai/Qwen2.5-1.5B-Instruct-CensorTune",
+        "source": "https://modelscope.cn/models/huihui-ai/Qwen2.5-1.5B-Instruct-CensorTune",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-04-30T02:38:13Z"
+      },
+      {
+        "id": "huihui-ai/Kimi-K2-Instruct-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/Kimi-K2-Instruct-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "other",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-07-21T05:05:16Z"
+      },
+      {
+        "id": "huihui-ai/Qwen2.5-0.5B-Instruct-CensorTune",
+        "source": "https://modelscope.cn/models/huihui-ai/Qwen2.5-0.5B-Instruct-CensorTune",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-04-29T03:45:55Z"
+      },
+      {
+        "id": "huihui-ai/Qwen2.5-3B-Instruct-CensorTune",
+        "source": "https://modelscope.cn/models/huihui-ai/Qwen2.5-3B-Instruct-CensorTune",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-04-29T05:05:22Z"
+      },
+      {
+        "id": "huihui-ai/MAI-DS-R1-GGUF",
+        "source": "https://modelscope.cn/models/huihui-ai/MAI-DS-R1-GGUF",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-04-25T14:52:39Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-V3-0324-bf16",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-V3-0324-bf16",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-03-28T16:32:07Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-MoE-0.8B-2E",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-MoE-0.8B-2E",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-19T01:11:34Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-V3-bf16",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-V3-bf16",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-02-05T18:26:04Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-R1-bf16",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-R1-bf16",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-02-15T16:12:09Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-V3-Pruned-Coder-411B",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-V3-Pruned-Coder-411B",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-03-16T19:08:36Z"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-R1-Pruned-Coder-411B",
+        "source": "https://modelscope.cn/models/huihui-ai/DeepSeek-R1-Pruned-Coder-411B",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-03-21T01:19:40Z"
+      },
+      {
+        "id": "huihui-ai/Huihui-MoE-1B-A0.6B",
+        "source": "https://modelscope.cn/models/huihui-ai/Huihui-MoE-1B-A0.6B",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "apache-2.0",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-16T08:30:41Z"
+      },
+      {
+        "id": "huihui-ai/dots.llm1.inst",
+        "source": "https://modelscope.cn/models/huihui-ai/dots.llm1.inst",
+        "publisher": "huihui-ai",
+        "revision": null,
+        "license": "mit",
+        "references": [],
+        "kind": "registry-reference",
+        "status": "manual-review",
+        "modified": "2025-06-17T05:04:45Z"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliterated&size=10&page=1": {
+    "checked": "2026-12-29T18:23:42.143837Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "20836045",
+        "source": "https://zenodo.org/records/20836045",
+        "publisher": "Messenger, Glen",
+        "revision": "10.5281/zenodo.20836045",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25410133",
+        "source": "https://zenodo.org/records/25410133",
+        "publisher": "Honeycutt III, E. M.",
+        "revision": "10.5281/zenodo.25410133",
+        "license": "cc-by-nc-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25692488",
+        "source": "https://zenodo.org/records/25692488",
+        "publisher": "Smith, Maria",
+        "revision": "10.5281/zenodo.25692488",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "19148222",
+        "source": "https://zenodo.org/records/19148222",
+        "publisher": "Lee, Tom Jaejoon",
+        "revision": "10.5281/zenodo.19148222",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "17811830",
+        "source": "https://zenodo.org/records/17811830",
+        "publisher": "Steiniger, Matthew",
+        "revision": "10.5281/zenodo.17811830",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "19149034",
+        "source": "https://zenodo.org/records/19149034",
+        "publisher": "Lee, Tom Jaejoon, Lee, Jihong",
+        "revision": "10.5281/zenodo.19149034",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24885041",
+        "source": "https://zenodo.org/records/24885041",
+        "publisher": "Lyra (AI), Edrington, Thomas",
+        "revision": "10.5281/zenodo.24885041",
+        "license": "cc-by-nc-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24183749",
+        "source": "https://zenodo.org/records/24183749",
+        "publisher": "Peddy, Jackson",
+        "revision": "10.5281/zenodo.24183749",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25032771",
+        "source": "https://zenodo.org/records/25032771",
+        "publisher": "Barroso, Carlos José",
+        "revision": "10.5281/zenodo.25032771",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24212558",
+        "source": "https://zenodo.org/records/24212558",
+        "publisher": "Khuong, Bao, Nguyen, Huy",
+        "revision": "10.5281/zenodo.24212558",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliterated&size=10&page=2": {
+    "checked": "2026-12-29T18:23:50.975127Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "25206870",
+        "source": "https://zenodo.org/records/25206870",
+        "publisher": "Dranias, Nicholas",
+        "revision": "10.5281/zenodo.25206870",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25594510",
+        "source": "https://zenodo.org/records/25594510",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25594510",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "19432707",
+        "source": "https://zenodo.org/records/19432707",
+        "publisher": "Selta",
+        "revision": "10.5281/zenodo.19432707",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "20701791",
+        "source": "https://zenodo.org/records/20701791",
+        "publisher": "Whitehead, Weslyn Cory",
+        "revision": "10.5281/zenodo.20701791",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21315574",
+        "source": "https://zenodo.org/records/21315574",
+        "publisher": "Farzulla, Murad",
+        "revision": "10.5281/zenodo.21315574",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25112002",
+        "source": "https://zenodo.org/records/25112002",
+        "publisher": "Botten Nicolaysen, Eirik",
+        "revision": "10.5281/zenodo.25112002",
+        "license": "apache2.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "18638115",
+        "source": "https://zenodo.org/records/18638115",
+        "publisher": "Farzulla, Murad",
+        "revision": "10.5281/zenodo.18638115",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25202043",
+        "source": "https://zenodo.org/records/25202043",
+        "publisher": "zufall",
+        "revision": "10.5281/zenodo.25202043",
+        "license": null,
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21754926",
+        "source": "https://zenodo.org/records/21754926",
+        "publisher": "Edrington, Thomas",
+        "revision": "10.5281/zenodo.21754926",
+        "license": "cc-by-nc-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25160456",
+        "source": "https://zenodo.org/records/25160456",
+        "publisher": "Singh, Bhupinder",
+        "revision": "10.5281/zenodo.25160456",
+        "license": null,
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliterated&size=10&page=3": {
+    "checked": "2026-12-29T18:23:58.589183Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "25514149",
+        "source": "https://zenodo.org/records/25514149",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25514149",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21754922",
+        "source": "https://zenodo.org/records/21754922",
+        "publisher": "Edrington, Thomas",
+        "revision": "10.5281/zenodo.21754922",
+        "license": "cc-by-nc-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "22919816",
+        "source": "https://zenodo.org/records/22919816",
+        "publisher": "Barron, Richard",
+        "revision": "10.5281/zenodo.22919816",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21577645",
+        "source": "https://zenodo.org/records/21577645",
+        "publisher": "Ubaidu Rahman",
+        "revision": "10.5281/zenodo.21577645",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "19577857",
+        "source": "https://zenodo.org/records/19577857",
+        "publisher": "Selta",
+        "revision": "10.5281/zenodo.19577857",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25298382",
+        "source": "https://zenodo.org/records/25298382",
+        "publisher": "zufall",
+        "revision": "10.5281/zenodo.25298382",
+        "license": null,
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21240874",
+        "source": "https://zenodo.org/records/21240874",
+        "publisher": "Langley, Andrew",
+        "revision": "10.5281/zenodo.21240874",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25675151",
+        "source": "https://zenodo.org/records/25675151",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25675151",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21753417",
+        "source": "https://zenodo.org/records/21753417",
+        "publisher": "Edrington, Thomas, Wilkes, Dwayne",
+        "revision": "10.5281/zenodo.21753417",
+        "license": "cc-by-nc-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25674723",
+        "source": "https://zenodo.org/records/25674723",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25674723",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliterated&size=10&page=4": {
+    "checked": "2026-12-29T18:24:25.094397Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "18646335",
+        "source": "https://zenodo.org/records/18646335",
+        "publisher": "Farzulla, Murad",
+        "revision": "10.5281/zenodo.18646335",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25674985",
+        "source": "https://zenodo.org/records/25674985",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25674985",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25675002",
+        "source": "https://zenodo.org/records/25675002",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25675002",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25392694",
+        "source": "https://zenodo.org/records/25392694",
+        "publisher": "Fitzpatrick, Kieran",
+        "revision": "10.5281/zenodo.25392694",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21314839",
+        "source": "https://zenodo.org/records/21314839",
+        "publisher": "Fafuła, Aleksander",
+        "revision": "10.5281/zenodo.21314839",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "20710928",
+        "source": "https://zenodo.org/records/20710928",
+        "publisher": "Cang, Xuehang",
+        "revision": "10.5281/zenodo.20710928",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25674643",
+        "source": "https://zenodo.org/records/25674643",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25674643",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25159925",
+        "source": "https://zenodo.org/records/25159925",
+        "publisher": "Singh, Bhupinder",
+        "revision": "10.5281/zenodo.25159925",
+        "license": null,
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "19377144",
+        "source": "https://zenodo.org/records/19377144",
+        "publisher": "Vasquez Sr., Anthony J.",
+        "revision": "10.5281/zenodo.19377144",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "22098533",
+        "source": "https://zenodo.org/records/22098533",
+        "publisher": "Langley, Andrew",
+        "revision": "10.5281/zenodo.22098533",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliterated&size=10&page=5": {
+    "status": "retry-later",
+    "error": "TimeoutError",
+    "attempted": "2026-12-29T18:24:55.353362Z"
   }
 }

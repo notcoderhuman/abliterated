@@ -29,7 +29,9 @@ def classify(record, text):
     if record.get('lane') != 'conversion-lineage-review' or not record.get('weight_files'):
         return dict(result, reason='missing-conversion-inventory')
     formats = set(record.get('formats', []))
-    if not formats.intersection({'GGUF','MLX'}):
+    tensor_quant = (record.get('base_model_relation') == 'quantized' and
+                    not record.get('training_claim') and 'Safetensors' in formats)
+    if not tensor_quant and not formats.intersection({'GGUF','MLX'}):
         return dict(result, reason='other-format')
     if not text:
         return dict(result, reason='card-not-cached')
@@ -99,7 +101,9 @@ def run():
         if not r or r.get('error') or not r.get('revision'):
             continue
         structured = r.get('base_model_relation') == 'quantized' and not r.get('training_claim')
-        key = ('declared-quantization:v1' if structured else VERSION) + ':' + r['revision']
+        tensor = structured and 'Safetensors' in r.get('formats', []) and not {'GGUF','MLX'}.intersection(r['formats'])
+        rule = 'declared-tensor-quantization:v1' if tensor else ('declared-quantization:v1' if structured else VERSION)
+        key = rule + ':' + r['revision']
         item = index.get(ident, {})
         if item.get('revision') == r['revision'] and item.get('reason') in ('restricted','card-unavailable'):
             continue
