@@ -34,6 +34,13 @@ NOMINAL = ('Nominal manufacturer capacity; enter actual installed memory and ava
 # (id, name, kind, manufacturer, variant, architecture, vram, ram, unified, bandwidth GB/s, qualifier, memory type, source, extra)
 G = 'gpu'
 SEED = [
+    ('rtx-3070-ti', 'GeForce RTX 3070 Ti · 8 GB', 'gpu', 'NVIDIA', 'desktop', 'Ampere', 8, None, False, None, None, 'GDDR6X', 'https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/', {}),
+    ('rtx-3080-ti', 'GeForce RTX 3080 Ti · 12 GB', 'gpu', 'NVIDIA', 'desktop', 'Ampere', 12, None, False, None, None, 'GDDR6X', 'https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3080-3080ti/', {}),
+    ('rtx-4070-ti', 'GeForce RTX 4070 Ti · 12 GB', 'gpu', 'NVIDIA', 'desktop', 'Ada Lovelace', 12, None, False, None, None, 'GDDR6X', 'https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/', {}),
+    ('rtx-4070-super', 'GeForce RTX 4070 SUPER · 12 GB', 'gpu', 'NVIDIA', 'desktop', 'Ada Lovelace', 12, None, False, None, None, 'GDDR6X', 'https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/', {}),
+    ('rx-7600-xt', 'Radeon RX 7600 XT · 16 GB', 'gpu', 'AMD', 'desktop', 'RDNA 3', 16, None, False, 288, 'up-to', 'GDDR6', 'https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600-xt.html', {}),
+    ('rx-6600-xt', 'Radeon RX 6600 XT · 8 GB', 'gpu', 'AMD', 'desktop', 'RDNA 2', 8, None, False, 256, 'up-to', 'GDDR6', 'https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6600-xt.html', {}),
+    ('rx-6950-xt', 'Radeon RX 6950 XT · 16 GB', 'gpu', 'AMD', 'desktop', 'RDNA 2', 16, None, False, 576, 'up-to', 'GDDR6', 'https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6950-xt.html', {}),
     ('rx-6650-xt', 'Radeon RX 6650 XT MECH 2X 8G · 8 GB', G, 'AMD', 'desktop', 'RDNA 2', 8, None, False, None, None, 'GDDR6',
      'https://www.msi.com/Graphics-Card/Radeon-RX-6650-XT-MECH-2X-8G/Specification', {}),
     ('rtx-2070-super', 'GeForce RTX 2070 SUPER VENTUS OC · 8 GB', G, 'NVIDIA', 'desktop', 'Turing', 8, None, False, None, None, 'GDDR6',

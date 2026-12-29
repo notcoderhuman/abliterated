@@ -410,14 +410,24 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
     // A partial footprint is not a runtime fit. No workspace or OS allowance
     // can be inferred from a file format, particularly on mobile devices.
     const bytes = variant.weight_size_bytes.value;
-    const kv = cacheBytes(model, p.context);
+    // KVCacheSimple grows in 256-token steps. Show one contiguous F16
+    // prefill scenario only. Chunking and rotating caches allocate differently.
+    const swift =
+      rt.id === "mlx-swift" &&
+      variant.format === "MLX" &&
+      p.mode === "unified" &&
+      p.os === "macos" &&
+      p.backendConfirmed;
+    const tokens = swift ? Math.ceil(p.context / 256) * 256 : p.context;
+    const kv = cacheBytes(model, tokens);
     if (
       support.ok &&
-      ["llama-android", "koboldcpp"].includes(rt.id) &&
-      variant.format === "GGUF" &&
+      (swift ||
+        (["llama-android", "koboldcpp"].includes(rt.id) &&
+          variant.format === "GGUF" &&
+          p.mode === "cpu")) &&
       model.model_type.value === "language" &&
       workload === "text" &&
-      p.mode === "cpu" &&
       kvBits === 16 &&
       kv !== null &&
       Number.isSafeInteger(kv * batch) &&
@@ -436,6 +446,12 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
         if (nonnegative(p.storageGiB) && p.storageGiB < out.storageGiB)
           out.reasons.push("The published download exceeds available storage.");
       }
+      if (swift)
+        out.reasons.push(
+          "MLX Swift KVCacheSimple scenario only: " +
+            tokens +
+            " allocated tokens per sequence for a single F16 prefill. Actual cache class, dtype and application memory limits are unknown.",
+        );
       out.weightGiB = bytes / GiB;
       out.kvGiB = (kv * batch) / GiB;
       out.supportLevel = support.level;

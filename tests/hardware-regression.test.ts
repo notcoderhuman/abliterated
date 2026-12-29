@@ -247,6 +247,24 @@ test("MLX runs only on Apple silicon unified memory", () => {
   const m = model(mlx.checkpoint_id);
   const mac = withComponent("m2-16", 16, { runtime: "mlx", osReserveGiB: 3 });
   assert.equal(fit(m, mlx, mac), "fits-unified");
+  const partial = {
+    ...mac,
+    runtime: "mlx-swift",
+    context: 4097,
+    backendConfirmed: true,
+  };
+  const swift = assess(m, mlx, partial);
+  assert.equal(swift.status, "Unknown");
+  assert.equal(swift.ramGiB, null);
+  assert.ok(swift.kvGiB && swift.reasons.some((s) => s.includes("4352")));
+  assert.equal(
+    assess(m, mlx, { ...partial, context: 4352 }).kvGiB,
+    swift.kvGiB,
+  );
+  assert.equal(
+    assess(m, mlx, { ...partial, backendConfirmed: false }).kvGiB,
+    null,
+  );
   assert.equal(
     assess(m, mlx, { ...cpu(64), runtime: "mlx" }).status,
     "Unknown",
