@@ -50,9 +50,9 @@
     },
     "general-ai/text-generation": {
       "documented_assignments": {
-        "publisher-reported": 10
+        "publisher-reported": 14
       },
-      "inspection_hints_only": 9852,
+      "inspection_hints_only": 9950,
       "gap": null
     },
     "coding/code-understanding": {
@@ -69,7 +69,7 @@
       "documented_assignments": {
         "base-model-inherited": 17
       },
-      "inspection_hints_only": 1083,
+      "inspection_hints_only": 1087,
       "gap": null
     },
     "coding/command-generation": {
@@ -160,7 +160,7 @@
       "documented_assignments": {
         "publisher-reported": 1
       },
-      "inspection_hints_only": 396,
+      "inspection_hints_only": 399,
       "gap": null
     },
     "cybersecurity/secure-code-review": {
@@ -230,9 +230,10 @@
     },
     "image-ai/image-understanding": {
       "documented_assignments": {
-        "base-model-inherited": 130
+        "base-model-inherited": 130,
+        "publisher-reported": 2
       },
-      "inspection_hints_only": 7423,
+      "inspection_hints_only": 7543,
       "gap": null
     },
     "image-ai/image-editing": {
@@ -384,7 +385,7 @@
         "base-model-inherited": 50,
         "publisher-reported": 1
       },
-      "inspection_hints_only": 2087,
+      "inspection_hints_only": 2094,
       "gap": null
     },
     "reasoning/deep-reasoning": {
@@ -518,7 +519,7 @@
         "base-model-inherited": 6,
         "publisher-reported": 1
       },
-      "inspection_hints_only": 269,
+      "inspection_hints_only": 282,
       "gap": null
     },
     "agentic-ai/function-calling": {
@@ -671,7 +672,7 @@
       "documented_assignments": {
         "base-model-inherited": 1
       },
-      "inspection_hints_only": 468,
+      "inspection_hints_only": 469,
       "gap": null
     },
     "other-ai-tasks/educational-assistance": {
@@ -697,17 +698,17 @@
   },
   "represented": 26,
   "supplemental_lanes": {
-    "adapter-review": 12,
-    "conversion-lineage-review": 91,
-    "derivative-review": 1,
-    "merge-review": 1,
-    "needs-evidence-review": 4,
-    "no-explicit-evidence-found": 301,
-    "no-model-card": 36,
-    "no-supported-weight-inventory": 2,
-    "weak-signal-review": 8
+    "adapter-review": 42,
+    "conversion-lineage-review": 286,
+    "derivative-review": 13,
+    "merge-review": 7,
+    "needs-evidence-review": 20,
+    "no-explicit-evidence-found": 303,
+    "no-model-card": 44,
+    "no-supported-weight-inventory": 11,
+    "weak-signal-review": 23
   },
-  "distinct_published_weight_groups": 9402,
+  "distinct_published_weight_groups": 9412,
   "missing_metadata_or_inventory": {
     "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2": [
       "parameter_count"

@@ -1,4 +1,12 @@
-# Phase 3D coverage
+# Phase 3E coverage
+
+The original 30,748-ID queue has 13,489 outstanding decisions, including 9,851 lineage cases and 75 access restrictions. See [exclusive priorities](../data/sources/review-priorities.json) and [source boundaries](public-sources.md). The latest decisions include 8,328 confirmed conversions. This is distinct from the number of downloadable configurations.
+
+The separate supplemental inspection ledger contains 749 records. Across the three recent feeds we inspected 295 revisions and added 293 distinct IDs. The external ledger contains 800 GitHub projects, 15 Kaggle instances and 41 papers. These counts overlap. Five GitHub release listings had no public releases. GitHub search returned HTTP 403 on page nine. One additional externally referenced Hub repository was inaccessible. No model was promoted on these references alone.
+
+Six new originals passed review. The RuoliuYang Muse-Glimmer repository matched TrevorJS published weights and is retained as a mirror. The Dory publisher distinguishes its immediate edited source in the pinned card from the earlier NVIDIA base in structured metadata. The four GGUF records are attached to the edited checkpoint. Complete published file metadata was compared for 426 of 427 original repositories. See [task gap leads](../data/sources/external-task-gaps.json) and [hardware matrix](hardware/matrix.md).
+
+## Historical Phase 3D coverage
 
 The primary queue remains at 30,748 IDs. The latest decision per ID leaves 14,583 outstanding, including 10,945 lineage reviews and 75 restricted sources. The 12 disagreements in the conversion index remain open and must not be added to the separate 340 closed conflicting-evidence records.
 

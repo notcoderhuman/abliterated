@@ -13,8 +13,10 @@ def run():
              for x in group['new_leads']}
     records = read(OUTPUT, {})
     hub = Hub()
-    pending = [x for k, x in leads.items() if records.get(k, {}).get('revision') != x['revision']
-               or records[k].get('lane') == 'retry-required']
+    pending = [x for k, x in leads.items()
+               if records.get(k, {}).get('lane') != 'access-restricted'
+               and (records.get(k, {}).get('revision') != x['revision']
+                    or records[k].get('lane') == 'retry-required')]
     with ThreadPoolExecutor(max_workers=4) as pool:
         jobs = {pool.submit(inspect, x, hub, pinned=True): x for x in pending}
         for job in as_completed(jobs):

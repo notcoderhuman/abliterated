@@ -1,6 +1,6 @@
 # Hardware coverage and methodology
 
-The reference database contains **167 records** (from 30), built by `python -m scripts.hardware`:
+See the [current hardware matrix](matrix.md). The original reference database contained **167 records** (from 30), built by `python -m scripts.hardware`:
 
 - **NVIDIA**: GTX 10 and 16 series, RTX 20/30/40/50 desktop, RTX 20/30/40/50 laptop variants, RTX A-series, Ada and Blackwell workstation GPUs, T4, L4, A10, L40S, A100, H100, H200, B200, DGX Spark (GB10) and Jetson Orin.
 - **AMD**: Radeon RX 5000/6000/7000/9000, Radeon PRO W7800/W7900, Instinct MI250X/MI300X/MI325X/MI355X, Ryzen AI Max+ 395 unified memory, Ryzen AI 9 HX 370, desktop Ryzen, Threadripper PRO and EPYC.

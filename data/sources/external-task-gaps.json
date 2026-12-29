@@ -1,0 +1,420 @@
+{
+  "scope": "Exact phrase in discovery URLs only. Not capability evidence or a search of full papers.",
+  "urls": 1605,
+  "tasks": {
+    "general-ai/question-answering": {
+      "term": "question answering",
+      "references": []
+    },
+    "general-ai/summarization": {
+      "term": "summarization",
+      "references": []
+    },
+    "general-ai/information-extraction": {
+      "term": "information extraction",
+      "references": []
+    },
+    "general-ai/knowledge-assistance": {
+      "term": "knowledge assistance",
+      "references": []
+    },
+    "coding/code-understanding": {
+      "term": "code understanding",
+      "references": []
+    },
+    "coding/code-writing": {
+      "term": "code writing",
+      "references": []
+    },
+    "coding/command-generation": {
+      "term": "command generation",
+      "references": []
+    },
+    "coding/code-auditing": {
+      "term": "code auditing",
+      "references": []
+    },
+    "coding/code-review": {
+      "term": "code review",
+      "references": []
+    },
+    "coding/code-explanation": {
+      "term": "code explanation",
+      "references": []
+    },
+    "coding/refactoring": {
+      "term": "refactoring",
+      "references": []
+    },
+    "coding/unit-testing": {
+      "term": "unit testing",
+      "references": []
+    },
+    "coding/documentation-generation": {
+      "term": "documentation generation",
+      "references": []
+    },
+    "coding/algorithm-development": {
+      "term": "algorithm development",
+      "references": []
+    },
+    "coding/frontend-development": {
+      "term": "frontend development",
+      "references": []
+    },
+    "coding/backend-development": {
+      "term": "backend development",
+      "references": []
+    },
+    "coding/full-stack-development": {
+      "term": "full stack development",
+      "references": []
+    },
+    "coding/database-development": {
+      "term": "database development",
+      "references": []
+    },
+    "coding/sql": {
+      "term": "sql",
+      "references": []
+    },
+    "coding/language-specific-programming": {
+      "term": "language specific programming",
+      "references": []
+    },
+    "cybersecurity/secure-code-review": {
+      "term": "secure code review",
+      "references": []
+    },
+    "cybersecurity/security-auditing": {
+      "term": "defensive security",
+      "references": []
+    },
+    "cybersecurity/authorized-vulnerability-assessment": {
+      "term": "defensive security",
+      "references": []
+    },
+    "cybersecurity/malware-analysis": {
+      "term": "defensive security",
+      "references": []
+    },
+    "cybersecurity/reverse-engineering": {
+      "term": "defensive security",
+      "references": []
+    },
+    "cybersecurity/digital-forensics": {
+      "term": "digital forensics",
+      "references": []
+    },
+    "cybersecurity/network-analysis": {
+      "term": "defensive security",
+      "references": []
+    },
+    "cybersecurity/log-analysis": {
+      "term": "log analysis",
+      "references": []
+    },
+    "cybersecurity/incident-response": {
+      "term": "incident response",
+      "references": []
+    },
+    "cybersecurity/threat-intelligence": {
+      "term": "threat intelligence",
+      "references": []
+    },
+    "cybersecurity/authorized-ctf-assistance": {
+      "term": "defensive security",
+      "references": []
+    },
+    "cybersecurity/defensive-security-scripting": {
+      "term": "defensive security scripting",
+      "references": []
+    },
+    "image-ai/image-generation": {
+      "term": "image generation",
+      "references": []
+    },
+    "image-ai/image-editing": {
+      "term": "image editing",
+      "references": []
+    },
+    "image-ai/text-to-image": {
+      "term": "text to image",
+      "references": []
+    },
+    "image-ai/image-to-image": {
+      "term": "image to image",
+      "references": []
+    },
+    "image-ai/image-captioning": {
+      "term": "image captioning",
+      "references": []
+    },
+    "image-ai/image-classification": {
+      "term": "image classification",
+      "references": []
+    },
+    "image-ai/object-recognition": {
+      "term": "object recognition",
+      "references": []
+    },
+    "video-ai/video-generation": {
+      "term": "video generation",
+      "references": []
+    },
+    "video-ai/video-editing": {
+      "term": "video editing",
+      "references": []
+    },
+    "video-ai/text-to-video": {
+      "term": "text to video",
+      "references": []
+    },
+    "video-ai/image-to-video": {
+      "term": "image to video",
+      "references": []
+    },
+    "video-ai/video-captioning": {
+      "term": "video captioning",
+      "references": []
+    },
+    "video-ai/video-summarization": {
+      "term": "video summarization",
+      "references": []
+    },
+    "video-ai/temporal-reasoning": {
+      "term": "temporal reasoning",
+      "references": []
+    },
+    "audio-ai/audio-generation": {
+      "term": "audio generation",
+      "references": []
+    },
+    "audio-ai/text-to-speech": {
+      "term": "text to speech",
+      "references": []
+    },
+    "audio-ai/voice-generation": {
+      "term": "voice generation",
+      "references": []
+    },
+    "audio-ai/audio-classification": {
+      "term": "audio classification",
+      "references": []
+    },
+    "audio-ai/music-generation": {
+      "term": "music generation",
+      "references": []
+    },
+    "audio-ai/sound-generation": {
+      "term": "sound generation",
+      "references": []
+    },
+    "reasoning/deep-reasoning": {
+      "term": "deep reasoning",
+      "references": []
+    },
+    "reasoning/mathematical-reasoning": {
+      "term": "mathematical reasoning",
+      "references": []
+    },
+    "reasoning/abstract-reasoning": {
+      "term": "abstract reasoning",
+      "references": []
+    },
+    "reasoning/multi-step-reasoning": {
+      "term": "multi step reasoning",
+      "references": []
+    },
+    "reasoning/planning": {
+      "term": "planning",
+      "references": []
+    },
+    "reasoning/problem-solving": {
+      "term": "problem solving",
+      "references": []
+    },
+    "research/academic-research": {
+      "term": "academic research",
+      "references": []
+    },
+    "research/scientific-research": {
+      "term": "scientific research",
+      "references": []
+    },
+    "research/technical-research": {
+      "term": "technical research",
+      "references": []
+    },
+    "research/document-analysis": {
+      "term": "document analysis",
+      "references": []
+    },
+    "research/information-extraction": {
+      "term": "information extraction",
+      "references": []
+    },
+    "research/knowledge-retrieval": {
+      "term": "knowledge retrieval",
+      "references": []
+    },
+    "research/retrieval-augmented-generation": {
+      "term": "retrieval augmented generation",
+      "references": []
+    },
+    "creative-ai/storytelling": {
+      "term": "storytelling",
+      "references": []
+    },
+    "creative-ai/fiction": {
+      "term": "fiction",
+      "references": []
+    },
+    "creative-ai/poetry": {
+      "term": "poetry",
+      "references": []
+    },
+    "creative-ai/scriptwriting": {
+      "term": "scriptwriting",
+      "references": []
+    },
+    "creative-ai/character-development": {
+      "term": "character development",
+      "references": []
+    },
+    "creative-ai/roleplay": {
+      "term": "roleplay",
+      "references": [
+        "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf/blob/9665d2a0daf08c3285030a83640ceed1bf5c1868/README.md",
+        "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated/blob/d76f460506cdab591a87289afa521c6abd490f46/README.md",
+        "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated/blob/84af6b4d070797f9f49efc6467c1a82a8e5d67bb/README.md",
+        "https://huggingface.co/dimascr1978/NNL-4B-Roleplay-Heretic-Encoder-MOSS-MiniMaxH3-FP8/blob/17de27512688ceb4a9a9a206f43f88739b132088/README.md",
+        "https://huggingface.co/sss22213/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags/blob/c8e26942b239f024343c0740f31138a09c8ec880/README.md"
+      ]
+    },
+    "creative-ai/brainstorming": {
+      "term": "brainstorming",
+      "references": []
+    },
+    "creative-ai/worldbuilding": {
+      "term": "worldbuilding",
+      "references": []
+    },
+    "agentic-ai/structured-output": {
+      "term": "structured output",
+      "references": []
+    },
+    "agentic-ai/workflow-automation": {
+      "term": "workflow automation",
+      "references": []
+    },
+    "agentic-ai/task-planning": {
+      "term": "task planning",
+      "references": []
+    },
+    "agentic-ai/browser-assistance": {
+      "term": "browser assistance",
+      "references": []
+    },
+    "agentic-ai/computer-use-assistance": {
+      "term": "computer use assistance",
+      "references": []
+    },
+    "agentic-ai/multi-agent-workflows": {
+      "term": "multi agent workflows",
+      "references": []
+    },
+    "mathematics-and-science/basic-mathematics": {
+      "term": "basic mathematics",
+      "references": []
+    },
+    "mathematics-and-science/advanced-mathematics": {
+      "term": "advanced mathematics",
+      "references": []
+    },
+    "mathematics-and-science/statistics": {
+      "term": "statistics",
+      "references": []
+    },
+    "mathematics-and-science/physics": {
+      "term": "physics",
+      "references": []
+    },
+    "mathematics-and-science/chemistry": {
+      "term": "chemistry",
+      "references": []
+    },
+    "mathematics-and-science/biology": {
+      "term": "biology",
+      "references": []
+    },
+    "mathematics-and-science/scientific-computing": {
+      "term": "scientific computing",
+      "references": []
+    },
+    "mathematics-and-science/engineering": {
+      "term": "engineering",
+      "references": []
+    },
+    "data-and-business/data-analysis": {
+      "term": "data analysis",
+      "references": []
+    },
+    "data-and-business/sql-generation": {
+      "term": "sql generation",
+      "references": []
+    },
+    "data-and-business/spreadsheet-understanding": {
+      "term": "spreadsheet understanding",
+      "references": []
+    },
+    "data-and-business/financial-analysis": {
+      "term": "financial analysis",
+      "references": []
+    },
+    "data-and-business/business-intelligence": {
+      "term": "business intelligence",
+      "references": []
+    },
+    "data-and-business/legal-document-analysis": {
+      "term": "legal document analysis",
+      "references": []
+    },
+    "other-ai-tasks/embeddings": {
+      "term": "embeddings",
+      "references": []
+    },
+    "other-ai-tasks/semantic-search": {
+      "term": "semantic search",
+      "references": []
+    },
+    "other-ai-tasks/reranking": {
+      "term": "reranking",
+      "references": []
+    },
+    "other-ai-tasks/classification": {
+      "term": "classification",
+      "references": []
+    },
+    "other-ai-tasks/recommendation-models": {
+      "term": "recommendation models",
+      "references": []
+    },
+    "other-ai-tasks/educational-assistance": {
+      "term": "educational assistance",
+      "references": []
+    },
+    "other-ai-tasks/medical-research": {
+      "term": "medical research",
+      "references": []
+    },
+    "other-ai-tasks/other-documented-capabilities": {
+      "term": "other documented capabilities",
+      "references": []
+    },
+    "other-ai-tasks/pipeline-component": {
+      "term": "pipeline component",
+      "references": []
+    }
+  }
+}

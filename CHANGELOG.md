@@ -1,5 +1,12 @@
 # Changelog
 
+## Phase 3E
+
+- Add six publisher-claimed originals, four reviewed Dory GGUF configurations and one Muse-Glimmer mirror. Prior records remain unchanged.
+- Record 1,094 more declared conversions, 293 additional supplemental IDs and public GitHub, Kaggle and arXiv leads.
+- Compare 426 direct inventories with pinned metadata. Keep independent modification verification at zero.
+- Add seven consumer GPU profiles, a hardware matrix and a conditional MLX Swift cache estimate.
+
 ## Phase 3D and workspace upgrade
 
 - Published the shared workspace and interactive Forge pipeline in PR #12.

@@ -49,6 +49,17 @@ def classify(record, text):
             return dict(result, outcome='conflict', reason='format-disagreement')
         matches = [parent]
         section = body
+    elif (record.get('base_model_relation') == 'quantized' and base and
+          not record.get('training_claim') and not TRAINING.search(body) and
+          re.search(r'(?m)^base_model_relation: *quantized *$', header)):
+        parents = re.findall(r'(?m)^base_model:[ \t]*(?:\n[ \t]*- *)?([\w.-]+/[\w.-]+)[ \t]*$', header)
+        if parents != [base] or base.casefold() == record['id'].casefold():
+            return dict(result, outcome='conflict', reason='structured-parent-disagreement')
+        refs = ORIGINAL.findall(body) + QUANTS.findall(body)
+        if any(ref != base for ref in refs):
+            return dict(result, outcome='conflict', reason='parent-disagreement', references=refs)
+        return dict(result, outcome='confirmed-conversion', confidence='explicit-publisher',
+                    reason='structured-quantization')
     elif 'GGUF' in formats and author == 'bartowski' and re.search(r'(?m)^quantized_by: bartowski$',header) and 'llama.cpp' in body:
         matches = re.findall(r'(?im)^Original model: ' + LINK + r'[ \t]*$',body)
         section = body.split('All quants')[0]
@@ -87,10 +98,13 @@ def run():
         r = ledger.get(ident)
         if not r or r.get('error') or not r.get('revision'):
             continue
-        key = VERSION + ':' + r['revision']
+        structured = r.get('base_model_relation') == 'quantized' and not r.get('training_claim')
+        key = ('declared-quantization:v1' if structured else VERSION) + ':' + r['revision']
         item = index.get(ident, {})
+        if item.get('revision') == r['revision'] and item.get('reason') in ('restricted','card-unavailable'):
+            continue
         if item.get('key') != key or item.get('reason') == 'card-not-cached':
-            supported = ident.startswith(('mradermacher/', 'RichardErkhov/', 'bartowski/', 'mlx-community/'))
+            supported = structured or ident.startswith(('mradermacher/', 'RichardErkhov/', 'bartowski/', 'mlx-community/'))
             item = classify(r, card_text(r))
             if not supported and item['reason'] == 'card-not-cached':
                 item['reason'] = 'unrecognized-publisher-template'
@@ -101,9 +115,9 @@ def run():
         decisions.append(dict(id=ident, revision=r['revision'], parent=item['parent'],
                               decision='confirmed-conversion', status='confirmed-conversion',
                               reason_code=item['reason'], confidence=item['confidence'],
-                              reason='The pinned quantizer section explicitly names ' + item['parent'] +
+                              reason='The pinned publisher declaration explicitly names ' + item['parent'] +
                                      '. Parent eligibility and download availability are separate checks.',
-                              source=item['source'], decided_by=VERSION, reviewed_at=now()))
+                              source=item['source'], decided_by=key.rsplit(':', 1)[0], reviewed_at=now()))
         additions += 1
         if additions % 500 == 0:
             write(INDEX, index)

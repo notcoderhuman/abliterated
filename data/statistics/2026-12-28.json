@@ -1,0 +1,65 @@
+{
+  "6kuro/qwen3.6-35B-A3B-abliterated": {
+    "downloads_30d": 87,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/6kuro/qwen3.6-35B-A3B-abliterated",
+    "retrieved_at": "2026-12-28T14:40:57.837345Z"
+  },
+  "6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated": {
+    "downloads_30d": 204,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated",
+    "retrieved_at": "2026-12-28T14:40:58.463143Z"
+  },
+  "6kuro/qwen4-35B-A3B-abliterated": {
+    "downloads_30d": 163,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/6kuro/qwen4-35B-A3B-abliterated",
+    "retrieved_at": "2026-12-28T14:40:58.809054Z"
+  },
+  "EEU/EEU-Dory2.0-4B-Abliterated": {
+    "downloads_30d": 104,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/EEU/EEU-Dory2.0-4B-Abliterated",
+    "retrieved_at": "2026-12-28T14:40:59.826779Z"
+  },
+  "RuoliuYang/muse-glimmer-30b-abliterated-onyx": {
+    "downloads_30d": 61,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/RuoliuYang/muse-glimmer-30b-abliterated-onyx",
+    "retrieved_at": "2026-12-28T14:41:00.656933Z"
+  },
+  "elysey/Muse-Glimmer-1.5-Abliterated-BF16": {
+    "downloads_30d": 49,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/elysey/Muse-Glimmer-1.5-Abliterated-BF16",
+    "retrieved_at": "2026-12-28T14:41:00.955048Z"
+  },
+  "elysey/Qwen4-35B-A3B-Abliterated-BF16": {
+    "downloads_30d": 0,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/elysey/Qwen4-35B-A3B-Abliterated-BF16",
+    "retrieved_at": "2026-12-28T14:41:01.448564Z"
+  }
+}

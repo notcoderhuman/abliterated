@@ -68,3 +68,9 @@ For [llama.cpp Android](https://github.com/ggml-org/llama.cpp/blob/master/docs/a
 ## Engine 2.3 storage accounting
 
 Partial CPU estimates include the complete published weight and companion file sum where known. Low disk space produces a separate warning. No workspace, driver, application limit or throughput is inferred. Overall feasibility stays Unknown on partial runtimes. Invalid file sizes and unsafe integer totals cannot yield full fit recommendations. Existing GPU profiles and backend confirmation rules remain unchanged.
+
+## Engine 2.4
+
+For confirmed macOS Metal MLX Swift profiles, show a conditional single-prefill F16 cache estimate for supported text decoders. [KVCacheSimple](https://github.com/ml-explore/mlx-swift-lm/blob/main/Libraries/MLXLMCommon/KVCache.swift) defaults to 256-token allocation steps. Quantized, rotating and chunked caches may differ. Driver, transient allocations and application limits remain unknown. The estimate cannot promote a model into a supported fit. ONNX Runtime GenAI graph settings, OpenVINO compiled buffers and Diffusers pipeline-specific offload remain outside the validated formulas. The two CPU GGUF partial estimates remain conservative.
+
+Regenerate the [hardware matrix](matrix.md) using `python -m scripts.hardware_coverage`.
