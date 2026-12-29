@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 4 of 11 tasks represented · 0 with publisher task claims · 130 with inherited evidence only.
+**Coverage** · 4 of 11 tasks represented · 2 with publisher task claims · 130 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -58,6 +58,8 @@ No reviewed qualifying checkpoint currently recorded.
 | [coder3101/Qwen3-VL-8B-Instruct-heretic](https://huggingface.co/coder3101/Qwen3-VL-8B-Instruct-heretic) | 8.77B | [publisher-claimed](https://huggingface.co/coder3101/Qwen3-VL-8B-Instruct-heretic/blob/60937f01dc0cfb4bcca607d26886e70d8f81ff64/README.md) | GGUF, Safetensors | 4.68–16.33 GiB | 125 | 6 |
 | [coder3101/Qwen3-VL-8B-Thinking-heretic](https://huggingface.co/coder3101/Qwen3-VL-8B-Thinking-heretic) | 8.77B | [publisher-claimed](https://huggingface.co/coder3101/Qwen3-VL-8B-Thinking-heretic/blob/d908e2268e8893aeb6024e975c645be4c437974f/README.md) | GGUF, Safetensors | 4.68–16.33 GiB | 52 | 2 |
 | [cyberneurova/CyberNeurova-Qwen2.5-VL-3B-Instruct-abliterated](https://huggingface.co/cyberneurova/CyberNeurova-Qwen2.5-VL-3B-Instruct-abliterated) | 3.75B | [publisher-claimed](https://huggingface.co/cyberneurova/CyberNeurova-Qwen2.5-VL-3B-Instruct-abliterated/blob/20f1071561cab2f247f35604cc017966a929bddc/README.md) | GGUF, Safetensors | 0.74–6.99 GiB | 37 | 5 |
+| [elysey/Muse-Glimmer-1.5-Abliterated-BF16](https://huggingface.co/elysey/Muse-Glimmer-1.5-Abliterated-BF16) | 29.78B | [publisher-claimed](https://huggingface.co/elysey/Muse-Glimmer-1.5-Abliterated-BF16/blob/2475a1d665c51067fd1586a9ce938dbde3299715/README.md) | Safetensors | 55.46–55.46 GiB | 49 | 0 |
+| [elysey/Qwen4-35B-A3B-Abliterated-BF16](https://huggingface.co/elysey/Qwen4-35B-A3B-Abliterated-BF16) | 56.82B | [publisher-claimed](https://huggingface.co/elysey/Qwen4-35B-A3B-Abliterated-BF16/blob/ec7afa2463a0b0d77984c54f5cb1b368b59141f6/README.md) | Safetensors | 105.84–105.84 GiB | 0 | 0 |
 | [failspy/Phi-3-vision-128k-instruct-abliterated-alpha](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha) | Unknown | [publisher-claimed](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md) | PyTorch | 7.72–7.72 GiB | 133 | 17 |
 | [filvyb/InternVL3_5-14B-HF-heretic](https://huggingface.co/filvyb/InternVL3_5-14B-HF-heretic) | 15.12B | [publisher-claimed](https://huggingface.co/filvyb/InternVL3_5-14B-HF-heretic/blob/7009e9f876688f786bbbfaad7559ebbcd5cae81c/README.md) | Safetensors | 28.16–28.16 GiB | 31 | 0 |
 | [filvyb/InternVL3_5-1B-HF-heretic](https://huggingface.co/filvyb/InternVL3_5-1B-HF-heretic) | 1.06B | [publisher-claimed](https://huggingface.co/filvyb/InternVL3_5-1B-HF-heretic/blob/30d85b0d0233093fcfec2f51cb9d0fcd57e50657/README.md) | Safetensors | 1.98–1.98 GiB | 22 | 1 |

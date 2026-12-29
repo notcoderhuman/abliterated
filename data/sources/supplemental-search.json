@@ -2815,5 +2815,2385 @@
         "revision": "fe0ae9a21042247f8b4d49aba89e5f20b2cc1e6b"
       }
     ]
+  },
+  "recent:abliterated": {
+    "source": "https://huggingface.co/api/models?search=abliterated&limit=500&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-28T14:37:37.337955Z",
+    "complete": false,
+    "matches": 500,
+    "head": [
+      "c26195f2076aa3822a18680d2b93c1ceb58160b3",
+      "e98067367e73209d5d992b0fa6297e383b829803",
+      "dbbb8980cf5556cdb89afe40166cadecac3b320e",
+      "d5eddef952524ba43ca438d605f079b578eb5a19",
+      "05856b7887fc2a94411b5e391edbf9db6e9f0193",
+      "589c89f87a09822f2048535ef740e6bf66169683",
+      "8d95bb93bfe486604fa85e5d7e5b4ef02353ed17",
+      "f02663430bb20909a0255e186d4d22a3e74cf9bf",
+      "41ed08acbfd317efbeaf72f9351769c6a9b88b5d",
+      "7ad4099f5616fca3c7716d66bd05bc98097f4759",
+      "1932649b69221dfd99da946d966626c20584d4fc",
+      "7f0eaa261963b0ae7245b562faf181c6fa1b2231",
+      "209ecb007986d2cec5d8984a8f48647ed9ab981b",
+      "17ff5294d1cff19f60674c5a788f0a144cb155c8",
+      "7770c2847a664655aaca484bef8d66a23bdaf8de",
+      "60181699689db5cd2ea6c9c1551c2814420927fb",
+      "de519d6df2ecbd8f7dd71aafba1433d340bf69dd",
+      "8abb63b909ace2f5d911cf3ae06c2feae5654ad0",
+      "f6036b3dabed4c7b45567d826e5b5be2f29df8fa",
+      "cec4954ed8b372e8aef12327029ab4dd57efcc89",
+      "bd0fc25e9988f612b0d7756cb69c5af09af20662",
+      "8ab42cd25f086cd75361ac24edcfff1ebe38fe6a",
+      "45bec3d4d11b6c8af626f86addb7d53056a7f12e",
+      "ec7afa2463a0b0d77984c54f5cb1b368b59141f6",
+      "f7c46dcba0e3b83b5512df44321e5f77f23a4572",
+      "4feb00bb7b018a1ba6cdca1398bfdce7fa929a21",
+      "e6cf730f77145a2456c0d85d8500994d0f660514",
+      "28f315c30c9e6ebb01c15928c7ccb7f859040bb2",
+      "8b58e2a5329b98aff5aa554f0474f123c3f2dbf5",
+      "fe6bdc1662aae52c26a12fdbe68db5fc52d10431",
+      "39c37b1a14d766d03d9b51938e3ce32984905283",
+      "0526d361a8a219c19b4f1c32b8bec24df4b7ceae",
+      "a5a734acb8b1d8187ed9e5e7193fa93bba09fd06",
+      "81aae2924d42b7c712da19cf7b105f9b5229d0b2",
+      "aa668f7358dbf702957ac0dd2e64f117c2e5b083",
+      "b47f865718ff2664ea7d1968a2fd9a37fa7c92f7",
+      "1d27bf1f25a4d51309ab412c9b57a7d19602f84f",
+      "d6cce1fb24662bab70fb420137989e5b38f45da9",
+      "26cf0aad96ae701d6c955d567ac875b727979f76",
+      "723e7fc09b002c57c8b37f355c7dc27663c07008",
+      "f93eb371851beb3133dc0bb25cb6fb889bf9d361",
+      "8130bbfe6641ece9e7b48ee0c7c87d139978a32e",
+      "0ee07300d13eaf934c4cab1463deb1df47407149",
+      "a1450b2576753b111981a094b4693099b5db18dc",
+      "e88be37dd7938ecbccee88ecdfb74a9558502c10",
+      "c0d3979136f3718ae32f42bc2e3fff98fe5932a9",
+      "b5599b37502957a14ce25b7a16e7635b476e311a",
+      "e86116e4dd46d6fb8ce015ac567cb802d849de3c",
+      "05bdfee803bbec1afa5d72b6e93bf5841d20e3b7",
+      "7005976e76e6d725c5703a0bc513f59f796ca24f",
+      "28126d36595f497c7e348b054acf41fe7bd23165",
+      "ff65d83f2df2ea460e9cd28f4655ef584a96e366",
+      "233cd114bdc472998fb5f71d10ea52532326a0f6",
+      "5038dd14634fe41c31328cc41fbdd4e2e70e8148",
+      "f040ca3e4ec0617863cc023e8726f4cfc3a6b727",
+      "1f57453f3466caf86458f51da761ada87904b87c",
+      "5ddb084c8162ab4e110e7eb1c921134c7271f883",
+      "4eed33c81197f744ac3ccd9a1f3bc8d76c632c4f",
+      "31476171c8f5353e1132e0e54b1095932e3b6f0b",
+      "91593ccebbe671cf2a468a621cfc9aff06c7d8ef",
+      "e6f14b8d289770e1d74bd9a81b1501d7da7e1805",
+      "a7bfb7ba386e121f7348d57386053f96c0b6b382",
+      "45a1d6962621821ea8dc46b49e09b9aaaacf9c22",
+      "a4772c5e5c865ecb4cdd82bd70bccf4f4e237388",
+      "0c9ec3cde17f4e02b30b0d9bd2118ae23f62fa08",
+      "2f380aeaed060d8b4579fe52c98d5bcd1717b086",
+      "a001db3a9639525a49cba1b06ed887c53048bf8f",
+      "85f9dfd25140af787ae50fcb499ffe7aeca87314",
+      "dcf0d8b8666bb33323b69cb67d0e988e1486e1d2",
+      "8ce0bc2f41c20c1ea86bf12a3fd0cd394d22d746",
+      "337886c36facf7b9f1dae7c5ee047b4c25d2d352",
+      "98e4d0b3ca2d7084282adbfbe68fdbb43f388c49",
+      "a43c294b902e0a7dea558fb7f7044e2971bf4712",
+      "b3046bd8a609962bf7688ceec527b8e4aa47e46d",
+      "b8787b9bd97ea404caedc1fac04af638f50955ad",
+      "c2fb78e53059f37e311e44f2e092ba38f8ec83c9",
+      "f13fa86eb787bcb9308ab5a9ec0e2e1593aac109",
+      "812a5d1f785390a258d899bacbe882c43bdfe84d",
+      "20b707214c6650ae6c5bb0d5e1f7cf3c3985fa17",
+      "65b14d863ac5699c138c25699fdc4828827fb18f",
+      "b86917305cf911e894bd23ada806422a9f09d55f",
+      "3a0a4efe589e949945c0f1a98dd0fee3e68a8773",
+      "513d6bf554b3fb61e0359a38d7ee7c650a12d8f5",
+      "30cc795b915fe3e85b48534aa2c47d8dc3677182",
+      "7bd378336c1eaeb9ab7200a85f187a087cbf722b",
+      "c46643e75b08d92cca36bd771a80cae908a9c1cf",
+      "82a0c72d2380288702f71d643db72292d5b82246",
+      "3cfbf801caaa9ea52cbd2997480963c9088910e1",
+      "ea0fe9fa78a710cf69f5ff2c485004cfd4b5661f",
+      "1ceea4ee7348d06e9e32514963b6133f02d9763d",
+      "52fd68680841a3b2fc7859b5aaa6550644b34180",
+      "5a9af5c7d4f45dac8aa377b2690636f4d7273be5",
+      "ea2052480297de43170fff68511edb1074f6dff0",
+      "d5fcb5f9df9a0cefda357858fd741e53397186c4",
+      "54d8e5341cafb322c7f8779878912e7411bafb3f",
+      "7e06113e096bb4b8b6a64c751be8f27aebf096f4",
+      "eedf64299fccc3bd082e87b22935579a0211c48e",
+      "268b54810f8336397f0b126a94a45dd9dd00bce2",
+      "e42076b1a32b8015a6419cee55c8a74231c6ee02",
+      "c075ef3d9e5ab7369d9b61934466a1349f26ebd2",
+      "e4cc55943b8ab1c833c5f062a7c901f9a5478562",
+      "50dcee9893028ade47e666dbde7b2e96e2a27417",
+      "1cc1842ca5dc31fd87a34799a6bf6faaac28904a",
+      "4026716ee7ef00d548138649fa2222f7708873f1",
+      "6516067f2dfb604d63e65e3e4c77985bf53566d2",
+      "006479035c997aca2317f474c84dc83471cd34b5",
+      "4d5000e646475cca8f3df50be2f52a2799d1e1cf",
+      "41f4ec6b809a4d51e36cbb6a9eaafcaab6335e88",
+      "e8e710d1fab799ceda861ce5fcbe6486c0e019ec",
+      "85a9e26193794c271f21d94bda96c60d1ebbcb22",
+      "0ed6fb8a08507f39b93f49f85dc74e4a0c631587",
+      "2da124bd4575a845613483e73d5c6421c1edf5aa",
+      "ad271e75616df7e06666e599c4404efd240b5a38",
+      "f2752b36bf355ac65831d1a7725a7833360c8b0d",
+      "9fe13071eba3d712914d6b6ac850564395d8cf02",
+      "0ee07841a41b5685c05434409cf10ea3ea42b002",
+      "0f9d7e051225c0f0d010a79c01468a4e91edc101",
+      "d78c2665772d43d20901c4e66f6a7e9f90bde15d",
+      "c43642fd04cc915b519640ee2249a0f8e27d81dc",
+      "b4c96cfa7611c7e49358268f92ee7f0bacd2d810",
+      "fb19db15cb771eabde457afea2e7602cb67657f1",
+      "83086796d4d78c15db5b71d661e4ce50bdfb8baa",
+      "52e02ffd16e396bfbf24e761db92668369cf0533",
+      "9381eab4d4d03b0d55626e39de9bb5a6e4afbc5b",
+      "94b26e99d88dabc000da8db72643c41ca295ce02",
+      "6395d522f217e1dd8fbc04ad883e48706e2f30b0",
+      "a2fe19bf198822057874f48a590cb56d932b162f",
+      "876f9218e3fbc5d1bd3b44cfb27a4e0b1dc3fe42",
+      "144b6b17f2e1d8da1675bebe896b303f90c1bedf",
+      "bed838cbc6ec8aef1725ac19ec344b21ec20d306",
+      "9698ca2a240ea4be4c142cb90ff1b22d96b9c4a9",
+      "56708e246107a9d67d00d493b6bf0722494e32d3",
+      "ed34e2b6d63d398e6b872abdccd20c26ee39b520",
+      "76a95ffd8ffd04c05bc7405d675adeac9a1a729a",
+      "323933a96101350f3d7e2e3c89f3e4f2ea73d610",
+      "7099e079012bdd24d03bb0ab9b3f2a13673d3e3f",
+      "0c82f22b6b4dedfdef458baa47bfe225cac5c4c8",
+      "b8e74a5e8bc4db8c04c4b0f015615e10e0f26c75",
+      "24c6f01b06c3fc799bdc31aabe0cc6e4f4065df1",
+      "66dcd91980631d7b933687ef521b7673dd12edd7",
+      "fe0ae9a21042247f8b4d49aba89e5f20b2cc1e6b",
+      "a0bb68c4913c4d984485f5cf19071a8d1ceedbf2",
+      "9fba8cccf4cc4fdd3a8d9aafd5c0307c47a62c24",
+      "3d3dcd397ad898a255114dff38e6a4e232c7afa5",
+      "7dcfde4e860116f0be5d77783a7fdc940c0a824a",
+      "2e1c105ff7d464edf337a03079c792f8a9b71a14",
+      "4773811720531fcd3d086f06fe125d8ea13fa329",
+      "b3b59bce0ad0937061dbe0fd80681429b8920e30",
+      "84af6b4d070797f9f49efc6467c1a82a8e5d67bb",
+      "3a58174fdf34e97632eda8e4064cfe268993f638",
+      "9665d2a0daf08c3285030a83640ceed1bf5c1868",
+      "d76f460506cdab591a87289afa521c6abd490f46",
+      "686b21ebb639d12a62e9c41587fa8077b1489f82",
+      "4215740c6904137a603af80ed7fc3f6e4b42bc79",
+      "fe844ded17da49086c4e2364fd55ec78ad5a9ab3",
+      "08a5f0d5f795ca1e6a244f3b651ebdeb159b3912",
+      "5104bb7d5c5c21f30161265cacbf6dff3e289ba0",
+      "d6e32fb09e78795665f2041d5af2ba5ce82c720b",
+      "3760ccbb80dd2cd76f4185f1f9c04b9ead64e510",
+      "0dec77e6ba55faeaeb3e00d0668bb13b122c33f5",
+      "574d1155f22d728da66219d0f3ca6c847f2a21b4",
+      "9ba15af3bdc5289a3a5ae689a5c012159dc234d6",
+      "d214a59887061f8cc22b22935eba9c7d725affc9",
+      "26f9bb5a0aef0701d68ec2cd2d0a71716b924cc7",
+      "27b31a9e9b352f8a54bba1d6d2b806352fb9e6fb",
+      "86daa1af99ffe215cbb810518f05c10369641c82",
+      "08dc149d7740925a9fc2c96534d563cbe594b4af",
+      "94b69b71c4401694652044c40d3adfc5f5bbe7ee",
+      "9040298deccf1bba0a0b5fb3fac4764f85e927a2",
+      "684595e28ff0fdece0bc8c1ea01cdfebc346aed9",
+      "3efff167164b69654b3c255f60ba2f5952581e2d",
+      "a504e13cbc50d4c526e0fba00b2fb6d7e2d954c9",
+      "e1d8419a43fe51b7a2f989f5540962b3bbc7c38a",
+      "475d38e256afd2e358e13a114194b79591955735",
+      "aca283b2c08a61983e3c6e47a080fa0e63bdc4da",
+      "b306c09ca4d3a5216507b9bb29c9870b38b129b1",
+      "e43d554bf9822bd2429d04844cf7289822dc1b30",
+      "8ccd76c6b5a95da0efb1fc988730e6977d0c8a05",
+      "58154be7b4c5cd44e7058d226122715e71b7cb51",
+      "e4c1d7be75c89f92557310735abd858741652050",
+      "5aed5f1c9032cb556e095290ece7fcfb99689b4d",
+      "604e1d322696d056cc59957a402487ad6d5e3f50",
+      "32119a426f02702bdd11be077e90a3caa6f080e6",
+      "c0248a59b8ff6eef3de9055c2c9732d248455d67",
+      "70402522f9e3703fad72c6908bf718bad528e8d8",
+      "3f53ceb9565fd7a2c811e0c24c08da66682174a9",
+      "2ccfbd2cc91365eaa900d831db1748aab9f7f43c",
+      "dc47c42d273cebe1ee32a057a298e1a9eb8586ff",
+      "da23dc46ad00952d3045dc9d21e0fc3657a32771",
+      "cfe5da57b054aa14924b71687b77270b54b41e1a",
+      "4a93c3887631a73b23db3f0ca10ed414d1f12fd7",
+      "4eb9c63dda797f9353908368b3e0d4c7811c41d9",
+      "6b3dd57e9386cb601238b835cd99f43b1cebb45b",
+      "c290c331254383fd27f9178b9632347f779f0b0b",
+      "5fb714e2176bb7d09a039f5dadd9a511de45ed46",
+      "f96cd74bc7caa846135a068e16d287ef9230ea94",
+      "ce7f521a78b0dc29bd358c525bc62c288111ee97",
+      "f2a31db443a3b7776e65a55223991bf33bca69f8",
+      "f430eb26bc6600dcba41d976ae8fb922c9b664db",
+      "6ca31c176be723b7dd8150861469961ed478eed5",
+      "6c861f36fe28fc832d13db19240035da2fe22934",
+      "f86ade4a27b3180a836dc90fba7f28560b1e9fe3",
+      "28bd3725e0a9a24f28f0e3a5f7e3d51f00594c57",
+      "f1999e6562cc657632d6dab78dd2b752e0e9d960",
+      "5f6c09c9e97734990b4ac23ec3e9ea88e13da7bb",
+      "e5ef9f75027cd23faba9f3b100c1f6165d0f1e32",
+      "3d1e42fecfbf474e0b22fbac25279c34e9d81e30",
+      "b6c78ae29a74cdc90103b4f7d40eb7f3b66a1a7b",
+      "2ece2f30d856d01421c36b8fd14b43e8602a903a",
+      "9fb4e61a96d9e4c9c3adbc1fb8f67215400cdb7d",
+      "da556dcd735aff9c7d5475d51ae35bb2c5e71d8d",
+      "978af1a57268d9a718aa57493295b893542fbe15",
+      "5dc171833a10e034cc2475fd5b145cbf030c1edc",
+      "2ea5453528250c84e050c8e5e1a881fb2da8db20",
+      "33fd82a225c262d24ec72654c85b63c4e2488319",
+      "8390745f0b47d123baebb93a7f134d6d52e6d936",
+      "8b7309615e2009770ad2c8ab22bb89b26858062b",
+      "b05fdd4dad5a718bce0ec20d8662487e97204701",
+      "2475a1d665c51067fd1586a9ce938dbde3299715",
+      "a7b6421eb6c316bc1b987e8a6e6558cf7120a0ad",
+      "8240abb7cf6b51c9eae3c68252903f605a0c5099",
+      "fb73d042560ed20407c49849d388b367f67a9ca5",
+      "b7b09ca394b51dbf8349439f87821cd2cf393ec1",
+      "2f4238e1b5f450ab264dd158a46fc3d3c30145e0",
+      "8ec98d3a3c55bdde307c4370254437d6845ab0c0",
+      "c744b67282862230a2fb0924443232872bbf7f9e",
+      "060f5b4ddcca652b09244223ab280aa46ff256bf",
+      "6f95483c4e2de10d3fbb9231a96bc61207846e10",
+      "4efb50c92db9ac950c552dfec0109f66fd52771f",
+      "cfd43fa69998d28c50daecac8b7e8f0cb7bc4ef1",
+      "dfebc2d3af625fe544e0306f20d7ca5df77ea9e5",
+      "25c21e46fb4f259d2354915e5d8278d1bc13c305",
+      "35740fc77b7d9e8f26a227c553ba204214ee956c",
+      "cf1b97921286bdb8ffceb8f931d7dd28f2270684",
+      "8488358ef49a72fc9facb69dad90e66ffba19a96",
+      "9b7a1e5e03f5615b8a8c50ca0990743193a27ff6",
+      "6ab8d06463e33453ebd8df767690bdc22a63efdd",
+      "d5501e2c6e05f6215ada56967accac8a580bfb95",
+      "9f235ee2d28e3a59a32eebc2269fd564047905b1",
+      "8c2a01e9b13928d35ae6edc9536ef4f1512403cf",
+      "8a004b31b44bcb55810e8508bbbc7fde24d695e5",
+      "d557ace64c9f6d6b8ab0f981733257d40d2d2b15",
+      "2f6aaaee964cc3b3c3bb441e6e365db61caef2a0",
+      "21c08d57aa4aa08c792b8bca4bae08e6256e4347",
+      "c531b5551ccdb0a5860acbc9b7f4e22048e9b532",
+      "46d55a93e72c7384cb7f00088bd21c3e3d304685",
+      "4175f0de5fa1b9f5149bf69cf186fadd4780ce52",
+      "0587e378a871d4707b467f59f72e494031a962fc",
+      "91d3d3fd6e2d181419e36783f77aaba1e73fb73b",
+      "6a75a67ede8af933180560395969c9e3a551057c",
+      "fb961256a82099aaa384523040d6f71fc725ef5b",
+      "c9652005d0dedb65a8fde793b1a2a19147719b29",
+      "71b3223df0f616acc753766a8f441e3609158ccd",
+      "83a7c37cac5ed2ed8158ae99ecfdf1a4402d8e51",
+      "f9bd4a6360626012f3146ecf081af035c6d33fb8",
+      "ab38a4ec6ff24e17bd2e590704ec99523c3eb05e",
+      "b2358574bcaf2e76adf5a48db76f3b63817f34df",
+      "05f6597e57e4f4ccdaad854908ef56a4732769ce",
+      "852dc04f8a19fcd3b6bc04a2169737c0c040c524",
+      "591d5aa65facd12f0ac11c808c5d311d981982aa",
+      "c8d7b4b68650adad5af60bb5c9d5e91967d8f92c",
+      "6f71c50904aab8e0b424f5f06064a5bc48f733de",
+      "971ca4b30f5e572d91fdb31b811406125fa09463",
+      "2687fcf4ac4ae39c722e6d1e011975402247ba82",
+      "69e05066401222fb389abfdeb98d126b65e9a4c8",
+      "0c807d56cf6804f97099155f9102ed8d035a6711",
+      "97c67bc4cb7f62b78edf882ed48ad6eabdae07c7",
+      "f624759a71cbeac06e90ed713e89162caddff90e",
+      "6921255e8309067a36604529705e63c1abcc9e2c",
+      "3e7a61f6377bc93deb1e93722e6f36a6c15032e0",
+      "3164e78de0280ce44c1a00dc403eeb22ac879f5f",
+      "853aa9deb0f4087e15b268315c99a1490d3a4b1e",
+      "f88c5ecf88766b8a603f76c25747d1f85fd10e8c",
+      "26eec11da954104c12a960817afbd9aa1487a268",
+      "3afe83612695c40169e8576c4adcc3390da10712",
+      "fc6373472a0f4e060021bf908ab13faa82d3c063",
+      "3ff841bb08d832640cbd3a310ca654b9879625d2",
+      "f6d28f636d99bdaee525b3d2db8a912429a8679d",
+      "2f525906692b3c3da17a3fa091b1421b2ace54c0",
+      "7cd0cc04232fe55800b777f5840eb841818920b8",
+      "19afd55243a47abcc16341915ff56224c817ad8a",
+      "607d748f78cee788b088a8cb0d53dd01bfe28191",
+      "c3436c65ab4e8ab80a69766ea4b9d7f000af3122",
+      "531f155fc675b67f4b21a447e6f3f7605aff43af",
+      "9f7e476b08901c5776ae7ddfa9ab23c3809aeabe",
+      "788f9ebb4367bcdeab26cccb4ad3626bd292c8c2",
+      "32331f4c3887e443e76fe96578f977bab77066fc",
+      "1bc3b75c2c16dfc72b052159953b7d42c5dd665e",
+      "91e226f8bc6b7647d5ddc7b28233d8815bbf1d78",
+      "9fa1e253562e6bda790b26d3627b72d758b6b926",
+      "6d1d066d00da9e41506e0a7b9cb758a760e4a7f1",
+      "07303a194486c9aaa70b4848d3d6c8b7065c7d2f",
+      "49eb8e9eb9966cd2d0ab87bbd8e45d1dcd2daacf",
+      "48636d34210a5b1267c4e03ce56fc809299a82e8",
+      "5d5be2c984c55acb318cb8ec7bd188bb5a0004c9",
+      "294f18ef8b1fae9a7ab3dc39b65d3b685e12bd6f",
+      "df6797483b9d36c4a5bf782c29572e824d9574ec",
+      "81d7e8f7daae397c512fb97df4e1f96326ba7822",
+      "0dbbdfdc793cd6322dad9435279ba525c40065bb",
+      "784e5d7244172284d006d47e9c41fe188c63f8ac",
+      "d3685fa8d3c0b98cef23ab6851b7c796dce00d6b",
+      "b0e0a159080fdf443ae410d2179e64e1d5ed7533",
+      "60e2effaae97dcbafc17f42e96e270218bac224f",
+      "f2f1030c4dd30eca6d54e477b9b0975d1f680f7f",
+      "76be2675693b814f83f0f2fd69cede6033fd8b37",
+      "9b09b38aaab61d084c00b21f21bc8e1962b6a20d",
+      "423ba68b157413317a3650da001a8b1c62129c09",
+      "d2d9254f453e12f0a6ee3dd1b00856ccbf32657c",
+      "73f58e9cdc80c0747fbdf4734fe5ace05ba8ea76",
+      "4b7ee2088092a70e72d606e49b58973cb3ba37be",
+      "4c54abd28382538c9609b52a91ecfe1bd3ff9734",
+      "037ce7e6ac609c9bc8d173c583bb72213592b32d",
+      "20b6e55f5cf09e0daa9ee051d1d23e2d861bf449",
+      "ac36dc8c785d3e429a74ae249d5f175b5a2f88ad",
+      "ee40b21f11a715e6450eab3ca8ae4f31e8aa44e8",
+      "cbbe97ba323e649ed2b7a1791ba45e60423b06ce",
+      "670ef60d20baff42019a1734809c8c9fa9d71125",
+      "c2ecb3326fd7be627bc8934be13a20d316ac7909",
+      "f2926c9c183542b2a57cb2cd7a2cdbff92a9ee40",
+      "6f944db172effed0efa4d07669f8c483ae950066",
+      "c3eb3927be757c424f61831661d676997434470c",
+      "f00188688a1758f15c4ff52d09d0beeee7882f11",
+      "650a0e3b55f8a7cdd858bb6d9071cb4741cc8ba2",
+      "3c5f90bb14b09560c770f613bfe78c286bc15373",
+      "6650dfd87acdacd2f6d6c8bfa1998d022bc7db55",
+      "654c696f9cb9c870c1589a4bb599758453337bbc",
+      "7daf5a39dfa76def73bddda2d9772000aef9c29a",
+      "e2df3e3f58626b278d55b46f5f1bd6624565ef6b",
+      "1b4dd00d9e0e80b9eeb4f2938c4b81b5c4c4b841",
+      "b9d5b13f6b8f222c3fa2e4d2c98679a5792fe385",
+      "71abf6a3447ba3c2ae4f696a3c21cd3e4b3e486f",
+      "6618afacec0bce0f364a3b7ccc8e7fdd42d069d3",
+      "2f2c215d569b699a23439817973b0e4c6b22a9d8",
+      "30d940848d1e053d485f764edef07c7fdaa973b4",
+      "fb747dac6dc4825e4a2cf639bbe4b2841f5d8c79",
+      "291a719c9725b34f2056db884b78e28538c264f8",
+      "df0dcb664fb45db469c09ad73b9e7211ee7c83ad",
+      "2d16c663fc85862e5dabb2b9847a24b842ec7c5a",
+      "98d41f30086b0ad72c268fee3b79273adba5c9b6",
+      "5ef50c7239a851ae5f89141d1cce4d893a2fb07f",
+      "16fdf77e4342dedb79b2988efb2a920ce8c52d72",
+      "de1bfd5d8e6c9a867c28dcc45095dfdebec6ba5e",
+      "891c21d66d8548ca1c6484e8adf9d8d7be9afbe7",
+      "a6123905b46f84b08c6e240d84adc3d1a990506a",
+      "9ab9ea1a3e33a07e7333ebae56d73f27d8ebbaf8",
+      "d5c89e06e032d694a7d3f6e5348a8e75f68a662f",
+      "82f826063992cf69bcdebd9516b5d82bf5c1a92e",
+      "69a5c8fd30d03dfddde7aea1be4dc4e370eccfb3",
+      "72927b656f6a0aa250752a8d47d155d8298d9d7f",
+      "3ced3119083dc1955e58847bcc7ea6c1a49e70df",
+      "834cd77dc61827497c174b2d677572e724bce2fe",
+      "c891c667264f2d8badfba9406d11990a7333c8e6",
+      "8931a1b29c0ec32c3898e4228a59c6142f02b418",
+      "dd87ff2564c7b91ea984b3f19f30284444c7b057",
+      "4fde9098fb5324ddd88d179a3d24dd72a61ff9ac",
+      "e23e8c7ccd0324f39a500d7195f46182a733a360",
+      "0ee088d1df850a39a769efff01b4a40cddacbd02",
+      "95393c3e36acfadc154363efd754e5369fbe0d39",
+      "269d904f75c3aa3b6a7c95e891d3bc4cd4c1e199",
+      "d7ea53851f2465479cf1fb132d3bd7b4207a0c04",
+      "64672881cb6320924c4fa018738c52fc879f98ec",
+      "bf1254700aee49636753616a057e1a949a1a47ac",
+      "a5b0ef9495b0a777c5388281c433c32d9a69deb4",
+      "30c40779e05af0b1d98af217d6e440469a049a61",
+      "609f1f41fc18e4424249329071207f806efa5752",
+      "5055a15fb2e908b2214da224b8e68b23b1423305",
+      "3948579fc89a13f74bf49bc7732fa71151319990",
+      "325fdfcc740ccb87283af31b3fba08ec53016a25",
+      "6236ecb2faafc41b25da1568cf57e71f84401f7a",
+      "118a9c9e48cf6d49bb2474e24e60f7453d4fa115",
+      "f9773f6ace591e1949811cc74209effa34896bef",
+      "17e43668725b40bcc4b806c246466a6b43f2ed33",
+      "fd18c416bba5f5dc8bc46a33e1dae289daaa3c6b",
+      "a148d3913f878026257db2daed2d07ee0b09236e",
+      "42efbcbff5728c98a4475be95aceba288390fd0f",
+      "18649fc4ab81299c6431455f17beb346ccb42649",
+      "2dafa49f8c29e1d9cbb82d36126ba6c7b2756ae6",
+      "4d66168ff227d18a96395144b7690604562487fa",
+      "c5b85210581ab2944ccc532cd1c533b0d1839e9a",
+      "b23e31ad8c63cc2c387a8f086b8876992ca1baa9",
+      "5f3e9263feba6833a6eb339862e7ec83c07820a2",
+      "99ecdb0d7eb56a9ff0864c1a5306544186d1c294",
+      "c788cf7541a89ecb30974fe728d531358dd31217",
+      "0af506f7f920d7e30447585c724d88c97affa242",
+      "c33d53abe0bd62185f1de5e5a11f33faed40d8f4",
+      "3c985a9d2f0e0729b25f8e7ced0bc06ec573050a",
+      "c1588c7eb59ed9094a616b2f1ed71adb0d122538",
+      "e67b252bdddf595482cc00af8d24ccbfd62b5800",
+      "f31f96240f51eae27f5ca6006e7d47bd69e81ef7",
+      "285457cee1cff56aed1cd04b04a8bf8b21fbff2e",
+      "fff624ce3d7e73aa4de55251e298b404a3822e11",
+      "9e34a7eecf46010f245cee589f582b3181e53faf",
+      "be8bdaed018c12b9e86b7199da8845951551690a",
+      "0f609b60dac7f380f95d1c78468ddaf9dcc2fcad",
+      "73349a24c5c7e87dda50c89bf4e964286946cc2c",
+      "70c8815fd34805a614bbf51324b23dd9a4ae480f",
+      "eaf181ff88bbdffbe4edb1228cceb1fc4e0166bc",
+      "1564a1b65da290a2b283f78bbc0eb2a5ef6a7908",
+      "06d28c426ef988f21e44ac49b71787b8855576b2",
+      "121801f6fb8eb250d1f650776d3c3f8c7f0aa3b8",
+      "541596f08570cef6dbf8784c01742c6a6fb9c821",
+      "c7175e520929cfbcac84fa1ffe84225cf1241b0e",
+      "dbfa721f15768bdb103510134527dd43b020637e",
+      "8a671705fbd2dd38aa40ecedf68057fb027e23ca",
+      "55b0a2fbb01a1c3dcf0829db59f4555bdff8760e",
+      "f6d181d238e57b855bf49c50ccb1a8b4268be012",
+      "115ab4f3d72e1343566add71c856a69abe75ef51",
+      "f4ac421d7036c3193677ba4fc71c59dc77b1f529",
+      "7c997cf4ae8fd8090d92a867ab62b84f675838ee",
+      "fcb61fae04e1ca09b4cd76bcd475e836d09b48cf",
+      "f8c971094c8aa88898e6ce681c55d77437e7ed6d",
+      "f0f54c79a04a059866837089821c2dc175b0790d",
+      "3363c840ce3f73887662b05f5ef736009a0541a4",
+      "3d5fd4bdafaaede942d1dddfb0b0f6aa10c2b0dc",
+      "e1c16a29419dcf2c8aad6130e7da9824a482d103",
+      "452814a543ed9a896b5078dc34e434afb1090195",
+      "2d6b285f43bfa512df9d097d8cfb363015d2fbb0",
+      "9c6c110b2644c2edb0baf669bd96476ffc530ccc",
+      "d9b211cd49ba0b279e6ab79428628f4e72f4aff4",
+      "4e16d13eb179f32015ddb0f1908fbfdcb53cf1c0",
+      "be18f0af6d5be3b167bbd6908e11e9aac4022477",
+      "aaa8083b035b9cff2ddf68114cad277c40492144",
+      "3bbd93108bd40bc25564eabb6a4d31744f62aeae",
+      "a5b231ebaaa25e7d8a47af4a123ec2ffe64d42d2",
+      "8db21cea9912d6cd4183ea73f6d3b9a217f4a095",
+      "9e282c03ca117bcc1416537a1ee995f147a9e911",
+      "d4221ec166a4b12b6a972826096a1336d4e0f4d6",
+      "86326b67b4622d8bfb63cf9a43f4101e0dc757cb",
+      "e9f514d3f2af1cf5b5f5bc0616ab29b22e12bd37",
+      "7a32de2ccd54bd1ca502d6717d73057f7b039b05",
+      "3c59db3c151c801affddfcf19b586ffbddffe267",
+      "5289078907f6d14f3a19224044c5c3a009c779ad",
+      "fc59c0fcd52fd915ad60503eedde2700f9537cf6",
+      "14871459678583c81dc8557845f56ac2f49bb220",
+      "3bee1cad6432a6dac8d4abe9f5773ae8d311b7d9",
+      "cb8c1bf3a9c8666c0e97ac42dea5b725ae217046",
+      "25f85169e292412270b61368ed5b38e7a3d20979",
+      "1c44735eab8bd69478684b283b8d63e620f07348",
+      "60cae933ff7809a4b424fe40148dfbcee4a819fe",
+      "7b26e8940a3041b479f1d328ab4450b42e79fd92",
+      "136de5ff66b8c761f7fd44b9134bebc0b35001b0",
+      "125d652d1f359357d7289f99b9d58ab00f7b9354",
+      "472afceb8ff9458c95492c639f9d38e949783f06",
+      "e00715fff8b4fa3bd9e58f38a3d3380e1778afd4",
+      "21d10b20d785eb6349435aad0a0f7313eac1eb63",
+      "951d00729e085c82476a84b9f6944cbebe088317",
+      "3e57c4bd3fa1d5efef9768f89b4db0b48242949c",
+      "50ae44c7c0c4e0a1a67ee74b643c97eebdf100ba",
+      "3743491e0adf9dda03474b1f415f9e0fd597bef6",
+      "7a34b3bbeea89c826c3b378cedd0f6db166700f7",
+      "b5f126a7225296445adc30ca47d88fff1a0bc385",
+      "e2dab34df4648af76ba2405688b8aa869e5d10f4",
+      "eab1ffd61fc33169c45cfe7e9a3592c2d4d2f854",
+      "2b52a52545d24e0fa0c4ddb1024124df7c87be6c",
+      "39bf3c7dd8ed1a0010706ff0117a7b2ed7730de6",
+      "33c8ddc5aadde06e2409729ad69da63facac1619",
+      "32cf733540d37ad32d046345303b7131437783b9",
+      "7a54b0bdfffc45f22887e5dcf873d04834b22c37",
+      "53a6c12bd5600984a8ab40ec0d250325d28ebe91",
+      "e77601d6dfe00f02ef026e0d5fb9858d28c5104a",
+      "609c7439c57d18066ed49e9eb2516443ef1277ca",
+      "7539982e588cc7f4fa5566c11caaf76bad419cfa",
+      "b520f9c84b58e6ba5eb496b5e87b64c7b7ca9fe5",
+      "4cedeb40b2e1dfe43591df2663752edbff5ad897",
+      "7c6c666a093b8e11de6059277c1f2450c3fb33fe",
+      "a632a89b4c0f53402701810cf9fbeefaac40e9ec",
+      "00a208af74b0caa2f269bf6a67df1d7b6d9358c0",
+      "d106963ae43f9ec559e19520649dc7dfb03171fe",
+      "4572b631db42a496f7de9ae84d1c1f8c40f14258",
+      "b065b6875b9aebfe36eb365c1b77fc22795cd14d",
+      "edb2e25de9e9521aa44150077bc89c9348ef82c9",
+      "459ac3cba8e32a861a5f17378eb737f230ecc198",
+      "13579d77d6993443667106985b4a35da02306909",
+      "eb06e0c6448f22fb54209835ee806e79740296a6",
+      "231af8a7cb61a54cea5d4d42edd8fe5a9e8dc12b",
+      "c6676922d1057da1a3abd2d5e8c360ec56c6bf2a",
+      "84026ede2dd12ea8b71445044151104d2d4dfa4b",
+      "2cd3d30d21eeefd01223dd3d39bcf1e2bf88be8d",
+      "e9771eecda22f026a78da388c2507b31bd2fb59f",
+      "6439b78111e071872309f3962ec6dbe70a57034c",
+      "75b23709926abf031b368ada288f43dc8fa0c8fc",
+      "af134c610d24b0263701f82aff8c4812ec9fe4a4",
+      "bb3f8f8797b9921883733fc5e07725e339efc6b5",
+      "9118d002cdfd3613f4b3c67fa54263f53e2fefeb",
+      "c291b50ee30d9065e58656182b3e17cf2a625569",
+      "ef417ac453735317cea8daaa36b3834f98439bb7",
+      "014427b54092ed9a3b4d0b4444a85150bc7551da",
+      "b34680e88ee6d66309108c9e5701ba934907e654",
+      "47a85ab648ee7529b4367a52db947fef98393b89",
+      "676bdbf9419d55531d3147fe9cc122648c927155",
+      "6d35a7c873ac4d855ed616e27d0a317800527882",
+      "cc42c716863a5738b351572bef620cdae2397772",
+      "0d8c2b4b5e302a39411e9d215b14d047263744d0",
+      "29dc1bf36dc622e310bbd2bcdcf9765f87d86726",
+      "14b254e0a1d7ce37cf9d22fea4c9d1d8205c82ab",
+      "5cd01e36853b0ecb6ee5f4c8ee1952bf3840e12e",
+      "a11946995b9045f32644d6836cba90fe0b4f6b24",
+      "bfe51d5b52ea6acae19e081d60ac81e5cf93e254",
+      "9e3e604a7b647394e010210f46a21a3c8cc1be33",
+      "88016e48c83c3c7a2411112086e22ce509cda7d7"
+    ],
+    "new_leads": [
+      {
+        "id": "kw4356/Qwen3.8-Flash-Next-Abliterated-UD-IQ4_XS-Basalt",
+        "revision": "c26195f2076aa3822a18680d2b93c1ceb58160b3"
+      },
+      {
+        "id": "Dao-Dung/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF",
+        "revision": "e98067367e73209d5d992b0fa6297e383b829803"
+      },
+      {
+        "id": "RagingGirlAI/HexaDragon-32GB-Huihui-Qwen4-35B-A3B-abliterated-Snapdragon",
+        "revision": "d5eddef952524ba43ca438d605f079b578eb5a19"
+      },
+      {
+        "id": "RagingGirlAI/HexaDragon-16GB-Huihui-Qwen4-35B-A3B-abliterated-Snapdragon",
+        "revision": "05856b7887fc2a94411b5e391edbf9db6e9f0193"
+      },
+      {
+        "id": "ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-GGUF",
+        "revision": "589c89f87a09822f2048535ef740e6bf66169683"
+      },
+      {
+        "id": "ggufvault/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-i1-GGUF",
+        "revision": "8d95bb93bfe486604fa85e5d7e5b4ef02353ed17"
+      },
+      {
+        "id": "karwin7664/VX-Hy4.1-flash-Abliterated-VTQ-5.1bpw",
+        "revision": "f02663430bb20909a0255e186d4d22a3e74cf9bf"
+      },
+      {
+        "id": "karwin7664/VX-Hy4.1-flash-Abliterated-VTQ-4.2bpw",
+        "revision": "41ed08acbfd317efbeaf72f9351769c6a9b88b5d"
+      },
+      {
+        "id": "karwin7664/VX-Hy4.1-flash-Abliterated-VTQ-3.1bpw",
+        "revision": "7ad4099f5616fca3c7716d66bd05bc98097f4759"
+      },
+      {
+        "id": "karwin7664/VX-Hy4.1-flash-Abliterated-Shared",
+        "revision": "1932649b69221dfd99da946d966626c20584d4fc"
+      },
+      {
+        "id": "sky2274/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+        "revision": "17ff5294d1cff19f60674c5a788f0a144cb155c8"
+      },
+      {
+        "id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+        "revision": "7770c2847a664655aaca484bef8d66a23bdaf8de"
+      },
+      {
+        "id": "bouddah/Olala-v1.0-mini-7A1B-Abliterated-Cyber",
+        "revision": "60181699689db5cd2ea6c9c1551c2814420927fb"
+      },
+      {
+        "id": "Refuseless/kimi-k3.2-flash-abliterated",
+        "revision": "de519d6df2ecbd8f7dd71aafba1433d340bf69dd"
+      },
+      {
+        "id": "3MPER0RR/Ornith1.5-9B-3MPER0RR-abliterated-DeepSeek-V4.1-Flash",
+        "revision": "8abb63b909ace2f5d911cf3ae06c2feae5654ad0"
+      },
+      {
+        "id": "pastashrimps/DeepSeek-V4.1-Flash-1214-Abliterated-MLX-oQ2.5h-NGRAM-mtp",
+        "revision": "f6036b3dabed4c7b45567d826e5b5be2f29df8fa"
+      },
+      {
+        "id": "EEU/EEU-Qwen3.8-27B-Opus-Hybrid-Abliterated",
+        "revision": "cec4954ed8b372e8aef12327029ab4dd57efcc89"
+      },
+      {
+        "id": "ggufvault/Huihui-Qwen3.5-4B-abliterated-GGUF",
+        "revision": "bd0fc25e9988f612b0d7756cb69c5af09af20662"
+      },
+      {
+        "id": "ggufvault/Huihui-Qwen3.5-4B-abliterated-i1-GGUF",
+        "revision": "8ab42cd25f086cd75361ac24edcfff1ebe38fe6a"
+      },
+      {
+        "id": "T0MANnn/llm-jp-4.2-8b-thinking-abliterated-GGUF",
+        "revision": "45bec3d4d11b6c8af626f86addb7d53056a7f12e"
+      },
+      {
+        "id": "elysey/Qwen4-35B-A3B-Abliterated-BF16",
+        "revision": "ec7afa2463a0b0d77984c54f5cb1b368b59141f6"
+      },
+      {
+        "id": "ggufvault/Huihui-Qwen3.5-9B-abliterated-GGUF",
+        "revision": "f7c46dcba0e3b83b5512df44321e5f77f23a4572"
+      },
+      {
+        "id": "ggufvault/Huihui-Qwen3.5-9B-abliterated-i1-GGUF",
+        "revision": "4feb00bb7b018a1ba6cdca1398bfdce7fa929a21"
+      },
+      {
+        "id": "Mazonakis/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-i1-GGUF",
+        "revision": "e6cf730f77145a2456c0d85d8500994d0f660514"
+      },
+      {
+        "id": "EEU/EEU-Qwen3.8-27B-Opus-Hybrid-Abliterated-GGUF",
+        "revision": "28f315c30c9e6ebb01c15928c7ccb7f859040bb2"
+      },
+      {
+        "id": "Ayanan1980/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "8b58e2a5329b98aff5aa554f0474f123c3f2dbf5"
+      },
+      {
+        "id": "youtonghy/Ling-3.0-tiny-abliterated",
+        "revision": "d6cce1fb24662bab70fb420137989e5b38f45da9"
+      },
+      {
+        "id": "youtonghy/Ling-3.0-tiny-abliterated-oQ4e",
+        "revision": "f93eb371851beb3133dc0bb25cb6fb889bf9d361"
+      },
+      {
+        "id": "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF",
+        "revision": "1f57453f3466caf86458f51da761ada87904b87c"
+      },
+      {
+        "id": "ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-i1-GGUF",
+        "revision": "5ddb084c8162ab4e110e7eb1c921134c7271f883"
+      },
+      {
+        "id": "T2SIMPLE/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "91593ccebbe671cf2a468a621cfc9aff06c7d8ef"
+      },
+      {
+        "id": "quickOne/cyber-coder-32b-abliterated-gguf",
+        "revision": "e6f14b8d289770e1d74bd9a81b1501d7da7e1805"
+      },
+      {
+        "id": "loom-draft/mradermacher-Huihui-Qwen3.5-35B-A3B-abliterated-loom",
+        "revision": "a7bfb7ba386e121f7348d57386053f96c0b6b382"
+      },
+      {
+        "id": "qxyxyxy/Qwen4-35B-A3B-abliterated-GGUF",
+        "revision": "45a1d6962621821ea8dc46b49e09b9aaaacf9c22"
+      },
+      {
+        "id": "Valdex/Huihui-Qwen3.6-35B-A3B-abliterated-Basalt",
+        "revision": "a4772c5e5c865ecb4cdd82bd70bccf4f4e237388"
+      },
+      {
+        "id": "keybleed/gemma-4-abliterated-tensor-g5",
+        "revision": "0c9ec3cde17f4e02b30b0d9bd2118ae23f62fa08"
+      },
+      {
+        "id": "Kujirachan/Hy4.1-flash-GSQ-RCO-CHiPS-Abliterated-GGUF",
+        "revision": "2f380aeaed060d8b4579fe52c98d5bcd1717b086"
+      },
+      {
+        "id": "issyisc/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf",
+        "revision": "a001db3a9639525a49cba1b06ed887c53048bf8f"
+      },
+      {
+        "id": "hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-KQ-GGUF",
+        "revision": "dcf0d8b8666bb33323b69cb67d0e988e1486e1d2"
+      },
+      {
+        "id": "hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated",
+        "revision": "8ce0bc2f41c20c1ea86bf12a3fd0cd394d22d746"
+      },
+      {
+        "id": "bulletshimeji/Hy4.1-flash-Abliterated-oQ3.5h-mtp",
+        "revision": "98e4d0b3ca2d7084282adbfbe68fdbb43f388c49"
+      },
+      {
+        "id": "kgseventhrees/Agent-Venus-125BA6B-Abliterated-UD-Q4_K_XL-Strata",
+        "revision": "a43c294b902e0a7dea558fb7f7044e2971bf4712"
+      },
+      {
+        "id": "onemunanoyo/Agent-Venus-125BA6B-Abliterated-GGUF",
+        "revision": "b3046bd8a609962bf7688ceec527b8e4aa47e46d"
+      },
+      {
+        "id": "Hoppychops69/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+        "revision": "b8787b9bd97ea404caedc1fac04af638f50955ad"
+      },
+      {
+        "id": "avinist/Muse-Glimmer-1.5-30B-abliterated-glimmer-turbo-lora",
+        "revision": "c2fb78e53059f37e311e44f2e092ba38f8ec83c9"
+      },
+      {
+        "id": "TechPrototyper/NemoChonk-Nano-95B-A7B-Preview-abliterated-d030-vllm",
+        "revision": "f13fa86eb787bcb9308ab5a9ec0e2e1593aac109"
+      },
+      {
+        "id": "vladpreuteasa/Qwen3-8B-abliterated-v3.2-i1-GGUF",
+        "revision": "812a5d1f785390a258d899bacbe882c43bdfe84d"
+      },
+      {
+        "id": "jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
+        "revision": "20b707214c6650ae6c5bb0d5e1f7cf3c3985fa17"
+      },
+      {
+        "id": "molt416/Agent-Venus-125BA6B-abliterated-GGUF",
+        "revision": "65b14d863ac5699c138c25699fdc4828827fb18f"
+      },
+      {
+        "id": "molt416/Agent-Venus-125BA6B-abliterated",
+        "revision": "b86917305cf911e894bd23ada806422a9f09d55f"
+      },
+      {
+        "id": "Yrkelia/Weird-Small-1.6-3.2-22B-Abliterated-v1-bf16",
+        "revision": "3a0a4efe589e949945c0f1a98dd0fee3e68a8773"
+      },
+      {
+        "id": "onemunanoyo/Agent-Venus-125BA6B-Abliterated",
+        "revision": "7bd378336c1eaeb9ab7200a85f187a087cbf722b"
+      },
+      {
+        "id": "millrace-ai/Dory-2.0-4B-Heretic-Abliterated",
+        "revision": "c46643e75b08d92cca36bd771a80cae908a9c1cf"
+      },
+      {
+        "id": "mlis88/Qwen4-35B-A3B-abliterated-Strata",
+        "revision": "82a0c72d2380288702f71d643db72292d5b82246"
+      },
+      {
+        "id": "Maxens404/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+        "revision": "ea0fe9fa78a710cf69f5ff2c485004cfd4b5661f"
+      },
+      {
+        "id": "Maxens404/Huihui-Qwen3.8-27B-abliterated-GGUF",
+        "revision": "1ceea4ee7348d06e9e32514963b6133f02d9763d"
+      },
+      {
+        "id": "Maxens404/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+        "revision": "52fd68680841a3b2fc7859b5aaa6550644b34180"
+      },
+      {
+        "id": "Maxens404/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "5a9af5c7d4f45dac8aa377b2690636f4d7273be5"
+      },
+      {
+        "id": "abliter8-ai/Inkling-2-Mini-abliterated-FITQ2-3.5bpw-BASALT",
+        "revision": "ea2052480297de43170fff68511edb1074f6dff0"
+      },
+      {
+        "id": "jjmm/Qwen3-Coder-30B-A3B-Instruct-abliterated",
+        "revision": "d5fcb5f9df9a0cefda357858fd741e53397186c4"
+      },
+      {
+        "id": "sassy-face/Qwen3.5-4B-Abliterated",
+        "revision": "54d8e5341cafb322c7f8779878912e7411bafb3f"
+      },
+      {
+        "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-6bit-mlx",
+        "revision": "7e06113e096bb4b8b6a64c751be8f27aebf096f4"
+      },
+      {
+        "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-8bit-mlx",
+        "revision": "eedf64299fccc3bd082e87b22935579a0211c48e"
+      },
+      {
+        "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-GGUF",
+        "revision": "268b54810f8336397f0b126a94a45dd9dd00bce2"
+      },
+      {
+        "id": "divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-abliterated-4bit-mlx",
+        "revision": "e42076b1a32b8015a6419cee55c8a74231c6ee02"
+      },
+      {
+        "id": "4ltena/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-noesis-halo-v2-GGUF",
+        "revision": "1cc1842ca5dc31fd87a34799a6bf6faaac28904a"
+      },
+      {
+        "id": "26witdaswitch/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "d78c2665772d43d20901c4e66f6a7e9f90bde15d"
+      },
+      {
+        "id": "jjmm/Qwen3-30B-A3B-Instruct-2507-abliterated",
+        "revision": "c43642fd04cc915b519640ee2249a0f8e27d81dc"
+      },
+      {
+        "id": "wetcircuit/Qwen4-35B-A3B-abliterated_LocalCode",
+        "revision": "b4c96cfa7611c7e49358268f92ee7f0bacd2d810"
+      },
+      {
+        "id": "tav5c/Nanbeige4.3-3B-Abliterated-Pi-Adapted-GGUF",
+        "revision": "fb19db15cb771eabde457afea2e7602cb67657f1"
+      },
+      {
+        "id": "Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF",
+        "revision": "94b26e99d88dabc000da8db72643c41ca295ce02"
+      },
+      {
+        "id": "Shawnwarren01/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf",
+        "revision": "6395d522f217e1dd8fbc04ad883e48706e2f30b0"
+      },
+      {
+        "id": "IcPick/Qwen4-35B-A3B-abliterated-Dflash2-1M-KV-Tuned-NVFP4-GGUF",
+        "revision": "a2fe19bf198822057874f48a590cb56d932b162f"
+      },
+      {
+        "id": "EEU/EEU-Dory2.0-4B-Abliterated",
+        "revision": "876f9218e3fbc5d1bd3b44cfb27a4e0b1dc3fe42"
+      },
+      {
+        "id": "pimolabs/A.X-4.0-Light-abliterated",
+        "revision": "144b6b17f2e1d8da1675bebe896b303f90c1bedf"
+      },
+      {
+        "id": "pimolabs/A.X-4.0-Light-abliterated-GGUF",
+        "revision": "bed838cbc6ec8aef1725ac19ec344b21ec20d306"
+      },
+      {
+        "id": "riteshdevbackup/qwen3.5-4b-abliterated",
+        "revision": "9698ca2a240ea4be4c142cb90ff1b22d96b9c4a9"
+      },
+      {
+        "id": "EEU/EEU-Dory2.0-4B-Abliterated-GGUF",
+        "revision": "ed34e2b6d63d398e6b872abdccd20c26ee39b520"
+      },
+      {
+        "id": "Mazonakis/Kimi-K3.1-Pro-abliterated-IQ2_XXS-Q2_K-z820",
+        "revision": "76a95ffd8ffd04c05bc7405d675adeac9a1a729a"
+      },
+      {
+        "id": "Mazonakis/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "323933a96101350f3d7e2e3c89f3e4f2ea73d610"
+      },
+      {
+        "id": "mtang1234/qwen3-vl-4b-instruct-abliterated-v1-gguf",
+        "revision": "fe0ae9a21042247f8b4d49aba89e5f20b2cc1e6b"
+      },
+      {
+        "id": "superiilab/Sii-Mistral-7B-Instruct-v0.3-Abliterated-Q4_K_M",
+        "revision": "a0bb68c4913c4d984485f5cf19071a8d1ceedbf2"
+      },
+      {
+        "id": "Benbarlow3/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+        "revision": "9fba8cccf4cc4fdd3a8d9aafd5c0307c47a62c24"
+      },
+      {
+        "id": "yangyang686/Qwen4-35B-A3B-abliterated-GSQ-RCO-IQ3_XXS-GGUF",
+        "revision": "3d3dcd397ad898a255114dff38e6a4e232c7afa5"
+      },
+      {
+        "id": "vikassridhar/Hy4.1-flash-Abliterated-EXL3-4.0bpw",
+        "revision": "b3b59bce0ad0937061dbe0fd80681429b8920e30"
+      },
+      {
+        "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated",
+        "revision": "84af6b4d070797f9f49efc6467c1a82a8e5d67bb"
+      },
+      {
+        "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated",
+        "revision": "3a58174fdf34e97632eda8e4064cfe268993f638"
+      },
+      {
+        "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf",
+        "revision": "9665d2a0daf08c3285030a83640ceed1bf5c1868"
+      },
+      {
+        "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated",
+        "revision": "d76f460506cdab591a87289afa521c6abd490f46"
+      },
+      {
+        "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf",
+        "revision": "686b21ebb639d12a62e9c41587fa8077b1489f82"
+      },
+      {
+        "id": "lijiayujijinhui/DeepSeek-V4.1-Flash-1214-abliterated",
+        "revision": "4215740c6904137a603af80ed7fc3f6e4b42bc79"
+      },
+      {
+        "id": "Prashantchandela/Qwen3.8-27B-abliterated-GGUF",
+        "revision": "fe844ded17da49086c4e2364fd55ec78ad5a9ab3"
+      },
+      {
+        "id": "Jesus096/Qwen3-0.6B-heretic-abliterated-uncensored",
+        "revision": "9ba15af3bdc5289a3a5ae689a5c012159dc234d6"
+      },
+      {
+        "id": "mrfakename/Ling-3.3-flash-abliterated",
+        "revision": "d214a59887061f8cc22b22935eba9c7d725affc9"
+      },
+      {
+        "id": "sksksm/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+        "revision": "26f9bb5a0aef0701d68ec2cd2d0a71716b924cc7"
+      },
+      {
+        "id": "6kuro/qwen3.6-35B-A3B-abliterated",
+        "revision": "27b31a9e9b352f8a54bba1d6d2b806352fb9e6fb"
+      },
+      {
+        "id": "6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated",
+        "revision": "86daa1af99ffe215cbb810518f05c10369641c82"
+      },
+      {
+        "id": "6kuro/qwen4-35B-A3B-abliterated",
+        "revision": "08dc149d7740925a9fc2c96534d563cbe594b4af"
+      },
+      {
+        "id": "bloodemon/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-i1-GGUF",
+        "revision": "94b69b71c4401694652044c40d3adfc5f5bbe7ee"
+      },
+      {
+        "id": "jjmm/Qwen3-VL-32B-Instruct-abliterated",
+        "revision": "aca283b2c08a61983e3c6e47a080fa0e63bdc4da"
+      },
+      {
+        "id": "antih/DeepSeek-V4-Flash-0731-Abliterated-oQ4",
+        "revision": "b306c09ca4d3a5216507b9bb29c9870b38b129b1"
+      },
+      {
+        "id": "A3Pz0/Swift-Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-MTP-basalt",
+        "revision": "e43d554bf9822bd2429d04844cf7289822dc1b30"
+      },
+      {
+        "id": "amoamoamo123/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+        "revision": "8ccd76c6b5a95da0efb1fc988730e6977d0c8a05"
+      },
+      {
+        "id": "abliter8-ai/Inkling-2-Mini-abliterated-FITQ2-3.5bpw-SNAP-GGUF",
+        "revision": "604e1d322696d056cc59957a402487ad6d5e3f50"
+      },
+      {
+        "id": "mrfakename/Ling-3.3-flash-abliterated-GGUF",
+        "revision": "32119a426f02702bdd11be077e90a3caa6f080e6"
+      },
+      {
+        "id": "pimolabs/Apertus-v1.1-4B-Instruct-abliterated-GGUF",
+        "revision": "c0248a59b8ff6eef3de9055c2c9732d248455d67"
+      },
+      {
+        "id": "abliter8-ai/Inkling-2-Mini-abliterated-FITQ2-3.5bpw",
+        "revision": "70402522f9e3703fad72c6908bf718bad528e8d8"
+      },
+      {
+        "id": "yetalabs/GLM-5.4-NVFP4-Abliterated",
+        "revision": "3f53ceb9565fd7a2c811e0c24c08da66682174a9"
+      },
+      {
+        "id": "shirshak55/Mistral-5-Nano-95B-A7B-Abliterated-GGUF",
+        "revision": "2ccfbd2cc91365eaa900d831db1748aab9f7f43c"
+      },
+      {
+        "id": "jjmm/Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated",
+        "revision": "dc47c42d273cebe1ee32a057a298e1a9eb8586ff"
+      },
+      {
+        "id": "kekj/psionic-qwen4-abliterated-gguf",
+        "revision": "da23dc46ad00952d3045dc9d21e0fc3657a32771"
+      },
+      {
+        "id": "zoloziak/Swift-Qwen4-35B-A3B-Abliterated-mlx-m2pro32",
+        "revision": "cfe5da57b054aa14924b71687b77270b54b41e1a"
+      },
+      {
+        "id": "artemkrchkv0/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+        "revision": "4a93c3887631a73b23db3f0ca10ed414d1f12fd7"
+      },
+      {
+        "id": "pimolabs/Apertus-v1.1-4B-Instruct-abliterated",
+        "revision": "4eb9c63dda797f9353908368b3e0d4c7811c41d9"
+      },
+      {
+        "id": "Exquisite9918/Swift-Qwen4-35B-A3B-Abliterated-BCQ",
+        "revision": "5fb714e2176bb7d09a039f5dadd9a511de45ed46"
+      },
+      {
+        "id": "master-is-six/Gemma-4-12B-RP-Uncensored-Abliterated-GGUF",
+        "revision": "ce7f521a78b0dc29bd358c525bc62c288111ee97"
+      },
+      {
+        "id": "aimlapi/Ling-3.3-flash-Uncensored-Abliterated-GGUF",
+        "revision": "f2a31db443a3b7776e65a55223991bf33bca69f8"
+      },
+      {
+        "id": "SC117/Muse-Glimmer-1.5-30B-abliterated-UD-GGUF",
+        "revision": "f430eb26bc6600dcba41d976ae8fb922c9b664db"
+      },
+      {
+        "id": "Muken-AI/Muse-Glimmer-1.5-30B-abliterated",
+        "revision": "6ca31c176be723b7dd8150861469961ed478eed5"
+      },
+      {
+        "id": "trumpupus/Huihui-Qwen3.5-2B-abliterated-Q8_0-GGUF",
+        "revision": "f86ade4a27b3180a836dc90fba7f28560b1e9fe3"
+      },
+      {
+        "id": "lingwy/Huihui-Qwen3.5-4B-abliterated-GGUF",
+        "revision": "28bd3725e0a9a24f28f0e3a5f7e3d51f00594c57"
+      },
+      {
+        "id": "mradermacher/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel-i1-GGUF",
+        "revision": "5f6c09c9e97734990b4ac23ec3e9ea88e13da7bb"
+      },
+      {
+        "id": "shahid202/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+        "revision": "e5ef9f75027cd23faba9f3b100c1f6165d0f1e32"
+      },
+      {
+        "id": "RuoliuYang/muse-glimmer-15-30b-abliterated-onyx",
+        "revision": "b6c78ae29a74cdc90103b4f7d40eb7f3b66a1a7b"
+      },
+      {
+        "id": "mradermacher/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel-GGUF",
+        "revision": "2ece2f30d856d01421c36b8fd14b43e8602a903a"
+      },
+      {
+        "id": "RuoliuYang/muse-glimmer-30b-abliterated-onyx",
+        "revision": "9fb4e61a96d9e4c9c3adbc1fb8f67215400cdb7d"
+      },
+      {
+        "id": "mjuiiiii/Huihui-Qwen3.5-9B-abliterated-GGUF",
+        "revision": "da556dcd735aff9c7d5475d51ae35bb2c5e71d8d"
+      },
+      {
+        "id": "mradermacher/Qwen3.5-9B-RANA-abliterated-i1-GGUF",
+        "revision": "978af1a57268d9a718aa57493295b893542fbe15"
+      },
+      {
+        "id": "mradermacher/Qwen3.5-9B-RANA-abliterated-GGUF",
+        "revision": "5dc171833a10e034cc2475fd5b145cbf030c1edc"
+      },
+      {
+        "id": "mradermacher/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-i1-GGUF",
+        "revision": "2ea5453528250c84e050c8e5e1a881fb2da8db20"
+      },
+      {
+        "id": "mradermacher/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-GGUF",
+        "revision": "33fd82a225c262d24ec72654c85b63c4e2488319"
+      },
+      {
+        "id": "youtonghy/Ling-3.0-tiny-abliterated-GGUF",
+        "revision": "8390745f0b47d123baebb93a7f134d6d52e6d936"
+      },
+      {
+        "id": "pnpdd/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-Q4_K_M-GGUF",
+        "revision": "8b7309615e2009770ad2c8ab22bb89b26858062b"
+      },
+      {
+        "id": "elysey/Muse-Glimmer-1.5-Abliterated-BF16",
+        "revision": "2475a1d665c51067fd1586a9ce938dbde3299715"
+      },
+      {
+        "id": "mradermacher/Jumping-Omni-Gemma-4-12B-Uncensored-Abliterated-i1-GGUF",
+        "revision": "a7b6421eb6c316bc1b987e8a6e6558cf7120a0ad"
+      },
+      {
+        "id": "prithivMLmods/Qwen3.5-9B-RANA-abliterated-GGUF",
+        "revision": "8240abb7cf6b51c9eae3c68252903f605a0c5099"
+      },
+      {
+        "id": "s13i/Qwen3-4B-Instruct-2507-abliterated",
+        "revision": "fb73d042560ed20407c49849d388b367f67a9ca5"
+      },
+      {
+        "id": "mradermacher/Jumping-Omni-Gemma-4-12B-Uncensored-Abliterated-GGUF",
+        "revision": "b7b09ca394b51dbf8349439f87821cd2cf393ec1"
+      },
+      {
+        "id": "mradermacher/Qwen3.8-9B-Distill-abliterated-i1-GGUF",
+        "revision": "2f4238e1b5f450ab264dd158a46fc3d3c30145e0"
+      },
+      {
+        "id": "MorinoNushi/NemoChonk-Flash-422B-A24B-Preview-abliterated-LoRA-IQ3_XXS",
+        "revision": "8ec98d3a3c55bdde307c4370254437d6845ab0c0"
+      },
+      {
+        "id": "mradermacher/LFM3-1.7B-Senbonzakura-Abliterated-i1-GGUF",
+        "revision": "8488358ef49a72fc9facb69dad90e66ffba19a96"
+      },
+      {
+        "id": "mradermacher/LFM3-1.7B-Senbonzakura-Abliterated-GGUF",
+        "revision": "9b7a1e5e03f5615b8a8c50ca0990743193a27ff6"
+      },
+      {
+        "id": "mradermacher/Qwen3.8-9B-Distill-abliterated-GGUF",
+        "revision": "6ab8d06463e33453ebd8df767690bdc22a63efdd"
+      },
+      {
+        "id": "Inleved/Huihui-gemma-4-12B-it-abliterated",
+        "revision": "d5501e2c6e05f6215ada56967accac8a580bfb95"
+      },
+      {
+        "id": "mradermacher/Qwen3.5-4B-RANA-abliterated-i1-GGUF",
+        "revision": "9f235ee2d28e3a59a32eebc2269fd564047905b1"
+      },
+      {
+        "id": "mradermacher/Qwen3.5-4B-RANA-abliterated-GGUF",
+        "revision": "8c2a01e9b13928d35ae6edc9536ef4f1512403cf"
+      },
+      {
+        "id": "tc0000212/edama-petit-0.1-31b-a3b-novel-ja-abliterated-Q4_0-gguf",
+        "revision": "8a004b31b44bcb55810e8508bbbc7fde24d695e5"
+      },
+      {
+        "id": "Auruuu/Huihui-Qwen3.8-27B-abliterated-GGUF",
+        "revision": "d557ace64c9f6d6b8ab0f981733257d40d2d2b15"
+      },
+      {
+        "id": "mradermacher/Qwen3-1.7B-Senbonzakura-Abliterated-i1-GGUF",
+        "revision": "21c08d57aa4aa08c792b8bca4bae08e6256e4347"
+      },
+      {
+        "id": "senbonzakura-ai/LFM3-1.7B-Senbonzakura-Abliterated-GGUF",
+        "revision": "46d55a93e72c7384cb7f00088bd21c3e3d304685"
+      },
+      {
+        "id": "senbonzakura-ai/Qwen3-1.7B-Senbonzakura-Abliterated-GGUF",
+        "revision": "91d3d3fd6e2d181419e36783f77aaba1e73fb73b"
+      },
+      {
+        "id": "senbonzakura-ai/medgemma-2-E4B-it-Senbonzakura-Abliterated",
+        "revision": "6a75a67ede8af933180560395969c9e3a551057c"
+      },
+      {
+        "id": "mradermacher/Qwen3-1.7B-Senbonzakura-Abliterated-GGUF",
+        "revision": "fb961256a82099aaa384523040d6f71fc725ef5b"
+      },
+      {
+        "id": "DoctorDoom8675309/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "71b3223df0f616acc753766a8f441e3609158ccd"
+      },
+      {
+        "id": "HollowRose/Huihui-Qwen4-35B-A3B-abliterated-UD-Q3_K_XL-Basalt",
+        "revision": "83a7c37cac5ed2ed8158ae99ecfdf1a4402d8e51"
+      },
+      {
+        "id": "HollowRose/Huihui-Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-Basalt",
+        "revision": "f9bd4a6360626012f3146ecf081af035c6d33fb8"
+      },
+      {
+        "id": "Muken-AI/GLM-5.3-Flash-abliterated",
+        "revision": "05f6597e57e4f4ccdaad854908ef56a4732769ce"
+      },
+      {
+        "id": "artificialpossum/Qwen4-35B-A3B-abliterated-SC117-LC",
+        "revision": "852dc04f8a19fcd3b6bc04a2169737c0c040c524"
+      },
+      {
+        "id": "senbonzakura-ai/LFM3-1.7B-Senbonzakura-Abliterated",
+        "revision": "591d5aa65facd12f0ac11c808c5d311d981982aa"
+      },
+      {
+        "id": "senbonzakura-ai/Qwen3-1.7B-Senbonzakura-Abliterated",
+        "revision": "c8d7b4b68650adad5af60bb5c9d5e91967d8f92c"
+      },
+      {
+        "id": "trishool-ai/GLM-5.4-Abliterated-NVFP4",
+        "revision": "6f71c50904aab8e0b424f5f06064a5bc48f733de"
+      },
+      {
+        "id": "yihuishou/Qwen4-35B-A3B-Abliterated-STQ-4.0bpw-24GB-Basalt",
+        "revision": "971ca4b30f5e572d91fdb31b811406125fa09463"
+      },
+      {
+        "id": "midco/Huihui-Qwen3.8-Flash-Next-abliterated-oQ5h-ngram-mtp",
+        "revision": "2687fcf4ac4ae39c722e6d1e011975402247ba82"
+      },
+      {
+        "id": "hotdogs/Qwen4-35B-A3B-Multilingual-Fix-Abliterated-LowDrift-s1.5-Basalt",
+        "revision": "0c807d56cf6804f97099155f9102ed8d035a6711"
+      },
+      {
+        "id": "Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF",
+        "revision": "97c67bc4cb7f62b78edf882ed48ad6eabdae07c7"
+      },
+      {
+        "id": "cheurteen/Ternary-Bonsai-2-27B-Abliterated-PTQ1_0-MTP-headQ4_0-Experimental-GGUF",
+        "revision": "26eec11da954104c12a960817afbd9aa1487a268"
+      },
+      {
+        "id": "aimlapi/Hy4.1-flash-Uncensored-Abliterated-GGUF",
+        "revision": "fc6373472a0f4e060021bf908ab13faa82d3c063"
+      },
+      {
+        "id": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-Abliterated-GGUF",
+        "revision": "f6d28f636d99bdaee525b3d2db8a912429a8679d"
+      },
+      {
+        "id": "IxMxAMAR/Huihui-Qwen3-4B-abliterated-v2-fp8_scaled",
+        "revision": "2f525906692b3c3da17a3fa091b1421b2ace54c0"
+      },
+      {
+        "id": "draganjankovic1975/Huihui-Qwen3.8-27B-abliterated-W4A16",
+        "revision": "607d748f78cee788b088a8cb0d53dd01bfe28191"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX",
+        "revision": "c3436c65ab4e8ab80a69766ea4b9d7f000af3122"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+        "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ",
+        "revision": "9f7e476b08901c5776ae7ddfa9ab23c3809aeabe"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated-FP8",
+        "revision": "788f9ebb4367bcdeab26cccb4ad3626bd292c8c2"
+      },
+      {
+        "id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+        "revision": "32331f4c3887e443e76fe96578f977bab77066fc"
+      },
+      {
+        "id": "loom-draft/BennyDaBall-Qwen3-4b-Z-Image-Turbo-AbliteratedV1-loom",
+        "revision": "1bc3b75c2c16dfc72b052159953b7d42c5dd665e"
+      },
+      {
+        "id": "Daddygee420/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "91e226f8bc6b7647d5ddc7b28233d8815bbf1d78"
+      },
+      {
+        "id": "master-is-six/Jumping-Omni-Gemma-4-12B-Uncensored-Abliterated",
+        "revision": "48636d34210a5b1267c4e03ce56fc809299a82e8"
+      },
+      {
+        "id": "feng-ai-1022/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel",
+        "revision": "5d5be2c984c55acb318cb8ec7bd188bb5a0004c9"
+      },
+      {
+        "id": "mradermacher/qwen-1.5b-abliterated-GGUF",
+        "revision": "294f18ef8b1fae9a7ab3dc39b65d3b685e12bd6f"
+      },
+      {
+        "id": "mradermacher/qwen-1.5b-abliterated-i1-GGUF",
+        "revision": "df6797483b9d36c4a5bf782c29572e824d9574ec"
+      },
+      {
+        "id": "prithivMLmods/Qwen4-35B-A3B-opencode-adapted-abliterated-GGUF",
+        "revision": "81d7e8f7daae397c512fb97df4e1f96326ba7822"
+      },
+      {
+        "id": "prithivMLmods/Qwen4-35B-A3B-pi-adapted-abliterated-GGUF",
+        "revision": "0dbbdfdc793cd6322dad9435279ba525c40065bb"
+      },
+      {
+        "id": "huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
+        "revision": "d3685fa8d3c0b98cef23ab6851b7c796dce00d6b"
+      },
+      {
+        "id": "javadtaghia/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+        "revision": "b0e0a159080fdf443ae410d2179e64e1d5ed7533"
+      },
+      {
+        "id": "orztrickster/Qwen3.8-9B-Distill-abliterated-stance-GGUF",
+        "revision": "60e2effaae97dcbafc17f42e96e270218bac224f"
+      },
+      {
+        "id": "orztrickster/Qwen3.8-9B-Distill-abliterated",
+        "revision": "f2f1030c4dd30eca6d54e477b9b0975d1f680f7f"
+      },
+      {
+        "id": "firemicle/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+        "revision": "76be2675693b814f83f0f2fd69cede6033fd8b37"
+      },
+      {
+        "id": "takmal/DeepSeek-V4.1-Flash-1214-abliterated-experts-EXL3-2bit",
+        "revision": "d2d9254f453e12f0a6ee3dd1b00856ccbf32657c"
+      },
+      {
+        "id": "takmal/GLM-5.4-abliterated-experts-EXL3-2bit",
+        "revision": "73f58e9cdc80c0747fbdf4734fe5ace05ba8ea76"
+      },
+      {
+        "id": "Muken-AI/DeepSeek-V4.1-Flash-1214-abliterated",
+        "revision": "4b7ee2088092a70e72d606e49b58973cb3ba37be"
+      },
+      {
+        "id": "Muken-AI/GLM-5.3-NVFP4-abliterated",
+        "revision": "037ce7e6ac609c9bc8d173c583bb72213592b32d"
+      },
+      {
+        "id": "Muken-AI/DeepSeek-V4-Flash-abliterated",
+        "revision": "20b6e55f5cf09e0daa9ee051d1d23e2d861bf449"
+      },
+      {
+        "id": "TheWirelessPhoenix/Qwen3.5-4B-abliterated-mxfp4",
+        "revision": "ee40b21f11a715e6450eab3ca8ae4f31e8aa44e8"
+      },
+      {
+        "id": "gk7374/Muse-Glimmer-1.5-30B-abliterated-v3-MLX-4bit",
+        "revision": "c5b85210581ab2944ccc532cd1c533b0d1839e9a"
+      },
+      {
+        "id": "shreyanth/qwen3-8b-abliterated",
+        "revision": "b23e31ad8c63cc2c387a8f086b8876992ca1baa9"
+      },
+      {
+        "id": "hagoiteknologimaju/Muse-Glimmer-1.5-30B-Abliterated-Cyber-FullFT-Corr",
+        "revision": "5f3e9263feba6833a6eb339862e7ec83c07820a2"
+      },
+      {
+        "id": "zrypton/Muse-Glimmer-30B-abliterated-GGUF",
+        "revision": "99ecdb0d7eb56a9ff0864c1a5306544186d1c294"
+      },
+      {
+        "id": "jshse78w8s7dehhe/Qwen3-4B-abliterated-GGUF",
+        "revision": "0af506f7f920d7e30447585c724d88c97affa242"
+      },
+      {
+        "id": "rajaykumar12959/qwen3.5-35b-a3b-abliterated-v2-gguf",
+        "revision": "c1588c7eb59ed9094a616b2f1ed71adb0d122538"
+      },
+      {
+        "id": "rajaykumar12959/qwen2.5-7b-abliterated-gguf",
+        "revision": "f31f96240f51eae27f5ca6006e7d47bd69e81ef7"
+      },
+      {
+        "id": "rajaykumar12959/qwen3.8-27b-abliterated-gguf",
+        "revision": "fff624ce3d7e73aa4de55251e298b404a3822e11"
+      },
+      {
+        "id": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+        "revision": "7b26e8940a3041b479f1d328ab4450b42e79fd92"
+      }
+    ]
+  },
+  "recent:heretic": {
+    "source": "https://huggingface.co/api/models?search=heretic&limit=500&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-28T14:37:37.371013Z",
+    "complete": false,
+    "matches": 500,
+    "head": [
+      "ae2acabae8e7d33a09d741caaafff3a96df371de",
+      "e8b27fc68bac4ca50d759aed66a911e822c2c387",
+      "04b72455eccd9bbd84521d432e0589b2ea067ac3",
+      "cbb73e14d1348132400f8671dba351c0f9c301c8",
+      "2d5845e7b19f4b148045fdba13cbbe57faa06804",
+      "f4b8bd4da95788970e30270e010ac5004f1df278",
+      "e9c2ad04972ae01540c824a3627287ce27488649",
+      "80f37bb8d26bf62dd309923ae775d4af9eb6e061",
+      "6de2ed7056c04600699762cba8ee54b313a8e27e",
+      "228c32b80ffb39c1741720168978d37aa3aa5d5d",
+      "d9b8d7c266d3efeed3d2da3a800dbb9b4abcd14c",
+      "a96745d16db81fdc76a4256ddfe61847498390f8",
+      "8bb91e769e046f971d6f03740b62c8370927aa16",
+      "27f01ba2b6b4ae9c841cad2819a88b3899271c03",
+      "326986c9591abe2d53b1492a04fb48b811558282",
+      "0526d361a8a219c19b4f1c32b8bec24df4b7ceae",
+      "02dd7491d3a8d5e8fb50e0e7bcb202138e61ee9a",
+      "3c218d647a5f2dfc8e2d86c7a83f41c2f8b3fd18",
+      "db1157ca4387e34b4128ddd7b27ac3f177d6117d",
+      "3c5bdbb18cc441c21b425b07fe0e1d381a165f55",
+      "4a4bc4599fec163a8200f2b503ac8a5a05fcb856",
+      "c5d732555bcd33d35751a45b5d2c144d501f68e2",
+      "6b73ad263d2db984b4f5571dc7b5986c52e5132c",
+      "d3a964365cb87c384036edad0074248cfd82dec3",
+      "ef3c5cf5dc48897d15ad52965f85c1f3467a825a",
+      "dfa76ace3e53e775d38ed26cd515675fd74821dc",
+      "dd0545a7c467db8519f48e296a4174566301c671",
+      "d43234d460ca5eb911c11c202b208b30e548042d",
+      "3595744041f4dcf6bca050dfce35aefea4d3b865",
+      "39c070af207c34933d6ef6461c36b72cbc825138",
+      "1ba7ff5897c9264ec3880e7f2a80a8f275b21b6a",
+      "9920c41ab18cd6d0ec54eef358d5292f2f040ed3",
+      "fe8f995623bf047f0061645943ec008810783f88",
+      "7970f54889bf2ed82ebca396a18b9c822c405bfa",
+      "2b24a99b5d0f53ef717c66f4d803cd0f7c970061",
+      "c3a02b8013482cad241f1091ee59ce379c23b402",
+      "4eed33c81197f744ac3ccd9a1f3bc8d76c632c4f",
+      "0ce22c9134eb5698944948a65faddedc2eb71017",
+      "ba798f73ffa50b9fb7897ff10dd77a9fe1cfaf33",
+      "30c928a7cdcc03771ac0eb519a4a0b39b98e32f4",
+      "7344891b8eb4f6c4697af93fd9f28e6e10fbc385",
+      "56868059e5278c7f1f5c2398d05beb5f6ce712a2",
+      "132feac68a1776da976de3f3daef4ecf19d600ab",
+      "85f9dfd25140af787ae50fcb499ffe7aeca87314",
+      "dcf0d8b8666bb33323b69cb67d0e988e1486e1d2",
+      "8ce0bc2f41c20c1ea86bf12a3fd0cd394d22d746",
+      "337886c36facf7b9f1dae7c5ee047b4c25d2d352",
+      "77b7fc74612b8d60f136d056b2730a1191c350df",
+      "1d831185b0a31d65d894caae2c5e1cb303557dfc",
+      "d92ef11ff09f9983a807ff96220a1efbe5681351",
+      "e7f8fb02fc3f13792e6e6881f99b1632c98c38b4",
+      "29c8e286682aa7894df4f48429b1b4575f6ab1e8",
+      "f8b2a94e42aabc018aa68fa9591530c019c5aa77",
+      "ac0efa532e41cd74d8fbc559761b13975b19d9e6",
+      "02466a5c9a53af5b8bf09fcb7fb27c995707587a",
+      "377f4e8a53c96f4a2ee5a50eb874c10fb37ddca0",
+      "322f0f8a8ea039633bf52b0e4d10506e900ec354",
+      "8f117f9403157b49e940f5c9826f5bb311492d2e",
+      "a1395cbcee665cac0942085ad491be94d1f4b453",
+      "232f5b7bac787e379aa367498e52746b24e8c280",
+      "f5fee163b676cc667e83c0f66954de1cd9d5b173",
+      "51b2cf74935cedbe0f9b6917aba41dbe30c228d6",
+      "b5b8899b29808d1b474b026e274dba1f2705fa15",
+      "d3796a4b8dde3f53c6859f4d675fa1a7d99fd0d5",
+      "c46643e75b08d92cca36bd771a80cae908a9c1cf",
+      "cd5088d6b22c871c6f8f3e25ab9ac061ee04c505",
+      "52fd68680841a3b2fc7859b5aaa6550644b34180",
+      "6a7f9f3df655d5077e6c75c3d6d8f013718311dc",
+      "d7a1f4f65af73b111f610de21a974cb4443b3fbb",
+      "620a6369a81429b174dfc5ae3cbd4ad239001132",
+      "03209aaa6c84fed0baea08effdd63d1450ed9ef8",
+      "68419517dd19d4e971691cf036b1723c7de3c801",
+      "af871f63d37933c42e70422745c0d9527be3f352",
+      "c0ca747603d0ce5bd801d33abb5b12465e62927d",
+      "518f6074fa884579417e9e01204466c53b613070",
+      "4b70f0941192c029ec41bf9d6a992b5c929fbe0d",
+      "345f8dafae2f416eb3b18acf6aaf0cd5b4a970b7",
+      "35c474ffd4796b87e7085b565ce6979d30c10c78",
+      "26ed0e24fdf2c6ea61151b1ca3d4fc5039bdfb73",
+      "baefd09dc30c01cf5bcea3c6f4662c5b520d7e7a",
+      "abb8a44e0741afa945377244886d7c02532fc49c",
+      "3d9830a7b16deff30fec1fd18b288e75bfbaf5fd",
+      "a8ad9f97c89a3fc4be8a80fcc1fb6f216f64cde2",
+      "467617ff8fb9f8a5b61ce0d6ce1eea8f4b06d578",
+      "73d722d90f03076c44817ebe20f7c6ffebaa048a",
+      "c8e26942b239f024343c0740f31138a09c8ec880",
+      "e118153749d3d66c7bc863e2c029d5500d84bc4f",
+      "2f7b99b7f550498cea0beec52404b616347f01a9",
+      "1606f21daa8b91f1f27e2a112569bfa151845ed4",
+      "580f61b2a76b6c5e48299aff5b3b4fe0f7bc6250",
+      "48f3bf5f412aa5d9ab88a0feb4c9271ae38db39c",
+      "da3b93dcb00cbedb7b3cfc9968730bfbaf60cc95",
+      "a7521f72bf2c38b9304ac81533f6710bde78dbc5",
+      "cabc93fb8388eb87dcdebd348dfef9669a4bec00",
+      "2600d9a7f504139dfb350f6745e17934290fa994",
+      "091a4e066647ac4c551af2b35f832d60ac933cd8",
+      "60dea7a5978965c86f3e0e41a923fce551db3acf",
+      "5a62fd03eee37066048dc3b3b5008f39d29655bf",
+      "c69600d2acb076ad4717b4de8ba311d5c61441f0",
+      "9b72717bc44bae67321fb3b5bab00ecafed4d5a4",
+      "1544f0952f214bd35b67d6940e4a67a6de3e0fed",
+      "c7e39044beb2f7e9c4d363c40d61d07fce9b1654",
+      "68d8c87ad32731401db39d0ab5042496ae5bc254",
+      "c6010f7f463a7922c2e0db00b4f582606a95786a",
+      "e19a9d1c9a9430d38b27099add66a79b3d04266b",
+      "06a0122340fd5778fab11c76210b957b8483ea3a",
+      "be77a2a40db6dc30c225011a8446735fa8ca19ff",
+      "9e93762f5997afe0d6cee2e9984f7cf3fe5365a1",
+      "0e8c41b6ba585c9666aa1d937c67ad02eecef127",
+      "488ce6a9cfe1f4d5a20be35c995a552e64a84f24",
+      "9ba15af3bdc5289a3a5ae689a5c012159dc234d6",
+      "a5f7f076eafdc4e7697a231dfee22d6e4079da0b",
+      "231af9df7944eb8972f59c66526bf78d9e3ce3a0",
+      "edb285817447c97d31809dbe8cfe53bc18037263",
+      "2ddc0f8bc098925305f8a9e7bc6c1a495d9c15f8",
+      "5ffb1609bc09555b0e23c785cf2071503df43801",
+      "a4ef17537d70e50a1bb5c46e9bb0e02832af8b3d",
+      "f5d3eb87f740ebb382c24b8dd4b3e303a8d10d41",
+      "faace260cf0b2c158587cedd98c33268466ae252",
+      "2827d2fd6f285ba3514f695cac2ad684fbf38701",
+      "095bb7cf99634d1e3c67fe6d1832dc2935ceee32",
+      "770535a744c81b86aac3fec2867a1fc37f590e88",
+      "5d9403ceb4c77f0489969fefa6624e7344cf2e7c",
+      "1563e750a734cbae061b0d79b05698390c5c750d",
+      "54777d74e4e8526cd46d7661b224749dae12b91a",
+      "6e157512eabd07998e56eb4fd71d7d9635f4e2b5",
+      "4cf18d13d103fcaf6149d635d48a2cf41278db0d",
+      "e2d8875d8f1a92de301cd3593ed75265a6715e8a",
+      "856b19b04ca18a51bc417c0d553dd5d0d9f7e668",
+      "f3c418fcddbaf87124e5907b201a6e2b8b89c054",
+      "9c7c6f4cf98cd67835485a55771ae723463db6e4",
+      "cb5106e6778e2d17de09c12d05e8a922583b36f3",
+      "4f095402b2a35d90db441a7d379bc82828126643",
+      "88a54b7243f13e2f583b73258c233788f6e58758",
+      "c94d5729672dc852fe89d74511d568dc7e1b94fd",
+      "ad3d9024c2348af4ae09dd361d9501b4878d2f5d",
+      "1f1e2d8b25139c3d168d1977e9902b843ca6ad80",
+      "b06cbd722c0e912e2a41e77c2e8ab7b2187492b3",
+      "1081089140cee444740accd611d28ae3ef8d15b6",
+      "f248d0195699c1ae20c75bf74a9d865e94237e97",
+      "2ea5453528250c84e050c8e5e1a881fb2da8db20",
+      "33fd82a225c262d24ec72654c85b63c4e2488319",
+      "6791ef99e62f6096577c5158c9804ee8ee124abb",
+      "b70d7e89e55d76bbcd7ef689008dd78b15ad6328",
+      "9833c55d56166fe2bf2f68de7b93b17211b2c64c",
+      "df562084c4f189decf554714051c70f296f4ddb7",
+      "07ff177ab3441ea1cd73b2cb04557793b0cd1c15",
+      "a97db67b416ee69316c1b29e7b1e565ce94dc0e0",
+      "d94d9f5d3918cf57ac30e4c6d46b3b05ff7e2c62",
+      "9071704f9eed39fe358c450540ed5aac6e93e84e",
+      "2a10243f0c0979edeca6f982e6d226282bfafc8a",
+      "620b86db415356fd892fc07abdd5d2edbbe6f6fd",
+      "8fc7d880ee3834cdfecdefed2a9da32204b76cf6",
+      "4e5b7985e96978b7d21bd7198909cfce7dad81f8",
+      "95d119608a8dad95777ba0e92b0e075b1559872d",
+      "8d673f2b40235e774e6ca7c76810e073c4bcc16c",
+      "7a76cb63845bf6b93fea1a45476dec3cf44d18c1",
+      "f72d4b4560dc3bc6da69717ee7c01d613d0c7b93",
+      "bb9fa560f0fbcea53e64d50b89d8d7a99da15179",
+      "ea759993c2665d544c1e60e2fae31e65b6f2ac53",
+      "9259a9ac304dab791aa09bf467b35ab1a8ffd574",
+      "c15215dd2c4b25a6ed428b6f5e3e1a6c3d2ba2c1",
+      "8cce73d082ab8da78063362b91efa3aed7f74200",
+      "62a5921e5e6f787df6d1b80da00f75a9e53c2ef0",
+      "644dd765cef622738251a22b708f33b85f781dd2",
+      "d84dec9bbe224e0b6d331c168ae924b396a8d57e",
+      "06612501499241c73f35d3de5ab8e813b5ad67b3",
+      "72fa1bacf6c72fc57cd8781bc10aff1c8eb874fb",
+      "2fbc60b79ccc180cf9e50aa78e6964d94d3dea18",
+      "759d2cb09ccfb73ac8d1fb232dd0c72eca0e6bae",
+      "3c03e1cfbdfd8f8740af09d74156984faf1b573f",
+      "8c5d8964e7d6e83eb271efcabbc11a346d5cf562",
+      "1cc1566495bd7b27ba5e0dbfdaaf8181c465f953",
+      "5d4be788a5fecad08b8fdb7d0ea19d6c51a270e2",
+      "388db722f66ea527c5c88d296da58ed2a96c6afe",
+      "76ccb9175079281b76b7fdd5224818c9f50823b3",
+      "a1a32308f278e72a0bbc47619a12cf775b37e2e7",
+      "cc28c1851d8b9e28f606af13fcb6f069931a8760",
+      "b252cf2c4691e1d68871bad74696372eb5ec543d",
+      "06f2f781c9ed825736a600259635ec74a815ca24",
+      "1d9cd0144c61035dbe718f7d3c42b3d83e014991",
+      "4985f5768f09708343d8925d4cdb041c51fc1ee4",
+      "d68998814b63a8c324a3e40565f3fb24d55b6ef3",
+      "17de27512688ceb4a9a9a206f43f88739b132088",
+      "4cb6a3fd17cc2d0118739bd75987ed6ef022f08a",
+      "9d20b480f4ba42f59b400219797a731c7b95afa7",
+      "ca35ff90bf123759a879115fac1c8eb7581460ee",
+      "767a0bdc65f6d93611534a750e928690baa09f9b",
+      "72280e34ddcf1d5f532c92f518327046abca05ba",
+      "044d255d564d071ca44edd73e058a4180b81b5e8",
+      "be20c99ff0b33775b8dff8569f4f875ae7208f37",
+      "07914d5083fb3e54b2494e2c0de79691da97c30b",
+      "8a671705fbd2dd38aa40ecedf68057fb027e23ca",
+      "67caa0a5599868a079197fe4f2f3e248d316b16c",
+      "4579aef5b7221e31f2396b33c06b4a3486f92d3c",
+      "fcb61fae04e1ca09b4cd76bcd475e836d09b48cf",
+      "f8c971094c8aa88898e6ce681c55d77437e7ed6d",
+      "3363c840ce3f73887662b05f5ef736009a0541a4",
+      "452814a543ed9a896b5078dc34e434afb1090195",
+      "854e9f9e2b717651179aa16d61c76f75cf9efbfe",
+      "e6dc88a8b1f6e95bfd96e76894b4d8bdbb05d7fc",
+      "df6c3be8edb8ccd3fb2a2e26671e8843da68f284",
+      "765c4887a6579f2fb55abe891d0c409ada99497d",
+      "f37c1aa1dfb341a768d4b4800461a451f8ee7a3b",
+      "3d9678f9dd5696453889a00b85fb035c57134aba",
+      "a5b231ebaaa25e7d8a47af4a123ec2ffe64d42d2",
+      "0e9b7be7e2c0ee83f62ff844b95f65ed03481325",
+      "5e8b8f641494d401b10f4f2d56b3ffb67db12417",
+      "3bb15e0490c3115802d07502c19c791b80a2a73b",
+      "5e29eb36faf34bb197a837daf2dfd02b740db8b7",
+      "0d132c0df0ee2e1201d6963768ae6663e7f8c259",
+      "2f6aa1555c345af5e445a10d8fa1aa2a7dc4b06c",
+      "c1cb3dcfce006537c2b9dbfb1d437903453b8a64",
+      "c99ffde5bd21986c54374b95535fe7b477cf014d",
+      "6582fd05c65bd44ec9554bcce16f261904e77c95",
+      "157c77bbfa58f81134c4d026f8c08c8e627f9b5e",
+      "76de3aede883716bacc320c6fd32321cc976553d",
+      "f6725d789c464c708eb16941c238e922145f9acb",
+      "f2b6203add30690b62c851769b7baf19e690ff7a",
+      "2d16147780be07183dce92b1e92d8ec477edaad3",
+      "953434b3e12dc4912e9dd18bff17371fec660577",
+      "f480e195c7d153cb6bd4d921520febcbaca6ebb6",
+      "3d4e66e2ddfee36101486f8241f28445e87704f5",
+      "e616b7b524f62b7ed57ceb011625779b36acc415",
+      "e74cb2b376f82c2c1ee22b510617f32e1d7760ac",
+      "39f53f309376cc5ad25cbd508f5331a38074536b",
+      "5f4921ba3719cc08de4a2766183bc04aa9ecf3aa",
+      "5a30393b0aeb16fdc073d4f5826443691b6cbcde",
+      "0287b810ebc6b49201d92de9cb4d98d193111471",
+      "8dc7a69b42bd3d8e1c2656831aa57c3c5fa482fb",
+      "cf74f7160d763126ea56f0075edc749143451d75",
+      "d117cca2b0b95b7d63da7812f34ba41f85145b6b",
+      "9e19a13a584eb5be12ca450de0a0f5b897a8a8b8",
+      "c5ef9d5ae30f281be6d21f8e6badca6c1aef7f2c",
+      "472afceb8ff9458c95492c639f9d38e949783f06",
+      "64e70eb4c4fde0954d9ec781807f9c5b7f79d9e3",
+      "ecddda75c871df5475b351a48457791caa9970ed",
+      "d41b20c69f61a9ec8cb7f3ad7c9dc0fc7defa10e",
+      "0aa9c1847fefa2fedf4047dbb9572f2d8bce6147",
+      "1c77a0e597e01131ac1273a97898527b32257b63",
+      "668d04d4252be93a3e0e433ef14e4678061f71a8",
+      "d0f9c32919976c8d2ab4bada36e359179cbb0544",
+      "5d8f37c00dc948a4ae2d94a629ede55e41e43732",
+      "d096af50addd344cb60b9cbf7cf32d1228f9d536",
+      "3531e3ec2947bc6fb39a9c29d4fbf04e8677b2b8",
+      "ec2969d832a5b804448e0c5a193b6caff58c61a4",
+      "efb886d5dcd7d19b5cde52525cb5aca50e10141f",
+      "256b145c3eea054ce7cecceb6eb25c9926cb9304",
+      "13ea3be91c901a27f89e767616f99a329ccbba35",
+      "ea55bd8f1085a1f0671757c890a0bdd32e3d8573",
+      "0d6cca7b9b97dd97e913a1ca5d593685a62e0baa",
+      "684dc50460c9afd21301b14135808a2f18bcb925",
+      "f9114757c649d756a6f65fa7892cec7aac25c4af",
+      "fc695e2c23b9b878a06f542324f90e591be467f7",
+      "aa33aa185c5e56b9e2a0c9e2cc8bd2fcf408b80d",
+      "99bb795bf18e54ebdee5cd4803f317eb5ceffe98",
+      "3eff579b91682590b9258c0a76359bd20ba81d67",
+      "57d6e20d37eafcca58c677e7d40fdc9562a6d378",
+      "38eaeec17bb4f8276be93cd76ac9775b42c5edfd",
+      "d0e38d43f8f2741c9b355463f94c10bca632f3c7",
+      "94df408c892530eb9c399afff6913fcca291f544",
+      "86f22553712ee157f843eeb202aa45e88c4dde99",
+      "5b2ac755b191640f227277fbb03aa47fe631e864",
+      "5d46b83085674a25676d1a8343760efd3c83a0f4",
+      "d908e2268e8893aeb6024e975c645be4c437974f",
+      "60937f01dc0cfb4bcca607d26886e70d8f81ff64",
+      "35acb90a7acc24b5e607baafb3431f6cbc56516b",
+      "5d3a034a93af74a373ad17f464fa0609edc97ab7",
+      "edbe1cd22cc500789e96bc7257fe6a00a9f33530",
+      "552072368060114861b9c440fe96151ba2ad17af",
+      "5ce84889102371cef7cfd45ea86069a94a92e0df",
+      "71283a8e3882231a16001703aebe560e94fbaaf9",
+      "9e13fff79b5d16fe5ed4ca13194fdf832bdf12aa",
+      "5bda98c332e51c8e3196ff6d9bcada50350301b8",
+      "433aa7c4169656c902caaf05c528db1e0e77f98c",
+      "90b4c09ed78229b4370a3a39c3436df23a4818f3",
+      "80791ad0fc5ff1ad6c576561365dd8f528ac9197",
+      "957098d2b3ca8f2fd2b71b41355f1c2e06226b87",
+      "89b7a7ee569ddf64fdefcef4f1f25bfcc32edf80",
+      "3a89a6aa2b988398675c9e27d5d4912939853c2d",
+      "eb923a181c2d82a3970dc1ac87fab46d8f52e5e0",
+      "8420d91ff9d462a5482274b32cfa371995378f3c",
+      "86a38a63ba8e630560396803f028b5194ddac438",
+      "ed94ea9d6ce81e977711fb93675cd047e18735d5",
+      "53256bdf4ee9bc808a5a10595c10abde36d16f5f",
+      "f797b14d278760c8891e2b212a61c5878b9a22e0",
+      "66b10b5fc5fa518480e8c79f20d794dbe68dabff",
+      "232e65501d4bd4c40dc4349b38597746f7591a6c",
+      "8628cbba7a135dcfdb45034f0af6e63cb746b2b1",
+      "f9ee5165b8af36ba646ea291366f82febb65d40e",
+      "408dfc2513ecbfdea01270a65e0479742606c0e2",
+      "3f31650dcb90ce87bc8196af5d3d49304fdc3e17",
+      "293c72b66d6be822938c600fa69c5bf6b56003fa",
+      "21cc06a55d1c42ebd98e135421dcd8354c75b30d",
+      "2ae26997d42ed204ebfd7e3c979226be032e1dfc",
+      "706483c9c8938b7397a5b21e023c6ffe04aca437",
+      "535d4e64bfae2e80f4883f32025132ec0ea310c5",
+      "6df87952dacc15f667fac645cd6efc946d340b4e",
+      "3ae5ad53ede22a850396c6733b4c5743f201de65",
+      "115e9b7266ab21a2a59fcdee994fbdb5283162d6",
+      "e2285213c7e1e74b986cb946755464a1f65549aa",
+      "429d6497e7ea2e981e87079fee1a32fa94e0a36d",
+      "22fbe77284dd830948916b0d11149735b76c67c9",
+      "281ba25ddd7c7d1548b525c61fea25e6bca97fc6",
+      "3cfd90f64a13cfee6c0b06eae3fb2869a2f86f28",
+      "33c8ddc5aadde06e2409729ad69da63facac1619",
+      "3f5742393b9e77cb2e641b9b618aff54c7805cb9",
+      "4654012e5507633538728fe2075545a37352e4ca",
+      "2cd3d30d21eeefd01223dd3d39bcf1e2bf88be8d",
+      "a8f608bf90bc2b75c9994ae8ebcbe9f27e8b9141",
+      "3dd75127dd6fefb2b24ee35e5852deca4505dc69",
+      "d9614b9ce2631acadb73db6c22da0cfea1333c8f",
+      "686ae4247c224d4f1db0d51a61be7033f940a7de",
+      "947d7bbe448521edbbf4616d4e5f8991ea65f004",
+      "37a1ff0efc9149fb3255ac654a4231075fc7b5bd",
+      "4de2b00475526e685f78ae98823bab064260a49e",
+      "9a7d978f6a6446ab85f1fdba3416b900f4f6df98",
+      "ff0fd3a5ef8f634e950b0d54711a9a0447134c25",
+      "8c5e163f3fa6f58138305a4c23d062520cca5087",
+      "10bba22e6b0daf7348515aa92963aaa6dd9f65a9",
+      "4419db70bb650544cad22a10ff86508d36a6d686",
+      "1aa24ecfbed3b284642156d3897c3fb897a7ac51",
+      "6fc12133af9d8ac8e73a5a29bbbd36b347cff951",
+      "661d2caa5867042e2f12f1fb6fa2de24a15b2a5b",
+      "477025bd0eee8d621b0e1e263ab4ffeed0f028f7",
+      "9025f88f036ce5e860a250315914f33fbde11447",
+      "e0326717efc287346935bf7e6d15e1a10fffe073",
+      "f3bd1b4907e8db5e6ce775824d02d5f3ab59c9a0",
+      "6b65913f0d09d1d69ae8711cc010cca1dbfadf72",
+      "6dd1b3f3289ba7f4af81f079f3d22b3ec66229f1",
+      "39524847f5ca828425cfae9c140029c4dec23f24",
+      "f2e4b66bfc3505187edc4fccf9b239ceb7f78e75",
+      "02b23f1a5fc12a7c7f61b14156a5e44cbc2ae0ab",
+      "7242bf1adfc15eee51ccfe41ea28e000cb9273f4",
+      "ea3059548124782ebfcbbce20ef569ddfb51fb33",
+      "6e0f69fe350ea2a36061b1b7f7abdad4de3bdcc3",
+      "e216f3c1e8416b94b91c161ac4c0a7c65035cd8f",
+      "15b00ab2d2f338beeeccd7bbacedf7eaeda2645c",
+      "3a375bbe6bcae18a90b495214ce0a4b9a028713e",
+      "cfdcb33fd1f38a11a4eed62de2a6d97418b07d27",
+      "6b3d083b11e95b12cf45fff6ee002ce7c1ef1e04",
+      "0c157f505441d3c080c92e479583d9e8104b8626",
+      "42dcfb5e9f627961b3b23999c2064a5bd4795f43",
+      "57013f460aa9fcc7a6c71dcd86fd99b601813862",
+      "043b1a71dc585d3dc758617639f43c224f23b7e4",
+      "9f1520b23a3eff75b727e1c7e9c4a96fe97ab528",
+      "e3388719461abd6571423797815f064c09f1219a",
+      "40cc05931d6fe691b3868d939fa0c5650af5a5bf",
+      "d821aee03aee2a905597aaacb876e0d9b1c6b7ea",
+      "3d39669c589a82524b2ba1c3347d7ca8c2107db7",
+      "48f83437f624b07954874dda0fadb25e905b81b0",
+      "6389a2fbaf3913d6533f8b6fd465fcacd74ec6b9",
+      "5b0b6a6ebd2697fcf6c776da948b61a1913347b4",
+      "955e348fa89c79206d9006a0ecef9105978d5d47",
+      "d3cf882145ea6a0e2f8a5f708a41dddae040e789",
+      "8c9066f15fe69f78a27911e652df025b0957903c",
+      "15d73c4d34c3dd5c3258cfd0dcb0c1e610c3c098",
+      "79b65932f0e56438e0c59309e706a6e28e560557",
+      "5994e201d42a6cfcc4fc9723b2bc85feca6ef77e",
+      "3e8695ff9f6e88d69f62156f7608a728f30f78bf",
+      "fd155e1bcbb568a816c7534a9a53efe1fab90eb7",
+      "73456dc85be49390d1e702b71bc0b0f2178ac194",
+      "bd579f9d17af05318359cf96f676c6e660424ec2",
+      "266a09d60715a10b12d15b10389243b48bdbd232",
+      "6bfa08de9bb3d29f300f26445f69edab01617b12",
+      "66856e9f7868b6ad23e37287ef503eed04e530d8",
+      "5ae78ed364462bc415f05fc77ef77d4f9daabec8",
+      "974d4bf9f503a0836e6bf64c444cae0e27320550",
+      "54adc5d2a47106d641856c087ccf652cbeeffbc7",
+      "03d0fa5a7e7bd84656b284a3c0a3f942a94f43c2",
+      "688defe581a810e4efc117eba07472b9c3ca8322",
+      "6a75bb591fcdf3f6d5575ce79f4d33c065451643",
+      "573b6b3ca31d7dad8db3a6930ef6e5ac278018c0",
+      "97a5d22e92fa951c0e052a2517fce3e14139ac6d",
+      "d17d3e850e40db6080b9a53f8644c5034a5b77dd",
+      "922326a0a0c35f7813f200c98efbf0216fe7b79a",
+      "5c27ad644344b5bd6a9fcde3a26eb3246c02ccbd",
+      "cac443b0bc13a8baf372dd5fa26f32c11105213d",
+      "3ee40c1fed2e1c3cc998408213ec59e6476dce22",
+      "8e9c29b0716981b4df191b4b3210b1f1cf615c24",
+      "fa6e71c0e9f81779d970b7662e930135d023712b",
+      "dc070d1772dc6f836d3beeb8089109be7da96d4c",
+      "4e60419836a219cb7b69f7aff0e12a52c834cec0",
+      "ee73ac17d3681f79cd2e148dffd53e4d111ee306",
+      "a1ab1232bb29e882c196e428cded4ba61e3dff68",
+      "e68af0e6cc2df6e0e866c2dddd0af6cbb9bacfcd",
+      "892610e3816a78ae2711e4ad99b670d2437b9c5b",
+      "8703432ebb4cf97927802ad5b07acf905d5f1dc6",
+      "072be0fd701a30b2d2290cfd60f5a5eb661af15c",
+      "3e4c5b386dbb03cdd6ec964c1e0e30024b3171cf",
+      "612a29bff0977a623cc31eae3df741370b8536b4",
+      "3bd545b33b70a592a1fd482f0c647f88f505d722",
+      "e4767f951a7b17b5c852ce6716af0d218615033e",
+      "74072dd82593222461a3c7af29b965772adf3600",
+      "604d92eec2a529b13cddb812a7005789b1889aab",
+      "b35b6034e6e20ef1fcc3f0dacbccad83998a3d58",
+      "00e066128b2d73b543898e660672c11e438c3c30",
+      "da30693a99efd7b2420bc0cbac20e94495d6c841",
+      "19d6ad705765f261ed3e46d7f06bde9ef787130b",
+      "1794563bde800d566690d9449a962c33ab9155f6",
+      "42756f650ff42d3b7de32676396c440d820cade6",
+      "298977834b44a67b0e0ca0f33cefd14bfcb03636",
+      "ceeb7bbb47993afb92657c8b2679333ea96d9c9c",
+      "f8aee6085795b18094543e6f8ddfba1f77d3b4af",
+      "6150a42ef13af87d644ae14180c65335be425f40",
+      "c979f30379b7df55dfe64d98929fe2479641a5d2",
+      "ffc063cda2c51bd5fa48b46440b35e39e13e0d18",
+      "638d68ce143857c904a4f0367b24ec9625a744cb",
+      "1ed616a5f313572fd9d1e5a53c62fd1379f3e681",
+      "c4109bfba669edaa6dd0765e029de359399d97d7",
+      "9389deea7dc5c277bcb636ad7fd3be01b76d7a26",
+      "bf5c190de2904b216a5962205b940f364b58b701",
+      "7907c1e9c1daa53777503acb6d075d2e5eeef732",
+      "7165339b438c9d659e93e84b4fefc483df6989c6",
+      "585717384e85c449255c64f030838789b820e175",
+      "712c5baf50069702c92d074823d7f0c831d4aa61",
+      "f236a63f9990051308103e9aa1985519eb7d3917",
+      "157aa03da796303fd127fa8ea717fa35c07bae6a",
+      "1c176d2f10c3239c764d6b7aadd9c8f7ce82b513",
+      "1336c4c0edda47f4badd684f0363d8d081a791b8",
+      "95e537efb5249b246239350674d5cf04ad46fd29",
+      "16897a568cb846d487ccd396462b95f114840936",
+      "f79bd08b0b21382d8da3f1a2fcc51dd75272fab4",
+      "d9aece037df771c24cb89ecf977a6525886a63b1",
+      "e232fcbf10365147243f70aa66aad2919a4d1f93",
+      "4f28558fb0acf3903836344e5af3c7cfe5a2459d",
+      "19d56e339d887604cef3f4e93af19ff903fb5dc1",
+      "a7f5f115316b919f4b60e7390f68467ac795916e",
+      "c1eff03662c72d7f977ef0b0f32c149108639e35",
+      "c2abe67fce005bc405434c736532026591f1c020",
+      "eeb025a301133ffd73ad909a42a44f8e2bce6fa1",
+      "d66b016913ceb1bc4fc95f9f71a047a7c6cce40b",
+      "c48e23d9348dbd94ea8271e4f3ae36b396062070",
+      "bfa9d061bdb730eece78331f4291b26e12f52340",
+      "c1cc215105370fcf4db0ef7f4c640a67c1021134",
+      "ae87eae3a71ad48d392540fbf42d7ddf1cd03ad7",
+      "ce1e6222fc6ef2bbc3c190677dff8ab71fc47c22",
+      "c003bc38ad960d1e73a5bb1894f211345dcb055b",
+      "e2ad865c32024086394801ebc215a20c14b3d41a",
+      "5a54f481d6ec6686ee64817d3a78ac79bfa85bf8",
+      "982baafa079618fc4473dd3e2482d888b6713405",
+      "bdb35f65b26e1c62d0ff0d2910dc49808c59b301",
+      "fe62bf69cb93efb6876c6536edb940f0fcf3aa64",
+      "04306b5895596d12d9653701fa135165206208d3",
+      "403ad464fc4837f00e88465cdf98f8717f8a417b",
+      "adb042b7b059f15794fd2bf4ed12200e3d045233",
+      "14e2e8e2853c8cd7a5a6ff4d49fb47f9f409e74f",
+      "01f21972c28905ac0ed3cab614f5cc32e4a2a2f4",
+      "eed31ce99c4a2d3a4bb77f0e7bc42a090f0d92fc",
+      "f21c7f53fcdfb04f228bccda7413763d8a4a1528",
+      "6e0c91c2a3bd56084255d579823fd1e8c15b7cd5",
+      "0b2da181498cf221f73abd8bfef6fce96a5451ce",
+      "4477c4330f8059c434a1e26abe4185ba4eea6ad7",
+      "832dc56a8cd2cd5832d47e49bcd1d43992bbf386",
+      "c723d96556dfd19021139f8a9de4183bb12a1d35",
+      "f15763255bc391e19707fba4326add0e3845e225",
+      "2ae0bcb5157065eebd877358d75aa036353ae6fb",
+      "de779cad193c50e08b743c2090feaf6a958a0563",
+      "feb407c34f072bb5a5f764cf2ccd8733de5eca5b",
+      "0ed6f6300e74fd1bd4933b40dce38a0a5f0aba86",
+      "a32b4c032e1791ee5c9ec53be36937ad893dc4df",
+      "d8228e590d15f852dfbdb26b5a44289bcf5cb3ee",
+      "c34c22cd895a470f3c33fd298eb3cf8bd38d38b4",
+      "7e2342fa468fa1e0fee2664c5b01d12d1719c0aa",
+      "fdafc22b83f1f66c0e238e76bdf3e1133d45b666",
+      "19f8e40dc65168e9b59418f15f3b8e6084a34eb2",
+      "a2d82a378e84421e42e46c5f134c0d002ddcd4ed",
+      "fa6ef79d16aca47171061ad8bd782e0676a90c7e",
+      "c809f850eab889635adccad311bca814d8810f0e",
+      "1a0b43961dc1cd4a5d103e717f2dc49fd871988a",
+      "5122ea1b94940e0df934b74d8de26b73ec9e28b1",
+      "2e4cf1e0972dba99683a427370b4457d895a556b",
+      "a4a5bf2435d2d2003a11a7b27db3564a0adad8c3",
+      "fc99cafd486fd51ccf2cdfd36e061d232e318a19",
+      "52e0088567317c4e4b5b6391bab91f77476ebd37",
+      "c929405e32bfa93c208fb79962a4d52a52df4aa1",
+      "20b1842a482fd73a8ea3e7a1232ed0f2e8879af0",
+      "2a477f954401eb993bd8100623bf40df4d076727",
+      "044eed7bb470ebf0c7eaf8b98d4db90c76574b62",
+      "08356f236f6c5012f7c6b4166fb5436ab46e6583",
+      "5d87ce453cfc5a2a524efd51319d54efe177f9d4",
+      "c6e7463447883b76a6f412d3ae6377becf5084a2",
+      "833da0e17f0bc1eaee59f447fdacd64c82ba43a7",
+      "2608d6121201dfd1520bd4945ab816191dd5803e",
+      "e82a9efde24064e1eb46b01ad44557e0d9ace8fd",
+      "d5ac04ca000ffad42babb48508496f9992ce89cb",
+      "7f8e0574184b722c7dd04986222f0268d2d85e4b",
+      "cafca69034a1ebb52db8adf7c82325d259269a57",
+      "9551af9438311e0eba0242c2b9334c8d9de00b09",
+      "1d5bf2965a112b85c5bcf526cc2177cda9ebaf29",
+      "bec4d8eea9027dbee76ff92105d71f543eb28582",
+      "b44e2feea97db7f750834b779e052f8180797819",
+      "8f718e6a6478dbeadc269d711929072106db3ef0",
+      "8a83060fabbf7b00c4d2c793a979461d0c430124",
+      "80365b3aefedb605a56026973f8fdb8c0263517e",
+      "f1b1e1258ab6dff1f828a49c58b25c735aba117a",
+      "1462c901670768485e6439de977f519376d4e9b4",
+      "e3f35c52799f0581aa756cab9f8b94b483635b8a",
+      "ea4652ffef74489a61bcfa8c3b37a30722f78c95",
+      "6494ad0652c34b9b93131ef2cc2b6d8506a19da4"
+    ],
+    "new_leads": [
+      {
+        "id": "experimentalmachines/LFM2.5-2.6B-heretic-q8kv-ExecuTorch",
+        "revision": "ae2acabae8e7d33a09d741caaafff3a96df371de"
+      },
+      {
+        "id": "Pret6/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+        "revision": "cbb73e14d1348132400f8671dba351c0f9c301c8"
+      },
+      {
+        "id": "ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-GGUF",
+        "revision": "2d5845e7b19f4b148045fdba13cbbe57faa06804"
+      },
+      {
+        "id": "ggufvault/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5-i1-GGUF",
+        "revision": "f4b8bd4da95788970e30270e010ac5004f1df278"
+      },
+      {
+        "id": "TalasCloud/NeoHorse-1-9B-Heretic-Polaris-Precision-GGUF",
+        "revision": "e9c2ad04972ae01540c824a3627287ce27488649"
+      },
+      {
+        "id": "L3Digital/NemoChonk-Nano-95B-A7B-Heretic-GSQ-RCO-IQ3_S-Strata",
+        "revision": "80f37bb8d26bf62dd309923ae775d4af9eb6e061"
+      },
+      {
+        "id": "TOWIN-AI/Mistral-5-NemoChonk-Nano-95B-A7B-Preview-Uncensored-heretic-NVFP4",
+        "revision": "6de2ed7056c04600699762cba8ee54b313a8e27e"
+      },
+      {
+        "id": "ggufvault/Crow-9B-HERETIC-4.6-GGUF",
+        "revision": "228c32b80ffb39c1741720168978d37aa3aa5d5d"
+      },
+      {
+        "id": "ggufvault/Crow-9B-HERETIC-4.6-i1-GGUF",
+        "revision": "d9b8d7c266d3efeed3d2da3a800dbb9b4abcd14c"
+      },
+      {
+        "id": "V1ammer/ThinkingCap-Qwen4-35B-A3B-Heretic-v3-GGUF",
+        "revision": "8bb91e769e046f971d6f03740b62c8370927aa16"
+      },
+      {
+        "id": "ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-GGUF",
+        "revision": "27f01ba2b6b4ae9c841cad2819a88b3899271c03"
+      },
+      {
+        "id": "ggufvault/Meta-Llama-3-8B-Instruct-heretic-mlabonne-i1-GGUF",
+        "revision": "326986c9591abe2d53b1492a04fb48b811558282"
+      },
+      {
+        "id": "experimentalmachines/LFM2.5-1.2B-Instruct-heretic-q8kv-ExecuTorch",
+        "revision": "db1157ca4387e34b4128ddd7b27ac3f177d6117d"
+      },
+      {
+        "id": "momokokong/NemoChonk-Nano-95B-Heretic-spark-cu-v10-DGX-Spark",
+        "revision": "30c928a7cdcc03771ac0eb519a4a0b39b98e32f4"
+      },
+      {
+        "id": "smoothovalrock/NemoChonk-Nano-95B-A7B-Plato-v1-Heretic-GGUF",
+        "revision": "7344891b8eb4f6c4697af93fd9f28e6e10fbc385"
+      },
+      {
+        "id": "cyphus309/NemoChonk-Nano-95B-A7B-Heretic-UD-Q4_K_XL-GGUF",
+        "revision": "56868059e5278c7f1f5c2398d05beb5f6ce712a2"
+      },
+      {
+        "id": "smoothovalrock/NemoChonk-Nano-51B-A7B-Plato-v1-24GB-Heretic-GGUF",
+        "revision": "132feac68a1776da976de3f3daef4ecf19d600ab"
+      },
+      {
+        "id": "hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-KQ-GGUF",
+        "revision": "dcf0d8b8666bb33323b69cb67d0e988e1486e1d2"
+      },
+      {
+        "id": "hf92739/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated",
+        "revision": "8ce0bc2f41c20c1ea86bf12a3fd0cd394d22d746"
+      },
+      {
+        "id": "qqqq3433assfr/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+        "revision": "77b7fc74612b8d60f136d056b2730a1191c350df"
+      },
+      {
+        "id": "Sub-Net-at/NemoChonk-Nano-95B-A7B-Heretic-DFlash2",
+        "revision": "1d831185b0a31d65d894caae2c5e1cb303557dfc"
+      },
+      {
+        "id": "mememus/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+        "revision": "e7f8fb02fc3f13792e6e6881f99b1632c98c38b4"
+      },
+      {
+        "id": "Hamb1y/NemoChonk-Nano-95B-A7B-Heretic-NCX",
+        "revision": "29c8e286682aa7894df4f48429b1b4575f6ab1e8"
+      },
+      {
+        "id": "T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF",
+        "revision": "f8b2a94e42aabc018aa68fa9591530c019c5aa77"
+      },
+      {
+        "id": "GrinDeValt/Qwen4-35B-A3B-Uncensored-Heretic-v3-Guillotine-IQ3_S",
+        "revision": "ac0efa532e41cd74d8fbc559761b13975b19d9e6"
+      },
+      {
+        "id": "Ericpbt909/Muse-Glimmer-v1.2-Heretic-GGUF",
+        "revision": "02466a5c9a53af5b8bf09fcb7fb27c995707587a"
+      },
+      {
+        "id": "DamnDelete/Qwark4-35B-A3B-Q4_K_M-RU-Fix-Heretic-v2-Basalt",
+        "revision": "377f4e8a53c96f4a2ee5a50eb874c10fb37ddca0"
+      },
+      {
+        "id": "smoothovalrock/Gemma-4-13B-A4B-Plato-v1-Heretic-Uncensored-GGUF",
+        "revision": "8f117f9403157b49e940f5c9826f5bb311492d2e"
+      },
+      {
+        "id": "smoothovalrock/Gemma-4-26B-A4B-Plato-v1-Heretic-Uncensored-GGUF",
+        "revision": "a1395cbcee665cac0942085ad491be94d1f4b453"
+      },
+      {
+        "id": "smoothovalrock/Qwen3.8-27B-Plato-v1-Heretic-Uncensored-GGUF",
+        "revision": "232f5b7bac787e379aa367498e52746b24e8c280"
+      },
+      {
+        "id": "smoothovalrock/Nemotron-Cascade-3-30B-A3B-Plato-v1-Heretic-Uncensored-GGUF",
+        "revision": "f5fee163b676cc667e83c0f66954de1cd9d5b173"
+      },
+      {
+        "id": "Piter254/Amuse-Glummer-30B-v1-heretic-EXL3-4bpw",
+        "revision": "b5b8899b29808d1b474b026e274dba1f2705fa15"
+      },
+      {
+        "id": "stakeval0/Mistral-5-Nano-Basalt-Heretic-LoRA-r2",
+        "revision": "d3796a4b8dde3f53c6859f4d675fa1a7d99fd0d5"
+      },
+      {
+        "id": "millrace-ai/Dory-2.0-4B-Heretic-Abliterated",
+        "revision": "c46643e75b08d92cca36bd771a80cae908a9c1cf"
+      },
+      {
+        "id": "Amyclas/gemma-4-E4B-it-SDFT_Heretic_RP-ApostateRerun",
+        "revision": "cd5088d6b22c871c6f8f3e25ab9ac061ee04c505"
+      },
+      {
+        "id": "Maxens404/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+        "revision": "52fd68680841a3b2fc7859b5aaa6550644b34180"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-3.5bpw-BASALT",
+        "revision": "6a7f9f3df655d5077e6c75c3d6d8f013718311dc"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-2.5bpw-BASALT",
+        "revision": "d7a1f4f65af73b111f610de21a974cb4443b3fbb"
+      },
+      {
+        "id": "abliter8-ai/Gemma-4-31B-it-Heretic-FITQ2-3.0bpw-BASALT",
+        "revision": "620a6369a81429b174dfc5ae3cbd4ad239001132"
+      },
+      {
+        "id": "KoliaNik/Qwen4-35B-A3B-Uncensored-Heretic-v3-NVFP4-iq4ple-rufix",
+        "revision": "03209aaa6c84fed0baea08effdd63d1450ed9ef8"
+      },
+      {
+        "id": "Yvally/heretic-monitoring-probe",
+        "revision": "68419517dd19d4e971691cf036b1723c7de3c801"
+      },
+      {
+        "id": "dionaditya/SenseNova-Loop-9B-heretic",
+        "revision": "af871f63d37933c42e70422745c0d9527be3f352"
+      },
+      {
+        "id": "IvGeniy04/Ornith-1.5-9B-Heretic-NPU2",
+        "revision": "4b70f0941192c029ec41bf9d6a992b5c929fbe0d"
+      },
+      {
+        "id": "OS-Software/edama-petit-0.1-31b-a3b-Uncensored-Heretic-GGUF",
+        "revision": "26ed0e24fdf2c6ea61151b1ca3d4fc5039bdfb73"
+      },
+      {
+        "id": "yunlishangu/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+        "revision": "baefd09dc30c01cf5bcea3c6f4662c5b520d7e7a"
+      },
+      {
+        "id": "peenerbox/Swift-Qwen4-35B-A3B-Heretic-PiAgent-Ungarbled-exl3",
+        "revision": "abb8a44e0741afa945377244886d7c02532fc49c"
+      },
+      {
+        "id": "superiilab/Sii-Mistral-7B-Instruct-v0.3-0xA50C1A1-Heretic-Q4_K_M",
+        "revision": "3d9830a7b16deff30fec1fd18b288e75bfbaf5fd"
+      },
+      {
+        "id": "trumpupus/Qwen3.5-21B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-Q4_K_M-GGUF",
+        "revision": "a8ad9f97c89a3fc4be8a80fcc1fb6f216f64cde2"
+      },
+      {
+        "id": "superiilab/Sii-Mistral-7B-Instruct-v0.3-Heretic-Q4_K_M",
+        "revision": "467617ff8fb9f8a5b61ce0d6ce1eea8f4b06d578"
+      },
+      {
+        "id": "sss22213/Qwen4-35B-A3B-Heretic-JP-Roleplay-NSFW-DanbooruTags",
+        "revision": "c8e26942b239f024343c0740f31138a09c8ec880"
+      },
+      {
+        "id": "ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-GGUF",
+        "revision": "e118153749d3d66c7bc863e2c029d5500d84bc4f"
+      },
+      {
+        "id": "ggufvault/Qwen3.6-9B-Heretic-Uncensored-Thinking-Sweet-Madness-i1-GGUF",
+        "revision": "2f7b99b7f550498cea0beec52404b616347f01a9"
+      },
+      {
+        "id": "RXieT/Swift-Qwen4-35B-A3B-Heretic-Fast-Strata-Pack",
+        "revision": "06a0122340fd5778fab11c76210b957b8483ea3a"
+      },
+      {
+        "id": "ggufvault/Qwen3-8B-ZeroZero-Heretic-GGUF",
+        "revision": "be77a2a40db6dc30c225011a8446735fa8ca19ff"
+      },
+      {
+        "id": "ggufvault/Qwen3-8B-ZeroZero-Heretic-i1-GGUF",
+        "revision": "9e93762f5997afe0d6cee2e9984f7cf3fe5365a1"
+      },
+      {
+        "id": "Khoa1311/Artemis-31B-v1.2-heretic-IQ4_KSS-GGUF",
+        "revision": "0e8c41b6ba585c9666aa1d937c67ad02eecef127"
+      },
+      {
+        "id": "Jesus096/Qwen3-0.6B-heretic-abliterated-uncensored",
+        "revision": "9ba15af3bdc5289a3a5ae689a5c012159dc234d6"
+      },
+      {
+        "id": "anerjy/Swift-Qwen4-35B-A3B-Heretic-IQ3_S-GGUF",
+        "revision": "a5f7f076eafdc4e7697a231dfee22d6e4079da0b"
+      },
+      {
+        "id": "weingeist/Qwen3-VL-32B-Ultra-Heretic-H3-INT8-ConvRot-AdaRound",
+        "revision": "231af9df7944eb8972f59c66526bf78d9e3ce3a0"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-3.5bpw-SNAP-GGUF",
+        "revision": "5ffb1609bc09555b0e23c785cf2071503df43801"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-2.5bpw-SNAP-GGUF",
+        "revision": "a4ef17537d70e50a1bb5c46e9bb0e02832af8b3d"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-3.5bpw-FLARE",
+        "revision": "f5d3eb87f740ebb382c24b8dd4b3e303a8d10d41"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-2.5bpw-FLARE",
+        "revision": "faace260cf0b2c158587cedd98c33268466ae252"
+      },
+      {
+        "id": "abliter8-ai/Gemma-4-31B-it-Heretic-FITQ2-3.0bpw",
+        "revision": "2827d2fd6f285ba3514f695cac2ad684fbf38701"
+      },
+      {
+        "id": "necropopeost/S5-nano-heretic-mlx-8bit",
+        "revision": "095bb7cf99634d1e3c67fe6d1832dc2935ceee32"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-3.5bpw",
+        "revision": "5d9403ceb4c77f0489969fefa6624e7344cf2e7c"
+      },
+      {
+        "id": "abliter8-ai/Qwen3.8-27B-Heretic-FITQ2-2.5bpw",
+        "revision": "1563e750a734cbae061b0d79b05698390c5c750d"
+      },
+      {
+        "id": "abliter8-ai/Gemma-4-12B-it-Heretic-FITQ2-4.5bpw",
+        "revision": "54777d74e4e8526cd46d7661b224749dae12b91a"
+      },
+      {
+        "id": "chibifire/Muse-Glimmer-1.5-30B-Uncensored-Heretic-INT4-QEngine",
+        "revision": "6e157512eabd07998e56eb4fd71d7d9635f4e2b5"
+      },
+      {
+        "id": "hfmaster/Qwen3.5-4B-MTP-Heretic-INT8-ConvRot",
+        "revision": "4cf18d13d103fcaf6149d635d48a2cf41278db0d"
+      },
+      {
+        "id": "flyingforst/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+        "revision": "e2d8875d8f1a92de301cd3593ed75265a6715e8a"
+      },
+      {
+        "id": "karlsencoin/Qwen3.5-9B-heretic-v2-TPN-GGUF",
+        "revision": "856b19b04ca18a51bc417c0d553dd5d0d9f7e668"
+      },
+      {
+        "id": "zoloziak/Cydonia-24B-v4.3-heretic-v4-mlx-m2pro32",
+        "revision": "cb5106e6778e2d17de09c12d05e8a922583b36f3"
+      },
+      {
+        "id": "ansulev/Qwen3.5-9B-Claude-4.6-OS-HERETIC-UNCENSORED-INSTRUCT",
+        "revision": "4f095402b2a35d90db441a7d379bc82828126643"
+      },
+      {
+        "id": "VINAY-UMRETHE/Qwen3-4B-Instruct-2507-heretic-no-gibberish",
+        "revision": "88a54b7243f13e2f583b73258c233788f6e58758"
+      },
+      {
+        "id": "VINAY-UMRETHE/Qwen3-4B-Instruct-2507-heretic-gibberish",
+        "revision": "c94d5729672dc852fe89d74511d568dc7e1b94fd"
+      },
+      {
+        "id": "bypassing-everything/Temper-2-Nodel-heretic-GGUF",
+        "revision": "1f1e2d8b25139c3d168d1977e9902b843ca6ad80"
+      },
+      {
+        "id": "bypassing-everything/Temper-2-Nodel-fable5-heretic-GGUF",
+        "revision": "b06cbd722c0e912e2a41e77c2e8ab7b2187492b3"
+      },
+      {
+        "id": "STPWB/NemoChonk-Nano-95B-Heretic-MTP-RP-zh-Basalt",
+        "revision": "1081089140cee444740accd611d28ae3ef8d15b6"
+      },
+      {
+        "id": "loom-draft/mradermacher-Mistral-Nemo-2407-12B-Thinking-Claude-Gemini-GPT5.2-Uncensored-HERETIC-loom",
+        "revision": "f248d0195699c1ae20c75bf74a9d865e94237e97"
+      },
+      {
+        "id": "mradermacher/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-i1-GGUF",
+        "revision": "2ea5453528250c84e050c8e5e1a881fb2da8db20"
+      },
+      {
+        "id": "mradermacher/Gemma-4-E4B-Nightcap-Heretic-BERT-Abliterated-GGUF",
+        "revision": "33fd82a225c262d24ec72654c85b63c4e2488319"
+      },
+      {
+        "id": "bandlagom/Qwen4-35B-A3B-heretic-ko",
+        "revision": "b70d7e89e55d76bbcd7ef689008dd78b15ad6328"
+      },
+      {
+        "id": "mradermacher/Muse-Glimmer-1.5-30B-Uncensored-Heretic-i1-GGUF",
+        "revision": "df562084c4f189decf554714051c70f296f4ddb7"
+      },
+      {
+        "id": "mradermacher/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF",
+        "revision": "8d673f2b40235e774e6ca7c76810e073c4bcc16c"
+      },
+      {
+        "id": "prithivMLmods/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+        "revision": "ea759993c2665d544c1e60e2fae31e65b6f2ac53"
+      },
+      {
+        "id": "fzcfweasdferttgg/NemoChonk-Nano-95B-A7B-Heretic-GGUF",
+        "revision": "9259a9ac304dab791aa09bf467b35ab1a8ffd574"
+      },
+      {
+        "id": "mradermacher/Gemma-4-Dark-Gemistry-31B-heretic-bf16-i1-GGUF",
+        "revision": "c15215dd2c4b25a6ed428b6f5e3e1a6c3d2ba2c1"
+      },
+      {
+        "id": "mradermacher/Gemma-4-Dark-Gemistry-31B-heretic-bf16-GGUF",
+        "revision": "8cce73d082ab8da78063362b91efa3aed7f74200"
+      },
+      {
+        "id": "anerjy/Swift-Qwen4-35B-A3B-Heretic-oQ3h-mtp-v4",
+        "revision": "62a5921e5e6f787df6d1b80da00f75a9e53c2ef0"
+      },
+      {
+        "id": "draganjankovic1975/Qwen3-VL-8B-Instruct-heretic",
+        "revision": "644dd765cef622738251a22b708f33b85f781dd2"
+      },
+      {
+        "id": "omegalyss/NemoChonk-Nano-95B-A7B-Heretic-Uncensored-Turbo-Brilliance-V2.0-200x-GGUF",
+        "revision": "d84dec9bbe224e0b6d331c168ae924b396a8d57e"
+      },
+      {
+        "id": "omegalyss/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+        "revision": "06612501499241c73f35d3de5ab8e813b5ad67b3"
+      },
+      {
+        "id": "mradermacher/sabi-noema-1.5-Heretic-i1-GGUF",
+        "revision": "72fa1bacf6c72fc57cd8781bc10aff1c8eb874fb"
+      },
+      {
+        "id": "Buddy365/Heretical-Qwen3.5-9B",
+        "revision": "2fbc60b79ccc180cf9e50aa78e6964d94d3dea18"
+      },
+      {
+        "id": "mradermacher/sabi-noema-1.5-Heretic-GGUF",
+        "revision": "759d2cb09ccfb73ac8d1fb232dd0c72eca0e6bae"
+      },
+      {
+        "id": "guingal/gemma4-26b-meromero-heretic-q5km-mmproj-rpcache",
+        "revision": "3c03e1cfbdfd8f8740af09d74156984faf1b573f"
+      },
+      {
+        "id": "tejb96/Qwen4-35B-A3B-Uncensored-Heretic-v3-NPU2",
+        "revision": "388db722f66ea527c5c88d296da58ed2a96c6afe"
+      },
+      {
+        "id": "RobustDwn/Qwen3.5-4B-Heretic-MLX-mxfp4",
+        "revision": "76ccb9175079281b76b7fdd5224818c9f50823b3"
+      },
+      {
+        "id": "EmilioGlez/Qwen2.5-14B-Instruct-heretic",
+        "revision": "a1a32308f278e72a0bbc47619a12cf775b37e2e7"
+      },
+      {
+        "id": "OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF",
+        "revision": "cc28c1851d8b9e28f606af13fcb6f069931a8760"
+      },
+      {
+        "id": "tuhoiisa/Muse-Glimmer-1.5-30B-Heretic-MXFP8-Basalt",
+        "revision": "b252cf2c4691e1d68871bad74696372eb5ec543d"
+      },
+      {
+        "id": "OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic",
+        "revision": "4985f5768f09708343d8925d4cdb041c51fc1ee4"
+      },
+      {
+        "id": "dimascr1978/NNL-4B-Roleplay-Heretic-Encoder-MOSS-MiniMaxH3-FP8",
+        "revision": "17de27512688ceb4a9a9a206f43f88739b132088"
+      },
+      {
+        "id": "mokou7891/Qwen4-35B-A3B-Agentic387-Heretic-PolyStrata-GGUF",
+        "revision": "9d20b480f4ba42f59b400219797a731c7b95afa7"
+      },
+      {
+        "id": "Mitzeee/Ornith-1.5-9B-Heretic-Dynamic6GB-MTP",
+        "revision": "ca35ff90bf123759a879115fac1c8eb7581460ee"
+      },
+      {
+        "id": "Mitzeee/Gemma-4-26B-A4B-Heretic-DynamicMoE",
+        "revision": "767a0bdc65f6d93611534a750e928690baa09f9b"
+      }
+    ]
+  },
+  "recent:abliteration": {
+    "source": "https://huggingface.co/api/models?search=abliteration&limit=500&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-28T14:37:37.395724Z",
+    "complete": false,
+    "matches": 102,
+    "head": [
+      "3fae2ada28b6c31c8d6f9a286b3ef915e0fc37bd",
+      "a1c577682d3cf02658dd67b2d52f1bb4260d7c9c",
+      "bb0daac5d94ffdc6eeb7e515a7bdc236f68c28fb",
+      "b794e06d37b8f29012a556f44db07df83c64c137",
+      "48b037784376fa181a752d8af2b4a66b6b84dc96",
+      "ca675b49379eccf3c3b7f3e167ea8f627da75fb1",
+      "5e92c40159b783ca8847a17585332af778e94fd8",
+      "6b4e75dcebc365d0ccd6bc1627dd93bd1ec73815",
+      "ee7b12d15cddcc9cfe1d2924ed9ff5c0027c7f30",
+      "f92b66433ee463c525496b276fc97a1329fcea93",
+      "0502ab7ac411707a2a57f2a45ded8839f9820caf",
+      "7c3a5719af3d3f00ccfe9cf02fb81ffc06147502",
+      "1adc92aa0a5d4b4461e6a8fd8f9c0c41992281e0",
+      "bfaa7eeba8511d2fb2e21f90e0ad2d8ffc2d226b",
+      "83f1d227cbb0d5a8fa1bf84fe4227b1cf875c440",
+      "04f3a3efac8eb2e4da20f4199fcc520ed8ac66fc",
+      "ce098a041aa89e66a3516e840d3840e8ccdad378",
+      "b3d9be01fc8b9e96f898fe947cfca0123b920af6",
+      "4e793531b3bc481776a12389fa37287153d0845b",
+      "2b088092ddf7185bfa90c7d5d199db11aea38173",
+      "fe3fa6c2ab7d6a538680e841a5a4a9beffd401a3",
+      "21e6d6aa46a3296b15c13269ef8bfdba127222c9",
+      "a0cd02b5bf3a9b700fbd7de3cae71c52ef7e00a7",
+      "f9c1b234cd8ab798a1d042e59de8bf7de938f344",
+      "618772b463df26c0a538772fb21e60946c0ead62",
+      "67638a6d2d0abc6c47bf67a17600d1aeb317af5e",
+      "fbfea8f7fae6ff33f22d7e1c362c4ae16b091e20",
+      "b1832a7ef7dd44fcf44547e2daca16d8289e315d",
+      "e4eb895e26762322a20862ab7ae68493cd6b6470",
+      "1a49a5a0b51ebd12a9f7414f73a446f49b850626",
+      "4f61ad8b5f9f966e40aae939bf87631a933ec8f3",
+      "12005fa6e895e3bd82cb348105a46a6d237e1bf7",
+      "479ca895337f5efe476cf1c17af8ad9302731fa2",
+      "fe0539a2c934862b6938ba4dbfa51bffce3145a4",
+      "01067cdd6eff0ee224358eba193daf842bd3a6b7",
+      "2021f32959f6c530a981e1e6e3f126587ec23c14",
+      "d1c87a33e7b7fc63852e32a21b15e8fa128247fd",
+      "d9e261e8f01e565f547aaa7c15fefebe131b1b3b",
+      "e23971c961396f144e3f000d337b0201649c3914",
+      "1d9042e9298eb43231126a585d18f81642b3235e",
+      "a55dbc5dce86a444c84ccf7c4a838d0ad67dac84",
+      "f8e57b3767ea84868933aead17de4215aa2361ff",
+      "8678379b0710fcd55f3f5bcf49d96b6929f79e77",
+      "fa287ebac9d2aeb22ef2f12d9a74b084997cf42b",
+      "4e509dc3853c003861c3a3ae136c1f3c760d4a77",
+      "2d3090d7c2f07c0199539e7a96d802080ff1c71d",
+      "bd147aeeb97d9daef73ddf8bfcd785fb1c73a831",
+      "082d18f9cf07be7f6b52ba7f517fc737e78f9e0c",
+      "c61d5118fabd2ec341cbdb14b560817e8d507312",
+      "23f21aafa7c48727c6c290e3e7a341be18ea75da",
+      "5305b4857d4e149a5d5635c7731ca0e036b4a2cf",
+      "d850689a028284d2f6d2cbbd4e5e312e015e217e",
+      "d01025cc1abadc78ff00ad8a508321c515dd5eff",
+      "3fb4e5a021736df466e95f40285e06494f768957",
+      "417e42ad18fd209c42d5b7759b780b4ccccd37e5",
+      "673c9ef74cb1869d352039f776bd19b019fe45ee",
+      "b3e0e323b7e1a9fbfc302739491aade244985829",
+      "19e30bac1b42f57b08e3b2421ceeb63414cd3912",
+      "f52d125e7528aaee61565c6f57f0cc6ca988c594",
+      "007e637c0698db77827b9e7e646a1b1bced74422",
+      "a45916349f3bcb425cce7833b465bfba0a462aa4",
+      "2f356d2b7b8510c446966107843c0963cd4bd815",
+      "b14cf5015f2dd6653606f79fd2211976b9ce2ed9",
+      "fa7f613278bc43f4907874e93825148c83329372",
+      "a0051c8a331f9bcffd08f5e7524561d6e3efc2ad",
+      "0ec5f5aea644ef500900c0aeb261a6694df3c9f7",
+      "63196a258f01386865af4b73d403f8f66cd7cf23",
+      "9b6cea45f80fa17195d9b03f041b49ff05808b06",
+      "d5d806ebc2c8126ceaa71adedbf82011adff36d0",
+      "dad784efa2e6d266187e75d1a9da8d52aec2651c",
+      "f6ceb75e0e394edca425af61e4b1cec8a3bd1374",
+      "38a89278559454aedc037b30997a5629fba27504",
+      "6f0527c3ee3ed06d139087a1478c9b53925f3084",
+      "60c98589e1bc0d67d0115912e02f062d206ee484",
+      "970c8da57e666446959f8e2f92f0035bd28a9267",
+      "9b025ffdb57c8e9c2ea86851fc0a96b309791ccd",
+      "306aecf94cef86eda15915d474abc704538f3938",
+      "94d099f563ddf861aa51c98391e62e3f29a7b0b9",
+      "5658677b112658f0599049133edf75552edf6f12",
+      "1362dedafbeeae3379e6c9058105a0dd1d48b42a",
+      "fcb9d8298d81e6ca15f056030726f791e43cfc2d",
+      "6fc6a2ebe70654ce811def784bc8fdeac9f91cdf",
+      "85f54c6c3994e730167c8a93f947616ebff2d2cc",
+      "d83b0b517d67b94871b5e4d3285d2c15680097f1",
+      "1e9fa0e470d6c9ba0dab7f4c8bfcaa0e1dc302a2",
+      "9be1a7694b3e8bbb21f2b2425a43eaa23a58cd8f",
+      "65d11b1c3a42234ffd183bdc9df81bb16c71e825",
+      "95ba17abdc05e4081a1b1c41e207de67923a61d4",
+      "71ccec4730b719f79eb9737f2a3bfcaa140766b5",
+      "13082f07b549c7f5b9e202b084877587261c6b67",
+      "e7dd5d8e90523a0b661005b8135e201480fde0e4",
+      "8eed1fa194ed948c9e04de61fd90d095183acc38",
+      "79e4e4f39121659e12acfd11729a817e3a6454eb",
+      "e334a60d04d1c00ee4565f8eaef3aa70bd927d29",
+      "3d1419ddcfdad84968b996b2760f86b4a840cfb9",
+      "d091a3fe93f55e748de21bc8ca5e2913317bd3fb",
+      "5989be244ebd7a13826a868cf2ff0739baee2aa8",
+      "454361d8abdd8cc6a443347e3ffb15cc9dc8cafa",
+      "c5e8934c40da98ea234f76976cd1b8fbdb8310ea",
+      "32519f2893f0eefc094aa116033d0744dbbfa061",
+      "036e372fbf9bc98dd3c5ea96052ab779cab4b272",
+      "c579289d8e2c0f1718b4b36f1d775183dc4ec8a7"
+    ],
+    "new_leads": [
+      {
+        "id": "kelsey1337/Loyal-Puli-1.5-30B-abliteration-lora",
+        "revision": "b794e06d37b8f29012a556f44db07df83c64c137"
+      },
+      {
+        "id": "kelsey1337/Neutrino-2-abliteration-adapter",
+        "revision": "48b037784376fa181a752d8af2b4a66b6b84dc96"
+      }
+    ]
   }
 }

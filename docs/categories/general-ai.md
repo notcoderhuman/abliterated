@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 5 of 9 tasks represented · 10 with publisher task claims · 277 with inherited evidence only.
+**Coverage** · 5 of 9 tasks represented · 14 with publisher task claims · 277 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -326,8 +326,12 @@ No reviewed qualifying checkpoint currently recorded.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
+| [6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated](https://huggingface.co/6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated) | 25.81B | [publisher-claimed](https://huggingface.co/6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated/blob/86daa1af99ffe215cbb810518f05c10369641c82/README.md) | Safetensors | 48.07–48.07 GiB | 204 | 0 |
+| [6kuro/qwen3.6-35B-A3B-abliterated](https://huggingface.co/6kuro/qwen3.6-35B-A3B-abliterated) | 35.11B | [publisher-claimed](https://huggingface.co/6kuro/qwen3.6-35B-A3B-abliterated/blob/27b31a9e9b352f8a54bba1d6d2b806352fb9e6fb/README.md) | Safetensors | 65.39–65.39 GiB | 87 | 0 |
+| [6kuro/qwen4-35B-A3B-abliterated](https://huggingface.co/6kuro/qwen4-35B-A3B-abliterated) | 55.96B | [publisher-claimed](https://huggingface.co/6kuro/qwen4-35B-A3B-abliterated/blob/08dc149d7740925a9fc2c96534d563cbe594b4af/README.md) | Safetensors | 104.24–104.24 GiB | 163 | 0 |
 | [7h3f4n/granite-4.1-8b-abliterated](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated) | 8.38B | [publisher-claimed](https://huggingface.co/7h3f4n/granite-4.1-8b-abliterated/blob/9bc68593ec2bcd2afb0e7d158825a153986ed907/README.md) | Safetensors | 15.61–15.61 GiB | 120 | 1 |
 | [AblatedHuman/qwen-1.5b-abliterated](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated) | 1.54B | [publisher-claimed](https://huggingface.co/AblatedHuman/qwen-1.5b-abliterated/blob/111d1398ae8ea438205c9f78f22dd772bf258ea2/README.md) | Safetensors | 2.88–2.88 GiB | 73 | 0 |
+| [EEU/EEU-Dory2.0-4B-Abliterated](https://huggingface.co/EEU/EEU-Dory2.0-4B-Abliterated) | 4.12B | [publisher-claimed](https://huggingface.co/EEU/EEU-Dory2.0-4B-Abliterated/blob/876f9218e3fbc5d1bd3b44cfb27a4e0b1dc3fe42/README.md) | GGUF, Safetensors | 2.51–7.67 GiB | 104 | 0 |
 | [Null-Guard/LFM2.5-230M-Uncensored](https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored) | 0.23B | [publisher-claimed](https://huggingface.co/Null-Guard/LFM2.5-230M-Uncensored/blob/b8a07a05e63c6831435c2896fddd417932c4fd12/README.md) | Safetensors | 0.43–0.43 GiB | 58 | 0 |
 | [Null-Guard/LFM2.5-350M-Uncensored](https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored) | 0.35B | [publisher-claimed](https://huggingface.co/Null-Guard/LFM2.5-350M-Uncensored/blob/2d7f9e74d152166e1d3969aa61fd2324e47ccc96/README.md) | GGUF, Safetensors | 0.10–0.66 GiB | 38 | 1 |
 | [Null-Guard/Qwen3.5-0.8B-Uncensored](https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored) | 0.75B | [publisher-claimed](https://huggingface.co/Null-Guard/Qwen3.5-0.8B-Uncensored/blob/90186d63486549bbeb3f6943ec2f58d84ea6533a/README.md) | GGUF, Safetensors | 0.31–1.41 GiB | 33 | 0 |
