@@ -22,6 +22,12 @@ CONVERTED = re.compile(
 )
 
 
+DIRECT = re.compile(
+    r'(?im)^(Quantized version of:|GGUF quantizations of|converted to MLX format from) '
+    r'\[([\w.-]+/[\w.-]+)\]\(' + LINK + r'\)\.?[ \t]*$'
+)
+
+
 def classify(record, text):
     base = single_base(record.get('base_model'))
     result = dict(revision=record['revision'], parent=base, outcome='manual', confidence='insufficient',
@@ -39,6 +45,25 @@ def classify(record, text):
     author = record['id'].split('/')[0]
     header, _, body = text[4:].partition('\n---\n') if text.startswith('---\n') else ('', '', text)
     declarations = CONVERTED.findall(body)
+    direct = DIRECT.findall(body)
+    structured = record.get('base_model_relation') == 'quantized'
+    if direct and base and not record.get('training_claim') and not TRAINING.search(body):
+        if structured:
+            listed = re.findall(r'(?m)^base_model:[ \t]*(?:\n[ \t]*- *)?([\w.-]+/[\w.-]+)[ \t]*$', header)
+            if listed != [base]:
+                return dict(result, outcome='conflict', reason='structured-parent-disagreement')
+        if len(direct) != 1 or declarations:
+            return dict(result, outcome='conflict', reason='multiple-conversions')
+        phrase, label, parent = direct[0]
+        if parent != label or parent != base or parent.casefold() == record['id'].casefold():
+            return dict(result, outcome='conflict', reason='parent-disagreement')
+        if any(ref != parent for ref in ORIGINAL.findall(body) + QUANTS.findall(body)):
+            return dict(result, outcome='conflict', reason='parent-disagreement')
+        fmt = 'MLX' if 'mlx' in phrase.lower() else 'GGUF'
+        if fmt not in formats:
+            return dict(result, outcome='conflict', reason='format-disagreement')
+        return dict(result, outcome='confirmed-conversion', confidence='corroborated',
+                    reason='explicit-linked-quantization')
     if declarations:
         if not base or record.get('training_claim'):
             return result
@@ -103,6 +128,8 @@ def run():
         structured = r.get('base_model_relation') == 'quantized' and not r.get('training_claim')
         tensor = structured and 'Safetensors' in r.get('formats', []) and not {'GGUF','MLX'}.intersection(r['formats'])
         rule = 'declared-tensor-quantization:v1' if tensor else ('declared-quantization:v1' if structured else VERSION)
+        if single_base(r.get('base_model')) and not r.get('training_claim') and {'GGUF','MLX'}.intersection(r.get('formats', [])):
+            rule += '+linked-v1'
         key = rule + ':' + r['revision']
         item = index.get(ident, {})
         if item.get('revision') == r['revision'] and item.get('reason') in ('restricted','card-unavailable'):

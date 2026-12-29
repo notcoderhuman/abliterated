@@ -16,5 +16,41 @@
     "scope": "repository",
     "source": "https://huggingface.co/api/models/zoroxide/Qwen3-8B-Abliterated",
     "retrieved_at": "2026-12-29T18:20:27.733921Z"
+  },
+  "abliterant/Qwen3.5-4B-RANA-abliterated": {
+    "downloads_30d": 105,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated",
+    "retrieved_at": "2026-12-29T18:44:26.248702Z"
+  },
+  "huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated": {
+    "downloads_30d": 175,
+    "downloads_all_time": null,
+    "likes": 64,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated",
+    "retrieved_at": "2026-12-29T18:44:41.848618Z"
+  },
+  "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated": {
+    "downloads_30d": 915,
+    "downloads_all_time": null,
+    "likes": 56,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+    "retrieved_at": "2026-12-29T18:44:37.981108Z"
+  },
+  "huihui-ai/Huihui-NeoHorse-1-4B-abliterated": {
+    "downloads_30d": 143,
+    "downloads_all_time": null,
+    "likes": 12,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-NeoHorse-1-4B-abliterated",
+    "retrieved_at": "2026-12-29T18:44:30.291523Z"
   }
 }

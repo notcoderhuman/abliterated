@@ -418,7 +418,6 @@
     [
       "Andronovo/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
       "HFCK99/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
-      "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
       "liruilong/cyberstrike-offsec-35b-tooluse:weights"
     ],
     [
@@ -427,19 +426,6 @@
       "TechnoBaptist/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
       "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated:weights-sharded",
       "liruilong/cyberstrike-offsec-35b-tooluse:weights-sharded"
-    ],
-    [
-      "ArliAI/GLM-4.6-Derestricted-v3:weights",
-      "ClonedGizzards/GLM-4.6-Derestricted-v3:weights",
-      "Cultxre/GLM-4.6-Derestricted-v3:weights",
-      "Fearthewookie/GLM-4.6-Derestricted-v3:weights",
-      "Ryan23433333333/GLM-4.6-Derestricted-v3:weights",
-      "c0lorless/GLM-4.6-Derestricted-v3:weights",
-      "pritz07/GLM-4.6-Derestricted-v3:weights",
-      "shloppenheimer/GLM-4.6-Derestricted-v3:weights",
-      "tactBagel/GLM-4.6-Derestricted-v3:weights",
-      "tiobrown59/GLM-4.6-Derestricted-v3:weights",
-      "tysmek459/GLM-4.6-Derestricted-v3:weights"
     ],
     [
       "ArliAI/GLM-4.6-Derestricted-v3:weights-sharded",
@@ -591,6 +577,18 @@
     [
       "Chompa1422/Qwen3.5-122B-A10B-abliterated:weights",
       "spinochenza/Qwen3.5-122B-A10B-abliterated:weights"
+    ],
+    [
+      "ClonedGizzards/GLM-4.6-Derestricted-v3:weights",
+      "Cultxre/GLM-4.6-Derestricted-v3:weights",
+      "Fearthewookie/GLM-4.6-Derestricted-v3:weights",
+      "Ryan23433333333/GLM-4.6-Derestricted-v3:weights",
+      "c0lorless/GLM-4.6-Derestricted-v3:weights",
+      "pritz07/GLM-4.6-Derestricted-v3:weights",
+      "shloppenheimer/GLM-4.6-Derestricted-v3:weights",
+      "tactBagel/GLM-4.6-Derestricted-v3:weights",
+      "tiobrown59/GLM-4.6-Derestricted-v3:weights",
+      "tysmek459/GLM-4.6-Derestricted-v3:weights"
     ],
     [
       "ColinLeveneur/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF:huihui-qwen3-8b-abliterated-v2-q4_k_m.gguf",
@@ -3453,5 +3451,5 @@
       "shuihan-666/Qwen2.5-Coder-32B-Instruct-abliterated:weights"
     ]
   ],
-  "alternative_records": 1183
+  "alternative_records": 1181
 }

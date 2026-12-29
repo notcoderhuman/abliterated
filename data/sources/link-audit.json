@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T18:23:44.896482Z",
+  "at": "2026-12-29T18:49:07.216723Z",
   "method": "Pinned API size and published LFS digest comparison. No payload downloaded.",
   "results": [
     {
@@ -464,11 +464,11 @@
     {
       "repository": "ArliAI/GLM-4.6-Derestricted-v3",
       "revision": "602beaf1f2629ae48a8cca679e073b6293f0d981",
-      "checked_files": 93,
+      "checked_files": 92,
       "status": "inventory-confirmed",
       "mismatches": [],
-      "checked_at": "2026-12-29T18:23:40.814538Z",
-      "inventory_signature": "837d00333ef392300738b84eb39fd0a1e9fcb9adb29611a23e6cc6a177f59225"
+      "checked_at": "2026-12-29T18:49:06.404778Z",
+      "inventory_signature": "632c84edba28a0d69991aa563b3d3184087f0b969a3764a4144d479883419b19"
     },
     {
       "repository": "Asger365/Huihui-Qwen3.8-27B-abliterated",
@@ -2156,20 +2156,20 @@
     {
       "repository": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2",
       "revision": "ec016a89024e8e9c3b10ae18d134d3d03b46ac13",
-      "checked_files": 7,
+      "checked_files": 5,
       "status": "inventory-confirmed",
       "mismatches": [],
-      "checked_at": "2026-12-29T18:23:41.288270Z",
-      "inventory_signature": "507bba711abb776174fda98535d963613624832b301169a38324a895a647c0eb"
+      "checked_at": "2026-12-29T18:49:06.416253Z",
+      "inventory_signature": "5282ae356b339f979bccad2364106057820fb6891f2f2cce9340890e7747bfa4"
     },
     {
       "repository": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2",
       "revision": "91c14645756b1e7e0142b0919325b86b900ca879",
-      "checked_files": 8,
+      "checked_files": 6,
       "status": "inventory-confirmed",
       "mismatches": [],
-      "checked_at": "2026-12-29T18:23:41.287916Z",
-      "inventory_signature": "63c4e0b2c9172a69d1a924b29db9e8c995d942263704e0d3694aff57bdb67c31"
+      "checked_at": "2026-12-29T18:49:06.406375Z",
+      "inventory_signature": "561ba34dc827d0a664f2e80355d4b238e88a9a92cc3ce2899ec66b3773d9db7e"
     },
     {
       "repository": "JuggaHO/Huihui-Qwen3.8-27B-abliterated",
@@ -4465,6 +4465,51 @@
       "mismatches": [],
       "checked_at": "2026-12-29T18:23:41.893953Z",
       "inventory_signature": "8d6b348925d3ba91e298fd5ad61dcf61b8237ef6d1a121c271b1398fcd21c484"
+    },
+    {
+      "repository": "abliterant/Qwen3.5-4B-RANA-abliterated",
+      "revision": "32331f4c3887e443e76fe96578f977bab77066fc",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:47:13.816281Z",
+      "inventory_signature": "624801c70e1c53377a815d47df9e15f586875a0b1b5d2d16cc6ff6f8c76012c9"
+    },
+    {
+      "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ",
+      "revision": "9f7e476b08901c5776ae7ddfa9ab23c3809aeabe",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:47:13.837191Z",
+      "inventory_signature": "47f990eec34e2b04d46f63db2b9ee6d5ecf69d15bd3c90e4ccb7ad44cf771022"
+    },
+    {
+      "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-FP8",
+      "revision": "788f9ebb4367bcdeab26cccb4ad3626bd292c8c2",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:47:13.829566Z",
+      "inventory_signature": "651770bd77ae440dbb90b51b9b81416d1e43e31d2509c7bbc740fa802fbd7dd7"
+    },
+    {
+      "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+      "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+      "checked_files": 8,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:47:13.833979Z",
+      "inventory_signature": "76054ddc0129ada8b9455e9a7c2e1f76e2f7f35e20ad68c00b5022527efb30d0"
+    },
+    {
+      "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX",
+      "revision": "c3436c65ab4e8ab80a69766ea4b9d7f000af3122",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:49:06.415888Z",
+      "inventory_signature": "37e7a2fc60ca1f06704d31dcfb6d3f97d33228f760899257efcff9ffbf35f90c"
     },
     {
       "repository": "aceswild7/Qwen3-Coder-Next-Uncensored-Heretic",
@@ -6890,11 +6935,11 @@
     {
       "repository": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated",
       "revision": "01521758ee85df1ed4edaf494c48e20704b80204",
-      "checked_files": 17,
+      "checked_files": 16,
       "status": "inventory-confirmed",
       "mismatches": [],
-      "checked_at": "2026-12-29T18:23:42.545392Z",
-      "inventory_signature": "ace0cd1e1a3c852ecc1b3ce3f37012800f9babb22ef7ede1da7a89bf5f24b2cd"
+      "checked_at": "2026-12-29T18:49:06.450807Z",
+      "inventory_signature": "3bf929fa411650088da9870c7802e377d5bd2c16e8ec4dd19826b2c83483e7f0"
     },
     {
       "repository": "huihui-ai/Huihui-GLM-4.7-Flash-abliterated",
@@ -6967,6 +7012,15 @@
       "mismatches": [],
       "checked_at": "2026-12-29T18:23:42.565448Z",
       "inventory_signature": "267844dcf9536ed782d717c08e148ebccffc25812d31f72fa06836dbd3861eda"
+    },
+    {
+      "repository": "huihui-ai/Huihui-NeoHorse-1-4B-abliterated",
+      "revision": "ed87d7cdfb88e4815e95741e3e003a8942b1b270",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:47:13.830944Z",
+      "inventory_signature": "977d2f0c374b4e5d0b583133ac90278121684c65845e6d963341699f8fe0bdcd"
     },
     {
       "repository": "huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated",
@@ -7275,6 +7329,15 @@
       "inventory_signature": "b89cd21d66be80f94c2af1ce887237b0ec80d47e0fa15e2d043d1c87e2126839"
     },
     {
+      "repository": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+      "revision": "14c13fcf593d692a5b96f29afecca6fe2fc030e6",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:49:06.420438Z",
+      "inventory_signature": "a8b4b2571b58a47bc88880f06510cef0411bb5c0a43bf23d0494bedc5e8e8fcb"
+    },
+    {
       "repository": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
       "revision": "739e3c5b89849f6c238ce1e5b70008612ae42cdd",
       "checked_files": 18,
@@ -7309,6 +7372,15 @@
       "mismatches": [],
       "checked_at": "2026-12-29T18:23:42.661752Z",
       "inventory_signature": "94f4dcb7aa4e7f9a532e13c3685e510b7077d45b59cedc60782fc693bfd37d44"
+    },
+    {
+      "repository": "huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated",
+      "revision": "44f63da8141407af529405c1e4b83fa39b70abe0",
+      "checked_files": 2,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-29T18:49:06.423715Z",
+      "inventory_signature": "a7f8c4ba69139997283592f81021f343608c082aeeba2c261b169690f281a4ce"
     },
     {
       "repository": "huihui-ai/Huihui-Xing4.0-29B-A4B-abliterated",

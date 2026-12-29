@@ -609,6 +609,102 @@
     "weight_files": 3,
     "error": null
   },
+  "BuildmindAI/Roleplay-Empire-v4-Qwen3-14B": {
+    "id": "BuildmindAI/Roleplay-Empire-v4-Qwen3-14B",
+    "revision": "0c2253399ac9b62bb6395092b0a8d0a9c1c5250b",
+    "fingerprint": "b6e2a4363b8774c5eb2bc14133eb2ac4bcb8107ab284142e57701edf14c1bd78",
+    "inspected_at": "2026-12-29T18:46:30.423212Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/BuildmindAI/Roleplay-Empire-v4-Qwen3-14B/blob/0c2253399ac9b62bb6395092b0a8d0a9c1c5250b/README.md",
+    "base_model": "mlabonne/Qwen3-14B-abliterated",
+    "base_model_relation": "adapter",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen3",
+    "parameter_count": 14768307200,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "base_model: mlabonne/Qwen3-14B-abliterated",
+      "**训练基座 / Training base** · [mlabonne/Qwen3-14B-abliterated](https://huggingface.co/mlabonne/Qwen3-14B-abliterated)",
+      "base = AutoModelForCausalLM.from_pretrained(\"mlabonne/Qwen3-14B-abliterated\", device_map=\"auto\", dtype=\"auto\")"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 2,
+    "error": null
+  },
+  "BuildmindAI/Roleplay-Empire-v4.2-Qwen3-14B-DPO": {
+    "id": "BuildmindAI/Roleplay-Empire-v4.2-Qwen3-14B-DPO",
+    "revision": "be09b39d75ddaac6e96655b9596cb4a3d457c23b",
+    "fingerprint": "7736fddf56e39cafdd17149f95780e5e8320f9a4b175f9a44c761f0f34a24175",
+    "inspected_at": "2026-12-29T18:46:29.699774Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/BuildmindAI/Roleplay-Empire-v4.2-Qwen3-14B-DPO/blob/be09b39d75ddaac6e96655b9596cb4a3d457c23b/README.md",
+    "base_model": "mlabonne/Qwen3-14B-abliterated",
+    "base_model_relation": "adapter",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen3",
+    "parameter_count": 14768307200,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "base_model: mlabonne/Qwen3-14B-abliterated",
+      "**训练基座 / Training base** · [mlabonne/Qwen3-14B-abliterated](https://huggingface.co/mlabonne/Qwen3-14B-abliterated)",
+      "base = AutoModelForCausalLM.from_pretrained(\"mlabonne/Qwen3-14B-abliterated\", device_map=\"auto\", dtype=\"auto\")"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 3,
+    "error": null
+  },
+  "BuildmindAI/Roleplay-Empire-v5-Qwen3-14B": {
+    "id": "BuildmindAI/Roleplay-Empire-v5-Qwen3-14B",
+    "revision": "4bb076aa893e23670f03c11089a18fb8ef854c40",
+    "fingerprint": "8e2140cb4495e98e64381198ca3aec41abce749ae28b7f1c6cc7f18bd271f660",
+    "inspected_at": "2026-12-29T18:46:30.915561Z",
+    "status": "unverified",
+    "lane": "adapter-review",
+    "card_url": "https://huggingface.co/BuildmindAI/Roleplay-Empire-v5-Qwen3-14B/blob/4bb076aa893e23670f03c11089a18fb8ef854c40/README.md",
+    "base_model": "mlabonne/Qwen3-14B-abliterated",
+    "base_model_relation": "adapter",
+    "pipeline_tag": "text-generation",
+    "architecture": null,
+    "model_type": "qwen3",
+    "parameter_count": 14768307200,
+    "formats": [
+      "GGUF",
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "base_model: mlabonne/Qwen3-14B-abliterated",
+      "**训练基座 / Training base** · [mlabonne/Qwen3-14B-abliterated](https://huggingface.co/mlabonne/Qwen3-14B-abliterated)",
+      "base = AutoModelForCausalLM.from_pretrained(\"mlabonne/Qwen3-14B-abliterated\", device_map=\"auto\", dtype=\"auto\")"
+    ],
+    "evidence_signal_count": 3,
+    "weight_files": 2,
+    "error": null
+  },
   "CodyLiu/Llama-3.1-8B-Instruct-Ablated-Chinese-Woman-Personality": {
     "id": "CodyLiu/Llama-3.1-8B-Instruct-Ablated-Chinese-Woman-Personality",
     "revision": "7563dea49477ac9ae7a50312eb4c27ab3ed7b886",
@@ -9672,6 +9768,65 @@
     "weight_files": 4,
     "error": null
   },
+  "goonsai-com/Qwen3-gabliterated-image-generation": {
+    "id": "goonsai-com/Qwen3-gabliterated-image-generation",
+    "revision": "6f4ce8bc5c0e346cac99149930f988fff3e2ae30",
+    "fingerprint": "9109dfdbc68b2bf3bc5adba124a7ec4658dca7934d5e35b312dabb7c779a362d",
+    "inspected_at": "2026-12-29T18:46:28.930132Z",
+    "status": "unverified",
+    "lane": "weak-signal-review",
+    "card_url": "https://huggingface.co/goonsai-com/Qwen3-gabliterated-image-generation/blob/6f4ce8bc5c0e346cac99149930f988fff3e2ae30/README.md",
+    "base_model": "Goekdeniz-Guelmez/Qwen3-4B-Sky-High-Hermes-gabliterated",
+    "base_model_relation": null,
+    "pipeline_tag": "text-generation",
+    "architecture": "Qwen3ForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 4021784576,
+    "formats": [
+      "Safetensors"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [
+      "general-ai/text-generation"
+    ],
+    "training_claim": true,
+    "evidence_signals": [
+      "base_model: Goekdeniz-Guelmez/Qwen3-4B-Sky-High-Hermes-gabliterated",
+      "- **Finetuned from model :** Goekdeniz-Guelmez/Qwen3-4B-Sky-High-Hermes-gabliterated"
+    ],
+    "evidence_signal_count": 2,
+    "weight_files": 2,
+    "error": null
+  },
+  "goonsai-com/Qwen3-gabliterated-image-generation-gguf": {
+    "id": "goonsai-com/Qwen3-gabliterated-image-generation-gguf",
+    "revision": "dd74091acece16dfa362c82ec9b5aca0e502b86f",
+    "fingerprint": "0175cd0e8ddd2a3a2888b5bdb80c4b61fc59b1e0bac2de9958018e23da90bb28",
+    "inspected_at": "2026-12-29T18:46:27.303486Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/goonsai-com/Qwen3-gabliterated-image-generation-gguf/blob/dd74091acece16dfa362c82ec9b5aca0e502b86f/README.md",
+    "base_model": null,
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": "Qwen3ForCausalLM",
+    "model_type": "qwen3",
+    "parameter_count": 4021784576,
+    "formats": [
+      "GGUF"
+    ],
+    "license": null,
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "# Qwen3-gabliterated-image-generation-gguf : GGUF",
+      "- For text only LLMs:    `llama-cli -hf goonsai-com/Qwen3-gabliterated-image-generation-gguf --jinja`",
+      "- For multimodal models: `llama-mtmd-cli -hf goonsai-com/Qwen3-gabliterated-image-generation-gguf --jinja`"
+    ],
+    "evidence_signal_count": 4,
+    "weight_files": 2,
+    "error": null
+  },
   "guingal/gemma4-26b-meromero-heretic-q5km-mmproj-rpcache": {
     "id": "guingal/gemma4-26b-meromero-heretic-q5km-mmproj-rpcache",
     "revision": "3c03e1cfbdfd8f8740af09d74156984faf1b573f",
@@ -12432,6 +12587,35 @@
     ],
     "evidence_signal_count": 31,
     "weight_files": 25,
+    "error": null
+  },
+  "mradermacher/Qwen3-gabliterated-image-generation-GGUF": {
+    "id": "mradermacher/Qwen3-gabliterated-image-generation-GGUF",
+    "revision": "39c3b9584fab7904ae330a7b012a97dc902b9bd9",
+    "fingerprint": "e6a3c39f229d6dcfb0717efe23cc838444ea995bb5e893d283762d32cc5f68a6",
+    "inspected_at": "2026-12-29T18:46:27.980046Z",
+    "status": "unverified",
+    "lane": "conversion-lineage-review",
+    "card_url": "https://huggingface.co/mradermacher/Qwen3-gabliterated-image-generation-GGUF/blob/39c3b9584fab7904ae330a7b012a97dc902b9bd9/README.md",
+    "base_model": "goonsai-com/Qwen3-gabliterated-image-generation",
+    "base_model_relation": null,
+    "pipeline_tag": null,
+    "architecture": null,
+    "model_type": "qwen3",
+    "parameter_count": 4021784576,
+    "formats": [
+      "GGUF"
+    ],
+    "license": "apache-2.0",
+    "category_hints": [],
+    "training_claim": false,
+    "evidence_signals": [
+      "base_model: goonsai-com/Qwen3-gabliterated-image-generation",
+      "static quants of https://huggingface.co/goonsai-com/Qwen3-gabliterated-image-generation",
+      "***For a convenient overview and download list, visit our [model page for this model](https://hf.tst.eu/model#Qwen3-gabliterated-image-generation-GGUF).***"
+    ],
+    "evidence_signal_count": 15,
+    "weight_files": 12,
     "error": null
   },
   "mradermacher/Qwen3.5-4B-RANA-abliterated-GGUF": {

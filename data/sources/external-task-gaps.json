@@ -1,6 +1,6 @@
 {
   "scope": "Exact phrase in discovery URLs only. Not capability evidence or a search of full papers.",
-  "urls": 1774,
+  "urls": 1813,
   "tasks": {
     "general-ai/question-answering": {
       "term": "question answering",
@@ -132,7 +132,11 @@
     },
     "image-ai/image-generation": {
       "term": "image generation",
-      "references": []
+      "references": [
+        "https://huggingface.co/goonsai-com/Qwen3-gabliterated-image-generation-gguf/blob/dd74091acece16dfa362c82ec9b5aca0e502b86f/README.md",
+        "https://huggingface.co/goonsai-com/Qwen3-gabliterated-image-generation/blob/6f4ce8bc5c0e346cac99149930f988fff3e2ae30/README.md",
+        "https://huggingface.co/mradermacher/Qwen3-gabliterated-image-generation-GGUF/blob/39c3b9584fab7904ae330a7b012a97dc902b9bd9/README.md"
+      ]
     },
     "image-ai/image-editing": {
       "term": "image editing",
@@ -285,6 +289,9 @@
     "creative-ai/roleplay": {
       "term": "roleplay",
       "references": [
+        "https://huggingface.co/BuildmindAI/Roleplay-Empire-v4-Qwen3-14B/blob/0c2253399ac9b62bb6395092b0a8d0a9c1c5250b/README.md",
+        "https://huggingface.co/BuildmindAI/Roleplay-Empire-v4.2-Qwen3-14B-DPO/blob/be09b39d75ddaac6e96655b9596cb4a3d457c23b/README.md",
+        "https://huggingface.co/BuildmindAI/Roleplay-Empire-v5-Qwen3-14B/blob/4bb076aa893e23670f03c11089a18fb8ef854c40/README.md",
         "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf/blob/9665d2a0daf08c3285030a83640ceed1bf5c1868/README.md",
         "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated/blob/d76f460506cdab591a87289afa521c6abd490f46/README.md",
         "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary-abliterated/blob/84af6b4d070797f9f49efc6467c1a82a8e5d67bb/README.md",
