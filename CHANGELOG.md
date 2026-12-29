@@ -1,5 +1,12 @@
 # Changelog
 
+## Phase 3G
+
+- Added four publisher-claimed originals and four conversion repositories. Corrected six auxiliary-only configurations. The catalogue now contains 433 checkpoints and 10,613 configurations.
+- Confirmed 58 linked conversions. Three additional existing candidates were accepted after review. The original queue retains 12,994 unresolved decisions, including 9,359 lineage cases.
+- Added task search receipts, external reference classification and a [coverage matrix](data/sources/coverage-matrix.json).
+- Expanded hardware to 210 profiles and added a configurable temporary storage reserve. See [review and profiling notes](docs/public-sources.md).
+
 ## Phase 3F
 
 - Added two publisher-claimed originals and four linked GGUF configurations. A third candidate failed collection with a 404. Three complete payload matches remain mirror leads. No independent modification claim changed.
