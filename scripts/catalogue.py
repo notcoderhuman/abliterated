@@ -192,6 +192,23 @@ def lineage_eligible(info, checkpoint, explicit=()):
     return base == [checkpoint] and checkpoint.split('/')[1].casefold() in info['id'].split('/')[1].casefold()
 
 
+def reviewed_conversion(review, info, card):
+    """Require a reviewed, revision-bound statement naming both ancestry levels."""
+    ident = review['id']
+    base = review['base_model']
+    record = review.get('conversion_evidence', {}).get(info['id'])
+    meta = info.get('cardData') or {}
+    if not record or record.get('revision') != info.get('sha') or not info.get('sha'):
+        return False
+    if info['id'] not in review.get('quantization_repositories', []):
+        return False
+    if meta.get('base_model_relation') != 'quantized' or meta.get('base_model') not in (base, [base]):
+        return False
+    anchor = record.get('anchor', '')
+    return bool(anchor and anchor in card and
+                all(f'https://huggingface.co/{repo})' in anchor for repo in (ident, base)))
+
+
 def claims_further_training(card):
     """A quantized fine-tune is not a conversion of its unmodified parent."""
     return bool(re.search(
@@ -374,7 +391,7 @@ def conversions(checkpoints=None, resume=False, snapshot_only=False):
                 bad_tags = {'merge', 'mergekit', 'lora', 'peft'} & set(info.get('tags', []))
                 explicit_source = re.search(r'(?im)^\s*(?:[-*]\s*)?(?:\*\*)?(?:original|source|base)\s+model(?:\*\*)?\s*[:：]\s*(.*)$', card_text)
                 mismatch = explicit_source and ident not in explicit_source[1]
-                if bad_tags or mismatch or claims_further_training(card_text):
+                if bad_tags or (mismatch and not reviewed_conversion(review, info, card_text)) or claims_further_training(card_text):
                     record({'id': candidate, 'checkpoint_id': ident, 'status': 'needs-derivative-review'})
                     continue
                 source = f'https://huggingface.co/{candidate}/blob/{info["sha"]}/README.md'

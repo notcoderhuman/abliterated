@@ -21,7 +21,7 @@ def compare_inventory(files, metadata, revision):
             raise ValueError('Missing or inconsistent published file metadata')
 
 
-def verify_originals(hub, all_single=False):
+def verify_originals(hub, all_single=False, all_originals=False):
     variants = read('data/quantizations/variants.json')
     selected = (
         '7h3f4n/granite-4.1-8b-abliterated',
@@ -42,25 +42,30 @@ def verify_originals(hub, all_single=False):
         selected = sorted(set(selected) | {v['repository'] for v in originals
                           if counts[v['repository']] == 1 and v['format'] == 'Safetensors'
                           and all(f['path'].endswith('.safetensors') for f in v['files'])})
+    if all_originals:
+        selected = sorted({v['repository'] for v in variants if v['repository'] == v['checkpoint_id']})
+        missing = {x['id'] for x in read('data/models/catalogue.json')} - set(selected)
+        for ident in sorted(missing):
+            print(ident, 'no direct original inventory; not verified')
     separate = read('data/sources/separate-tensors.json')
     for repo in selected:
-        original, = [v for v in variants if v['repository'] == v['checkpoint_id'] == repo]
-        revision = original['revision']
+        group = [v for v in variants if v['repository'] == v['checkpoint_id'] == repo]
+        revision, = {v['revision'] for v in group}
         metadata = hub.json(f'https://huggingface.co/api/models/{repo}/revision/{revision}?blobs=true')
         extra = separate.get(repo, {})
         if extra and extra['revision'] != revision:
             raise ValueError(f'Separate tensor revision changed for {repo}')
-        files = original['files'] + extra.get('files', [])
+        files = [f for v in group for f in v['files']] + extra.get('files', [])
         compare_inventory(files, metadata, revision)
-        shards = {f['rfilename'] for f in metadata['siblings'] if f['rfilename'].endswith('.safetensors')}
+        shards = {f['rfilename'] for f in metadata['siblings'] if f['rfilename'].endswith(('.safetensors', '.bin', '.gguf') if all_originals else '.safetensors')}
         if shards != {f['path'] for f in files}:
-            raise ValueError(f'Safetensors inventory mismatch for {repo}')
+            raise ValueError(f'Weight inventory mismatch for {repo}')
         print(repo, 'published inventory matches')
 
 
-def verify(all_single=False):
+def verify(all_single=False, all_originals=False):
     hub = Hub()
-    verify_originals(hub, all_single)
+    verify_originals(hub, all_single, all_originals)
     root = f'https://huggingface.co/{MODEL}/resolve/{REVISION}/'
     upstream = f'https://huggingface.co/{BASE}/resolve/{BASE_REVISION}/'
     card = hub.get(root + 'README.md')['text']
@@ -99,4 +104,6 @@ if __name__ == '__main__':
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all-single', action='store_true', help='Check every single-inventory Safetensors original')
-    verify(parser.parse_args().all_single)
+    parser.add_argument('--all-originals', action='store_true', help='Check complete original groups including mixed and PyTorch inventories')
+    args = parser.parse_args()
+    verify(args.all_single, args.all_originals)
