@@ -1265,6 +1265,22 @@ export default function Forge({ route }: { route: string[] }) {
               }
             />
           </Field>
+          <Field label="Temporary storage reserve · GiB">
+            <input
+              disabled={!filtersReady}
+              type="number"
+              min="0"
+              step="any"
+              placeholder="Optional"
+              value={profile.temporaryStorageGiB ?? ""}
+              onChange={(e) =>
+                update(
+                  "temporaryStorageGiB",
+                  e.target.value === "" ? undefined : Number(e.target.value),
+                )
+              }
+            />
+          </Field>
         </div>
         {!basic && (
           <div className="form-grid">

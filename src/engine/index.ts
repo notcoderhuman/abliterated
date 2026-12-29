@@ -79,6 +79,7 @@ export type Profile = {
   cpuArchitecture: string;
   ramGiB: number;
   storageGiB: number | null;
+  temporaryStorageGiB?: number;
   mode: "cpu" | "dedicated" | "unified";
   backend: string;
   runtime: string;
@@ -342,6 +343,7 @@ function downloadBytes(variant: Variant, projector = 0): number | null {
 }
 
 export function assess(model: Model, variant: Variant, p: Profile): Assessment {
+  const temporary = p.temporaryStorageGiB ?? 0;
   const batch = p.batch ?? 1;
   const kvBits = p.kvCacheBits ?? 16;
   const workload = p.workload ?? "text";
@@ -379,6 +381,7 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
     reasons: [...out.reasons, reason],
   });
   if (
+    !nonnegative(temporary) ||
     !positive(p.ramGiB) ||
     !Number.isInteger(p.context) ||
     p.context <= 0 ||
@@ -400,6 +403,10 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
       "Unknown",
       "The configuration does not have an accepted checkpoint relationship.",
     );
+  if (temporary > 0)
+    out.reasons.push(
+      `Including a user-specified temporary storage reserve of ${temporary} GiB.`,
+    );
   const rt = runtimeById(p.runtime);
   const support = runtimeSupport(p.runtime, variant.format, p);
   if (!rt || (!support.ok && support.fit !== "runtime-incompatible"))
@@ -418,14 +425,16 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
     ) {
       const download = downloadBytes(variant);
       if (download !== null) {
-        out.storageGiB = download / GiB;
+        out.storageGiB = download / GiB + temporary;
         out.reasons.push(
           "Published download including companion files: " +
-            out.storageGiB.toFixed(2) +
+            (download / GiB).toFixed(2) +
             " GiB. Temporary storage and working memory are separate.",
         );
         if (nonnegative(p.storageGiB) && p.storageGiB < out.storageGiB)
-          out.reasons.push("The published download exceeds available storage.");
+          out.reasons.push(
+            "The download plus any temporary reserve exceeds available storage.",
+          );
       }
     }
     // KVCacheSimple grows in 256-token steps. Show one contiguous F16
@@ -515,7 +524,7 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
   const download = downloadBytes(variant, projector);
   if (download === null || !Number.isSafeInteger(kv16 * batch))
     return stop("Unknown", "Invalid file inventory or sequence allocation.");
-  const storage = download / GiB;
+  const storage = download / GiB + temporary;
   out.storageGiB = storage;
   if (!nonnegative(p.storageGiB))
     return stop(
@@ -525,7 +534,7 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
   if (storage > p.storageGiB)
     return stop(
       "Incompatible",
-      "Available storage is smaller than the published weights and companion files.",
+      "Available storage is smaller than the published weights, companion files and any temporary reserve.",
     );
   const kvModeled = rt.estimator === "gguf";
   if (!kvModeled && kvBits !== 16)

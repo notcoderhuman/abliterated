@@ -21,9 +21,17 @@ class HardwareDataTests(unittest.TestCase):
                 self.assertEqual(r['source'], f'https://www.msi.com/Graphics-Card/{board}/Specification')
                 self.assertEqual(r['vram_gib']['value'], capacity)
                 self.assertEqual(r['variant'], 'desktop')
+            if r['id'] == 'surface-pro-11-x-plus-16':
+                self.assertEqual(r['source'], 'https://learn.microsoft.com/en-us/surface/tech-specs/surface-pro-snapdragon-tech-specs')
+                self.assertEqual(r['architecture']['value'], 'arm64')
+                self.assertEqual(r['ram_gib']['value'], 16)
+                self.assertIsNone(r['backend_support']['value'])
+            if r['id'] == 'ryzen-ai-9-365':
+                self.assertIsNone(r['vram_gib']['value'])
+                self.assertIsNone(r['ram_gib']['value'])
             self.assertIn(urlparse(r['source']).hostname, [
                 'www.nvidia.com', 'docs.nvidia.com', 'www.amd.com', 'www.intel.com', 'www.apple.com',
-                'www.raspberrypi.com', 'www.qualcomm.com', 'aws.amazon.com', 'cloud.google.com'] + (['www.msi.com'] if r['id'] in boards else []))
+                'www.raspberrypi.com', 'www.qualcomm.com', 'aws.amazon.com', 'cloud.google.com'] + (['www.msi.com'] if r['id'] in boards else []) + (['learn.microsoft.com'] if r['id'] == 'surface-pro-11-x-plus-16' else []))
             self.assertRegex(r['checked_at'], r'^\d{4}-\d{2}-\d{2}$')
             self.assertIn('source_check', r)
             for field in ['ram_gib', 'vram_gib']:

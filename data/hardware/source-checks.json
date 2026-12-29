@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-29",
-  "records": 200,
-  "seeded": 170,
-  "manual_review_required": 42,
+  "checked_at": "2026-12-30",
+  "records": 210,
+  "seeded": 180,
+  "manual_review_required": 47,
   "checks": [
     {
       "id": "rx-6650-xt",
@@ -1868,6 +1868,104 @@
       "http_status": 200,
       "confirmed": [
         "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-6600m",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-6700m",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "rx-6800m",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html",
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "arc-a350m",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "arc-a370m",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "arc-a550m",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "arc-a730m",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "arc-a770m",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    {
+      "id": "ryzen-ai-9-365",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-9-365.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "surface-pro-11-x-plus-16",
+      "source": "https://learn.microsoft.com/en-us/surface/tech-specs/surface-pro-snapdragon-tech-specs",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
       ],
       "unconfirmed": [],
       "manual_review_required": false

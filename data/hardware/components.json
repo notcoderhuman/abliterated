@@ -1383,6 +1383,59 @@
     ]
   },
   {
+    "id": "ryzen-ai-9-365",
+    "name": "AMD Ryzen AI 9 365 · Radeon 880M",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-9-365.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-9-365.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated Radeon 880M uses shared system RAM. Enter installed memory. No dedicated GPU budget or NPU runtime support is inferred."
+    ]
+  },
+  {
     "id": "ryzen-ai-9-hx-370",
     "name": "AMD Ryzen AI 9 HX 370",
     "kind": "cpu",
@@ -4472,6 +4525,61 @@
     ]
   },
   {
+    "id": "surface-pro-11-x-plus-16",
+    "name": "Surface Pro 11 · Snapdragon X Plus · 16 GB",
+    "kind": "device",
+    "manufacturer": "Microsoft",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://learn.microsoft.com/en-us/surface/tech-specs/surface-pro-snapdragon-tech-specs"
+    },
+    "ram_gib": {
+      "value": 16,
+      "provenance": "publisher-reported",
+      "source": "https://learn.microsoft.com/en-us/surface/tech-specs/surface-pro-snapdragon-tech-specs"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "LPDDR5x",
+    "source": "https://learn.microsoft.com/en-us/surface/tech-specs/surface-pro-snapdragon-tech-specs",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Windows on Arm model with shared system memory. CPU estimate only by default. Adreno GPU and Hexagon NPU availability do not establish runtime support."
+    ]
+  },
+  {
     "id": "dgx-spark",
     "name": "NVIDIA DGX Spark (GB10) · 128 GB unified",
     "kind": "device",
@@ -5565,6 +5673,61 @@
     ]
   },
   {
+    "id": "rx-6600m",
+    "name": "Radeon RX 6600M · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 2",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
     "id": "rx-6650-xt",
     "name": "Radeon RX 6650 XT MECH 2X 8G · 8 GB",
     "kind": "gpu",
@@ -5674,6 +5837,61 @@
     ]
   },
   {
+    "id": "rx-6700m",
+    "name": "Radeon RX 6700M · 10 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 2",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 10,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
     "id": "rx-6800-xt",
     "name": "Radeon RX 6800 XT · 16 GB",
     "kind": "gpu",
@@ -5726,6 +5944,61 @@
     },
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rx-6800m",
+    "name": "Radeon RX 6800M · 12 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 2",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 12,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2021-5-31-amd-unveils-rdna-2-based-mobile-graphics-new-amd-.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
     ]
   },
   {
@@ -6277,6 +6550,118 @@
     ]
   },
   {
+    "id": "arc-a350m",
+    "name": "Intel Arc A350M · 4 GB",
+    "kind": "gpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "Xe-HPG (Alchemist)",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 4,
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ]
+  },
+  {
+    "id": "arc-a370m",
+    "name": "Intel Arc A370M · 4 GB",
+    "kind": "gpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "Xe-HPG (Alchemist)",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 4,
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ]
+  },
+  {
     "id": "arc-a380",
     "name": "Intel Arc A380 · 6 GB",
     "kind": "gpu",
@@ -6329,6 +6714,118 @@
     },
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "arc-a550m",
+    "name": "Intel Arc A550M · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "Xe-HPG (Alchemist)",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ]
+  },
+  {
+    "id": "arc-a730m",
+    "name": "Intel Arc A730M · 12 GB",
+    "kind": "gpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "Xe-HPG (Alchemist)",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 12,
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
     ]
   },
   {
@@ -6438,6 +6935,62 @@
       "note": "Hand-reviewed record from an earlier phase."
     },
     "memory_type": null
+  },
+  {
+    "id": "arc-a770m",
+    "name": "Intel Arc A770M · 16 GB",
+    "kind": "gpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "Xe-HPG (Alchemist)",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 16,
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+      "confirmed": [],
+      "unconfirmed": [
+        "vram_gib"
+      ],
+      "manual_review_required": true
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned.",
+      "Capacity not machine-confirmed in the cited page text (client-rendered or blocked); flagged for manual source review."
+    ]
   },
   {
     "id": "arc-b570",
