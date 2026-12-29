@@ -63,6 +63,10 @@ def complete_weight_shards(files):
     return files if len(files) == total and {int(shard[1]) for shard in shards} == set(range(1, total + 1)) else []
 
 
+AUXILIARY = {'cal_data.safetensors', 'hidden_states.safetensors', 'mtp.safetensors',
+             'mtp-bf16.safetensors', 'model-base-aux.safetensors'}
+
+
 def make_variants(info, checkpoint, source, retrieved, config=None):
     ident, rev = info['id'], info['sha']
     files = [file_record(f, ident, rev) for f in info.get('siblings', [])]
@@ -77,6 +81,7 @@ def make_variants(info, checkpoint, source, retrieved, config=None):
     if numbered:
         safe_groups.append(('weights-sharded' if single else 'weights', complete_weight_shards(numbered)))
     for group_name, safes in safe_groups:
+        safes = [f for f in safes if f['path'] not in AUXILIARY]
         if not safes:
             continue
         qconfig = (config or {}).get('quantization_config') or {}
@@ -105,17 +110,48 @@ def make_variants(info, checkpoint, source, retrieved, config=None):
         groups.append(('PyTorch', 'pytorch-weights', None, bins))
     companions = [f for f in files if not f['path'].endswith(('.safetensors', '.gguf', '.bin', '.pth', '.pt', '.py', '.ipynb'))]
     projectors = [f for f in files if f['path'].endswith('.gguf') and re.search(r'mmproj|projector|vision', f['path'], re.I)]
+    folders = {}
+    if 'mlx' in info.get('tags', []):
+        paths = {f['path'] for f in files}
+        for f in files:
+            match = re.fullmatch(r'([2-8])bit/model[.]safetensors', f['path'])
+            if not match:
+                continue
+            folder = match[1] + 'bit/'
+            if not all(folder + item in paths for item in ('config.json', 'tokenizer.json')):
+                continue
+            if sum(path.startswith(folder) and path.endswith('.safetensors') for path in paths) != 1:
+                continue
+            name = 'mlx-' + match[1] + 'bit'
+            folders[name] = [item for item in companions if item['path'].startswith(folder)]
+            groups.append(('MLX', name, None, [f]))
     variants = []
     for fmt, name, precision, members in groups:
         size = sum(f['size_bytes'] for f in members) if all(f['size_bytes'] is not None for f in members) else None
         variants.append({'id': ident + ':' + name, 'checkpoint_id': checkpoint, 'repository': ident,
             'revision': rev, 'format': fmt, 'precision': fact(precision, source), 'files': members,
-            'weight_size_bytes': fact(size, source), 'companion_files': companions,
+            'weight_size_bytes': fact(size, source), 'companion_files': folders.get(name, companions),
             'optional_projector_files': projectors, 'runtime_support': fact(),
             'lineage_source': source, 'lineage_status': 'publisher-claimed',
             'gated': info.get('gated'), 'license': (info.get('cardData') or {}).get('license'),
             'retrieved_at': retrieved, 'link_validation': 'repository-file-inventory'})
     return variants
+
+
+def annotate_mlx(variant, hub):
+    """Use only the local folder's revision-pinned quantization declaration."""
+    if variant['format'] != 'MLX' or len(variant['files']) != 1:
+        return
+    match = re.fullmatch(r'([2-8])bit/model[.]safetensors', variant['files'][0]['path'])
+    if not match:
+        return
+    path = match[1] + 'bit/config.json'
+    url = next(f['url'] for f in variant['companion_files'] if f['path'] == path)
+    config = hub.json(url)
+    declarations = [config[key] for key in ('quantization', 'quantization_config') if key in config]
+    if declarations and all(isinstance(q, dict) and q.get('bits') == int(match[1])
+                            and set(q) <= {'bits', 'group_size', 'mode'} for q in declarations):
+        variant['precision'] = fact(match[1] + '-bit', url)
 
 
 def materialize(review, snapshot):
@@ -400,6 +436,7 @@ def conversions(checkpoints=None, resume=False, snapshot_only=False):
                     cfg = hub.json(f'https://huggingface.co/{candidate}/resolve/{info["sha"]}/config.json')
                 found = make_variants(info, ident, source, info_response['retrieved_at'], cfg)
                 for v in found:
+                    annotate_mlx(v, hub)
                     if v['id'] in variants and variants[v['id']]['checkpoint_id'] != ident:
                         raise ValueError('Conflicting checkpoint lineage')
                     variants[v['id']] = v

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T18:20:39.653973Z",
+  "at": "2026-12-29T18:46:26.582430Z",
   "entries": [
     {
       "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -26675,6 +26675,38 @@
       "variants": 4,
       "revision": "7f066a29e90873cf9f0934274cb893a236cea933",
       "checked_at": "2026-12-29T18:20:38.401261Z"
+    },
+    {
+      "id": "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ",
+      "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "9f7e476b08901c5776ae7ddfa9ab23c3809aeabe",
+      "checked_at": "2026-12-29T18:46:18.908598Z"
+    },
+    {
+      "id": "abliterant/Qwen3.5-4B-RANA-abliterated-FP8",
+      "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+      "status": "inventory-collected",
+      "variants": 1,
+      "revision": "788f9ebb4367bcdeab26cccb4ad3626bd292c8c2",
+      "checked_at": "2026-12-29T18:46:22.233991Z"
+    },
+    {
+      "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+      "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+      "status": "inventory-collected",
+      "variants": 8,
+      "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+      "checked_at": "2026-12-29T18:46:23.820099Z"
+    },
+    {
+      "id": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX",
+      "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+      "status": "inventory-collected",
+      "variants": 2,
+      "revision": "c3436c65ab4e8ab80a69766ea4b9d7f000af3122",
+      "checked_at": "2026-12-29T18:46:25.083383Z"
     }
   ]
 }

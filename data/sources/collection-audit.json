@@ -1,11 +1,6 @@
 {
-  "at": "2026-12-29T18:20:28.119923Z",
-  "attempted": 3,
-  "errors": [
-    {
-      "id": "elysey/NemoChonk-Nano-95B-A7B-Abliterated-MXFP4",
-      "error": "HTTP Error 404: Not Found"
-    }
-  ],
+  "at": "2026-12-29T18:46:07.024915Z",
+  "attempted": 4,
+  "errors": [],
   "demoted": []
 }

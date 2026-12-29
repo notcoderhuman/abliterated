@@ -32,6 +32,7 @@ jobs:
       - run: python -m scripts.supplemental_search
       - run: python -m scripts.external_sources
       - run: python -m scripts.recent_sources
+      - run: python -m scripts.task_search
       - run: python -m scripts.inspect_supplemental
       - name: Resume candidate source inspection
         run: python -m scripts.review_candidates --seconds 2400 --workers 8
@@ -49,6 +50,7 @@ jobs:
       - run: python -m scripts.generate
       - run: python -m scripts.hardware_coverage
       - run: python -m scripts.review_priorities
+      - run: python -m scripts.coverage_matrix
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '24'

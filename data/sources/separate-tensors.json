@@ -53,5 +53,100 @@
         "sha256": "f831da57668975b09d1e7c518c421c59146621d565d6655a7cff92e0a8070bbe"
       }
     ]
+  },
+  "ArliAI/GLM-4.6-Derestricted-v3": {
+    "revision": "602beaf1f2629ae48a8cca679e073b6293f0d981",
+    "files": [
+      {
+        "path": "mtp.safetensors",
+        "size_bytes": 7976202392,
+        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/mtp.safetensors",
+        "sha256": "74a26e5f1245a153f3a9ab94219266aeb632e9dd90ce63fbada1a8c39f47924b"
+      }
+    ]
+  },
+  "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2": {
+    "revision": "ec016a89024e8e9c3b10ae18d134d3d03b46ac13",
+    "files": [
+      {
+        "path": "cal_data.safetensors",
+        "size_bytes": 1638488,
+        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/cal_data.safetensors",
+        "sha256": "fd5e1ca32fb5a02397420920d3d542015344cf30d8777a35c712679bb4221872"
+      },
+      {
+        "path": "hidden_states.safetensors",
+        "size_bytes": 3355452040,
+        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/hidden_states.safetensors",
+        "sha256": "aa33e0aaf2da19549a6599e5ae0934159e4845b237d5de180ae9ea39aeb59487"
+      }
+    ]
+  },
+  "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2": {
+    "revision": "91c14645756b1e7e0142b0919325b86b900ca879",
+    "files": [
+      {
+        "path": "cal_data.safetensors",
+        "size_bytes": 1638488,
+        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/cal_data.safetensors",
+        "sha256": "fd5e1ca32fb5a02397420920d3d542015344cf30d8777a35c712679bb4221872"
+      },
+      {
+        "path": "hidden_states.safetensors",
+        "size_bytes": 3355452040,
+        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/hidden_states.safetensors",
+        "sha256": "1e78a3e88c668a6f5fa32af0ac45d4292e6577a43fbeb76c49471abdb9360e8a"
+      }
+    ]
+  },
+  "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated": {
+    "revision": "01521758ee85df1ed4edaf494c48e20704b80204",
+    "files": [
+      {
+        "path": "mtp.safetensors",
+        "size_bytes": 1689283656,
+        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/mtp.safetensors",
+        "sha256": "7d0030f5dda6c9f2968b91ca835e0de97b3090f003c5acab4e71aad029601410"
+      }
+    ]
+  },
+  "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated": {
+    "revision": "14c13fcf593d692a5b96f29afecca6fe2fc030e6",
+    "files": [
+      {
+        "path": "mtp-bf16.safetensors",
+        "size_bytes": 849400424,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/mtp-bf16.safetensors",
+        "sha256": "90fa0e3eed5a647c035c6df9ecabc416c0f8d573ff84ac12485b085f00a7cdf2"
+      }
+    ]
+  },
+  "huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated": {
+    "revision": "44f63da8141407af529405c1e4b83fa39b70abe0",
+    "files": [
+      {
+        "path": "model-base-aux.safetensors",
+        "size_bytes": 849400424,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/model-base-aux.safetensors",
+        "sha256": "ecba8ef1d0c35b401090ea7e6beee462a738d745d86959e965c54bb4eaf6e4b6"
+      }
+    ]
+  },
+  "huihui-ai/Huihui-NeoHorse-1-4B-abliterated": {
+    "revision": "ed87d7cdfb88e4815e95741e3e003a8942b1b270",
+    "files": [
+      {
+        "path": "MTP-Visual/mtp.safetensors",
+        "size_bytes": 241200704,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/MTP-Visual/mtp.safetensors",
+        "sha256": "7f993d7b896c6d3c72ee66fd446b28bcf316d5f5ce4a0427c0442dfe461cbe1b"
+      },
+      {
+        "path": "MTP-Visual/visual.safetensors",
+        "size_bytes": 667061448,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/MTP-Visual/visual.safetensors",
+        "sha256": "42939a2326eeeccce195eba8751cebaa58cef479df188308c55aa300df6a554e"
+      }
+    ]
   }
 }

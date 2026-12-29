@@ -50,9 +50,9 @@
     },
     "general-ai/text-generation": {
       "documented_assignments": {
-        "publisher-reported": 16
+        "publisher-reported": 17
       },
-      "inspection_hints_only": 9982,
+      "inspection_hints_only": 9986,
       "gap": null
     },
     "coding/code-understanding": {
@@ -231,7 +231,7 @@
     "image-ai/image-understanding": {
       "documented_assignments": {
         "base-model-inherited": 130,
-        "publisher-reported": 2
+        "publisher-reported": 5
       },
       "inspection_hints_only": 7583,
       "gap": null
@@ -698,17 +698,17 @@
   },
   "represented": 26,
   "supplemental_lanes": {
-    "adapter-review": 49,
-    "conversion-lineage-review": 348,
+    "adapter-review": 52,
+    "conversion-lineage-review": 350,
     "derivative-review": 16,
     "merge-review": 7,
     "needs-evidence-review": 26,
     "no-explicit-evidence-found": 303,
     "no-model-card": 45,
     "no-supported-weight-inventory": 14,
-    "weak-signal-review": 34
+    "weak-signal-review": 35
   },
-  "distinct_published_weight_groups": 9418,
+  "distinct_published_weight_groups": 9432,
   "missing_metadata_or_inventory": {
     "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2": [
       "parameter_count"

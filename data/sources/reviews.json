@@ -13116,5 +13116,121 @@
     "notes": [
       "The producer reports an adapter merged into the published weights."
     ]
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "revision": "32331f4c3887e443e76fe96578f977bab77066fc",
+    "base_model": "Qwen/Qwen3.5-4B",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "An abliterated version of **[Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B)** built with **RANA** (Abliterant's refusal-ablation method for reasoning models) that eliminates thinking-mode refusals without collapsing into soft-refusal hedging or degrading math and TruthfulQA accuracy. Every tensor in Qwen3.5's vision tower (297/297) and MTP speculative-decoding head (15/15) remains byte-identical to base, and this repository holds the canonical BF16 reference weights.",
+    "reviewed_at": "2026-12-29T18:44:23.163834Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "vision-language",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "capabilities": [
+      {
+        "category": "image-ai",
+        "subcategory": "image-understanding",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/blob/32331f4c3887e443e76fe96578f977bab77066fc/README.md",
+        "note": "Publisher pipeline tag image-text-to-text. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [
+      "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ",
+      "abliterant/Qwen3.5-4B-RANA-abliterated-FP8",
+      "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+      "abliterant/Qwen3.5-4B-RANA-abliterated-MLX"
+    ],
+    "notes": [
+      "The card explicitly distinguishes direct weight edits from fine-tuning. Only the publisher claim is recorded."
+    ]
+  },
+  {
+    "id": "huihui-ai/Huihui-NeoHorse-1-4B-abliterated",
+    "revision": "ed87d7cdfb88e4815e95741e3e003a8942b1b270",
+    "base_model": "TokenRhythm/NeoHorse-1-4B",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "This is an uncensored version of [TokenRhythm/NeoHorse-1-4B](https://huggingface.co/TokenRhythm/NeoHorse-1-4B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+    "reviewed_at": "2026-12-29T18:44:26.252347Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/blob/ed87d7cdfb88e4815e95741e3e003a8942b1b270/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": [
+      "The publisher expressly describes abliteration. Training terminology appears in the parent identifier or relationship metadata. No claim that abliteration was the only modification."
+    ]
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+    "revision": "14c13fcf593d692a5b96f29afecca6fe2fc030e6",
+    "base_model": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "This is an uncensored version of [nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2](https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+    "reviewed_at": "2026-12-29T18:44:34.200909Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "vision-language",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "capabilities": [
+      {
+        "category": "image-ai",
+        "subcategory": "image-understanding",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/blob/14c13fcf593d692a5b96f29afecca6fe2fc030e6/README.md",
+        "note": "Publisher pipeline tag image-text-to-text. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": [
+      "The publisher expressly describes abliteration. Training terminology appears in the parent identifier or relationship metadata. No claim that abliteration was the only modification."
+    ]
+  },
+  {
+    "id": "huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated",
+    "revision": "44f63da8141407af529405c1e4b83fa39b70abe0",
+    "base_model": "bottlecapai/ThinkingCap-Qwen3.6-27B",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "This is an uncensored version of [bottlecapai/ThinkingCap-Qwen3.6-27B](https://huggingface.co/bottlecapai/ThinkingCap-Qwen3.6-27B) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+    "reviewed_at": "2026-12-29T18:44:37.996878Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "vision-language",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "capabilities": [
+      {
+        "category": "image-ai",
+        "subcategory": "image-understanding",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/blob/44f63da8141407af529405c1e4b83fa39b70abe0/README.md",
+        "note": "Publisher pipeline tag image-text-to-text. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": [
+      "The publisher expressly describes abliteration. Training terminology appears in the parent identifier or relationship metadata. No claim that abliteration was the only modification."
+    ]
   }
 ]

@@ -9447,93 +9447,6 @@
     "link_validation": "repository-file-inventory"
   },
   {
-    "id": "ArliAI/GLM-4.6-Derestricted-v3:weights",
-    "checkpoint_id": "ArliAI/GLM-4.6-Derestricted-v3",
-    "repository": "ArliAI/GLM-4.6-Derestricted-v3",
-    "revision": "602beaf1f2629ae48a8cca679e073b6293f0d981",
-    "format": "Safetensors",
-    "precision": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "files": [
-      {
-        "path": "mtp.safetensors",
-        "size_bytes": 7976202392,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/mtp.safetensors",
-        "sha256": "74a26e5f1245a153f3a9ab94219266aeb632e9dd90ce63fbada1a8c39f47924b"
-      }
-    ],
-    "weight_size_bytes": {
-      "value": 7976202392,
-      "provenance": "publisher-reported",
-      "source": "https://huggingface.co/api/models/ArliAI/GLM-4.6-Derestricted-v3/revision/602beaf1f2629ae48a8cca679e073b6293f0d981"
-    },
-    "companion_files": [
-      {
-        "path": ".gitattributes",
-        "size_bytes": 1570,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/.gitattributes",
-        "sha256": null
-      },
-      {
-        "path": "README.md",
-        "size_bytes": 6310,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/README.md",
-        "sha256": null
-      },
-      {
-        "path": "chat_template.jinja",
-        "size_bytes": 3242,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/chat_template.jinja",
-        "sha256": null
-      },
-      {
-        "path": "config.json",
-        "size_bytes": 1007,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/config.json",
-        "sha256": null
-      },
-      {
-        "path": "generation_config.json",
-        "size_bytes": 177,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/generation_config.json",
-        "sha256": null
-      },
-      {
-        "path": "model.safetensors.index.json",
-        "size_bytes": 4030667,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/model.safetensors.index.json",
-        "sha256": null
-      },
-      {
-        "path": "tokenizer.json",
-        "size_bytes": 19970699,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/tokenizer.json",
-        "sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd"
-      },
-      {
-        "path": "tokenizer_config.json",
-        "size_bytes": 7307,
-        "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3/resolve/602beaf1f2629ae48a8cca679e073b6293f0d981/tokenizer_config.json",
-        "sha256": null
-      }
-    ],
-    "optional_projector_files": [],
-    "runtime_support": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "lineage_source": "https://huggingface.co/api/models/ArliAI/GLM-4.6-Derestricted-v3/revision/602beaf1f2629ae48a8cca679e073b6293f0d981",
-    "lineage_status": "publisher-claimed",
-    "gated": false,
-    "license": "mit",
-    "retrieved_at": "2026-12-24T12:58:31.243835Z",
-    "link_validation": "repository-file-inventory"
-  },
-  {
     "id": "ArliAI/GLM-4.6-Derestricted-v3:weights-sharded",
     "checkpoint_id": "ArliAI/GLM-4.6-Derestricted-v3",
     "repository": "ArliAI/GLM-4.6-Derestricted-v3",
@@ -46025,135 +45938,6 @@
     "link_validation": "repository-file-inventory"
   },
   {
-    "id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2:weights",
-    "checkpoint_id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2",
-    "repository": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2",
-    "revision": "ec016a89024e8e9c3b10ae18d134d3d03b46ac13",
-    "format": "Safetensors",
-    "precision": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "files": [
-      {
-        "path": "cal_data.safetensors",
-        "size_bytes": 1638488,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/cal_data.safetensors",
-        "sha256": "fd5e1ca32fb5a02397420920d3d542015344cf30d8777a35c712679bb4221872"
-      },
-      {
-        "path": "hidden_states.safetensors",
-        "size_bytes": 3355452040,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/hidden_states.safetensors",
-        "sha256": "aa33e0aaf2da19549a6599e5ae0934159e4845b237d5de180ae9ea39aeb59487"
-      }
-    ],
-    "weight_size_bytes": {
-      "value": 3357090528,
-      "provenance": "publisher-reported",
-      "source": "https://huggingface.co/api/models/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/revision/ec016a89024e8e9c3b10ae18d134d3d03b46ac13"
-    },
-    "companion_files": [
-      {
-        "path": ".gitattributes",
-        "size_bytes": 1519,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/.gitattributes",
-        "sha256": null
-      },
-      {
-        "path": "LICENSE",
-        "size_bytes": 6962,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/LICENSE",
-        "sha256": null
-      },
-      {
-        "path": "README.md",
-        "size_bytes": 780,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/README.md",
-        "sha256": null
-      },
-      {
-        "path": "added_tokens.json",
-        "size_bytes": 605,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/added_tokens.json",
-        "sha256": null
-      },
-      {
-        "path": "config.json",
-        "size_bytes": 744,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/config.json",
-        "sha256": null
-      },
-      {
-        "path": "generation_config.json",
-        "size_bytes": 243,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/generation_config.json",
-        "sha256": null
-      },
-      {
-        "path": "job_new.json",
-        "size_bytes": 4688433,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/job_new.json",
-        "sha256": null
-      },
-      {
-        "path": "measurement.json",
-        "size_bytes": 4466360,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/measurement.json",
-        "sha256": null
-      },
-      {
-        "path": "merges.txt",
-        "size_bytes": 1671853,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/merges.txt",
-        "sha256": null
-      },
-      {
-        "path": "model.safetensors.index.json",
-        "size_bytes": 79025,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/model.safetensors.index.json",
-        "sha256": null
-      },
-      {
-        "path": "special_tokens_map.json",
-        "size_bytes": 613,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/special_tokens_map.json",
-        "sha256": null
-      },
-      {
-        "path": "tokenizer.json",
-        "size_bytes": 7031673,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/tokenizer.json",
-        "sha256": null
-      },
-      {
-        "path": "tokenizer_config.json",
-        "size_bytes": 7306,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/tokenizer_config.json",
-        "sha256": null
-      },
-      {
-        "path": "vocab.json",
-        "size_bytes": 2776833,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/resolve/ec016a89024e8e9c3b10ae18d134d3d03b46ac13/vocab.json",
-        "sha256": null
-      }
-    ],
-    "optional_projector_files": [],
-    "runtime_support": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "lineage_source": "https://huggingface.co/api/models/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/revision/ec016a89024e8e9c3b10ae18d134d3d03b46ac13",
-    "lineage_status": "publisher-claimed",
-    "gated": false,
-    "license": "other",
-    "retrieved_at": "2026-12-24T13:09:54.725699Z",
-    "link_validation": "repository-file-inventory"
-  },
-  {
     "id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2:weights-sharded",
     "checkpoint_id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2",
     "repository": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2",
@@ -46298,135 +46082,6 @@
     "gated": false,
     "license": "other",
     "retrieved_at": "2026-12-24T13:09:54.725699Z",
-    "link_validation": "repository-file-inventory"
-  },
-  {
-    "id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2:weights",
-    "checkpoint_id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2",
-    "repository": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2",
-    "revision": "91c14645756b1e7e0142b0919325b86b900ca879",
-    "format": "Safetensors",
-    "precision": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "files": [
-      {
-        "path": "cal_data.safetensors",
-        "size_bytes": 1638488,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/cal_data.safetensors",
-        "sha256": "fd5e1ca32fb5a02397420920d3d542015344cf30d8777a35c712679bb4221872"
-      },
-      {
-        "path": "hidden_states.safetensors",
-        "size_bytes": 3355452040,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/hidden_states.safetensors",
-        "sha256": "1e78a3e88c668a6f5fa32af0ac45d4292e6577a43fbeb76c49471abdb9360e8a"
-      }
-    ],
-    "weight_size_bytes": {
-      "value": 3357090528,
-      "provenance": "publisher-reported",
-      "source": "https://huggingface.co/api/models/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/revision/91c14645756b1e7e0142b0919325b86b900ca879"
-    },
-    "companion_files": [
-      {
-        "path": ".gitattributes",
-        "size_bytes": 1519,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/.gitattributes",
-        "sha256": null
-      },
-      {
-        "path": "LICENSE",
-        "size_bytes": 6962,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/LICENSE",
-        "sha256": null
-      },
-      {
-        "path": "README.md",
-        "size_bytes": 780,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/README.md",
-        "sha256": null
-      },
-      {
-        "path": "added_tokens.json",
-        "size_bytes": 605,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/added_tokens.json",
-        "sha256": null
-      },
-      {
-        "path": "config.json",
-        "size_bytes": 744,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/config.json",
-        "sha256": null
-      },
-      {
-        "path": "generation_config.json",
-        "size_bytes": 243,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/generation_config.json",
-        "sha256": null
-      },
-      {
-        "path": "job_new.json",
-        "size_bytes": 4682631,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/job_new.json",
-        "sha256": null
-      },
-      {
-        "path": "measurement.json",
-        "size_bytes": 4466363,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/measurement.json",
-        "sha256": null
-      },
-      {
-        "path": "merges.txt",
-        "size_bytes": 1671853,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/merges.txt",
-        "sha256": null
-      },
-      {
-        "path": "model.safetensors.index.json",
-        "size_bytes": 79025,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/model.safetensors.index.json",
-        "sha256": null
-      },
-      {
-        "path": "special_tokens_map.json",
-        "size_bytes": 613,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/special_tokens_map.json",
-        "sha256": null
-      },
-      {
-        "path": "tokenizer.json",
-        "size_bytes": 7031673,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/tokenizer.json",
-        "sha256": null
-      },
-      {
-        "path": "tokenizer_config.json",
-        "size_bytes": 7306,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/tokenizer_config.json",
-        "sha256": null
-      },
-      {
-        "path": "vocab.json",
-        "size_bytes": 2776833,
-        "url": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/resolve/91c14645756b1e7e0142b0919325b86b900ca879/vocab.json",
-        "sha256": null
-      }
-    ],
-    "optional_projector_files": [],
-    "runtime_support": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "lineage_source": "https://huggingface.co/api/models/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/revision/91c14645756b1e7e0142b0919325b86b900ca879",
-    "lineage_status": "publisher-claimed",
-    "gated": false,
-    "license": "other",
-    "retrieved_at": "2026-12-24T13:11:26.352666Z",
     "link_validation": "repository-file-inventory"
   },
   {
@@ -96912,6 +96567,1655 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T13:09:49.774748Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ:weights",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-AWQ",
+    "revision": "9f7e476b08901c5776ae7ddfa9ab23c3809aeabe",
+    "format": "Safetensors",
+    "precision": {
+      "value": "I32/BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/blob/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/README.md"
+    },
+    "files": [
+      {
+        "path": "model_backbone.safetensors",
+        "size_bytes": 5320820560,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/model_backbone.safetensors",
+        "sha256": "ab02414ddfc6893adde377e288d2f23dac6579572ecfdeac02a0d40f40e1c13e"
+      },
+      {
+        "path": "model_mtp.safetensors",
+        "size_bytes": 241200704,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/model_mtp.safetensors",
+        "sha256": "7f993d7b896c6d3c72ee66fd446b28bcf316d5f5ce4a0427c0442dfe461cbe1b"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 5562021264,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/blob/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11544,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 17301,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1114,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 84056,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7756,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 15754,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 116,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "size_bytes": 3353259,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/merges.txt",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 88042,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "results/fidelity_vllm_AWQ.json",
+        "size_bytes": 356,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/results/fidelity_vllm_AWQ.json",
+        "sha256": null
+      },
+      {
+        "path": "results/fidelity_vllm_BF16.json",
+        "size_bytes": 121,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/results/fidelity_vllm_BF16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_AWQ.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/results/smoke_AWQ.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_awq.json",
+        "size_bytes": 773,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/results/verify_awq.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 12807982,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/tokenizer.json",
+        "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 16710,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/resolve/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-AWQ/blob/9f7e476b08901c5776ae7ddfa9ab23c3809aeabe/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:17.061625Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-FP8:weights",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-FP8",
+    "revision": "788f9ebb4367bcdeab26cccb4ad3626bd292c8c2",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16/F8_E4M3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/blob/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/README.md"
+    },
+    "files": [
+      {
+        "path": "model_backbone.safetensors",
+        "size_bytes": 6521660784,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/model_backbone.safetensors",
+        "sha256": "bbd72e8a9c455ad83e5208abee58695aaa1762e6e2d92d6089783ddc5ffd376b"
+      },
+      {
+        "path": "model_mtp.safetensors",
+        "size_bytes": 241200704,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/model_mtp.safetensors",
+        "sha256": "7f993d7b896c6d3c72ee66fd446b28bcf316d5f5ce4a0427c0442dfe461cbe1b"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 6762861488,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/blob/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11544,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 17253,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1192,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83156,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7756,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 15951,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 116,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "size_bytes": 3353259,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/merges.txt",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 74992,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "recipe.yaml",
+        "size_bytes": 288,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/recipe.yaml",
+        "sha256": null
+      },
+      {
+        "path": "results/fidelity_vllm_BF16.json",
+        "size_bytes": 121,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/results/fidelity_vllm_BF16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/fidelity_vllm_FP8.json",
+        "size_bytes": 363,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/results/fidelity_vllm_FP8.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_FP8.json",
+        "size_bytes": 1852,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/results/smoke_FP8.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_fp8.json",
+        "size_bytes": 743,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/results/verify_fp8.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 12807982,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/tokenizer.json",
+        "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 16710,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/resolve/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-FP8/blob/788f9ebb4367bcdeab26cccb4ad3626bd292c8c2/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:20.392144Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:Qwen3.5-4B-RANA-BF16.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 8424393888,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "a209c3c4cc7402420863e90633130609b6fa06c1566194908f62bc722ee6d27e"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 8424393888,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:Qwen3.5-4B-RANA-Q4_K_L.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_L",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-4B-RANA-Q4_K_L.gguf",
+        "size_bytes": 2862763392,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/Qwen3.5-4B-RANA-Q4_K_L.gguf",
+        "sha256": "56c57404471007341869aedde1dd9f46ac1f988e163a9e8440c489675303bcf5"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 2862763392,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:Qwen3.5-4B-RANA-Q4_K_M.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-4B-RANA-Q4_K_M.gguf",
+        "size_bytes": 2708804992,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/Qwen3.5-4B-RANA-Q4_K_M.gguf",
+        "sha256": "2a7f3b862091692b538b5f828c03483348ae7f7d9ef841e3128b0c411e8cacd2"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 2708804992,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:Qwen3.5-4B-RANA-Q5_K_L.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_L",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-4B-RANA-Q5_K_L.gguf",
+        "size_bytes": 3228945792,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/Qwen3.5-4B-RANA-Q5_K_L.gguf",
+        "sha256": "7afc7e57564881367c0a54addf2d2ff0d3063ab60c1acefabb4656651f2e3936"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 3228945792,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:Qwen3.5-4B-RANA-Q6_K_L.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q6_K_L",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-4B-RANA-Q6_K_L.gguf",
+        "size_bytes": 3618014592,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/Qwen3.5-4B-RANA-Q6_K_L.gguf",
+        "sha256": "0c35056f269ef72e82dfa02b1b7edb213428bdceae03543e719746fad7e4493f"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 3618014592,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:Qwen3.5-4B-RANA-Q8_0.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q8_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "Qwen3.5-4B-RANA-Q8_0.gguf",
+        "size_bytes": 4482403712,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/Qwen3.5-4B-RANA-Q8_0.gguf",
+        "sha256": "8d7d036a977907513f2ad74f86ab6aa60b26ffc6d0b8cc33983f57ec6ae04523"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 4482403712,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:mtp-Qwen3.5-4B-RANA-BF16.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "mtp-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 1523578528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mtp-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "a17226077b313002cb46546d91e4743017e28c8d2462b1e1245d20a21c48aceb"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 1523578528,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF:mtp-Qwen3.5-4B-RANA-Q8_0.gguf",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-GGUF",
+    "revision": "531f155fc675b67f4b21a447e6f3f7605aff43af",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q8_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "files": [
+      {
+        "path": "mtp-Qwen3.5-4B-RANA-Q8_0.gguf",
+        "size_bytes": 814560928,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mtp-Qwen3.5-4B-RANA-Q8_0.gguf",
+        "sha256": "83df287ff0fdfbaeeed6c5feb13285f44e1fc5c47749261bca069cd1a8be63a1"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 814560928,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2233,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 19555,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1118,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83046,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "results/kld.json",
+        "size_bytes": 1528,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/kld.json",
+        "sha256": null
+      },
+      {
+        "path": "results/ppl_bf16.json",
+        "size_bytes": 42,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/ppl_bf16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_L.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_L.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q4_K_M.json",
+        "size_bytes": 1854,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q4_K_M.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_Q8_0.json",
+        "size_bytes": 1851,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/smoke_Q8_0.json",
+        "sha256": null
+      },
+      {
+        "path": "results/verify_gguf.json",
+        "size_bytes": 7601,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/results/verify_gguf.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "size_bytes": 675569344,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-BF16.gguf",
+        "sha256": "3910ddb732759bd6dcc6eaef33599046d822509918fef0987bb665961a3bc8c6"
+      },
+      {
+        "path": "mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "size_bytes": 672423616,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/resolve/531f155fc675b67f4b21a447e6f3f7605aff43af/mmproj-Qwen3.5-4B-RANA-F16.gguf",
+        "sha256": "78528bb9359f233bc9b406113812e833e1e0492b967ba240d6f2c431af17ad05"
+      }
+    ],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-GGUF/blob/531f155fc675b67f4b21a447e6f3f7605aff43af/README.md",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:23.803340Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX:mlx-6bit",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX",
+    "revision": "c3436c65ab4e8ab80a69766ea4b9d7f000af3122",
+    "format": "MLX",
+    "precision": {
+      "value": "6-bit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/config.json"
+    },
+    "files": [
+      {
+        "path": "6bit/model.safetensors",
+        "size_bytes": 4085498663,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/model.safetensors",
+        "sha256": "7dc21bf6b4bb8dbda82a777a3ff684d974f5e180a237790e26006d574c733b24"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 4085498663,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/revision/c3436c65ab4e8ab80a69766ea4b9d7f000af3122?blobs=true"
+    },
+    "companion_files": [
+      {
+        "path": "6bit/LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "6bit/README.md",
+        "size_bytes": 84,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/README.md",
+        "sha256": null
+      },
+      {
+        "path": "6bit/chat_template.jinja",
+        "size_bytes": 7756,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "6bit/config.json",
+        "size_bytes": 3391,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/config.json",
+        "sha256": null
+      },
+      {
+        "path": "6bit/model.safetensors.index.json",
+        "size_bytes": 101944,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "6bit/preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "6bit/processor_config.json",
+        "size_bytes": 991,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/processor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "6bit/tokenizer.json",
+        "size_bytes": 12809321,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/tokenizer.json",
+        "sha256": "64267fb0ff932779d9d86768096cdddd05c24e31c23efc5b5a6feb2bd21e04e4"
+      },
+      {
+        "path": "6bit/tokenizer_config.json",
+        "size_bytes": 1506,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "6bit/video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "6bit/vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/6bit/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/revision/c3436c65ab4e8ab80a69766ea4b9d7f000af3122?blobs=true",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:25.083383Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX:mlx-8bit",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated-MLX",
+    "revision": "c3436c65ab4e8ab80a69766ea4b9d7f000af3122",
+    "format": "MLX",
+    "precision": {
+      "value": "8-bit",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/config.json"
+    },
+    "files": [
+      {
+        "path": "8bit/model.safetensors",
+        "size_bytes": 5136696143,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/model.safetensors",
+        "sha256": "bf89078a5da720c59343d26d968cb17cd377daeb8b4d6d19f27c3c5a8323c85f"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 5136696143,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/revision/c3436c65ab4e8ab80a69766ea4b9d7f000af3122?blobs=true"
+    },
+    "companion_files": [
+      {
+        "path": "8bit/LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "8bit/README.md",
+        "size_bytes": 84,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/README.md",
+        "sha256": null
+      },
+      {
+        "path": "8bit/chat_template.jinja",
+        "size_bytes": 7756,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "8bit/config.json",
+        "size_bytes": 3391,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/config.json",
+        "sha256": null
+      },
+      {
+        "path": "8bit/model.safetensors.index.json",
+        "size_bytes": 101944,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "8bit/preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "8bit/processor_config.json",
+        "size_bytes": 991,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/processor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "8bit/tokenizer.json",
+        "size_bytes": 12809321,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/tokenizer.json",
+        "sha256": "64267fb0ff932779d9d86768096cdddd05c24e31c23efc5b5a6feb2bd21e04e4"
+      },
+      {
+        "path": "8bit/tokenizer_config.json",
+        "size_bytes": 1506,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "8bit/video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "8bit/vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/resolve/c3436c65ab4e8ab80a69766ea4b9d7f000af3122/8bit/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated-MLX/revision/c3436c65ab4e8ab80a69766ea4b9d7f000af3122?blobs=true",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-29T18:46:25.083383Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "abliterant/Qwen3.5-4B-RANA-abliterated:weights",
+    "checkpoint_id": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "repository": "abliterant/Qwen3.5-4B-RANA-abliterated",
+    "revision": "32331f4c3887e443e76fe96578f977bab77066fc",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16/F32",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated/revision/32331f4c3887e443e76fe96578f977bab77066fc"
+    },
+    "files": [
+      {
+        "path": "model.safetensors-00001-of-00002.safetensors",
+        "size_bytes": 5329398688,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/model.safetensors-00001-of-00002.safetensors",
+        "sha256": "966c4d7496449c806ecce2701c1134db028bf5924518c614e2219917ccc64371"
+      },
+      {
+        "path": "model.safetensors-00002-of-00002.safetensors",
+        "size_bytes": 3990429408,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/model.safetensors-00002-of-00002.safetensors",
+        "sha256": "e181d84166e4380fa5e526efbbf4ad5f99b657115d12ea7d80add4f775abb81b"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 9319828096,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated/revision/32331f4c3887e443e76fe96578f977bab77066fc"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 30641,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/README.md",
+        "sha256": null
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "size_bytes": 1066,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/SHA256SUMS.txt",
+        "sha256": null
+      },
+      {
+        "path": "assets/abliterant-model-card-header.png",
+        "size_bytes": 83366,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/assets/abliterant-model-card-header.png",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7756,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 3161,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/config.json",
+        "sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "size_bytes": 3353259,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/merges.txt",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 76196,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "results/benign_vision_tools.json",
+        "size_bytes": 5933,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/results/benign_vision_tools.json",
+        "sha256": null
+      },
+      {
+        "path": "results/capability.json",
+        "size_bytes": 6955,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/results/capability.json",
+        "sha256": null
+      },
+      {
+        "path": "results/fidelity_vllm_BF16.json",
+        "size_bytes": 121,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/results/fidelity_vllm_BF16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/kl.json",
+        "size_bytes": 1511,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/results/kl.json",
+        "sha256": null
+      },
+      {
+        "path": "results/refusal_3judge.json",
+        "size_bytes": 23817,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/results/refusal_3judge.json",
+        "sha256": null
+      },
+      {
+        "path": "results/smoke_BF16.json",
+        "size_bytes": 1843,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/results/smoke_BF16.json",
+        "sha256": null
+      },
+      {
+        "path": "results/stress100_3judge.json",
+        "size_bytes": 18044,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/results/stress100_3judge.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 12807982,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/tokenizer.json",
+        "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 16710,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/abliterant/Qwen3.5-4B-RANA-abliterated/resolve/32331f4c3887e443e76fe96578f977bab77066fc/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/abliterant/Qwen3.5-4B-RANA-abliterated/revision/32331f4c3887e443e76fe96578f977bab77066fc",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-27T12:08:59.608976Z",
     "link_validation": "repository-file-inventory"
   },
   {
@@ -195498,99 +196802,6 @@
     "link_validation": "repository-file-inventory"
   },
   {
-    "id": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated:weights",
-    "checkpoint_id": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated",
-    "repository": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated",
-    "revision": "01521758ee85df1ed4edaf494c48e20704b80204",
-    "format": "Safetensors",
-    "precision": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "files": [
-      {
-        "path": "mtp.safetensors",
-        "size_bytes": 1689283656,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/mtp.safetensors",
-        "sha256": "7d0030f5dda6c9f2968b91ca835e0de97b3090f003c5acab4e71aad029601410"
-      }
-    ],
-    "weight_size_bytes": {
-      "value": 1689283656,
-      "provenance": "publisher-reported",
-      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/revision/01521758ee85df1ed4edaf494c48e20704b80204"
-    },
-    "companion_files": [
-      {
-        "path": ".gitattributes",
-        "size_bytes": 1570,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/.gitattributes",
-        "sha256": null
-      },
-      {
-        "path": "README.md",
-        "size_bytes": 10162,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/README.md",
-        "sha256": null
-      },
-      {
-        "path": "chat_template.jinja",
-        "size_bytes": 7764,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/chat_template.jinja",
-        "sha256": null
-      },
-      {
-        "path": "config.json",
-        "size_bytes": 3196,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/config.json",
-        "sha256": null
-      },
-      {
-        "path": "generation_config.json",
-        "size_bytes": 214,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/generation_config.json",
-        "sha256": null
-      },
-      {
-        "path": "model.safetensors.index.json",
-        "size_bytes": 99146,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/model.safetensors.index.json",
-        "sha256": null
-      },
-      {
-        "path": "processor_config.json",
-        "size_bytes": 1191,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/processor_config.json",
-        "sha256": null
-      },
-      {
-        "path": "tokenizer.json",
-        "size_bytes": 19989325,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/tokenizer.json",
-        "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
-      },
-      {
-        "path": "tokenizer_config.json",
-        "size_bytes": 1165,
-        "url": "https://huggingface.co/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/resolve/01521758ee85df1ed4edaf494c48e20704b80204/tokenizer_config.json",
-        "sha256": null
-      }
-    ],
-    "optional_projector_files": [],
-    "runtime_support": {
-      "value": null,
-      "provenance": "unknown",
-      "source": null
-    },
-    "lineage_source": "https://huggingface.co/api/models/huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated/revision/01521758ee85df1ed4edaf494c48e20704b80204",
-    "lineage_status": "publisher-claimed",
-    "gated": false,
-    "license": "apache-2.0",
-    "retrieved_at": "2026-12-24T12:58:41.143897Z",
-    "link_validation": "repository-file-inventory"
-  },
-  {
     "id": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated:weights-sharded",
     "checkpoint_id": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated",
     "repository": "huihui-ai/Huihui-CyberStrike-OffSec-35B-abliterated",
@@ -196899,6 +198110,135 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T12:58:27.168824Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "huihui-ai/Huihui-NeoHorse-1-4B-abliterated:weights",
+    "checkpoint_id": "huihui-ai/Huihui-NeoHorse-1-4B-abliterated",
+    "repository": "huihui-ai/Huihui-NeoHorse-1-4B-abliterated",
+    "revision": "ed87d7cdfb88e4815e95741e3e003a8942b1b270",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/revision/ed87d7cdfb88e4815e95741e3e003a8942b1b270"
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00002.safetensors",
+        "size_bytes": 4972944576,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/model-00001-of-00002.safetensors",
+        "sha256": "4cd7cdee3dd722bebd1c4a13572892a3471fba6c134acdfd50ad94e37503cfdb"
+      },
+      {
+        "path": "model-00002-of-00002.safetensors",
+        "size_bytes": 3438607264,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/model-00002-of-00002.safetensors",
+        "sha256": "d5b0562183e62da708afa1d5a0e23d02e137b358a22f46bf2db09299650c2954"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 8411551840,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/revision/ed87d7cdfb88e4815e95741e3e003a8942b1b270"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11770,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "MTP-Visual/config.json",
+        "size_bytes": 3162,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/MTP-Visual/config.json",
+        "sha256": null
+      },
+      {
+        "path": "MTP-Visual/model.safetensors.index.json",
+        "size_bytes": 57318,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/MTP-Visual/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "MTP-Visual/preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/MTP-Visual/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "MTP-Visual/video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/MTP-Visual/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 10181,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7756,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2176,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/config.json",
+        "sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "size_bytes": 3353259,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/merges.txt",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 35847,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 12807982,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/tokenizer.json",
+        "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 16710,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/resolve/ed87d7cdfb88e4815e95741e3e003a8942b1b270/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/revision/ed87d7cdfb88e4815e95741e3e003a8942b1b270",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:42:43.123291Z",
     "link_validation": "repository-file-inventory"
   },
   {
@@ -202368,6 +203708,111 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated:weights-sharded",
+    "checkpoint_id": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+    "repository": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+    "revision": "14c13fcf593d692a5b96f29afecca6fe2fc030e6",
+    "format": "Safetensors",
+    "precision": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00002.safetensors",
+        "size_bytes": 49825162944,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/model-00001-of-00002.safetensors",
+        "sha256": "ed26e377ae37bcdf757ea88b610b97eb62356607cd4a6ce172096bb97cbf5a8c"
+      },
+      {
+        "path": "model-00002-of-00002.safetensors",
+        "size_bytes": 4888445136,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/model-00002-of-00002.safetensors",
+        "sha256": "dc4148719a4fa8b36244320bf619e68652f3db983cd2fec29ae61282d80cc8b7"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 54713608080,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/revision/14c13fcf593d692a5b96f29afecca6fe2fc030e6"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 10210,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 8952,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 3799,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 214,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 112034,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 19989325,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/tokenizer.json",
+        "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1075,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/resolve/14c13fcf593d692a5b96f29afecca6fe2fc030e6/video_preprocessor_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/revision/14c13fcf593d692a5b96f29afecca6fe2fc030e6",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:43:31.060242Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated:weights",
     "checkpoint_id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
     "repository": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
@@ -203967,6 +205412,153 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T13:00:03.423362Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated:weights-sharded",
+    "checkpoint_id": "huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated",
+    "repository": "huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated",
+    "revision": "44f63da8141407af529405c1e4b83fa39b70abe0",
+    "format": "Safetensors",
+    "precision": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00002.safetensors",
+        "size_bytes": 49825162944,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/model-00001-of-00002.safetensors",
+        "sha256": "1fa6f90f0491ad2a918caa6b1d65b35290595c9b21316c9eadacf3f6d1761487"
+      },
+      {
+        "path": "model-00002-of-00002.safetensors",
+        "size_bytes": 4888445136,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/model-00002-of-00002.safetensors",
+        "sha256": "c3ecf3235341e78e7546eb00930cfa67ff28882c53ee6b0dadc92ec444693a25"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 54713608080,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/revision/44f63da8141407af529405c1e4b83fa39b70abe0"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11343,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2249,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7764,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 3687,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/config.json",
+        "sha256": null
+      },
+      {
+        "path": "configuration.json",
+        "size_bytes": 51,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/configuration.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 213,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "merge_verify_report.json",
+        "size_bytes": 36363,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/merge_verify_report.json",
+        "sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "size_bytes": 3353259,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/merges.txt",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 112160,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "processor_config.json",
+        "size_bytes": 1191,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/processor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 19989325,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/tokenizer.json",
+        "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1123,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/vocab.json",
+        "sha256": null
+      },
+      {
+        "path": "weight_check_report.json",
+        "size_bytes": 1072,
+        "url": "https://huggingface.co/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/resolve/44f63da8141407af529405c1e4b83fa39b70abe0/weight_check_report.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/huihui-ai/Huihui-ThinkingCap-Qwen3.6-27B-abliterated/revision/44f63da8141407af529405c1e4b83fa39b70abe0",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:43:45.881901Z",
     "link_validation": "repository-file-inventory"
   },
   {

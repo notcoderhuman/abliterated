@@ -5567,5 +5567,847 @@
         "revision": "48b037784376fa181a752d8af2b4a66b6b84dc96"
       }
     ]
+  },
+  "task:general-ai/question-answering": {
+    "source": "https://huggingface.co/api/models?search=question-answering&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:42:52.121400Z",
+    "complete": false,
+    "refresh_after": 1799174572,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:general-ai/summarization": {
+    "source": "https://huggingface.co/api/models?search=summarization&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:42:54.231788Z",
+    "complete": false,
+    "refresh_after": 1799174574,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:general-ai/information-extraction": {
+    "source": "https://huggingface.co/api/models?search=information-extraction&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:42:56.069856Z",
+    "complete": false,
+    "refresh_after": 1799174576,
+    "matches": 38,
+    "new_leads": []
+  },
+  "task:general-ai/knowledge-assistance": {
+    "source": "https://huggingface.co/api/models?search=knowledge-assistance&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:42:58.598897Z",
+    "complete": false,
+    "refresh_after": 1799174578,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:coding/code-understanding": {
+    "source": "https://huggingface.co/api/models?search=code-understanding&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:00.573090Z",
+    "complete": false,
+    "refresh_after": 1799174580,
+    "matches": 1,
+    "new_leads": []
+  },
+  "task:coding/code-writing": {
+    "source": "https://huggingface.co/api/models?search=code-writing&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:02.381197Z",
+    "complete": false,
+    "refresh_after": 1799174582,
+    "matches": 3,
+    "new_leads": []
+  },
+  "task:coding/command-generation": {
+    "source": "https://huggingface.co/api/models?search=command-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:04.690008Z",
+    "complete": false,
+    "refresh_after": 1799174584,
+    "matches": 4,
+    "new_leads": []
+  },
+  "task:coding/code-auditing": {
+    "source": "https://huggingface.co/api/models?search=code-auditing&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:06.740039Z",
+    "complete": false,
+    "refresh_after": 1799174586,
+    "matches": 1,
+    "new_leads": []
+  },
+  "task:coding/code-review": {
+    "source": "https://huggingface.co/api/models?search=code-review&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:08.857573Z",
+    "complete": false,
+    "refresh_after": 1799174588,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:coding/code-explanation": {
+    "source": "https://huggingface.co/api/models?search=code-explanation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:10.578369Z",
+    "complete": false,
+    "refresh_after": 1799174590,
+    "matches": 4,
+    "new_leads": []
+  },
+  "task:coding/refactoring": {
+    "source": "https://huggingface.co/api/models?search=refactoring&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:12.490023Z",
+    "complete": false,
+    "refresh_after": 1799174592,
+    "matches": 17,
+    "new_leads": []
+  },
+  "task:coding/unit-testing": {
+    "source": "https://huggingface.co/api/models?search=unit-testing&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:14.557792Z",
+    "complete": false,
+    "refresh_after": 1799174594,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:coding/documentation-generation": {
+    "source": "https://huggingface.co/api/models?search=documentation-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:16.646010Z",
+    "complete": false,
+    "refresh_after": 1799174596,
+    "matches": 68,
+    "new_leads": []
+  },
+  "task:coding/algorithm-development": {
+    "source": "https://huggingface.co/api/models?search=algorithm-development&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:18.382404Z",
+    "complete": false,
+    "refresh_after": 1799174598,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:coding/frontend-development": {
+    "source": "https://huggingface.co/api/models?search=frontend-development&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:20.339013Z",
+    "complete": false,
+    "refresh_after": 1799174600,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:coding/backend-development": {
+    "source": "https://huggingface.co/api/models?search=backend-development&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:22.195568Z",
+    "complete": false,
+    "refresh_after": 1799174602,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:coding/full-stack-development": {
+    "source": "https://huggingface.co/api/models?search=full-stack-development&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:24.150148Z",
+    "complete": false,
+    "refresh_after": 1799174604,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:coding/database-development": {
+    "source": "https://huggingface.co/api/models?search=database-development&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:26.340768Z",
+    "complete": false,
+    "refresh_after": 1799174606,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:coding/sql": {
+    "source": "https://huggingface.co/api/models?search=sql&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:29.734485Z",
+    "complete": false,
+    "refresh_after": 1799174609,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:coding/language-specific-programming": {
+    "source": "https://huggingface.co/api/models?search=language-specific-programming&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:31.860506Z",
+    "complete": false,
+    "refresh_after": 1799174611,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:cybersecurity/secure-code-review": {
+    "source": "https://huggingface.co/api/models?search=secure-code-review&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:33.577032Z",
+    "complete": false,
+    "refresh_after": 1799174613,
+    "matches": 1,
+    "new_leads": []
+  },
+  "task:cybersecurity/security-auditing": {
+    "source": "https://huggingface.co/api/models?search=security-auditing&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:35.364340Z",
+    "complete": false,
+    "refresh_after": 1799174615,
+    "matches": 8,
+    "new_leads": []
+  },
+  "task:cybersecurity/authorized-vulnerability-assessment": {
+    "source": "https://huggingface.co/api/models?search=authorized-vulnerability-assessment&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:37.491855Z",
+    "complete": false,
+    "refresh_after": 1799174617,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:cybersecurity/malware-analysis": {
+    "source": "https://huggingface.co/api/models?search=malware-analysis&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:39.383545Z",
+    "complete": false,
+    "refresh_after": 1799174619,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:cybersecurity/reverse-engineering": {
+    "source": "https://huggingface.co/api/models?search=reverse-engineering&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:41.210482Z",
+    "complete": false,
+    "refresh_after": 1799174621,
+    "matches": 6,
+    "new_leads": []
+  },
+  "task:cybersecurity/digital-forensics": {
+    "source": "https://huggingface.co/api/models?search=digital-forensics&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:43.051893Z",
+    "complete": false,
+    "refresh_after": 1799174623,
+    "matches": 4,
+    "new_leads": []
+  },
+  "task:cybersecurity/network-analysis": {
+    "source": "https://huggingface.co/api/models?search=network-analysis&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:44.997565Z",
+    "complete": false,
+    "refresh_after": 1799174624,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:cybersecurity/log-analysis": {
+    "source": "https://huggingface.co/api/models?search=log-analysis&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:47.127324Z",
+    "complete": false,
+    "refresh_after": 1799174627,
+    "matches": 20,
+    "new_leads": []
+  },
+  "task:cybersecurity/incident-response": {
+    "source": "https://huggingface.co/api/models?search=incident-response&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:49.018355Z",
+    "complete": false,
+    "refresh_after": 1799174629,
+    "matches": 18,
+    "new_leads": []
+  },
+  "task:cybersecurity/threat-intelligence": {
+    "source": "https://huggingface.co/api/models?search=threat-intelligence&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:50.968709Z",
+    "complete": false,
+    "refresh_after": 1799174630,
+    "matches": 5,
+    "new_leads": []
+  },
+  "task:cybersecurity/authorized-ctf-assistance": {
+    "source": "https://huggingface.co/api/models?search=authorized-ctf-assistance&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:53.030623Z",
+    "complete": false,
+    "refresh_after": 1799174633,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:cybersecurity/defensive-security-scripting": {
+    "source": "https://huggingface.co/api/models?search=defensive-security-scripting&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:55.083766Z",
+    "complete": false,
+    "refresh_after": 1799174635,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:image-ai/image-generation": {
+    "source": "https://huggingface.co/api/models?search=image-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:57.695022Z",
+    "complete": false,
+    "refresh_after": 1799174637,
+    "matches": 100,
+    "new_leads": [
+      {
+        "id": "goonsai-com/Qwen3-gabliterated-image-generation-gguf",
+        "revision": "dd74091acece16dfa362c82ec9b5aca0e502b86f"
+      },
+      {
+        "id": "mradermacher/Qwen3-gabliterated-image-generation-GGUF",
+        "revision": "39c3b9584fab7904ae330a7b012a97dc902b9bd9"
+      },
+      {
+        "id": "goonsai-com/Qwen3-gabliterated-image-generation",
+        "revision": "6f4ce8bc5c0e346cac99149930f988fff3e2ae30"
+      }
+    ]
+  },
+  "task:image-ai/image-editing": {
+    "source": "https://huggingface.co/api/models?search=image-editing&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:43:59.577515Z",
+    "complete": false,
+    "refresh_after": 1799174639,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:image-ai/text-to-image": {
+    "source": "https://huggingface.co/api/models?search=text-to-image&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:01.667131Z",
+    "complete": false,
+    "refresh_after": 1799174641,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:image-ai/image-to-image": {
+    "source": "https://huggingface.co/api/models?search=image-to-image&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:04.029969Z",
+    "complete": false,
+    "refresh_after": 1799174644,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:image-ai/image-captioning": {
+    "source": "https://huggingface.co/api/models?search=image-captioning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:06.166205Z",
+    "complete": false,
+    "refresh_after": 1799174646,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:image-ai/image-classification": {
+    "source": "https://huggingface.co/api/models?search=image-classification&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:08.964796Z",
+    "complete": false,
+    "refresh_after": 1799174648,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:image-ai/object-recognition": {
+    "source": "https://huggingface.co/api/models?search=object-recognition&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:11.069205Z",
+    "complete": false,
+    "refresh_after": 1799174651,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:video-ai/video-generation": {
+    "source": "https://huggingface.co/api/models?search=video-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:13.802063Z",
+    "complete": false,
+    "refresh_after": 1799174653,
+    "matches": 30,
+    "new_leads": []
+  },
+  "task:video-ai/video-editing": {
+    "source": "https://huggingface.co/api/models?search=video-editing&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:15.869336Z",
+    "complete": false,
+    "refresh_after": 1799174655,
+    "matches": 7,
+    "new_leads": []
+  },
+  "task:video-ai/text-to-video": {
+    "source": "https://huggingface.co/api/models?search=text-to-video&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:18.342921Z",
+    "complete": false,
+    "refresh_after": 1799174658,
+    "matches": 80,
+    "new_leads": []
+  },
+  "task:video-ai/image-to-video": {
+    "source": "https://huggingface.co/api/models?search=image-to-video&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:20.439936Z",
+    "complete": false,
+    "refresh_after": 1799174660,
+    "matches": 45,
+    "new_leads": []
+  },
+  "task:video-ai/video-captioning": {
+    "source": "https://huggingface.co/api/models?search=video-captioning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:22.321667Z",
+    "complete": false,
+    "refresh_after": 1799174662,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:video-ai/video-summarization": {
+    "source": "https://huggingface.co/api/models?search=video-summarization&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:24.435842Z",
+    "complete": false,
+    "refresh_after": 1799174664,
+    "matches": 6,
+    "new_leads": []
+  },
+  "task:video-ai/temporal-reasoning": {
+    "source": "https://huggingface.co/api/models?search=temporal-reasoning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:26.443286Z",
+    "complete": false,
+    "refresh_after": 1799174666,
+    "matches": 3,
+    "new_leads": []
+  },
+  "task:audio-ai/audio-generation": {
+    "source": "https://huggingface.co/api/models?search=audio-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:28.457647Z",
+    "complete": false,
+    "refresh_after": 1799174668,
+    "matches": 7,
+    "new_leads": []
+  },
+  "task:audio-ai/text-to-speech": {
+    "source": "https://huggingface.co/api/models?search=text-to-speech&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:30.628006Z",
+    "complete": false,
+    "refresh_after": 1799174670,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:audio-ai/voice-generation": {
+    "source": "https://huggingface.co/api/models?search=voice-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:32.439830Z",
+    "complete": false,
+    "refresh_after": 1799174672,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:audio-ai/audio-classification": {
+    "source": "https://huggingface.co/api/models?search=audio-classification&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:34.582405Z",
+    "complete": false,
+    "refresh_after": 1799174674,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:audio-ai/music-generation": {
+    "source": "https://huggingface.co/api/models?search=music-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:36.482164Z",
+    "complete": false,
+    "refresh_after": 1799174676,
+    "matches": 21,
+    "new_leads": []
+  },
+  "task:audio-ai/sound-generation": {
+    "source": "https://huggingface.co/api/models?search=sound-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:38.418777Z",
+    "complete": false,
+    "refresh_after": 1799174678,
+    "matches": 1,
+    "new_leads": []
+  },
+  "task:reasoning/deep-reasoning": {
+    "source": "https://huggingface.co/api/models?search=deep-reasoning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:40.539800Z",
+    "complete": false,
+    "refresh_after": 1799174680,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:reasoning/mathematical-reasoning": {
+    "source": "https://huggingface.co/api/models?search=mathematical-reasoning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:42.413049Z",
+    "complete": false,
+    "refresh_after": 1799174682,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:reasoning/abstract-reasoning": {
+    "source": "https://huggingface.co/api/models?search=abstract-reasoning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:44.186579Z",
+    "complete": false,
+    "refresh_after": 1799174684,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:reasoning/multi-step-reasoning": {
+    "source": "https://huggingface.co/api/models?search=multi-step-reasoning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:46.233374Z",
+    "complete": false,
+    "refresh_after": 1799174686,
+    "matches": 3,
+    "new_leads": []
+  },
+  "task:reasoning/planning": {
+    "source": "https://huggingface.co/api/models?search=planning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:48.690090Z",
+    "complete": false,
+    "refresh_after": 1799174688,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:reasoning/problem-solving": {
+    "source": "https://huggingface.co/api/models?search=problem-solving&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:50.543089Z",
+    "complete": false,
+    "refresh_after": 1799174690,
+    "matches": 14,
+    "new_leads": []
+  },
+  "task:research/academic-research": {
+    "source": "https://huggingface.co/api/models?search=academic-research&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:52.435729Z",
+    "complete": false,
+    "refresh_after": 1799174692,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:research/scientific-research": {
+    "source": "https://huggingface.co/api/models?search=scientific-research&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:54.274353Z",
+    "complete": false,
+    "refresh_after": 1799174694,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:research/technical-research": {
+    "source": "https://huggingface.co/api/models?search=technical-research&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:56.241430Z",
+    "complete": false,
+    "refresh_after": 1799174696,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:research/document-analysis": {
+    "source": "https://huggingface.co/api/models?search=document-analysis&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:44:57.962079Z",
+    "complete": false,
+    "refresh_after": 1799174697,
+    "matches": 16,
+    "new_leads": []
+  },
+  "task:research/information-extraction": {
+    "source": "https://huggingface.co/api/models?search=information-extraction&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:42:56.069856Z",
+    "complete": false,
+    "refresh_after": 1799174698,
+    "matches": 38,
+    "new_leads": []
+  },
+  "task:research/knowledge-retrieval": {
+    "source": "https://huggingface.co/api/models?search=knowledge-retrieval&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:01.029545Z",
+    "complete": false,
+    "refresh_after": 1799174701,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:research/retrieval-augmented-generation": {
+    "source": "https://huggingface.co/api/models?search=retrieval-augmented-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:03.067520Z",
+    "complete": false,
+    "refresh_after": 1799174703,
+    "matches": 3,
+    "new_leads": []
+  },
+  "task:creative-ai/storytelling": {
+    "source": "https://huggingface.co/api/models?search=storytelling&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:05.428521Z",
+    "complete": false,
+    "refresh_after": 1799174705,
+    "matches": 81,
+    "new_leads": []
+  },
+  "task:creative-ai/fiction": {
+    "source": "https://huggingface.co/api/models?search=fiction&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:07.885677Z",
+    "complete": false,
+    "refresh_after": 1799174707,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:creative-ai/poetry": {
+    "source": "https://huggingface.co/api/models?search=poetry&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:12.487173Z",
+    "complete": false,
+    "refresh_after": 1799174712,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:creative-ai/scriptwriting": {
+    "source": "https://huggingface.co/api/models?search=scriptwriting&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:14.326253Z",
+    "complete": false,
+    "refresh_after": 1799174714,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:creative-ai/character-development": {
+    "source": "https://huggingface.co/api/models?search=character-development&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:16.304095Z",
+    "complete": false,
+    "refresh_after": 1799174716,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:creative-ai/roleplay": {
+    "source": "https://huggingface.co/api/models?search=roleplay&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:18.453540Z",
+    "complete": false,
+    "refresh_after": 1799174718,
+    "matches": 100,
+    "new_leads": [
+      {
+        "id": "BuildmindAI/Roleplay-Empire-v4.2-Qwen3-14B-DPO",
+        "revision": "be09b39d75ddaac6e96655b9596cb4a3d457c23b"
+      },
+      {
+        "id": "BuildmindAI/Roleplay-Empire-v4-Qwen3-14B",
+        "revision": "0c2253399ac9b62bb6395092b0a8d0a9c1c5250b"
+      },
+      {
+        "id": "BuildmindAI/Roleplay-Empire-v5-Qwen3-14B",
+        "revision": "4bb076aa893e23670f03c11089a18fb8ef854c40"
+      }
+    ]
+  },
+  "task:creative-ai/brainstorming": {
+    "source": "https://huggingface.co/api/models?search=brainstorming&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:20.526504Z",
+    "complete": false,
+    "refresh_after": 1799174720,
+    "matches": 7,
+    "new_leads": []
+  },
+  "task:creative-ai/worldbuilding": {
+    "source": "https://huggingface.co/api/models?search=worldbuilding&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:22.367932Z",
+    "complete": false,
+    "refresh_after": 1799174722,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:agentic-ai/structured-output": {
+    "source": "https://huggingface.co/api/models?search=structured-output&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:24.419365Z",
+    "complete": false,
+    "refresh_after": 1799174724,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:agentic-ai/workflow-automation": {
+    "source": "https://huggingface.co/api/models?search=workflow-automation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:26.460472Z",
+    "complete": false,
+    "refresh_after": 1799174726,
+    "matches": 1,
+    "new_leads": []
+  },
+  "task:agentic-ai/task-planning": {
+    "source": "https://huggingface.co/api/models?search=task-planning&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:28.360752Z",
+    "complete": false,
+    "refresh_after": 1799174728,
+    "matches": 8,
+    "new_leads": []
+  },
+  "task:agentic-ai/browser-assistance": {
+    "source": "https://huggingface.co/api/models?search=browser-assistance&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:30.248691Z",
+    "complete": false,
+    "refresh_after": 1799174730,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:agentic-ai/computer-use-assistance": {
+    "source": "https://huggingface.co/api/models?search=computer-use-assistance&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:32.319474Z",
+    "complete": false,
+    "refresh_after": 1799174732,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:agentic-ai/multi-agent-workflows": {
+    "source": "https://huggingface.co/api/models?search=multi-agent-workflows&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:34.206312Z",
+    "complete": false,
+    "refresh_after": 1799174734,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/basic-mathematics": {
+    "source": "https://huggingface.co/api/models?search=basic-mathematics&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:36.221171Z",
+    "complete": false,
+    "refresh_after": 1799174736,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/advanced-mathematics": {
+    "source": "https://huggingface.co/api/models?search=advanced-mathematics&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:38.298929Z",
+    "complete": false,
+    "refresh_after": 1799174738,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/statistics": {
+    "source": "https://huggingface.co/api/models?search=statistics&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:40.436835Z",
+    "complete": false,
+    "refresh_after": 1799174740,
+    "matches": 29,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/physics": {
+    "source": "https://huggingface.co/api/models?search=physics&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:43.186407Z",
+    "complete": false,
+    "refresh_after": 1799174743,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/chemistry": {
+    "source": "https://huggingface.co/api/models?search=chemistry&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:45.365607Z",
+    "complete": false,
+    "refresh_after": 1799174745,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/biology": {
+    "source": "https://huggingface.co/api/models?search=biology&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:47.609568Z",
+    "complete": false,
+    "refresh_after": 1799174747,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/scientific-computing": {
+    "source": "https://huggingface.co/api/models?search=scientific-computing&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:49.660036Z",
+    "complete": false,
+    "refresh_after": 1799174749,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:mathematics-and-science/engineering": {
+    "source": "https://huggingface.co/api/models?search=engineering&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:51.897197Z",
+    "complete": false,
+    "refresh_after": 1799174751,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:data-and-business/data-analysis": {
+    "source": "https://huggingface.co/api/models?search=data-analysis&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:54.091217Z",
+    "complete": false,
+    "refresh_after": 1799174754,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:data-and-business/sql-generation": {
+    "source": "https://huggingface.co/api/models?search=sql-generation&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:56.140396Z",
+    "complete": false,
+    "refresh_after": 1799174756,
+    "matches": 42,
+    "new_leads": []
+  },
+  "task:data-and-business/spreadsheet-understanding": {
+    "source": "https://huggingface.co/api/models?search=spreadsheet-understanding&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:45:58.151857Z",
+    "complete": false,
+    "refresh_after": 1799174758,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:data-and-business/financial-analysis": {
+    "source": "https://huggingface.co/api/models?search=financial-analysis&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:00.216343Z",
+    "complete": false,
+    "refresh_after": 1799174760,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:data-and-business/business-intelligence": {
+    "source": "https://huggingface.co/api/models?search=business-intelligence&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:02.098734Z",
+    "complete": false,
+    "refresh_after": 1799174762,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:data-and-business/legal-document-analysis": {
+    "source": "https://huggingface.co/api/models?search=legal-document-analysis&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:04.229508Z",
+    "complete": false,
+    "refresh_after": 1799174764,
+    "matches": 2,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/embeddings": {
+    "source": "https://huggingface.co/api/models?search=embeddings&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:06.533167Z",
+    "complete": false,
+    "refresh_after": 1799174766,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/semantic-search": {
+    "source": "https://huggingface.co/api/models?search=semantic-search&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:08.810101Z",
+    "complete": false,
+    "refresh_after": 1799174768,
+    "matches": 92,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/reranking": {
+    "source": "https://huggingface.co/api/models?search=reranking&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:10.819132Z",
+    "complete": false,
+    "refresh_after": 1799174770,
+    "matches": 38,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/classification": {
+    "source": "https://huggingface.co/api/models?search=classification&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:13.646392Z",
+    "complete": false,
+    "refresh_after": 1799174773,
+    "matches": 100,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/recommendation-models": {
+    "source": "https://huggingface.co/api/models?search=recommendation-models&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:15.655935Z",
+    "complete": false,
+    "refresh_after": 1799174775,
+    "matches": 11,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/educational-assistance": {
+    "source": "https://huggingface.co/api/models?search=educational-assistance&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:17.360201Z",
+    "complete": false,
+    "refresh_after": 1799174777,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/medical-research": {
+    "source": "https://huggingface.co/api/models?search=medical-research&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:19.292038Z",
+    "complete": false,
+    "refresh_after": 1799174779,
+    "matches": 30,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/other-documented-capabilities": {
+    "source": "https://huggingface.co/api/models?search=other-documented-capabilities&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:21.282236Z",
+    "complete": false,
+    "refresh_after": 1799174781,
+    "matches": 0,
+    "new_leads": []
+  },
+  "task:other-ai-tasks/pipeline-component": {
+    "source": "https://huggingface.co/api/models?search=pipeline-component&limit=100&full=true&sort=lastModified&direction=-1",
+    "checked_at": "2026-12-29T18:46:23.302508Z",
+    "complete": false,
+    "refresh_after": 1799174783,
+    "matches": 0,
+    "new_leads": []
   }
 }

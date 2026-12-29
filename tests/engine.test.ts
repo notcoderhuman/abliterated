@@ -429,3 +429,34 @@ test("partial runtime storage includes companions and never implies a memory fit
     null,
   );
 });
+
+test("temporary disk reserve affects storage only and cannot confirm a partial fit", () => {
+  const original = assess(model, variant, base);
+  const withReserve = assess(model, variant, {
+    ...base,
+    temporaryStorageGiB: 2,
+  });
+  assert.equal(withReserve.storageGiB, original.storageGiB! + 2);
+  assert.equal(withReserve.kvGiB, original.kvGiB);
+  assert.equal(
+    assess(model, variant, {
+      ...base,
+      storageGiB: original.storageGiB!,
+      temporaryStorageGiB: 1,
+    }).status,
+    "Incompatible",
+  );
+  assert.equal(
+    assess(model, variant, { ...base, temporaryStorageGiB: -1 }).status,
+    "Unknown",
+  );
+  const partial = assess(model, variant, {
+    ...base,
+    runtime: "koboldcpp",
+    mode: "cpu",
+    backend: "cpu",
+    temporaryStorageGiB: 3,
+  });
+  assert.equal(partial.status, "Unknown");
+  assert.equal(partial.storageGiB, original.storageGiB! + 3);
+});
