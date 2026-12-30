@@ -1,0 +1,20 @@
+{
+  "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated": {
+    "downloads_30d": 117,
+    "downloads_all_time": null,
+    "likes": 25,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated",
+    "retrieved_at": "2026-12-30T11:56:41.003701Z"
+  },
+  "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated": {
+    "downloads_30d": 563,
+    "downloads_all_time": null,
+    "likes": 40,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated",
+    "retrieved_at": "2026-12-30T11:56:44.775147Z"
+  }
+}

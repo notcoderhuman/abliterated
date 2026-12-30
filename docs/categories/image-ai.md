@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 4 of 11 tasks represented · 5 with publisher task claims · 130 with inherited evidence only.
+**Coverage** · 4 of 11 tasks represented · 6 with publisher task claims · 130 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -98,6 +98,7 @@ No reviewed qualifying checkpoint currently recorded.
 | [huihui-ai/Huihui-Qwen3.5-9B-Claude-4.6-Opus-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-Claude-4.6-Opus-abliterated) | 9.65B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-Claude-4.6-Opus-abliterated/blob/452c44ff033fc1814da3930fccdd822f4dcf203d/README.md) | GGUF, Safetensors | 2.55–17.98 GiB | 231 | 68 |
 | [huihui-ai/Huihui-Qwen3.5-9B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated) | 9.65B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated/blob/05b9e7c9b978ba29bdb8f50a49c30e4b91183339/README.md) | GGUF, Safetensors | 2.28–17.98 GiB | 11739 | 239 |
 | [huihui-ai/Huihui-Qwen3.6-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated/blob/27502c8717fd5a2f8c0c77188c10c243fd4f672e/README.md) | GGUF, Safetensors | 6.66–51.75 GiB | 1705 | 77 |
+| [huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated) | 35.95B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/blob/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/README.md) | Safetensors | 66.97–66.97 GiB | 117 | 25 |
 | [huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated) | 35.95B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated/blob/8f0ee727aff5e771ea72466d64d13ecd851d2cc7/README.md) | GGUF, Safetensors | 6.97–66.97 GiB | 2845 | 113 |
 | [huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated/blob/14c13fcf593d692a5b96f29afecca6fe2fc030e6/README.md) | Safetensors | 50.96–50.96 GiB | 915 | 56 |
 | [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | 27.78B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated/blob/739e3c5b89849f6c238ce1e5b70008612ae42cdd/README.md) | GGUF, Safetensors | 7.64–51.75 GiB | 81391 | 941 |

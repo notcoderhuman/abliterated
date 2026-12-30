@@ -54,7 +54,23 @@ def run():
         if k not in direct:
             issues.append('No directly verified original inventory. Distribution checks do not verify original files.')
         if issues:
-            gaps[k] = dict(revision=m['revision'], issues=issues)
+            base = 'https://huggingface.co/' + k
+            api = 'https://huggingface.co/api/models/' + k + '/revision/' + m['revision'] + '?blobs=true'
+            card = base + '/blob/' + m['revision'] + '/README.md'
+            fields = {}
+            if not m['license']['value']:
+                fields['license'] = dict(sources=[api,card], evidence='No confirmed derivative license declaration.',
+                    required='Publisher license declaration or applicable license file for this revision.')
+            if not m['parameter_count']['value']:
+                fields['parameter_count'] = dict(sources=[api], formats=sorted(formats[k]),
+                    evidence='No confirmed logical parameter total in pinned inventory.',
+                    required='Complete logical tensor shapes or authoritative checkpoint-specific count.')
+            if k not in direct:
+                fields['original_inventory'] = dict(sources=[api], evidence='No direct weight group.',
+                    required='Authorized pinned original inventory with sizes and payload digests.')
+            gaps[k] = dict(revision=m['revision'], issues=issues, fields=fields,
+                           access='Previously restricted (HTTP 401), no retry' if k=='huihui-ai/Qwen2.5-32B-Instruct-abliterated' else 'Public metadata',
+                           conflict='No confirmed conflicting field values recorded')
     external = {}
     for url, page in sorted(sources.items()):
         for row in page.get('records', []):

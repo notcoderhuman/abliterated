@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T18:49:07.216723Z",
+  "at": "2026-12-30T12:00:31.471640Z",
   "method": "Pinned API size and published LFS digest comparison. No payload downloaded.",
   "results": [
     {
@@ -7320,6 +7320,15 @@
       "inventory_signature": "5c46e90a0a77e1df57cb00b5dde5fa41eb7855e31769a871ad375e848321be41"
     },
     {
+      "repository": "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated",
+      "revision": "397675c1e8bde96e1ddfaccfefaa476b6a9deaf0",
+      "checked_files": 26,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-30T12:00:29.927935Z",
+      "inventory_signature": "44f56c3114d18a4c5d8d33e84de2cc70f1ac30fd4b0ad2cc8410d213992aa404"
+    },
+    {
       "repository": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated",
       "revision": "8f0ee727aff5e771ea72466d64d13ecd851d2cc7",
       "checked_files": 26,
@@ -7363,6 +7372,15 @@
       "mismatches": [],
       "checked_at": "2026-12-29T18:23:42.649461Z",
       "inventory_signature": "de909d3d988976537959af9b437d66bfbd5b08a5d56e7392319fd55d36a4d663"
+    },
+    {
+      "repository": "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated",
+      "revision": "efcc73cac15ff8fc5d46b8d41b53c22d571cf97d",
+      "checked_files": 1,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-30T12:00:29.919430Z",
+      "inventory_signature": "b4e568362b8b42be928c70e6b67942e80509c36ad3bfa26034c8a24c3b9ed567"
     },
     {
       "repository": "huihui-ai/Huihui-Spark-X2.5-4B-abliterated",

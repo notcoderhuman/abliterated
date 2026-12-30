@@ -52,9 +52,9 @@
     "Qwen3VLForConditionalGeneration": 29,
     "Qwen3VLMoeForConditionalGeneration": 3,
     "Qwen3_5ForCausalLM": 8,
-    "Qwen3_5ForConditionalGeneration": 44,
+    "Qwen3_5ForConditionalGeneration": 45,
     "Qwen3_5MoeForCausalLM": 3,
-    "Qwen3_5MoeForConditionalGeneration": 16,
+    "Qwen3_5MoeForConditionalGeneration": 17,
     "Qwen4ExpForConditionalGeneration": 1,
     "Qwen4MoeForConditionalGeneration": 5,
     "SmolLM3ForCausalLM": 1,
@@ -7508,6 +7508,32 @@
         ]
       ]
     },
+    "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated": {
+      "platform": "huggingface.co",
+      "family": "qwen3_5_moe",
+      "architecture": [
+        "Qwen3_5MoeForConditionalGeneration"
+      ],
+      "publisher": "huihui-ai",
+      "published": "2026-04-20T08:47:25.000Z",
+      "revision": "397675c1e8bde96e1ddfaccfefaa476b6a9deaf0",
+      "modality": [
+        "text",
+        "image"
+      ],
+      "parameter_band": "under-70B",
+      "direct_inventory": true,
+      "formats": [
+        "Safetensors"
+      ],
+      "status": "publisher-claimed",
+      "tasks": [
+        [
+          "image-ai/image-understanding",
+          "publisher-reported"
+        ]
+      ]
+    },
     "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated": {
       "platform": "huggingface.co",
       "family": "qwen3_5_moe",
@@ -7639,6 +7665,31 @@
         [
           "image-ai/image-understanding",
           "base-model-inherited"
+        ]
+      ]
+    },
+    "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated": {
+      "platform": "huggingface.co",
+      "family": "qwen3_5",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "publisher": "huihui-ai",
+      "published": "2026-06-26T02:06:22.000Z",
+      "revision": "efcc73cac15ff8fc5d46b8d41b53c22d571cf97d",
+      "modality": [
+        "text"
+      ],
+      "parameter_band": "under-16B",
+      "direct_inventory": true,
+      "formats": [
+        "Safetensors"
+      ],
+      "status": "publisher-claimed",
+      "tasks": [
+        [
+          "general-ai/text-generation",
+          "publisher-reported"
         ]
       ]
     },
@@ -11982,157 +12033,476 @@
       "revision": "ec016a89024e8e9c3b10ae18d134d3d03b46ac13",
       "issues": [
         "Pinned tensor count unavailable. Packed or serialized byte size cannot establish logical parameter count."
-      ]
+      ],
+      "fields": {
+        "parameter_count": {
+          "sources": [
+            "https://huggingface.co/api/models/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2/revision/ec016a89024e8e9c3b10ae18d134d3d03b46ac13?blobs=true"
+          ],
+          "formats": [
+            "Safetensors"
+          ],
+          "evidence": "No confirmed logical parameter total in pinned inventory.",
+          "required": "Complete logical tensor shapes or authoritative checkpoint-specific count."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2": {
       "revision": "91c14645756b1e7e0142b0919325b86b900ca879",
       "issues": [
         "Pinned tensor count unavailable. Packed or serialized byte size cannot establish logical parameter count."
-      ]
+      ],
+      "fields": {
+        "parameter_count": {
+          "sources": [
+            "https://huggingface.co/api/models/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2/revision/91c14645756b1e7e0142b0919325b86b900ca879?blobs=true"
+          ],
+          "formats": [
+            "Safetensors"
+          ],
+          "evidence": "No confirmed logical parameter total in pinned inventory.",
+          "required": "Complete logical tensor shapes or authoritative checkpoint-specific count."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "RowanBird779/cosmos-reason2-8b-abliterated": {
       "revision": "dd4c15bcfff0d0d22c1cc1aac57310879f56c260",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/RowanBird779/cosmos-reason2-8b-abliterated/revision/dd4c15bcfff0d0d22c1cc1aac57310879f56c260?blobs=true",
+            "https://huggingface.co/RowanBird779/cosmos-reason2-8b-abliterated/blob/dd4c15bcfff0d0d22c1cc1aac57310879f56c260/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "Sabomako/Mistral-Small-3.2-24B-Instruct-2506-heretic": {
       "revision": "4092393438d3d8377219e268acc91bd56d851de7",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/Sabomako/Mistral-Small-3.2-24B-Instruct-2506-heretic/revision/4092393438d3d8377219e268acc91bd56d851de7?blobs=true",
+            "https://huggingface.co/Sabomako/Mistral-Small-3.2-24B-Instruct-2506-heretic/blob/4092393438d3d8377219e268acc91bd56d851de7/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "Sabomako/Qwen3.6-27B-MTP-heretic": {
       "revision": "6bf2686223df7270df4829568051baeccfc88d8c",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/Sabomako/Qwen3.6-27B-MTP-heretic/revision/6bf2686223df7270df4829568051baeccfc88d8c?blobs=true",
+            "https://huggingface.co/Sabomako/Qwen3.6-27B-MTP-heretic/blob/6bf2686223df7270df4829568051baeccfc88d8c/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "Sabomako/gemma-4-31B-it-heretic": {
       "revision": "fe873a1150624e3987da65b4871af2b6c9f70164",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/Sabomako/gemma-4-31B-it-heretic/revision/fe873a1150624e3987da65b4871af2b6c9f70164?blobs=true",
+            "https://huggingface.co/Sabomako/gemma-4-31B-it-heretic/blob/fe873a1150624e3987da65b4871af2b6c9f70164/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara": {
       "revision": "0a00bf91177e5d31ecd38c36c8ed7defaf1b5a94",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara/revision/0a00bf91177e5d31ecd38c36c8ed7defaf1b5a94?blobs=true",
+            "https://huggingface.co/armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara/blob/0a00bf91177e5d31ecd38c36c8ed7defaf1b5a94/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "armand0e/Qwen3.8-27B-Heretic-ara": {
       "revision": "e810f7c3c31b8d90e1f36dcb969f41a14292ff22",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/armand0e/Qwen3.8-27B-Heretic-ara/revision/e810f7c3c31b8d90e1f36dcb969f41a14292ff22?blobs=true",
+            "https://huggingface.co/armand0e/Qwen3.8-27B-Heretic-ara/blob/e810f7c3c31b8d90e1f36dcb969f41a14292ff22/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "coder3101/Big-Tiger-Gemma-27B-v3-heretic": {
       "revision": "3ae5ad53ede22a850396c6733b4c5743f201de65",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/coder3101/Big-Tiger-Gemma-27B-v3-heretic/revision/3ae5ad53ede22a850396c6733b4c5743f201de65?blobs=true",
+            "https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic/blob/3ae5ad53ede22a850396c6733b4c5743f201de65/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2": {
       "revision": "6df87952dacc15f667fac645cd6efc946d340b4e",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2/revision/6df87952dacc15f667fac645cd6efc946d340b4e?blobs=true",
+            "https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2/blob/6df87952dacc15f667fac645cd6efc946d340b4e/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "evolveon/Mistral-7B-Instruct-v0.3-abliterated": {
       "revision": "98c57aca142b75355429f7eec121f0b7948fee59",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/evolveon/Mistral-7B-Instruct-v0.3-abliterated/revision/98c57aca142b75355429f7eec121f0b7948fee59?blobs=true",
+            "https://huggingface.co/evolveon/Mistral-7B-Instruct-v0.3-abliterated/blob/98c57aca142b75355429f7eec121f0b7948fee59/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "failspy/Phi-3-vision-128k-instruct-abliterated-alpha": {
       "revision": "ee58e06837d840a5e50ed2d007941c2aff283dde",
       "issues": [
         "Pinned tensor count unavailable. Packed or serialized byte size cannot establish logical parameter count."
-      ]
+      ],
+      "fields": {
+        "parameter_count": {
+          "sources": [
+            "https://huggingface.co/api/models/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/revision/ee58e06837d840a5e50ed2d007941c2aff283dde?blobs=true"
+          ],
+          "formats": [
+            "PyTorch"
+          ],
+          "evidence": "No confirmed logical parameter total in pinned inventory.",
+          "required": "Complete logical tensor shapes or authoritative checkpoint-specific count."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64": {
       "revision": "46dfdc290f80359e4720374eb940a221f4d5d2da",
       "issues": [
         "Pinned tensor count unavailable. Packed or serialized byte size cannot establish logical parameter count."
-      ]
+      ],
+      "fields": {
+        "parameter_count": {
+          "sources": [
+            "https://huggingface.co/api/models/foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64/revision/46dfdc290f80359e4720374eb940a221f4d5d2da?blobs=true"
+          ],
+          "formats": [
+            "Safetensors"
+          ],
+          "evidence": "No confirmed logical parameter total in pinned inventory.",
+          "required": "Complete logical tensor shapes or authoritative checkpoint-specific count."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "ghost-actual/qwen35-0.8b-opus-abliterated-heretic": {
       "revision": "b510aa174629e313a5159a7f4d7429ff9d845215",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/ghost-actual/qwen35-0.8b-opus-abliterated-heretic/revision/b510aa174629e313a5159a7f4d7429ff9d845215?blobs=true",
+            "https://huggingface.co/ghost-actual/qwen35-0.8b-opus-abliterated-heretic/blob/b510aa174629e313a5159a7f4d7429ff9d845215/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "grayarea/Magidonia-24B-v4.3-heretic-v1.2": {
       "revision": "52756d951d28e8466ebd95144422bc1c6095623f",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/grayarea/Magidonia-24B-v4.3-heretic-v1.2/revision/52756d951d28e8466ebd95144422bc1c6095623f?blobs=true",
+            "https://huggingface.co/grayarea/Magidonia-24B-v4.3-heretic-v1.2/blob/52756d951d28e8466ebd95144422bc1c6095623f/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "grayarea/Magistral-Small-2509-Heretic-v1.2": {
       "revision": "f4a54de9c07e752036c689ebcd39ea0b78e3edf8",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/grayarea/Magistral-Small-2509-Heretic-v1.2/revision/f4a54de9c07e752036c689ebcd39ea0b78e3edf8?blobs=true",
+            "https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2/blob/f4a54de9c07e752036c689ebcd39ea0b78e3edf8/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2": {
       "revision": "959337d3004f48565a2c805a09c8ca40790656d7",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2/revision/959337d3004f48565a2c805a09c8ca40790656d7?blobs=true",
+            "https://huggingface.co/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2/blob/959337d3004f48565a2c805a09c8ca40790656d7/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Text-Only-Heretic-v1.2": {
       "revision": "ef3cefbf4fa4aaa3e9a1214a46eab3c6b1f99ca5",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Text-Only-Heretic-v1.2/revision/ef3cefbf4fa4aaa3e9a1214a46eab3c6b1f99ca5?blobs=true",
+            "https://huggingface.co/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Text-Only-Heretic-v1.2/blob/ef3cefbf4fa4aaa3e9a1214a46eab3c6b1f99ca5/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "grayarea/Skyfall-31B-v4.1-Heretic-v1.2": {
       "revision": "f0040036a72ec2354ef22074bb5bebbf1599416d",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/grayarea/Skyfall-31B-v4.1-Heretic-v1.2/revision/f0040036a72ec2354ef22074bb5bebbf1599416d?blobs=true",
+            "https://huggingface.co/grayarea/Skyfall-31B-v4.1-Heretic-v1.2/blob/f0040036a72ec2354ef22074bb5bebbf1599416d/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "grayarea/gemma-3-27b-it-heretic-v1.2": {
       "revision": "69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/grayarea/gemma-3-27b-it-heretic-v1.2/revision/69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43?blobs=true",
+            "https://huggingface.co/grayarea/gemma-3-27b-it-heretic-v1.2/blob/69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "grayarea/gemma-3-4b-it-heretic-v1.2": {
       "revision": "bace375a3e28bd9c38e9b9bbba6b36eeb353e830",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/grayarea/gemma-3-4b-it-heretic-v1.2/revision/bace375a3e28bd9c38e9b9bbba6b36eeb353e830?blobs=true",
+            "https://huggingface.co/grayarea/gemma-3-4b-it-heretic-v1.2/blob/bace375a3e28bd9c38e9b9bbba6b36eeb353e830/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "huihui-ai/Qwen2.5-32B-Instruct-abliterated": {
       "revision": "546fc40530371049c02d9ed8abc95f65a6d69936",
       "issues": [
         "No directly verified original inventory. Distribution checks do not verify original files."
-      ]
+      ],
+      "fields": {
+        "original_inventory": {
+          "sources": [
+            "https://huggingface.co/api/models/huihui-ai/Qwen2.5-32B-Instruct-abliterated/revision/546fc40530371049c02d9ed8abc95f65a6d69936?blobs=true"
+          ],
+          "evidence": "No direct weight group.",
+          "required": "Authorized pinned original inventory with sizes and payload digests."
+        }
+      },
+      "access": "Previously restricted (HTTP 401), no retry",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "nxfx21/LFM3-VL-2B-Heretic": {
       "revision": "feeddd21654be6a23870429fd7bce475e3e64453",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/nxfx21/LFM3-VL-2B-Heretic/revision/feeddd21654be6a23870429fd7bce475e3e64453?blobs=true",
+            "https://huggingface.co/nxfx21/LFM3-VL-2B-Heretic/blob/feeddd21654be6a23870429fd7bce475e3e64453/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "pharrow/DeepSeek-R1-Distill-Llama-8B-abliterated-SuperScaled": {
       "revision": "fee34449d4a8ed3436da2110012a963b31eccb9b",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/pharrow/DeepSeek-R1-Distill-Llama-8B-abliterated-SuperScaled/revision/fee34449d4a8ed3436da2110012a963b31eccb9b?blobs=true",
+            "https://huggingface.co/pharrow/DeepSeek-R1-Distill-Llama-8B-abliterated-SuperScaled/blob/fee34449d4a8ed3436da2110012a963b31eccb9b/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "sci4ai/Qwen3.8-27B-Med-Ablit-Heretic": {
       "revision": "9a0e26be2a57cb6b191475a8d6eb108830a500e3",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/sci4ai/Qwen3.8-27B-Med-Ablit-Heretic/revision/9a0e26be2a57cb6b191475a8d6eb108830a500e3?blobs=true",
+            "https://huggingface.co/sci4ai/Qwen3.8-27B-Med-Ablit-Heretic/blob/9a0e26be2a57cb6b191475a8d6eb108830a500e3/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     },
     "tgncr/typhoon2.5-qwen3-30b-a3b-abliterated": {
       "revision": "30f07cfe40fee9579d8addbeaff3ad3efe13fc77",
       "issues": [
         "No confirmed derivative license in reviewed metadata. Do not inherit parent terms."
-      ]
+      ],
+      "fields": {
+        "license": {
+          "sources": [
+            "https://huggingface.co/api/models/tgncr/typhoon2.5-qwen3-30b-a3b-abliterated/revision/30f07cfe40fee9579d8addbeaff3ad3efe13fc77?blobs=true",
+            "https://huggingface.co/tgncr/typhoon2.5-qwen3-30b-a3b-abliterated/blob/30f07cfe40fee9579d8addbeaff3ad3efe13fc77/README.md"
+          ],
+          "evidence": "No confirmed derivative license declaration.",
+          "required": "Publisher license declaration or applicable license file for this revision."
+        }
+      },
+      "access": "Public metadata",
+      "conflict": "No confirmed conflicting field values recorded"
     }
   },
   "external": {
@@ -18922,6 +19292,219 @@
       "revision": "10.5281/zenodo.25503311",
       "evidence": "research-reference",
       "references": []
+    },
+    "https://zenodo.org/records/25483795": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25483795",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25766862": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25766862",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25486297": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25486297",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25483585": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25483585",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25486915": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25486915",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25485070": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25485070",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25571985": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25571985",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25484450": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25484450",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25486793": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25486793",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25485850": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25485850",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25547725": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25547725",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25484172": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25484172",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25485452": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25485452",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25514413": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25514413",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25397882": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25397882",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/24601720": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.24601720",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/23141507": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.23141507",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/20411907": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.20411907",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/19633294": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.19633294",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25130787": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25130787",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/20119519": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.20119519",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/20576896": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.20576896",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25405766": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25405766",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/19342617": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.19342617",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25576336": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25576336",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25417372": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25417372",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25576840": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25576840",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/24845085": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.24845085",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/18038998": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.18038998",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/24843950": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.24843950",
+      "evidence": "research-reference",
+      "references": [
+        "Gabbotampo/qwen3-QWSE-E17-deepseek-8b-uncensored",
+        "Gabbotampo/qwen3.6-QWSE-E18-logicsswe-35b-a3b"
+      ]
     }
   },
   "unsupported_tasks": {
