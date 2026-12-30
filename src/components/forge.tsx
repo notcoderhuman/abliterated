@@ -393,22 +393,33 @@ export default function Forge({ route }: { route: string[] }) {
   const activeCategories = results
     ? compatibleCategories(results)
     : categories.map((c) => c.id);
+  // Static catalogue data stays unchanged for the life of this page.
+  const hasQuery = Boolean(query);
+  const searchText = useMemo(
+    () =>
+      hasQuery
+        ? models.map((m) =>
+            [
+              m.id,
+              m.base_model,
+              m.family.value,
+              m.architecture.value?.join(" "),
+              parameters(m),
+              ...m.capabilities.map((c) => c.category + " " + c.subcategory),
+              ...summaries[m.id].formats,
+              ...summaries[m.id].precisions,
+            ]
+              .join(" ")
+              .toLowerCase(),
+          )
+        : [],
+    [hasQuery],
+  );
   const filtered = useMemo(() => {
-    let list = models.filter((m) => {
-      const text = [
-        m.id,
-        m.base_model,
-        m.family.value,
-        m.architecture.value?.join(" "),
-        parameters(m),
-        ...m.capabilities.map((c) => c.category + " " + c.subcategory),
-        ...summaries[m.id].formats,
-        ...summaries[m.id].precisions,
-      ]
-        .join(" ")
-        .toLowerCase();
+    const needle = query.toLowerCase();
+    let list = models.filter((m, index) => {
       return (
-        (!query || text.includes(query.toLowerCase())) &&
+        (!needle || searchText[index].includes(needle)) &&
         ((!category && !taskSource) ||
           m.capabilities.some(
             (c) =>
@@ -453,6 +464,7 @@ export default function Forge({ route }: { route: string[] }) {
                       : a.name.localeCompare(b.name),
     );
   }, [
+    searchText,
     query,
     category,
     subcategory,
