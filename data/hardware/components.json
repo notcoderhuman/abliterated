@@ -7136,6 +7136,171 @@
     ]
   },
   {
+    "id": "rx-7600m",
+    "name": "Radeon RX 7600M · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
+    "id": "rx-7600m-xt",
+    "name": "Radeon RX 7600M XT · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
+    "id": "rx-7600s",
+    "name": "Radeon RX 7600S · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
     "id": "rx-7700-xt",
     "name": "Radeon RX 7700 XT · 12 GB",
     "kind": "gpu",
@@ -7188,6 +7353,61 @@
     },
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rx-7700s",
+    "name": "Radeon RX 7700S · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-unveils-suite-of-new-radeon-gpus-to-power-high.html",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
     ]
   },
   {
@@ -7352,6 +7572,61 @@
       "note": "Hand-reviewed record from an earlier phase."
     },
     "memory_type": null
+  },
+  {
+    "id": "rx-7900m",
+    "name": "Radeon RX 7900M · 16 GB",
+    "kind": "gpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "RDNA 3",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-10-19-amd-introduces-fastest-amd-radeon-laptop-graphics-.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 16,
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/newsroom/press-releases/2023-10-19-amd-introduces-fastest-amd-radeon-laptop-graphics-.html"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.amd.com/en/newsroom/press-releases/2023-10-19-amd-introduces-fastest-amd-radeon-laptop-graphics-.html",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
   },
   {
     "id": "rx-9060-xt-16",
@@ -9396,6 +9671,61 @@
     ]
   },
   {
+    "id": "rtx-2070-max-q",
+    "name": "GeForce RTX 2070 Max-Q · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Turing",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-gb/geforce/news/geforce-rtx-20-series-laptops/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-gb/geforce/news/geforce-rtx-20-series-laptops/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-gb/geforce/news/geforce-rtx-20-series-laptops/",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
+    ]
+  },
+  {
     "id": "rtx-2070-super",
     "name": "GeForce RTX 2070 SUPER VENTUS OC · 8 GB",
     "kind": "gpu",
@@ -9502,6 +9832,61 @@
     },
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "rtx-2080-max-q",
+    "name": "GeForce RTX 2080 Max-Q · 8 GB",
+    "kind": "gpu",
+    "manufacturer": "NVIDIA",
+    "architecture": {
+      "value": "Turing",
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-gb/geforce/news/geforce-rtx-20-series-laptops/"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": 8,
+      "provenance": "publisher-reported",
+      "source": "https://www.nvidia.com/en-gb/geforce/news/geforce-rtx-20-series-laptops/"
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "GDDR6",
+    "source": "https://www.nvidia.com/en-gb/geforce/news/geforce-rtx-20-series-laptops/",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "vram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Laptop GPU power limits and memory clocks are OEM-configurable; performance differs between laptops with the same GPU name. No performance estimate is assigned."
     ]
   },
   {
