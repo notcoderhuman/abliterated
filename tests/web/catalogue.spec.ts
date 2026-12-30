@@ -891,3 +891,44 @@ test("shared graphics selection disables dedicated capacity and clears confirmat
   await expect(page.getByLabel("GPU 1 VRAM · GiB")).toBeDisabled();
   await expect(page.getByText(/Shared RAM cannot count/)).toBeVisible();
 });
+
+test("hardware comparison explains alternative weights and exclusions on mobile", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/hardware/");
+  await page
+    .getByRole("button", { name: "Basic · CPU estimate", exact: true })
+    .click();
+  await page
+    .getByRole("combobox", { name: "Weight precision", exact: true })
+    .selectOption("4");
+  await page.getByRole("radio", { name: "Memory", exact: true }).check();
+  await page
+    .getByRole("button", { name: "Find models for your hardware" })
+    .click();
+  await page.getByText("Compare weights and inspect exclusions").click();
+  await page
+    .getByRole("combobox", { name: "Inspect checkpoint", exact: true })
+    .selectOption("failspy/Llama-3-8B-Instruct-abliterated");
+  const area = page.locator(".allocation-explorer");
+  await expect(area.locator("article")).toHaveCount(2);
+  await expect(area.locator("article").first()).toContainText(
+    "Runtime allowance",
+  );
+  await expect(area.locator("article").first()).toContainText("Unmeasured");
+  const second = page.getByRole("combobox", {
+    name: "Configuration 2",
+    exact: true,
+  });
+  await second.selectOption({ index: 0 });
+  await expect(area.locator("article").nth(1)).toContainText(
+    "Storage incl. reserve",
+  );
+  await expect(area.getByText("Context", { exact: true })).toHaveCount(2);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBeTruthy();
+});
