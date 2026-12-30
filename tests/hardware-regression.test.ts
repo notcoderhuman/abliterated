@@ -437,3 +437,18 @@ test("integrated and mobile profiles do not allocate dedicated memory", () => {
     );
   }
 });
+
+test("M5 Pro and Max use one installed pool and Snapdragon capacity stays user supplied", () => {
+  for (const [chip, sizes] of [
+    ["pro", [24, 48, 64]],
+    ["max", [48, 64, 128]],
+  ] as const) {
+    for (const size of sizes) {
+      const entry = hw("m5-" + chip + "-" + size);
+      assert.equal(entry.ram_gib.value, size);
+      assert.equal(entry.vram_gib.value, null);
+      assert.equal(withComponent(entry.id, size).mode, "unified");
+    }
+  }
+  assert.equal(hw("snapdragon-8-gen-3").ram_gib.value, null);
+});

@@ -34,6 +34,7 @@ NOMINAL = ('Nominal manufacturer capacity; enter actual installed memory and ava
 # (id, name, kind, manufacturer, variant, architecture, vram, ram, unified, bandwidth GB/s, qualifier, memory type, source, extra)
 G = 'gpu'
 SEED = [
+    ('snapdragon-8-gen-3', 'Snapdragon 8 Gen 3 (mobile)', 'device', 'Qualcomm', 'mobile', 'arm64', None, None, False, None, None, None, 'https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-3-mobile-platform', {'notes': ['Enter device RAM. Adreno and Hexagon do not add separate memory. Android runtime, operator coverage and device-specific memory limits require confirmation.']}),
     ('core-i3-1215u', 'Intel Core i3-1215U (UHD Graphics)', 'cpu', 'Intel', 'laptop', 'x86_64', None, None, False, None, None, None, 'https://www.intel.com/content/www/us/en/products/sku/226263/intel-core-i31215u-processor-10m-cache-up-to-4-40-ghz/specifications.html', {'notes': ['Integrated graphics share installed RAM. Graphics branding can depend on memory configuration. Use CPU estimates only unless the exact graphics backend is verified. No NPU allocation assumed.']}),
     ('core-i5-1135g7', 'Intel Core i5-1135G7 (Iris Xe eligible)', 'cpu', 'Intel', 'laptop', 'x86_64', None, None, False, None, None, None, 'https://www.intel.com/content/www/us/en/products/sku/208658/intel-core-i51135g7-processor-8m-cache-up-to-4-20-ghz/specifications.html', {'notes': ['Integrated graphics share installed RAM. Graphics branding can depend on memory configuration. Use CPU estimates only unless the exact graphics backend is verified. No NPU allocation assumed.']}),
     ('core-ultra-5-125h', 'Intel Core Ultra 5 125H (Arc eligible)', 'cpu', 'Intel', 'laptop', 'x86_64', None, None, False, None, None, None, 'https://www.intel.com/content/www/us/en/products/sku/236848/intel-core-ultra-5-processor-125h-18m-cache-up-to-4-50-ghz/specifications.html', {'notes': ['Integrated graphics share installed RAM. Graphics branding can depend on memory configuration. Use CPU estimates only unless the exact graphics backend is verified. No NPU allocation assumed.']}),
@@ -196,6 +197,8 @@ APPLE = [
     ('M4', 'https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/', 120, None, [16, 24, 32]),
     ('M4 Pro', 'https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/', 273, None, [24, 48, 64]),
     ('M4 Max', 'https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/', 546, 'up-to', [36, 48, 64]),
+    ('M5 Pro', 'https://support.apple.com/en-us/148301', 307, None, [24, 48, 64]),
+    ('M5 Max', 'https://support.apple.com/en-us/148301', None, None, [48, 64, 128]),
     ('M5', 'https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/', 153, None, [16, 24, 32]),
 ]
 APPLE_NOTE = ('Unified memory is shared by the CPU, GPU and operating system; RAM and VRAM are not added. '

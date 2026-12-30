@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-30",
-  "records": 221,
-  "seeded": 191,
+  "checked_at": "2026-12-31",
+  "records": 228,
+  "seeded": 198,
   "manual_review_required": 47,
   "checks": [
     {
@@ -2053,6 +2053,77 @@
     {
       "id": "snapdragon-7-gen-3",
       "source": "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-3-mobile-platform",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m5-pro-24",
+      "source": "https://support.apple.com/en-us/148301",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m5-pro-48",
+      "source": "https://support.apple.com/en-us/148301",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m5-pro-64",
+      "source": "https://support.apple.com/en-us/148301",
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m5-max-48",
+      "source": "https://support.apple.com/en-us/148301",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m5-max-64",
+      "source": "https://support.apple.com/en-us/148301",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "m5-max-128",
+      "source": "https://support.apple.com/en-us/148301",
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "snapdragon-8-gen-3",
+      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-3-mobile-platform",
       "http_status": 200,
       "confirmed": [],
       "unconfirmed": [],
