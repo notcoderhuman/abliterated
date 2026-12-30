@@ -50,7 +50,7 @@
     },
     "general-ai/text-generation": {
       "documented_assignments": {
-        "publisher-reported": 18
+        "publisher-reported": 21
       },
       "inspection_hints_only": 9986,
       "gap": null
@@ -708,7 +708,7 @@
     "no-supported-weight-inventory": 14,
     "weak-signal-review": 35
   },
-  "distinct_published_weight_groups": 9434,
+  "distinct_published_weight_groups": 9447,
   "missing_metadata_or_inventory": {
     "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2": [
       "parameter_count"

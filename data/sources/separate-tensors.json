@@ -148,5 +148,40 @@
         "sha256": "42939a2326eeeccce195eba8751cebaa58cef479df188308c55aa300df6a554e"
       }
     ]
+  },
+  "1111214WFA/gemma-3-12b-it-heretic-v2": {
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "files": [
+      {
+        "path": "comfyui/gemma-3-12b-it-heretic-v2.safetensors",
+        "size_bytes": 24379468890,
+        "sha256": "6a764889494d5a4c8c060e5f8e72f611d22bbc87410d51b9c1dbbf61a8089d73"
+      },
+      {
+        "path": "comfyui/gemma-3-12b-it-heretic-v2_fp8_e4m3fn.safetensors",
+        "size_bytes": 13210205768,
+        "sha256": "3e5f6cfb42cf11be02c606492739d36e6efe1052307e5f4a509a98ba52a67da9"
+      },
+      {
+        "path": "comfyui/gemma-3-12b-it-heretic-v2_int4.safetensors",
+        "size_bytes": 8250976554,
+        "sha256": "d3b8e6da888c1919170badc477d701e6ae5c87695e46e05d401af62a70efa3be"
+      },
+      {
+        "path": "comfyui/gemma-3-12b-it-heretic-v2_int8.safetensors",
+        "size_bytes": 13220281654,
+        "sha256": "e610a579900661f3ab92737647697889e0d13497c60779c2f5303aa8e095723f"
+      },
+      {
+        "path": "comfyui/gemma-3-12b-it-heretic-v2_mxfp8.safetensors",
+        "size_bytes": 13560389148,
+        "sha256": "dc09e231e1cd8b9a7dd7c542f3ff74f26d53c20a32ab20a8e9c007fe2ced6fdd"
+      },
+      {
+        "path": "comfyui/gemma-3-12b-it-heretic-v2_nvfp4.safetensors",
+        "size_bytes": 8323854548,
+        "sha256": "0b41359e5461f5590aee0ce009abcdf4b370ce83fd1e19efb9d2cd45ceee91b1"
+      }
+    ]
   }
 }

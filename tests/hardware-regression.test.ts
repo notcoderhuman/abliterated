@@ -253,6 +253,10 @@ test("MLX runs only on Apple silicon unified memory", () => {
     context: 4097,
     backendConfirmed: true,
   };
+  const concurrent = assess(m, mlx, { ...partial, batch: 2 });
+  assert.equal(concurrent.status, "Unknown");
+  assert.equal(concurrent.kvGiB, null);
+  assert.ok(concurrent.storageGiB);
   const swift = assess(m, mlx, partial);
   assert.equal(swift.status, "Unknown");
   assert.equal(swift.ramGiB, null);
@@ -414,4 +418,22 @@ test("every documented runtime cites a source and support levels are explicit", 
     }).ok,
     false,
   );
+});
+
+test("integrated and mobile profiles do not allocate dedicated memory", () => {
+  for (const id of [
+    "core-i3-1215u",
+    "core-i5-1135g7",
+    "core-ultra-5-125h",
+    "snapdragon-8-gen-2",
+    "snapdragon-7-gen-3",
+  ]) {
+    const component = hw(id);
+    assert.equal(component.ram_gib.value, null);
+    assert.equal(component.vram_gib.value, null);
+    assert.equal(
+      component.architecture.value,
+      id.startsWith("core") ? "x86_64" : "arm64",
+    );
+  }
 });

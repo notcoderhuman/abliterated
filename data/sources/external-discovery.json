@@ -10475,8 +10475,330 @@
     "next_token": ""
   },
   "https://zenodo.org/api/records?q=abliteration&size=10&page=8": {
-    "status": "retry-later",
-    "error": "URLError",
-    "attempted": "2026-12-30T11:51:35.737775Z"
+    "checked": "2026-12-30T12:33:04.697698Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "19149034",
+        "source": "https://zenodo.org/records/19149034",
+        "publisher": "Lee, Tom Jaejoon, Lee, Jihong",
+        "revision": "10.5281/zenodo.19149034",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25594510",
+        "source": "https://zenodo.org/records/25594510",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25594510",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24885041",
+        "source": "https://zenodo.org/records/24885041",
+        "publisher": "Lyra (AI), Edrington, Thomas",
+        "revision": "10.5281/zenodo.24885041",
+        "license": "cc-by-nc-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25669226",
+        "source": "https://zenodo.org/records/25669226",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25669226",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25639376",
+        "source": "https://zenodo.org/records/25639376",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25639376",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24843950",
+        "source": "https://zenodo.org/records/24843950",
+        "publisher": "Gabbotampo",
+        "revision": "10.5281/zenodo.24843950",
+        "license": "mit-license",
+        "references": [
+          "Gabbotampo/qwen3-QWSE-E17-deepseek-8b-uncensored",
+          "Gabbotampo/qwen3.6-QWSE-E18-logicsswe-35b-a3b"
+        ],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25577522",
+        "source": "https://zenodo.org/records/25577522",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25577522",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25675151",
+        "source": "https://zenodo.org/records/25675151",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25675151",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "17811862",
+        "source": "https://zenodo.org/records/17811862",
+        "publisher": "Steiniger, Matthew",
+        "revision": "10.5281/zenodo.17811862",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "17811909",
+        "source": "https://zenodo.org/records/17811909",
+        "publisher": "Steiniger, Matthew",
+        "revision": "10.5281/zenodo.17811909",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliteration&size=10&page=9": {
+    "checked": "2026-12-30T12:33:11.812032Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "21016278",
+        "source": "https://zenodo.org/records/21016278",
+        "publisher": "OBOUNOU LEKOGO NGUIA, Benaja Soren",
+        "revision": "10.5281/zenodo.21016278",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25674723",
+        "source": "https://zenodo.org/records/25674723",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25674723",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "20422502",
+        "source": "https://zenodo.org/records/20422502",
+        "publisher": "Barnathan, Michael",
+        "revision": "10.5281/zenodo.20422502",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "19148222",
+        "source": "https://zenodo.org/records/19148222",
+        "publisher": "Lee, Tom Jaejoon",
+        "revision": "10.5281/zenodo.19148222",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25674643",
+        "source": "https://zenodo.org/records/25674643",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25674643",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25675002",
+        "source": "https://zenodo.org/records/25675002",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25675002",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25674985",
+        "source": "https://zenodo.org/records/25674985",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25674985",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25772469",
+        "source": "https://zenodo.org/records/25772469",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25772469",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25032771",
+        "source": "https://zenodo.org/records/25032771",
+        "publisher": "Barroso, Carlos José",
+        "revision": "10.5281/zenodo.25032771",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "22710852",
+        "source": "https://zenodo.org/records/22710852",
+        "publisher": "Bergel, Eduardo",
+        "revision": "10.5281/zenodo.22710852",
+        "license": "mit-license",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliteration&size=10&page=10": {
+    "checked": "2026-12-30T12:33:28.770371Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "19377144",
+        "source": "https://zenodo.org/records/19377144",
+        "publisher": "Vasquez Sr., Anthony J.",
+        "revision": "10.5281/zenodo.19377144",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24845154",
+        "source": "https://zenodo.org/records/24845154",
+        "publisher": "Gabbotampo",
+        "revision": "10.5281/zenodo.24845154",
+        "license": "cc-by-4.0",
+        "references": [
+          "Gabbotampo/qwen3-QWSE-E17-deepseek-8b-uncensored",
+          "Gabbotampo/qwen3.6-QWSE-E18-logicsswe-35b-a3b"
+        ],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "18638115",
+        "source": "https://zenodo.org/records/18638115",
+        "publisher": "Farzulla, Murad",
+        "revision": "10.5281/zenodo.18638115",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25394729",
+        "source": "https://zenodo.org/records/25394729",
+        "publisher": "Fitzpatrick, Kieran",
+        "revision": "10.5281/zenodo.25394729",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21315574",
+        "source": "https://zenodo.org/records/21315574",
+        "publisher": "Farzulla, Murad",
+        "revision": "10.5281/zenodo.21315574",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24326751",
+        "source": "https://zenodo.org/records/24326751",
+        "publisher": "Del Papa, Giovanni",
+        "revision": "10.5281/zenodo.24326751",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25609652",
+        "source": "https://zenodo.org/records/25609652",
+        "publisher": "Korobov, Oleksandr",
+        "revision": "10.5281/zenodo.25609652",
+        "license": "cc-by-nc-nd-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "22980856",
+        "source": "https://zenodo.org/records/22980856",
+        "publisher": "Gorrie, Ian",
+        "revision": "10.5281/zenodo.22980856",
+        "license": "mit-license",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25206870",
+        "source": "https://zenodo.org/records/25206870",
+        "publisher": "Dranias, Nicholas",
+        "revision": "10.5281/zenodo.25206870",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25201256",
+        "source": "https://zenodo.org/records/25201256",
+        "publisher": "Popinella, Donna",
+        "revision": "10.5281/zenodo.25201256",
+        "license": "cc-zero",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
   }
 }

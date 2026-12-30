@@ -76,14 +76,18 @@ const sum = (files) =>
   files.every((f) => f.size_bytes !== null)
     ? files.reduce((n, f) => n + f.size_bytes, 0)
     : null;
+// A null duplicate source in this browser projection refers to lineage_source.
+// Preserve distinct pinned sources such as MLX folder configurations.
+const variantFact = (fact, source) =>
+  fact.source === source ? { ...fact, source: null } : fact;
 const index = variants.map((v) => ({
   id: v.id,
   checkpoint_id: v.checkpoint_id,
   repository: v.repository,
   revision: v.revision,
   format: v.format,
-  precision: v.precision,
-  weight_size_bytes: v.weight_size_bytes,
+  precision: variantFact(v.precision, v.lineage_source),
+  weight_size_bytes: variantFact(v.weight_size_bytes, v.lineage_source),
   files: [],
   file_count: v.files.length,
   companion_files: v.companion_files.length

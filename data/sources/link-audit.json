@@ -1,7 +1,16 @@
 {
-  "at": "2026-12-30T12:00:31.471640Z",
+  "at": "2026-12-30T12:34:34.086179Z",
   "method": "Pinned API size and published LFS digest comparison. No payload downloaded.",
   "results": [
+    {
+      "repository": "0arch-io/dolphin-v2-8b-abliterated",
+      "revision": "527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+      "checked_files": 3,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-30T12:34:31.432184Z",
+      "inventory_signature": "bb8089d6338fc7e04cd5805b7badfa4366f72967fa81c8d62846a64a099bf29d"
+    },
     {
       "repository": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
       "revision": "eb5a3cc481107f62e7a76ae98cacb3f714b1c10e",
@@ -19,6 +28,15 @@
       "mismatches": [],
       "checked_at": "2026-12-29T18:23:40.691653Z",
       "inventory_signature": "08a37a8209f816afc181a70212cd30b580bb489e594d4081dcb89db60a6d26f1"
+    },
+    {
+      "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+      "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+      "checked_files": 13,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-30T12:34:31.434484Z",
+      "inventory_signature": "fadf6f3eec240db08ed75086f12db63acc464b3cb7392faf51aa7b1fa9e5109b"
     },
     {
       "repository": "123lanhua/mlabonne_Qwen3-8B-abliterated-GGUF",
@@ -8290,6 +8308,15 @@
       "mismatches": [],
       "checked_at": "2026-12-29T18:23:42.888884Z",
       "inventory_signature": "ba843d90f5dbe259180aff276f4fa7a5716d271e8199cb78cab71d2add7bb836"
+    },
+    {
+      "repository": "leimroth-lab/Naked-Dragon-LR8",
+      "revision": "0e823842041d016da7f90be5fca840d3f74f1810",
+      "checked_files": 3,
+      "status": "inventory-confirmed",
+      "mismatches": [],
+      "checked_at": "2026-12-30T12:34:31.597160Z",
+      "inventory_signature": "c122351d38b8a4b739c6f9747559d8c267b6badff5c22168d2ece1f356d33144"
     },
     {
       "repository": "leimroth-lab/Qwen3.8-27B-Leimroth3",

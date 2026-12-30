@@ -140,7 +140,7 @@ def scan(platform, pages, term='abliterated'):
         row = cache.get(url, {})
         if row.get('status') == 'restricted':
             break
-        cooldown = 900 if row.get('error') == 'TimeoutError' else 3600
+        cooldown = 900 if row.get('error') in ('TimeoutError', 'URLError') else 3600
         if row.get('status') == 'retry-later' and time.time()-datetime.fromisoformat(row['attempted']).timestamp()<cooldown:
             return False
         if not row or row.get('status') != 'ok' or time.time()-datetime.fromisoformat(row['checked']).timestamp()>604800:

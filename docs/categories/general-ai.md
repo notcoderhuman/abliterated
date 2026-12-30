@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 5 of 9 tasks represented · 18 with publisher task claims · 277 with inherited evidence only.
+**Coverage** · 5 of 9 tasks represented · 21 with publisher task claims · 277 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -326,6 +326,8 @@ No reviewed qualifying checkpoint currently recorded.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
+| [0arch-io/dolphin-v2-8b-abliterated](https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated) | 8.19B | [publisher-claimed](https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md) | GGUF, Safetensors | 4.68–15.26 GiB | 1832 | 6 |
+| [1111214WFA/gemma-3-12b-it-heretic-v2](https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2) | 12.19B | [publisher-claimed](https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md) | GGUF, Safetensors | 5.60–22.70 GiB | 267 | 0 |
 | [6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated](https://huggingface.co/6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated) | 25.81B | [publisher-claimed](https://huggingface.co/6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated/blob/86daa1af99ffe215cbb810518f05c10369641c82/README.md) | Safetensors | 48.07–48.07 GiB | 204 | 0 |
 | [6kuro/qwen3.6-35B-A3B-abliterated](https://huggingface.co/6kuro/qwen3.6-35B-A3B-abliterated) | 35.11B | [publisher-claimed](https://huggingface.co/6kuro/qwen3.6-35B-A3B-abliterated/blob/27b31a9e9b352f8a54bba1d6d2b806352fb9e6fb/README.md) | Safetensors | 65.39–65.39 GiB | 87 | 0 |
 | [6kuro/qwen4-35B-A3B-abliterated](https://huggingface.co/6kuro/qwen4-35B-A3B-abliterated) | 55.96B | [publisher-claimed](https://huggingface.co/6kuro/qwen4-35B-A3B-abliterated/blob/08dc149d7740925a9fc2c96534d563cbe594b4af/README.md) | Safetensors | 104.24–104.24 GiB | 163 | 0 |
@@ -341,6 +343,7 @@ No reviewed qualifying checkpoint currently recorded.
 | [ai-anytime/Mistral-Nemo-Instruct-2407-abliterated](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated) | 12.25B | [publisher-claimed](https://huggingface.co/ai-anytime/Mistral-Nemo-Instruct-2407-abliterated/blob/36053d6dc5ddc6dd2a2a24a811a3608053bfe12b/README.md) | Safetensors | 22.81–22.81 GiB | 311 | 4 |
 | [huihui-ai/Huihui-NeoHorse-1-4B-abliterated](https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated) | 4.21B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-NeoHorse-1-4B-abliterated/blob/ed87d7cdfb88e4815e95741e3e003a8942b1b270/README.md) | Safetensors | 7.83–7.83 GiB | 143 | 12 |
 | [huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated) | 9.65B | [publisher-claimed](https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/blob/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/README.md) | Safetensors | 17.98–17.98 GiB | 563 | 40 |
+| [leimroth-lab/Naked-Dragon-LR8](https://huggingface.co/leimroth-lab/Naked-Dragon-LR8) | 18.16B | [publisher-claimed](https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md) | Safetensors | 20.42–20.42 GiB | 66 | 0 |
 | [xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated) | 1.54B | [publisher-claimed](https://huggingface.co/xdchinza/Qwen2.5-1.5B-Instruct-RefusalAblated/blob/80075c433b60baf556cea8803f0c72eee40646eb/README.md) | GGUF, Safetensors | 0.63–2.88 GiB | 29 | 0 |
 | [youtonghy/Ling-3.0-tiny-abliterated](https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated) | 7.89B | [publisher-claimed](https://huggingface.co/youtonghy/Ling-3.0-tiny-abliterated/blob/859a95161432df6990af1f900b443f77463865a7/README.md) | GGUF, Safetensors | 4.49–14.70 GiB | 0 | 0 |
 | [zoroxide/Qwen3-8B-Abliterated](https://huggingface.co/zoroxide/Qwen3-8B-Abliterated) | 8.19B | [publisher-claimed](https://huggingface.co/zoroxide/Qwen3-8B-Abliterated/blob/84e49f834ae66e08debc41d5016b243fc9b8a34a/README.md) | Safetensors | 15.26–15.26 GiB | 4 | 0 |

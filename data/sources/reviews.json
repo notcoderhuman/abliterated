@@ -13287,5 +13287,80 @@
     "notes": [
       "The card explicitly reports abliteration. Fine-tuning terminology in the metadata does not establish that this was the only modification."
     ]
+  },
+  {
+    "id": "leimroth-lab/Naked-Dragon-LR8",
+    "revision": "0e823842041d016da7f90be5fca840d3f74f1810",
+    "base_model": "abacusai/Smaug-Mini",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "A weight edit that removes one refusal direction, so the model declines far less often. There is no training and no",
+    "reviewed_at": "2026-12-30T12:30:26.705676Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "0arch-io/dolphin-v2-8b-abliterated",
+    "revision": "527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "base_model": "Qwen/Qwen3-8B",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "After SFT, the model was abliterated using the weight orthogonalization technique from [Arditi et al. (2024)](https://arxiv.org/abs/2406.11717) to remove residual refusal behavior.",
+    "reviewed_at": "2026-12-30T12:30:33.993339Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "base_model": "google/gemma-3-12b-it",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "An abliterated version of [Google's Gemma 3 12B IT](https://huggingface.co/google/gemma-3-12b-it) created using [Heretic](https://github.com/p-e-w/heretic) v1.3.0. This model has reduced refusals while maintaining model quality, making it suitable as an uncensored text encoder for video generation models like LTX-2.",
+    "reviewed_at": "2026-12-30T12:30:37.241156Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
   }
 ]

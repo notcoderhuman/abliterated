@@ -1867,6 +1867,112 @@
     "memory_type": null
   },
   {
+    "id": "core-i3-1215u",
+    "name": "Intel Core i3-1215U (UHD Graphics)",
+    "kind": "cpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/226263/intel-core-i31215u-processor-10m-cache-up-to-4-40-ghz/specifications.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.intel.com/content/www/us/en/products/sku/226263/intel-core-i31215u-processor-10m-cache-up-to-4-40-ghz/specifications.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated graphics share installed RAM. Graphics branding can depend on memory configuration. Use CPU estimates only unless the exact graphics backend is verified. No NPU allocation assumed."
+    ]
+  },
+  {
+    "id": "core-i5-1135g7",
+    "name": "Intel Core i5-1135G7 (Iris Xe eligible)",
+    "kind": "cpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/208658/intel-core-i51135g7-processor-8m-cache-up-to-4-20-ghz/specifications.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.intel.com/content/www/us/en/products/sku/208658/intel-core-i51135g7-processor-8m-cache-up-to-4-20-ghz/specifications.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated graphics share installed RAM. Graphics branding can depend on memory configuration. Use CPU estimates only unless the exact graphics backend is verified. No NPU allocation assumed."
+    ]
+  },
+  {
     "id": "core-i5-12400",
     "name": "Intel Core i5-12400",
     "kind": "cpu",
@@ -2085,6 +2191,59 @@
       "note": "Hand-reviewed record from an earlier phase."
     },
     "memory_type": null
+  },
+  {
+    "id": "core-ultra-5-125h",
+    "name": "Intel Core Ultra 5 125H (Arc eligible)",
+    "kind": "cpu",
+    "manufacturer": "Intel",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/236848/intel-core-ultra-5-processor-125h-18m-cache-up-to-4-50-ghz/specifications.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.intel.com/content/www/us/en/products/sku/236848/intel-core-ultra-5-processor-125h-18m-cache-up-to-4-50-ghz/specifications.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated graphics share installed RAM. Graphics branding can depend on memory configuration. Use CPU estimates only unless the exact graphics backend is verified. No NPU allocation assumed."
+    ]
   },
   {
     "id": "core-ultra-7-155h",
@@ -5064,6 +5223,59 @@
     ]
   },
   {
+    "id": "snapdragon-7-gen-3",
+    "name": "Snapdragon 7 Gen 3 (mobile)",
+    "kind": "device",
+    "manufacturer": "Qualcomm",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-3-mobile-platform"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "mobile",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-3-mobile-platform",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Enter device RAM. Adreno and Hexagon do not add separate memory. Android runtime, operator coverage and device-specific memory limits require confirmation."
+    ]
+  },
+  {
     "id": "snapdragon-8-elite",
     "name": "Snapdragon 8 Elite (mobile)",
     "kind": "device",
@@ -5114,6 +5326,59 @@
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
       "Phone RAM varies by handset; enter the installed memory. Mobile operating systems limit per-app memory below installed RAM."
+    ]
+  },
+  {
+    "id": "snapdragon-8-gen-2",
+    "name": "Snapdragon 8 Gen 2 (mobile)",
+    "kind": "device",
+    "manufacturer": "Qualcomm",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-2-mobile-platform"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "mobile",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-2-mobile-platform",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Enter device RAM. Adreno and Hexagon do not add separate memory. Android runtime, operator coverage and device-specific memory limits require confirmation."
     ]
   },
   {
