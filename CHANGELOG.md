@@ -1,5 +1,12 @@
 # Changelog
 
+## Phase 3H
+
+- Confirmed 1,019 pinned conversion relationships and accepted two reviewed originals. The primary queue retains 11,973 outstanding decisions including 9,231 lineage cases.
+- Added a cross-lane publisher manifest check, [backlog profile](data/sources/backlog-profile.json), field-level metadata follow-up and five external reference reviews.
+- Added six shared-memory Radeon laptop platforms and protected mixed configurations from counting system RAM as dedicated VRAM.
+- Added per-navigation network receipts and failure-aware percentile reporting. See [diagnostics and evidence limits](docs/phase-3h.md).
+
 ## Phase 3G
 
 - Added four publisher-claimed originals and four conversion repositories. Corrected six auxiliary-only configurations. The catalogue now contains 433 checkpoints and 10,613 configurations.
