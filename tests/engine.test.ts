@@ -460,3 +460,22 @@ test("temporary disk reserve affects storage only and cannot confirm a partial f
   assert.equal(partial.status, "Unknown");
   assert.equal(partial.storageGiB, original.storageGiB! + 3);
 });
+
+test("shared GPU memory never augments dedicated capacity even in mixed systems", () => {
+  const shared = { manufacturer: "AMD", vramGiB: 16, sharedMemory: true };
+  for (const gpus of [[shared], [...base.gpus, shared]]) {
+    const result = assess(model, variant, {
+      ...base,
+      gpus,
+      multiGpuConfirmed: true,
+    });
+    assert.equal(result.status, "Unknown");
+    assert.equal(result.vramGiB, null);
+    assert.match(result.reasons.join(" "), /Shared graphics/);
+  }
+  const cpu = { ...base, mode: "cpu" as const, backend: "cpu" };
+  assert.equal(
+    assess(model, variant, { ...cpu, gpus: [shared] }).ramGiB,
+    assess(model, variant, cpu).ramGiB,
+  );
+});

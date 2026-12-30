@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-30",
-  "records": 210,
-  "seeded": 180,
+  "records": 216,
+  "seeded": 186,
   "manual_review_required": 47,
   "checks": [
     {
@@ -1967,6 +1967,54 @@
       "confirmed": [
         "ram_gib"
       ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-5-7640u",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7640u.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-7-8840u",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-7-8840u.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-ai-7-350",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-7-350.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-ai-5-340",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-5-340.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-7-7735u",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7735u.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "ryzen-5-8540u",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-5-8540u.html",
+      "http_status": 200,
+      "confirmed": [],
       "unconfirmed": [],
       "manual_review_required": false
     }

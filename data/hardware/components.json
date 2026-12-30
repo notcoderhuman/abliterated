@@ -1217,6 +1217,165 @@
     "memory_type": null
   },
   {
+    "id": "ryzen-5-7640u",
+    "name": "AMD Ryzen 5 7640U · Radeon 760M",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7640u.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7640u.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated Radeon 760M shares system RAM. Enter installed memory. Select CPU for a CPU estimate. No dedicated VRAM, NPU allocation or GPU backend is assumed."
+    ]
+  },
+  {
+    "id": "ryzen-5-8540u",
+    "name": "AMD Ryzen 5 8540U · Radeon 740M",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-5-8540u.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-5-8540u.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated Radeon 740M shares system RAM. Enter installed memory. Select CPU for a CPU estimate. No dedicated VRAM, NPU allocation or GPU backend is assumed."
+    ]
+  },
+  {
+    "id": "ryzen-7-7735u",
+    "name": "AMD Ryzen 7 7735U · Radeon 680M",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7735u.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7735u.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated Radeon 680M shares system RAM. Enter installed memory. Select CPU for a CPU estimate. No dedicated VRAM, NPU allocation or GPU backend is assumed."
+    ]
+  },
+  {
     "id": "ryzen-7-7840u",
     "name": "AMD Ryzen 7 7840U",
     "kind": "cpu",
@@ -1273,6 +1432,59 @@
       "note": "Hand-reviewed record from an earlier phase."
     },
     "memory_type": null
+  },
+  {
+    "id": "ryzen-7-8840u",
+    "name": "AMD Ryzen 7 8840U · Radeon 780M",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-7-8840u.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-7-8840u.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated Radeon 780M shares system RAM. Enter installed memory. Select CPU for a CPU estimate. No dedicated VRAM, NPU allocation or GPU backend is assumed."
+    ]
   },
   {
     "id": "ryzen-7-9700x",
@@ -1380,6 +1592,112 @@
     },
     "notes": [
       "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately."
+    ]
+  },
+  {
+    "id": "ryzen-ai-5-340",
+    "name": "AMD Ryzen AI 5 340 · Radeon 840M",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-5-340.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-5-340.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated Radeon 840M shares system RAM. Enter installed memory. Select CPU for a CPU estimate. No dedicated VRAM, NPU allocation or GPU backend is assumed."
+    ]
+  },
+  {
+    "id": "ryzen-ai-7-350",
+    "name": "AMD Ryzen AI 7 350 · Radeon 860M",
+    "kind": "cpu",
+    "manufacturer": "AMD",
+    "architecture": {
+      "value": "x86_64",
+      "provenance": "publisher-reported",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-7-350.html"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "laptop",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-7-350.html",
+    "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Integrated Radeon 860M shares system RAM. Enter installed memory. Select CPU for a CPU estimate. No dedicated VRAM, NPU allocation or GPU backend is assumed."
     ]
   },
   {
