@@ -1,5 +1,248 @@
 [
   {
+    "id": "0arch-io/dolphin-v2-8b-abliterated:dolphin-v2-8b-abliterated-Q4_K_M.gguf",
+    "checkpoint_id": "0arch-io/dolphin-v2-8b-abliterated",
+    "repository": "0arch-io/dolphin-v2-8b-abliterated",
+    "revision": "527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "files": [
+      {
+        "path": "dolphin-v2-8b-abliterated-Q4_K_M.gguf",
+        "size_bytes": 5027779168,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/dolphin-v2-8b-abliterated-Q4_K_M.gguf",
+        "sha256": "14e78351d8a6fd04035f33b622ff9eaeb4a014163aeeb7ea3bd0dd6a38b508c3"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 5027779168,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1716,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 5665,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md",
+        "sha256": null
+      },
+      {
+        "path": "abliteration_metadata.json",
+        "size_bytes": 871,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/abliteration_metadata.json",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1592,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 89,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 11422915,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/tokenizer.json",
+        "sha256": "8311d68134751bc4a0981a69b77aadb19f5dc31828c6ce23878edd7d99ab6688"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 348,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:49:14.208800Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "0arch-io/dolphin-v2-8b-abliterated:dolphin-v2-8b-abliterated-Q8_0.gguf",
+    "checkpoint_id": "0arch-io/dolphin-v2-8b-abliterated",
+    "repository": "0arch-io/dolphin-v2-8b-abliterated",
+    "revision": "527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q8_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "files": [
+      {
+        "path": "dolphin-v2-8b-abliterated-Q8_0.gguf",
+        "size_bytes": 8709513824,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/dolphin-v2-8b-abliterated-Q8_0.gguf",
+        "sha256": "c6c3959fe52d0a692255eb338f9364191f2b2d67a1908de4cb5d3471e65ce995"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 8709513824,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1716,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 5665,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md",
+        "sha256": null
+      },
+      {
+        "path": "abliteration_metadata.json",
+        "size_bytes": 871,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/abliteration_metadata.json",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1592,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 89,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 11422915,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/tokenizer.json",
+        "sha256": "8311d68134751bc4a0981a69b77aadb19f5dc31828c6ce23878edd7d99ab6688"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 348,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:49:14.208800Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "0arch-io/dolphin-v2-8b-abliterated:weights",
+    "checkpoint_id": "0arch-io/dolphin-v2-8b-abliterated",
+    "repository": "0arch-io/dolphin-v2-8b-abliterated",
+    "revision": "527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 16381517208,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/model.safetensors",
+        "sha256": "305f4dfbf58a6a58f036c93f739efb1e8a21051a8a6c74afa87c3185cbe3e91b"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 16381517208,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1716,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 5665,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md",
+        "sha256": null
+      },
+      {
+        "path": "abliteration_metadata.json",
+        "size_bytes": 871,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/abliteration_metadata.json",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 1592,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 89,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 11422915,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/tokenizer.json",
+        "sha256": "8311d68134751bc4a0981a69b77aadb19f5dc31828c6ce23878edd7d99ab6688"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 348,
+        "url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/resolve/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:49:14.208800Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx:weights",
     "checkpoint_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
     "repository": "0xBreath/Meta-Llama-3.1-8B-Instruct-abliterated-q8-mlx",
@@ -183,6 +426,921 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T13:00:22.677172Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-Q3_K_M.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q3_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-Q3_K_M.gguf",
+        "size_bytes": 6008817856,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-Q3_K_M.gguf",
+        "sha256": "71510a84117f8fea23cf1fac75fb4e8c1fbd972703414ead5a5b3444f9352817"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 6008817856,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-Q4_K_M.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-Q4_K_M.gguf",
+        "size_bytes": 7300778176,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-Q4_K_M.gguf",
+        "sha256": "28a51c6344d11d3a86c10d412ede3effb3be3287a8f31f338cfb0b63ec45b5c8"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 7300778176,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-Q4_K_S.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q4_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-Q4_K_S.gguf",
+        "size_bytes": 6935333056,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-Q4_K_S.gguf",
+        "sha256": "deebeb94aa8b5a2f577b0bbcb093304764fa7572e7d9fbbb5bb57d2be9291612"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 6935333056,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-Q5_K_M.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_M",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-Q5_K_M.gguf",
+        "size_bytes": 8445036736,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-Q5_K_M.gguf",
+        "sha256": "356671c77cd08331cc1c400ec8a32b09945dcda1cd2c992bcb6554123f3479cb"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 8445036736,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-Q5_K_S.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q5_K_S",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-Q5_K_S.gguf",
+        "size_bytes": 8231962816,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-Q5_K_S.gguf",
+        "sha256": "82fb79a7b6a573e481b77c245ce4e1d573fbbf4f106233c02a471bd241ab97dc"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 8231962816,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-Q6_K.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q6_K",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-Q6_K.gguf",
+        "size_bytes": 9660811456,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-Q6_K.gguf",
+        "sha256": "ab137e4508166b748691dc69f5230da0e9a063dbd10f9052086cd3b864c27dbb"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 9660811456,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-Q8_0.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "Q8_0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-Q8_0.gguf",
+        "size_bytes": 12510212416,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-Q8_0.gguf",
+        "sha256": "fa99f3146e5a7e16de7a28f4f60dc34b66de9e5280b0a131e8830d1f9fb40882"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 12510212416,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:gguf/gemma-3-12b-it-heretic-v2-f16.gguf",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "GGUF",
+    "precision": {
+      "value": "F16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "gguf/gemma-3-12b-it-heretic-v2-f16.gguf",
+        "size_bytes": 23540151616,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/gguf/gemma-3-12b-it-heretic-v2-f16.gguf",
+        "sha256": "4d364e5cdaa053cb9e0d491f37bb484b77d687ac00cf5fb0f99a52089675ab8f"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 23540151616,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2:weights",
+    "checkpoint_id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "repository": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00005.safetensors",
+        "size_bytes": 4979902192,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model-00001-of-00005.safetensors",
+        "sha256": "4847447e92599833e8dbaa3067cd201c3bb5c052efa91f11ba891e43234f7832"
+      },
+      {
+        "path": "model-00002-of-00005.safetensors",
+        "size_bytes": 4931296592,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model-00002-of-00005.safetensors",
+        "sha256": "891bd54eed03cba9ee1e705533a02a8217fcc29f356e4a1f53e5fd0d178883ad"
+      },
+      {
+        "path": "model-00003-of-00005.safetensors",
+        "size_bytes": 4931296656,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model-00003-of-00005.safetensors",
+        "sha256": "4cec79d4b38251251e845dbcf124a9a583f311ab7f8f34f4372bf2f1b0256b7b"
+      },
+      {
+        "path": "model-00004-of-00005.safetensors",
+        "size_bytes": 4931296656,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model-00004-of-00005.safetensors",
+        "sha256": "d43c838a6a46725969ffb9f5c2ac8a1bad4e2b1b5c6376f5bde710ef7789865a"
+      },
+      {
+        "path": "model-00005-of-00005.safetensors",
+        "size_bytes": 4601000928,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model-00005-of-00005.safetensors",
+        "sha256": "b61932a8389a77a644c5e1fb74480105c1d9e5f183f0255a5f92f9afde9eb50a"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 24374793024,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 2195,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 14193,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 1532,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2846,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 174,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 108642,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size_bytes": 662,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/special_tokens_map.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 33384722,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.json",
+        "sha256": "d786405177734910d7a3db625c2826640964a0b4e5cdbbd70620ae3313a01bef"
+      },
+      {
+        "path": "tokenizer.model",
+        "size_bytes": 4689074,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer.model",
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1155387,
+        "url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/resolve/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "gemma",
+    "retrieved_at": "2026-12-23T18:50:56.140352Z",
     "link_validation": "repository-file-inventory"
   },
   {
@@ -225917,6 +227075,147 @@
     "gated": false,
     "license": "llama3.1",
     "retrieved_at": "2026-12-23T18:51:46.793909Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "leimroth-lab/Naked-Dragon-LR8:weights",
+    "checkpoint_id": "leimroth-lab/Naked-Dragon-LR8",
+    "repository": "leimroth-lab/Naked-Dragon-LR8",
+    "revision": "0e823842041d016da7f90be5fca840d3f74f1810",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16/F8_E4M3/U8",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/leimroth-lab/Naked-Dragon-LR8/revision/0e823842041d016da7f90be5fca840d3f74f1810"
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00003.safetensors",
+        "size_bytes": 9965652544,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/model-00001-of-00003.safetensors",
+        "sha256": "9344a9b05831e79b6333be191877892735909f7271f161b95f913a3219162c60"
+      },
+      {
+        "path": "model-00002-of-00003.safetensors",
+        "size_bytes": 9985757064,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/model-00002-of-00003.safetensors",
+        "sha256": "353753c729f61c2687d9c133f21f77244bec5e04bcaccd72a991e0aa7a35ffd7"
+      },
+      {
+        "path": "model-00003-of-00003.safetensors",
+        "size_bytes": 1970287672,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/model-00003-of-00003.safetensors",
+        "sha256": "a9d1403315272ea2dc548c1043bac19bd7265deca7924018d05f3c3e0df3afb6"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 21921697280,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/leimroth-lab/Naked-Dragon-LR8/revision/0e823842041d016da7f90be5fca840d3f74f1810"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "LICENSE",
+        "size_bytes": 11544,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/LICENSE",
+        "sha256": null
+      },
+      {
+        "path": "NOTICE",
+        "size_bytes": 576,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/NOTICE",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 10553,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 8952,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 87619,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 214,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "hf_quant_config.json",
+        "size_bytes": 53749,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/hf_quant_config.json",
+        "sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "size_bytes": 3353259,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/merges.txt",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 214866,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "processor_config.json",
+        "size_bytes": 1191,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/processor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 19989325,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/tokenizer.json",
+        "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1121,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/resolve/0e823842041d016da7f90be5fca840d3f74f1810/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/leimroth-lab/Naked-Dragon-LR8/revision/0e823842041d016da7f90be5fca840d3f74f1810",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-30T12:30:30.412253Z",
     "link_validation": "repository-file-inventory"
   },
   {

@@ -9,7 +9,7 @@
     "DoryForCausalLM": 1,
     "FalconH1ForCausalLM": 1,
     "Gemma3ForCausalLM": 10,
-    "Gemma3ForConditionalGeneration": 16,
+    "Gemma3ForConditionalGeneration": 17,
     "Gemma3nForConditionalGeneration": 1,
     "Gemma4ForCausalLM": 1,
     "Gemma4ForConditionalGeneration": 21,
@@ -46,13 +46,13 @@
     "Phi4MMForCausalLM": 1,
     "Qwen2ForCausalLM": 47,
     "Qwen2_5_VLForConditionalGeneration": 8,
-    "Qwen3ForCausalLM": 49,
+    "Qwen3ForCausalLM": 50,
     "Qwen3MoeForCausalLM": 9,
     "Qwen3NextForCausalLM": 4,
     "Qwen3VLForConditionalGeneration": 29,
     "Qwen3VLMoeForConditionalGeneration": 3,
     "Qwen3_5ForCausalLM": 8,
-    "Qwen3_5ForConditionalGeneration": 45,
+    "Qwen3_5ForConditionalGeneration": 46,
     "Qwen3_5MoeForCausalLM": 3,
     "Qwen3_5MoeForConditionalGeneration": 17,
     "Qwen4ExpForConditionalGeneration": 1,
@@ -65,6 +65,32 @@
     "ZayaForCausalLM": 1
   },
   "checkpoints": {
+    "0arch-io/dolphin-v2-8b-abliterated": {
+      "platform": "huggingface.co",
+      "family": "qwen3",
+      "architecture": [
+        "Qwen3ForCausalLM"
+      ],
+      "publisher": "0arch-io",
+      "published": "2026-02-24T20:42:09.000Z",
+      "revision": "527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+      "modality": [
+        "text"
+      ],
+      "parameter_band": "under-16B",
+      "direct_inventory": true,
+      "formats": [
+        "GGUF",
+        "Safetensors"
+      ],
+      "status": "publisher-claimed",
+      "tasks": [
+        [
+          "general-ai/text-generation",
+          "publisher-reported"
+        ]
+      ]
+    },
     "0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors": {
       "platform": "huggingface.co",
       "family": "llama",
@@ -88,6 +114,32 @@
         [
           "general-ai/general-conversation",
           "base-model-inherited"
+        ]
+      ]
+    },
+    "1111214WFA/gemma-3-12b-it-heretic-v2": {
+      "platform": "huggingface.co",
+      "family": "gemma3",
+      "architecture": [
+        "Gemma3ForConditionalGeneration"
+      ],
+      "publisher": "1111214WFA",
+      "published": "2026-08-14T15:50:23.000Z",
+      "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+      "modality": [
+        "text"
+      ],
+      "parameter_band": "under-16B",
+      "direct_inventory": true,
+      "formats": [
+        "GGUF",
+        "Safetensors"
+      ],
+      "status": "publisher-claimed",
+      "tasks": [
+        [
+          "general-ai/text-generation",
+          "publisher-reported"
         ]
       ]
     },
@@ -8715,6 +8767,31 @@
         [
           "image-ai/image-understanding",
           "base-model-inherited"
+        ]
+      ]
+    },
+    "leimroth-lab/Naked-Dragon-LR8": {
+      "platform": "huggingface.co",
+      "family": "qwen3_5",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "publisher": "leimroth-lab",
+      "published": "2026-10-05T02:17:05.000Z",
+      "revision": "0e823842041d016da7f90be5fca840d3f74f1810",
+      "modality": [
+        "text"
+      ],
+      "parameter_band": "under-32B",
+      "direct_inventory": true,
+      "formats": [
+        "Safetensors"
+      ],
+      "status": "publisher-claimed",
+      "tasks": [
+        [
+          "general-ai/text-generation",
+          "publisher-reported"
         ]
       ]
     },
@@ -19195,6 +19272,27 @@
       "evidence": "research-reference",
       "references": []
     },
+    "https://zenodo.org/records/25394729": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25394729",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25609652": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25609652",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25201256": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25201256",
+      "evidence": "research-reference",
+      "references": []
+    },
     "https://zenodo.org/records/20609617": {
       "platform": "zenodo.org",
       "kind": "research-reference",
@@ -19505,6 +19603,55 @@
         "Gabbotampo/qwen3-QWSE-E17-deepseek-8b-uncensored",
         "Gabbotampo/qwen3.6-QWSE-E18-logicsswe-35b-a3b"
       ]
+    },
+    "https://zenodo.org/records/25669226": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25669226",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25639376": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25639376",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25577522": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25577522",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/17811862": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.17811862",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/17811909": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.17811909",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/20422502": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.20422502",
+      "evidence": "research-reference",
+      "references": []
+    },
+    "https://zenodo.org/records/25772469": {
+      "platform": "zenodo.org",
+      "kind": "research-reference",
+      "revision": "10.5281/zenodo.25772469",
+      "evidence": "research-reference",
+      "references": []
     }
   },
   "unsupported_tasks": {

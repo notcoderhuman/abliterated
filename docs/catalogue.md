@@ -2,11 +2,13 @@
 
 [Back to README](../README.md)
 
-435 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
+438 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
+| [0arch-io/dolphin-v2-8b-abliterated](https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated) | 8.19B | [publisher-claimed](https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md) | GGUF, Safetensors | 4.68–15.26 GiB | 1832 | 6 |
 | [0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors](https://huggingface.co/0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors) | 2.52B | [publisher-claimed](https://huggingface.co/0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors/blob/b304860a6797f6be2f12189cbb5b0d1254aa4dd8/README.md) | GGUF, Safetensors | 0.97–4.69 GiB | 106 | 0 |
+| [1111214WFA/gemma-3-12b-it-heretic-v2](https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2) | 12.19B | [publisher-claimed](https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md) | GGUF, Safetensors | 5.60–22.70 GiB | 267 | 0 |
 | [3MPER0RR/Phi-4-mini-3MPER0RR-abliterated](https://huggingface.co/3MPER0RR/Phi-4-mini-3MPER0RR-abliterated) | 3.84B | [publisher-claimed](https://huggingface.co/3MPER0RR/Phi-4-mini-3MPER0RR-abliterated/blob/2b7de4ad6cccc0eaa8eab5962ef8c69331995705/README.md) | Safetensors | 7.15–7.15 GiB | 1049 | 0 |
 | [3uer/Qwen2.5-7B-Instruct-abliterated-v3](https://huggingface.co/3uer/Qwen2.5-7B-Instruct-abliterated-v3) | 7.62B | [publisher-claimed](https://huggingface.co/3uer/Qwen2.5-7B-Instruct-abliterated-v3/blob/7e2dd182c9d3308f429a95da69ad6ffca95c0832/README.md) | Safetensors | 14.19–14.19 GiB | 38 | 0 |
 | [6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated](https://huggingface.co/6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated) | 25.81B | [publisher-claimed](https://huggingface.co/6kuro/gemma-4-26B-A4B-it-qat-q4_0-unquantized-abliterated/blob/86daa1af99ffe215cbb810518f05c10369641c82/README.md) | Safetensors | 48.07–48.07 GiB | 204 | 0 |
@@ -323,6 +325,7 @@
 | [kabachuha/Qwen3-4B-Instruct-2507-SOMbliterated](https://huggingface.co/kabachuha/Qwen3-4B-Instruct-2507-SOMbliterated) | 4.02B | [publisher-claimed](https://huggingface.co/kabachuha/Qwen3-4B-Instruct-2507-SOMbliterated/blob/c679a4355662dc302fb06cf49f51c666483d1e95/README.md) | GGUF, Safetensors | 3.99–7.49 GiB | 27 | 5 |
 | [koute/GLM-4.7-Flash-Derestricted](https://huggingface.co/koute/GLM-4.7-Flash-Derestricted) | 31.22B | [publisher-claimed](https://huggingface.co/koute/GLM-4.7-Flash-Derestricted/blob/7ad3e2ba679f7858357d63ebfe89bc23f459b555/README.md) | GGUF, Safetensors | 5.78–58.16 GiB | 112 | 36 |
 | [krthkyadtya/Qwen3.8-27B-heretic](https://huggingface.co/krthkyadtya/Qwen3.8-27B-heretic) | 27.36B | [publisher-claimed](https://huggingface.co/krthkyadtya/Qwen3.8-27B-heretic/blob/90cba6496287c40171b1df65f04bedcd541cfb43/README.md) | Safetensors | 50.96–50.96 GiB | 40 | 2 |
+| [leimroth-lab/Naked-Dragon-LR8](https://huggingface.co/leimroth-lab/Naked-Dragon-LR8) | 18.16B | [publisher-claimed](https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md) | Safetensors | 20.42–20.42 GiB | 66 | 0 |
 | [leimroth-lab/Qwen3.8-27B-Leimroth3](https://huggingface.co/leimroth-lab/Qwen3.8-27B-Leimroth3) | 27.36B | [publisher-claimed](https://huggingface.co/leimroth-lab/Qwen3.8-27B-Leimroth3/blob/3c7816ccbcc9a92fefbd7fc12325725cccbb8431/README.md) | GGUF, Safetensors | 6.66–50.96 GiB | 29 | 0 |
 | [letuan/Huihui-Qwen3.5-9B-abliterated-FP8](https://huggingface.co/letuan/Huihui-Qwen3.5-9B-abliterated-FP8) | 9.65B | [publisher-claimed](https://huggingface.co/letuan/Huihui-Qwen3.5-9B-abliterated-FP8/blob/e15a5e374f8b4644e6a300461252b7f50ab602c3/README.md) | Safetensors | 11.55–11.55 GiB | 35 | 0 |
 | [letuan/Huihui-Qwen3.6-27B-abliterated-FP8](https://huggingface.co/letuan/Huihui-Qwen3.6-27B-abliterated-FP8) | 27.78B | [publisher-claimed](https://huggingface.co/letuan/Huihui-Qwen3.6-27B-abliterated-FP8/blob/ba932e39cfb6e0eb56735aa4d74e735b846d338c/README.md) | Safetensors | 29.10–29.10 GiB | 33 | 0 |

@@ -16,5 +16,32 @@
     "scope": "repository",
     "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated",
     "retrieved_at": "2026-12-30T11:56:44.775147Z"
+  },
+  "1111214WFA/gemma-3-12b-it-heretic-v2": {
+    "downloads_30d": 267,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2",
+    "retrieved_at": "2026-12-30T12:30:41.960921Z"
+  },
+  "0arch-io/dolphin-v2-8b-abliterated": {
+    "downloads_30d": 1832,
+    "downloads_all_time": null,
+    "likes": 6,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated",
+    "retrieved_at": "2026-12-30T12:30:37.222098Z"
+  },
+  "leimroth-lab/Naked-Dragon-LR8": {
+    "downloads_30d": 66,
+    "downloads_all_time": null,
+    "likes": 0,
+    "trending_score": null,
+    "scope": "repository",
+    "source": "https://huggingface.co/api/models/leimroth-lab/Naked-Dragon-LR8",
+    "retrieved_at": "2026-12-30T12:30:33.978275Z"
   }
 }

@@ -1,7 +1,7 @@
 """Index revision-specific conversion evidence. Never approve a parent checkpoint."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 import re
 from collections import Counter
 from scripts.hub import Hub, now, read, write
@@ -35,6 +35,19 @@ def classify(record, text):
     if record.get('lane') != 'conversion-lineage-review' or not record.get('weight_files'):
         return dict(result, reason='missing-conversion-inventory')
     formats = set(record.get('formats', []))
+    if text and formats == {'Safetensors'} and record['id'].startswith('RichardErkhov/'):
+        head, marker, _ = text.replace('\r\n', '\n').partition('Original model description:')
+        refs = ORIGINAL.findall(head)
+        creators = re.findall(r'(?m)^- Model creator: https://huggingface[.]co/([\w.-]+)/?[ \t]*$', head)
+        if (marker and head.startswith('Quantization made by Richard Erkhov.\n')
+                and re.search(r'(?m)^.+ - bnb (?:4|8)bits[ \t]*$', head)
+                and len(refs) == 1 and creators == [refs[0].split('/')[0]]
+                and refs[0] != record['id'] and not record.get('training_claim')
+                and not TRAINING.search(head) and not CONVERTED.search(head)
+                and record.get('base_model_relation') in (None, 'quantized')
+                and (not record.get('base_model') or base == refs[0])):
+            return dict(result, parent=refs[0], outcome='confirmed-conversion',
+                        confidence='explicit-publisher', reason='publisher-bnb-header')
     tensor_quant = (record.get('base_model_relation') == 'quantized' and
                     not record.get('training_claim') and 'Safetensors' in formats)
     if not tensor_quant and not formats.intersection({'GGUF','MLX'}):
@@ -130,6 +143,8 @@ def run():
         rule = 'declared-tensor-quantization:v1' if tensor else ('declared-quantization:v1' if structured else VERSION)
         if single_base(r.get('base_model')) and not r.get('training_claim') and {'GGUF','MLX'}.intersection(r.get('formats', [])):
             rule += '+linked-v1'
+        if ident.startswith('RichardErkhov/') and r.get('formats') == ['Safetensors']:
+            rule = 'publisher-bnb-header:v1'
         key = rule + ':' + r['revision']
         item = index.get(ident, {})
         if item.get('revision') == r['revision'] and item.get('reason') in ('restricted','card-unavailable'):
@@ -166,18 +181,34 @@ def fetch_missing():
         url = entry['source'].replace('/blob/', '/resolve/')
         try:
             hub.get(url)
+            entry['reason'] = 'card-not-cached'
         except HTTPError as exc:
             if exc.code in (401, 403, 404):
                 entry['reason'] = 'restricted' if exc.code != 404 else 'card-unavailable'
             else:
                 raise
-    missing = [x for x in index.values() if x['reason'] == 'card-not-cached']
+        except (URLError, TimeoutError):
+            return False
+        return True
+
+    ledger = read('data/sources/candidate-progress.json')['records']
+    latest = {x['id']:x['decision'] for x in read(PATH)}
+    accepted = {x['id'] for x in read('data/models/catalogue.json')}
+    missing = [x for k,x in index.items() if k not in accepted and
+               latest.get(k) in ('needs-lineage-review','conversion-lineage') and
+               ledger.get(k,{}).get('revision') == x['revision'] and
+               (x['reason']=='card-not-cached' or
+                (x['reason']=='unrecognized-publisher-template' and x.get('parent')
+                 and not ledger[k].get('training_claim') and not ledger[k].get('error')))]
     with ThreadPoolExecutor(max_workers=5) as pool:
-        for n, _ in enumerate(pool.map(load, missing), 1):
-            if n % 100 == 0:
-                write(INDEX, index)
-                print(n, len(missing), flush=True)
-    write(INDEX, index)
+        for start in range(0,len(missing),25):
+            batch = missing[start:start+25]
+            failures = list(pool.map(load,batch)).count(False)
+            write(INDEX,index)
+            print(start+len(batch),len(missing),failures,flush=True)
+            if failures >= 5:
+                break
+    write(INDEX,index)
 
 
 if __name__ == '__main__':

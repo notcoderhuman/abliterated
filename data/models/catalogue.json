@@ -1,6 +1,213 @@
 [
   {
     "schema_version": 1,
+    "id": "0arch-io/dolphin-v2-8b-abliterated",
+    "name": "dolphin-v2-8b-abliterated",
+    "publisher": "0arch-io",
+    "base_model": "Qwen/Qwen3-8B",
+    "family": {
+      "value": "qwen3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3ForCausalLM"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md"
+    },
+    "parameter_count": {
+      "value": 8190735360,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json"
+    },
+    "published_at": "2026-02-24T20:42:09.000Z",
+    "last_modified": "2026-02-24T20:52:20.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated/revision/527a037d0815c22cfd4e6f477b3469eb1e75a9f0"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated",
+    "revision": "527a037d0815c22cfd4e6f477b3469eb1e75a9f0",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Publisher-described abliteration",
+      "evidence_url": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md",
+      "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+      "evidence_anchor": "After SFT, the model was abliterated using the weight orthogonalization technique from [Arditi et al. (2024)](https://arxiv.org/abs/2406.11717) to remove residual refusal behavior.",
+      "reviewed_at": "2026-12-30T12:30:33.993339Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/README.md"
+    },
+    "context_length": {
+      "value": 40960,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 36,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_size": 4096,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/0arch-io/dolphin-v2-8b-abliterated/blob/527a037d0815c22cfd4e6f477b3469eb1e75a9f0/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 1832,
+      "downloads_all_time": null,
+      "likes": 6,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/0arch-io/dolphin-v2-8b-abliterated",
+      "retrieved_at": "2026-12-30T12:30:37.222098Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:49:14.208800Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
     "id": "0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors",
     "name": "MiniCPM5-2B-Abliterated-Uncensored-Safetensors",
     "publisher": "0xSojalSec",
@@ -205,6 +412,213 @@
       "retrieved_at": "2026-12-24T12:56:07.748306Z"
     },
     "metadata_retrieved_at": "2026-12-24T13:00:22.677172Z",
+    "notes": []
+  },
+  {
+    "schema_version": 1,
+    "id": "1111214WFA/gemma-3-12b-it-heretic-v2",
+    "name": "gemma-3-12b-it-heretic-v2",
+    "publisher": "1111214WFA",
+    "base_model": "google/gemma-3-12b-it",
+    "family": {
+      "value": "gemma3",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Gemma3ForConditionalGeneration"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md"
+    },
+    "parameter_count": {
+      "value": 12187325040,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json"
+    },
+    "published_at": "2026-08-14T15:50:23.000Z",
+    "last_modified": "2026-08-14T15:50:23.000Z",
+    "license": {
+      "value": "gemma",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2/revision/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2",
+    "revision": "1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Publisher-described abliteration",
+      "evidence_url": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+      "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+      "evidence_anchor": "An abliterated version of [Google's Gemma 3 12B IT](https://huggingface.co/google/gemma-3-12b-it) created using [Heretic](https://github.com/p-e-w/heretic) v1.3.0. This model has reduced refusals while maintaining model quality, making it suitable as an uncensored text encoder for video generation models like LTX-2.",
+      "reviewed_at": "2026-12-30T12:30:37.241156Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/README.md"
+    },
+    "context_length": {
+      "value": 131072,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 48,
+        "num_attention_heads": 16,
+        "num_key_value_heads": 8,
+        "head_dim": 256,
+        "hidden_size": 3840,
+        "sliding_window": 1024,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/1111214WFA/gemma-3-12b-it-heretic-v2/blob/1f8ce629cfc84fe87cfb1531ec830bbe96fb4ac2/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 267,
+      "downloads_all_time": null,
+      "likes": 0,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/1111214WFA/gemma-3-12b-it-heretic-v2",
+      "retrieved_at": "2026-12-30T12:30:41.960921Z"
+    },
+    "metadata_retrieved_at": "2026-12-23T18:50:56.140352Z",
     "notes": []
   },
   {
@@ -66672,6 +67086,213 @@
     "notes": [
       "Publisher evidence may cover only the language component; vision-component behavior was not independently evaluated."
     ]
+  },
+  {
+    "schema_version": 1,
+    "id": "leimroth-lab/Naked-Dragon-LR8",
+    "name": "Naked-Dragon-LR8",
+    "publisher": "leimroth-lab",
+    "base_model": "abacusai/Smaug-Mini",
+    "family": {
+      "value": "qwen3_5",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/config.json"
+    },
+    "architecture": {
+      "value": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/config.json"
+    },
+    "model_type": {
+      "value": "language",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md"
+    },
+    "parameter_count": {
+      "value": 18164649200,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/leimroth-lab/Naked-Dragon-LR8/revision/0e823842041d016da7f90be5fca840d3f74f1810"
+    },
+    "active_parameters": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "density": {
+      "value": "dense",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/config.json"
+    },
+    "published_at": "2026-10-05T02:17:05.000Z",
+    "last_modified": "2026-12-23T10:35:16.000Z",
+    "license": {
+      "value": "apache-2.0",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/leimroth-lab/Naked-Dragon-LR8/revision/0e823842041d016da7f90be5fca840d3f74f1810"
+    },
+    "license_url": null,
+    "gated": false,
+    "source_url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8",
+    "revision": "0e823842041d016da7f90be5fca840d3f74f1810",
+    "abliteration": {
+      "status": "publisher-claimed",
+      "method": "Publisher-described abliteration",
+      "evidence_url": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md",
+      "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+      "evidence_anchor": "A weight edit that removes one refusal direction, so the model declines far less often. There is no training and no",
+      "reviewed_at": "2026-12-30T12:30:26.705676Z",
+      "independent_verification": null
+    },
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md"
+    },
+    "input_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md"
+    },
+    "output_modalities": {
+      "value": [
+        "text"
+      ],
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/README.md"
+    },
+    "context_length": {
+      "value": 262144,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/config.json"
+    },
+    "dimensions": {
+      "value": {
+        "num_hidden_layers": 64,
+        "num_attention_heads": 24,
+        "num_key_value_heads": 4,
+        "head_dim": 256,
+        "hidden_size": 5120,
+        "sliding_window": null,
+        "num_experts": null,
+        "num_experts_per_tok": null
+      },
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/leimroth-lab/Naked-Dragon-LR8/blob/0e823842041d016da7f90be5fca840d3f74f1810/config.json"
+    },
+    "reasoning": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "tool_calling": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "structured_output": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "os_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "cpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "gpu_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory": {
+      "minimum_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_ram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "minimum_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "recommended_vram_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "runtime_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "kv_cache_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      },
+      "encoder_bytes": {
+        "value": null,
+        "provenance": "unknown",
+        "source": null
+      }
+    },
+    "offloading": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "multi_gpu": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "benchmarks": [],
+    "statistics": {
+      "downloads_30d": 66,
+      "downloads_all_time": null,
+      "likes": 0,
+      "trending_score": null,
+      "scope": "repository",
+      "source": "https://huggingface.co/api/models/leimroth-lab/Naked-Dragon-LR8",
+      "retrieved_at": "2026-12-30T12:30:33.978275Z"
+    },
+    "metadata_retrieved_at": "2026-12-30T12:30:30.412253Z",
+    "notes": []
   },
   {
     "schema_version": 1,
