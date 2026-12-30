@@ -120,7 +120,7 @@ def run():
     index = read(INDEX, {})
     additions = 0
     for ident, prior in latest.items():
-        if prior['decision'] != 'needs-lineage-review' or ident in accepted:
+        if prior['decision'] not in ('needs-lineage-review', 'conversion-lineage') or ident in accepted:
             continue
         r = ledger.get(ident)
         if not r or r.get('error') or not r.get('revision'):
@@ -135,7 +135,7 @@ def run():
         if item.get('revision') == r['revision'] and item.get('reason') in ('restricted','card-unavailable'):
             continue
         if item.get('key') != key or item.get('reason') == 'card-not-cached':
-            supported = structured or ident.startswith(('mradermacher/', 'RichardErkhov/', 'bartowski/', 'mlx-community/'))
+            supported = prior['decision'] == 'conversion-lineage' or structured or ident.startswith(('mradermacher/', 'RichardErkhov/', 'bartowski/', 'mlx-community/'))
             item = classify(r, card_text(r))
             if not supported and item['reason'] == 'card-not-cached':
                 item['reason'] = 'unrecognized-publisher-template'

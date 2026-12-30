@@ -83,7 +83,12 @@ export type Profile = {
   mode: "cpu" | "dedicated" | "unified";
   backend: string;
   runtime: string;
-  gpus: { id?: string; vramGiB: number; manufacturer: string }[];
+  gpus: {
+    sharedMemory?: boolean;
+    id?: string;
+    vramGiB: number;
+    manufacturer: string;
+  }[];
   context: number;
   preference: "quality" | "balanced" | "speed";
   backendConfirmed: boolean;
@@ -402,6 +407,11 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
     return stop(
       "Unknown",
       "The configuration does not have an accepted checkpoint relationship.",
+    );
+  if (p.mode === "dedicated" && p.gpus.some((gpu) => gpu.sharedMemory))
+    return stop(
+      "Unknown",
+      "Shared graphics memory uses system RAM. It cannot be added to dedicated VRAM. Select CPU for a CPU-only estimate or remove shared devices from the dedicated GPU list.",
     );
   if (temporary > 0)
     out.reasons.push(

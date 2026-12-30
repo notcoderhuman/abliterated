@@ -19,11 +19,12 @@ def run():
             for ref in row['references']:
                 if not ref.startswith(('blog/', 'docs/')):
                     references[ref].append(row['source'])
+    reviewed = read('data/sources/external-review.json', {})
     links = {}
     for ref, sources in sorted(references.items()):
         status = ('access-restricted' if ref in blocks else
                   'references-accepted' if ref in accepted else
-                  'known-candidate' if ref in queue or ref in supplemental else 'unreviewed-reference')
+                  'known-candidate' if ref in queue or ref in supplemental else reviewed.get(ref, {}).get('status','unreviewed-reference'))
         links[ref] = dict(status=status, sources=sorted(set(sources)))
     # Text hints in identifiers are retrieval aids only. Never assign a capability.
     tasks = read('data/statistics/task-audit.json')['tasks']
@@ -57,6 +58,26 @@ def run():
                 'declared-parent-in-catalogue' if item.get('parent') in accepted else
                 decisions.get(ident, 'pending'))
         groups[lane].append(ident)
+    import collections
+    dimensions = collections.defaultdict(collections.Counter)
+    queue_rows = {x['id']: x for x in read('data/candidates/queue.json')}
+    for lane, ids in groups.items():
+        for ident in ids:
+            r = ledger.get(ident, {})
+            item = lineage.get(ident, {})
+            tags = set(queue_rows[ident].get('tags') or [])
+            dimensions['publisher'][ident.split('/')[0]] += 1
+            dimensions['suffix'][next((s for s in ('gguf','mlx','awq','gptq','exl2','adapter')
+                                       if s in ident.split('/')[-1].lower()), 'other')] += 1
+            dimensions['tool_tag'][','.join(sorted(tags & {'llama.cpp','mlx','mlx-lm','bitsandbytes','awq','gptq','exl2'})) or 'unknown'] += 1
+            dimensions['architecture'][str(r.get('architecture') or 'unknown')] += 1
+            dimensions['format'][','.join(sorted(r.get('formats') or [])) or 'unknown'] += 1
+            dimensions['parent'][r.get('base_model_relation') or ('unspecified relation' if r.get('base_model') else 'none')] += 1
+            dimensions['missing_evidence'][item.get('reason',lane)] += 1
+            dimensions['declared_weights']['listed' if r.get('weight_files') else 'unconfirmed'] += 1
+            dimensions['external_reference']['linked' if ident in references else 'none'] += 1
+            dimensions['possible_duplicate']['review' if 'duplicate' in lane else 'unknown'] += 1
+    write('data/sources/backlog-profile.json', {k:dict(v.most_common()) for k,v in sorted(dimensions.items())})
     write('data/sources/review-priorities.json',dict(references=links, counts={k:len(v) for k,v in groups.items()}, groups=groups))
 
 

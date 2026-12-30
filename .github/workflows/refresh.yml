@@ -39,6 +39,7 @@ jobs:
       - name: Rule-assisted proposals (not applied automatically)
         run: |
           python -m scripts.resolve_evidence
+          python -m scripts.manifest_review
           python -m scripts.lineage_index
           python -m scripts.propose_reviews
       - run: python -m scripts.catalogue collect

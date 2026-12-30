@@ -877,3 +877,17 @@ test("task evidence is distinct from checkpoint modification evidence", async ({
   await expect(page.locator(".model-table tbody tr")).toHaveCount(0);
   await expect(page.getByLabel("Evidence status")).toHaveValue("");
 });
+
+test("shared graphics selection disables dedicated capacity and clears confirmation", async ({
+  page,
+}) => {
+  await page.goto("/hardware/");
+  const confirm = page.getByRole("checkbox", {
+    name: /My runtime lists this backend/,
+  });
+  await confirm.check();
+  await page.getByLabel("GPU 1 uses shared system RAM").check();
+  await expect(confirm).not.toBeChecked();
+  await expect(page.getByLabel("GPU 1 VRAM · GiB")).toBeDisabled();
+  await expect(page.getByText(/Shared RAM cannot count/)).toBeVisible();
+});

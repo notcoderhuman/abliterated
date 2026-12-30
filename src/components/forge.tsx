@@ -1188,7 +1188,7 @@ export default function Forge({ route }: { route: string[] }) {
                 </Field>
                 <Field label={"GPU " + (i + 1) + " VRAM · GiB"}>
                   <input
-                    disabled={!filtersReady}
+                    disabled={!filtersReady || g.sharedMemory}
                     type="number"
                     min="1"
                     required
@@ -1205,6 +1205,30 @@ export default function Forge({ route }: { route: string[] }) {
                     }
                   />
                 </Field>
+                <label className="check-label">
+                  <input
+                    type="checkbox"
+                    disabled={!filtersReady}
+                    checked={g.sharedMemory ?? false}
+                    onChange={(e) =>
+                      update(
+                        "gpus",
+                        profile.gpus.map((x, n) =>
+                          n === i
+                            ? { ...x, sharedMemory: e.target.checked }
+                            : x,
+                        ),
+                      )
+                    }
+                  />
+                  GPU {i + 1} uses shared system RAM
+                </label>
+                {g.sharedMemory && (
+                  <p>
+                    Shared RAM cannot count as dedicated VRAM. Choose CPU for a
+                    memory estimate.
+                  </p>
+                )}
                 {i > 0 && (
                   <button
                     disabled={!filtersReady}

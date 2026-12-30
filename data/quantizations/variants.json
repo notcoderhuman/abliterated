@@ -203441,6 +203441,243 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated:weights",
+    "checkpoint_id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated",
+    "repository": "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated",
+    "revision": "397675c1e8bde96e1ddfaccfefaa476b6a9deaf0",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/revision/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0"
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00026.safetensors",
+        "size_bytes": 3996199680,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00001-of-00026.safetensors",
+        "sha256": "512af899e54a1545d2d6cd15f0564e3a437d94a1474e9db4d94db2c590e5fe9b"
+      },
+      {
+        "path": "model-00002-of-00026.safetensors",
+        "size_bytes": 1284907672,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00002-of-00026.safetensors",
+        "sha256": "5a8b785aa5f1002e97dd893a377bfee7aeea3a66ad66ddfb1e4998eb510359a3"
+      },
+      {
+        "path": "model-00003-of-00026.safetensors",
+        "size_bytes": 3357898328,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00003-of-00026.safetensors",
+        "sha256": "2b8024d93129a3ff2d3e6477e4dbe46111fbba5c44d004d9dd9441095df52da0"
+      },
+      {
+        "path": "model-00004-of-00026.safetensors",
+        "size_bytes": 3370808680,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00004-of-00026.safetensors",
+        "sha256": "c45d4bed5f6886682a69220828976478383887dba7d2081f171a88f8a3b8ce31"
+      },
+      {
+        "path": "model-00005-of-00026.safetensors",
+        "size_bytes": 3357898328,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00005-of-00026.safetensors",
+        "sha256": "084f24b42bdb827e78cd7db41f5b15eca63503f61e0dbafde5383513cb683d4e"
+      },
+      {
+        "path": "model-00006-of-00026.safetensors",
+        "size_bytes": 3959424872,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00006-of-00026.safetensors",
+        "sha256": "c4de8512b2095401bc2bec873e5d82f1b3c18be03a213df4652929c4a004cb32"
+      },
+      {
+        "path": "model-00007-of-00026.safetensors",
+        "size_bytes": 1096788200,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00007-of-00026.safetensors",
+        "sha256": "4736469a4e30b70005fa88b39a49303895e381a58fb73bffc5fd7e7f55277dbc"
+      },
+      {
+        "path": "model-00008-of-00026.safetensors",
+        "size_bytes": 3946841976,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00008-of-00026.safetensors",
+        "sha256": "205c538ec9d9f2ef5b0bd3009c7f1012e4d6374c7da1e297a18f9d6cdccfe554"
+      },
+      {
+        "path": "model-00009-of-00026.safetensors",
+        "size_bytes": 1096460816,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00009-of-00026.safetensors",
+        "sha256": "9bdf0f6191410cf66c469456c17340e9e7623f55e84c1d841df8f88f485e4c4c"
+      },
+      {
+        "path": "model-00010-of-00026.safetensors",
+        "size_bytes": 3946841960,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00010-of-00026.safetensors",
+        "sha256": "41053f1c9825de8ff757955ab8102b3f0aaa432ba40a0f418361ddfa7cde9bf9"
+      },
+      {
+        "path": "model-00011-of-00026.safetensors",
+        "size_bytes": 1096460720,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00011-of-00026.safetensors",
+        "sha256": "0334919d86a1262c0791ab81e8622c87ac4f0d1ea040b52d0d7ec673096bad55"
+      },
+      {
+        "path": "model-00012-of-00026.safetensors",
+        "size_bytes": 3409971048,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00012-of-00026.safetensors",
+        "sha256": "8ea0f8944140c0bf02dd5decf4ea6d52ad29f7308273f927ea636069630d0a3b"
+      },
+      {
+        "path": "model-00013-of-00026.safetensors",
+        "size_bytes": 1633331632,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00013-of-00026.safetensors",
+        "sha256": "3674a41aa69601ecff315790c7f1c56f9198bbfea1780d78aff9ed9868b57591"
+      },
+      {
+        "path": "model-00014-of-00026.safetensors",
+        "size_bytes": 3422553840,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00014-of-00026.safetensors",
+        "sha256": "16423ca6b1d263995f1db173b84b80106c7205abaf95e8221c943994d764690c"
+      },
+      {
+        "path": "model-00015-of-00026.safetensors",
+        "size_bytes": 1633659192,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00015-of-00026.safetensors",
+        "sha256": "63d55f212643b3fd8e0b171a151e9331ca921d2ec267426c3c994eec798c1837"
+      },
+      {
+        "path": "model-00016-of-00026.safetensors",
+        "size_bytes": 3946842104,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00016-of-00026.safetensors",
+        "sha256": "ff296e5976468fe292a3d67fff611e99e73a9bc0be9d687450dc159ebdf35f3e"
+      },
+      {
+        "path": "model-00017-of-00026.safetensors",
+        "size_bytes": 1096460576,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00017-of-00026.safetensors",
+        "sha256": "5400f34a66cd708bf84ca2204c301f0e95c69191588a02b0492c9b3988bf9ead"
+      },
+      {
+        "path": "model-00018-of-00026.safetensors",
+        "size_bytes": 3946841960,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00018-of-00026.safetensors",
+        "sha256": "a52e57e96a30d63bdd7c462eb7648452f6b5382ac5b030b5c270e4d680f718e8"
+      },
+      {
+        "path": "model-00019-of-00026.safetensors",
+        "size_bytes": 1096460776,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00019-of-00026.safetensors",
+        "sha256": "0464f166fcf79720cb27a24422daf1f255c6daf759d650ee6aaec5b297a35455"
+      },
+      {
+        "path": "model-00020-of-00026.safetensors",
+        "size_bytes": 3409971040,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00020-of-00026.safetensors",
+        "sha256": "49ff216112a878e047ea71cd19c41caa7fbe12e2b69c56e3d1525e01853ca199"
+      },
+      {
+        "path": "model-00021-of-00026.safetensors",
+        "size_bytes": 1633331712,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00021-of-00026.safetensors",
+        "sha256": "d92a0015281dfcb20818e045300b6b57c0965f805ab9128ed30f92c3c54c0b09"
+      },
+      {
+        "path": "model-00022-of-00026.safetensors",
+        "size_bytes": 3370808720,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00022-of-00026.safetensors",
+        "sha256": "77b80b1a60da51205f0bab3705477c4b464a20994d35326acefd22c62de0fc80"
+      },
+      {
+        "path": "model-00023-of-00026.safetensors",
+        "size_bytes": 3357898360,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00023-of-00026.safetensors",
+        "sha256": "e33eee3a7a01f6e37da10b22e7d4d8ca81704f196d0c9faaa591c08194d9e2f4"
+      },
+      {
+        "path": "model-00024-of-00026.safetensors",
+        "size_bytes": 3370808720,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00024-of-00026.safetensors",
+        "sha256": "aa4094a48bee82206f641196725356ca0b3c5c625165a8e42b19020a2aacb268"
+      },
+      {
+        "path": "model-00025-of-00026.safetensors",
+        "size_bytes": 3832888224,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00025-of-00026.safetensors",
+        "sha256": "9b001b7bcdc3607f98936fadea14ef5f7afb26c7b387d730e2b41edb13510276"
+      },
+      {
+        "path": "model-00026-of-00026.safetensors",
+        "size_bytes": 2231416816,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model-00026-of-00026.safetensors",
+        "sha256": "36ac57ef85868f0000ee2e0391113e4089f6a7214975b370f8c1bf3b7229a3c8"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 71903775952,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/revision/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2811,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7764,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 3825,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 98383,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "processor_config.json",
+        "size_bytes": 1300,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/processor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 19989343,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/tokenizer.json",
+        "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 9196,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/resolve/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/revision/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:43:25.795932Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated:weights",
     "checkpoint_id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated",
     "repository": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated",
@@ -205277,6 +205514,117 @@
     "gated": false,
     "license": "apache-2.0",
     "retrieved_at": "2026-12-24T12:58:19.249982Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated:weights",
+    "checkpoint_id": "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated",
+    "repository": "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated",
+    "revision": "efcc73cac15ff8fc5d46b8d41b53c22d571cf97d",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/revision/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d"
+    },
+    "files": [
+      {
+        "path": "model.safetensors",
+        "size_bytes": 19306305272,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/model.safetensors",
+        "sha256": "b817fef6bd59fc655d8eace5c6d7e564b0e001975f712d32b5b370ecf48321ab"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 19306305272,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/revision/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 2526,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/README.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 7756,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 2937,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/config.json",
+        "sha256": null
+      },
+      {
+        "path": "config.json.pre_yarn",
+        "size_bytes": 2906,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/config.json.pre_yarn",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 164,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 59550,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 390,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 19989510,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/tokenizer.json",
+        "sha256": "639e352c0f904c1875d448ebed6f6faac005fd3eb58393b7f1fb3ff044e5ca03"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 1232,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/tokenizer_config.json",
+        "sha256": null
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 385,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/video_preprocessor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "size_bytes": 6722759,
+        "url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/resolve/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/vocab.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/revision/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-23T18:43:42.607395Z",
     "link_validation": "repository-file-inventory"
   },
   {

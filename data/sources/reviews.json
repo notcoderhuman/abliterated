@@ -13232,5 +13232,60 @@
     "notes": [
       "The publisher expressly describes abliteration. Training terminology appears in the parent identifier or relationship metadata. No claim that abliteration was the only modification."
     ]
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated",
+    "revision": "397675c1e8bde96e1ddfaccfefaa476b6a9deaf0",
+    "base_model": "hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "This is an uncensored version of [hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled](https://huggingface.co/hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).",
+    "reviewed_at": "2026-12-30T11:56:38.698044Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "vision-language",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "capabilities": [
+      {
+        "category": "image-ai",
+        "subcategory": "image-understanding",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.6-Opus-abliterated/blob/397675c1e8bde96e1ddfaccfefaa476b6a9deaf0/README.md",
+        "note": "Publisher pipeline tag image-text-to-text. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": [
+      "The card explicitly reports abliteration. Fine-tuning terminology in the metadata does not establish that this was the only modification."
+    ]
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated",
+    "revision": "efcc73cac15ff8fc5d46b8d41b53c22d571cf97d",
+    "base_model": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "This is an uncensored version of [empero-ai/Qwythos-9B-Claude-Mythos-5-1M](https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M) created with abliteration. ",
+    "reviewed_at": "2026-12-30T11:56:41.016101Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "language",
+    "input_modalities": [
+      "text"
+    ],
+    "capabilities": [
+      {
+        "category": "general-ai",
+        "subcategory": "text-generation",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated/blob/efcc73cac15ff8fc5d46b8d41b53c22d571cf97d/README.md",
+        "note": "Publisher pipeline tag text-generation. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": [
+      "The card explicitly reports abliteration. Fine-tuning terminology in the metadata does not establish that this was the only modification."
+    ]
   }
 ]

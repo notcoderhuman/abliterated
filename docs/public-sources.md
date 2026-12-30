@@ -1,4 +1,4 @@
-# Phase 3G public discovery
+# Phase 3H public discovery
 
 All external records are leads. Links to an upstream repository, matching names and software licenses do not establish identity, ownership or permission to redistribute weights. No additional platforms currently have reviewed download inventories, so there is no new user-facing download platform filter.
 
@@ -9,7 +9,7 @@ All external records are leads. Links to an upstream repository, matching names 
 | [Kaggle Models](https://github.com/Kaggle/kaggle-cli/blob/main/skills/references/models.md) | Public instance URLs, version identifiers, license labels and source references. The public search endpoint can change. No acceptance or authenticated download is implied. |
 | [arXiv](https://info.arxiv.org/help/api/user-manual.html) | Papers mentioning the search term provide research leads. Versioned paper links and authors do not establish a released weight inventory. |
 | [ModelScope](https://github.com/modelscope/modelscope) | Public OpenAPI model search returned 35 registry references across five queries. Modification timestamps cannot establish a pinned weight revision. |
-| [Zenodo](https://developers.zenodo.org/) | Resumed page five. The first term finished with 53 records. The next term timed out on page four. Deduplication gives 73 unique Zenodo URLs across both samples. Record DOIs and research licenses do not identify weight inventories. |
+| [Zenodo](https://developers.zenodo.org/) | Resumed page five. The first term finished with 53 records. The next term resumed on page four and reached page seven before a network error on page eight. Deduplication gives 103 unique Zenodo URLs across both samples. Record DOIs and research licenses do not identify weight inventories. |
 | [OpenML](https://www.openml.org/apis) | The public flow tag lookup for abliterated returned no results. No model adapter enabled. |
 | [Ollama](https://docs.ollama.com/api/tags) | Local installed tags cannot enumerate the public registry. No private local daemon queried. |
 | [Civitai](https://github.com/civitai/civitai/wiki/REST-API-Reference) | Public metadata probe found an ambiguous fine-tuning lead. A subsequent 403 stopped the investigation. No image assets fetched. |

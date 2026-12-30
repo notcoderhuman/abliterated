@@ -1,0 +1,70 @@
+{
+  "Gabbotampo/qwen3.6-QWSE-E18-logicsswe-35b-a3b": {
+    "checked": "2026-12-30T12:04:26.383697Z",
+    "references": [
+      "https://zenodo.org/records/24845154"
+    ],
+    "revision": "ae0c1eaba343c4af25e3e816efd2265719b38fb9",
+    "card": "https://huggingface.co/Gabbotampo/qwen3.6-QWSE-E18-logicsswe-35b-a3b/resolve/ae0c1eaba343c4af25e3e816efd2265719b38fb9/README.md",
+    "license": "apache-2.0",
+    "gated": false,
+    "payloads": 1,
+    "status": "derivative-review",
+    "signal_lines": 6,
+    "reason": "The publisher describes transferring a fraction of an existing modification between models. Hold for separate derivative and payload review."
+  },
+  "Qwen/Qwen3.6-27B": {
+    "checked": "2026-12-30T12:04:28.951745Z",
+    "references": [
+      "https://www.kaggle.com/models/bachhg/qwen3-6-27b-heretic-v2-gptq/Transformers/gptq"
+    ],
+    "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+    "card": "https://huggingface.co/Qwen/Qwen3.6-27B/resolve/1cda14dd71a3f47115850eb790f416f165da1cb5/README.md",
+    "license": "apache-2.0",
+    "gated": false,
+    "payloads": 15,
+    "status": "reference-only",
+    "signal_lines": 0,
+    "reason": "Upstream model. The pinned publisher card provides no qualifying modification statement."
+  },
+  "Qwen/Qwen4-35B-A3B": {
+    "checked": "2026-12-30T12:04:31.764554Z",
+    "references": [
+      "https://www.kaggle.com/models/openmodelmap/huihui-qwen4-35b-a3b-abliterated/Transformers/default"
+    ],
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "card": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md",
+    "license": "apache-2.0",
+    "gated": false,
+    "payloads": 33,
+    "status": "reference-only",
+    "signal_lines": 0,
+    "reason": "Upstream model. The pinned publisher card provides no qualifying modification statement."
+  },
+  "google/gemma-2-2b-it": {
+    "checked": "2026-12-30T12:04:34.964524Z",
+    "references": [
+      "https://www.kaggle.com/models/sentientpattern/gemma-2-acs-sovereign/PyTorch/2b-it-abliterated"
+    ],
+    "revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+    "card": "https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/README.md",
+    "license": "gemma",
+    "gated": "manual",
+    "payloads": 2,
+    "status": "gated",
+    "reason": "Gated parent. Public metadata only. No file access attempted."
+  },
+  "google/gemma-3-1b-it": {
+    "checked": "2026-12-30T12:04:36.240596Z",
+    "references": [
+      "https://www.kaggle.com/models/sentientpattern/gemma-3-acs-sovereign/PyTorch/1b-it-abliterated"
+    ],
+    "revision": "dcc83ea841ab6100d6b47a070329e1ba4cf78752",
+    "card": "https://huggingface.co/google/gemma-3-1b-it/resolve/dcc83ea841ab6100d6b47a070329e1ba4cf78752/README.md",
+    "license": "gemma",
+    "gated": "manual",
+    "payloads": 1,
+    "status": "gated",
+    "reason": "Gated parent. Public metadata only. No file access attempted."
+  }
+}

@@ -10044,8 +10044,439 @@
     "next_token": ""
   },
   "https://zenodo.org/api/records?q=abliteration&size=10&page=4": {
+    "checked": "2026-12-30T11:49:21.761362Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "25483990",
+        "source": "https://zenodo.org/records/25483990",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25483990",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25483795",
+        "source": "https://zenodo.org/records/25483795",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25483795",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25766862",
+        "source": "https://zenodo.org/records/25766862",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25766862",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25487232",
+        "source": "https://zenodo.org/records/25487232",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25487232",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25486297",
+        "source": "https://zenodo.org/records/25486297",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25486297",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25483585",
+        "source": "https://zenodo.org/records/25483585",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25483585",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25486915",
+        "source": "https://zenodo.org/records/25486915",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25486915",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25503311",
+        "source": "https://zenodo.org/records/25503311",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25503311",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25485070",
+        "source": "https://zenodo.org/records/25485070",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25485070",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25571985",
+        "source": "https://zenodo.org/records/25571985",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25571985",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliteration&size=10&page=5": {
+    "checked": "2026-12-30T11:49:28.109177Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "25484450",
+        "source": "https://zenodo.org/records/25484450",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25484450",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25486793",
+        "source": "https://zenodo.org/records/25486793",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25486793",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25485850",
+        "source": "https://zenodo.org/records/25485850",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25485850",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25547725",
+        "source": "https://zenodo.org/records/25547725",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25547725",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25514149",
+        "source": "https://zenodo.org/records/25514149",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25514149",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25484172",
+        "source": "https://zenodo.org/records/25484172",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25484172",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25485452",
+        "source": "https://zenodo.org/records/25485452",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25485452",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25514413",
+        "source": "https://zenodo.org/records/25514413",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25514413",
+        "license": "apgl-v3",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24183749",
+        "source": "https://zenodo.org/records/24183749",
+        "publisher": "Peddy, Jackson",
+        "revision": "10.5281/zenodo.24183749",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25397882",
+        "source": "https://zenodo.org/records/25397882",
+        "publisher": "Berry, David M.",
+        "revision": "10.5281/zenodo.25397882",
+        "license": "gpl-3.0-or-later",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliteration&size=10&page=6": {
+    "checked": "2026-12-30T11:50:33.677547Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "17811830",
+        "source": "https://zenodo.org/records/17811830",
+        "publisher": "Steiniger, Matthew",
+        "revision": "10.5281/zenodo.17811830",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24601720",
+        "source": "https://zenodo.org/records/24601720",
+        "publisher": "Simmons, Josh C.",
+        "revision": "10.5281/zenodo.24601720",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "21314839",
+        "source": "https://zenodo.org/records/21314839",
+        "publisher": "Fafuła, Aleksander",
+        "revision": "10.5281/zenodo.21314839",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "23141507",
+        "source": "https://zenodo.org/records/23141507",
+        "publisher": "Beierle, Stefan",
+        "revision": "10.5281/zenodo.23141507",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "20411907",
+        "source": "https://zenodo.org/records/20411907",
+        "publisher": "Langley, Andrew",
+        "revision": "10.5281/zenodo.20411907",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "19633294",
+        "source": "https://zenodo.org/records/19633294",
+        "publisher": "Rytsareva, Inna",
+        "revision": "10.5281/zenodo.19633294",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25130787",
+        "source": "https://zenodo.org/records/25130787",
+        "publisher": "Simmons, Josh C.",
+        "revision": "10.5281/zenodo.25130787",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "20119519",
+        "source": "https://zenodo.org/records/20119519",
+        "publisher": "Ροπόκης, Δημήτριος",
+        "revision": "10.5281/zenodo.20119519",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "20576896",
+        "source": "https://zenodo.org/records/20576896",
+        "publisher": "Archon, Caldwell, Jesse, Aura",
+        "revision": "10.5281/zenodo.20576896",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25405766",
+        "source": "https://zenodo.org/records/25405766",
+        "publisher": "Das, Bodhisattva, Furtado, Jaden",
+        "revision": "10.5281/zenodo.25405766",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliteration&size=10&page=7": {
+    "checked": "2026-12-30T11:50:47.479494Z",
+    "status": "ok",
+    "records": [
+      {
+        "id": "19342617",
+        "source": "https://zenodo.org/records/19342617",
+        "publisher": "Sajeev, Aadithya Vishnu",
+        "revision": "10.5281/zenodo.19342617",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "22098533",
+        "source": "https://zenodo.org/records/22098533",
+        "publisher": "Langley, Andrew",
+        "revision": "10.5281/zenodo.22098533",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25576336",
+        "source": "https://zenodo.org/records/25576336",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25576336",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25417372",
+        "source": "https://zenodo.org/records/25417372",
+        "publisher": "Berry, David M.",
+        "revision": "10.5281/zenodo.25417372",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "25576840",
+        "source": "https://zenodo.org/records/25576840",
+        "publisher": "Heretic Eval Bench",
+        "revision": "10.5281/zenodo.25576840",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "20330743",
+        "source": "https://zenodo.org/records/20330743",
+        "publisher": "Archon, Caldwell, Jesse, Aura",
+        "revision": "10.5281/zenodo.20330743",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24845085",
+        "source": "https://zenodo.org/records/24845085",
+        "publisher": "Isachenko, Andrey",
+        "revision": "10.5281/zenodo.24845085",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "18038998",
+        "source": "https://zenodo.org/records/18038998",
+        "publisher": "Steiniger, Matthew",
+        "revision": "10.5281/zenodo.18038998",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24646353",
+        "source": "https://zenodo.org/records/24646353",
+        "publisher": "Foresight Labs",
+        "revision": "10.5281/zenodo.24646353",
+        "license": "cc-by-4.0",
+        "references": [],
+        "kind": "research-reference",
+        "status": "manual-review"
+      },
+      {
+        "id": "24843950",
+        "source": "https://zenodo.org/records/24843950",
+        "publisher": "Gabbotampo",
+        "revision": "10.5281/zenodo.24843950",
+        "license": "mit-license",
+        "references": [
+          "Gabbotampo/qwen3-QWSE-E17-deepseek-8b-uncensored",
+          "Gabbotampo/qwen3.6-QWSE-E18-logicsswe-35b-a3b"
+        ],
+        "kind": "research-reference",
+        "status": "manual-review"
+      }
+    ],
+    "next_token": ""
+  },
+  "https://zenodo.org/api/records?q=abliteration&size=10&page=8": {
     "status": "retry-later",
-    "error": "TimeoutError",
-    "attempted": "2026-12-29T18:44:07.897241Z"
+    "error": "URLError",
+    "attempted": "2026-12-30T11:51:35.737775Z"
   }
 }
