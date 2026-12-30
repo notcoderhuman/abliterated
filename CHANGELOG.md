@@ -1,5 +1,11 @@
 # Changelog
 
+## Phase 3I
+
+- Added three reviewed originals and resolved 64 conversions with pinned evidence.
+- Added five shared-memory device profiles and bounded the MLX Swift scenario.
+- Reduced duplicate inventory URLs and added [controlled profiling results](docs/phase-3i.md).
+
 ## Phase 3H
 
 - Confirmed 1,019 pinned conversion relationships and accepted two reviewed originals. The primary queue retains 11,973 outstanding decisions including 9,231 lineage cases.

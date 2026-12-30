@@ -45,8 +45,17 @@ jobs:
       - run: npm run format:check
       - run: npm run build
       - run: npm run typecheck
+      - run: node --test tests/browser-index.test.mjs
       - run: npx playwright install --with-deps chromium
       - run: npm run test:web
+      - name: Report mobile interaction timings
+        continue-on-error: true
+        run: |
+          python -m scripts.serve_web &
+          server=$!
+          trap 'kill "$server"' EXIT
+          sleep 2
+          node scripts/profile-interactions.cjs >> "$GITHUB_STEP_SUMMARY"
       - name: Save browser test artifacts
         if: failure()
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
