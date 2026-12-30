@@ -455,6 +455,11 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
       p.mode === "unified" &&
       p.os === "macos" &&
       p.backendConfirmed;
+    if (swift && batch > 1)
+      return stop(
+        "Unknown",
+        "MLX Swift cache scenario covers one contiguous sequence only. Concurrent cache placement is unverified.",
+      );
     const tokens = swift ? Math.ceil(p.context / 256) * 256 : p.context;
     const kv = cacheBytes(model, tokens);
     if (

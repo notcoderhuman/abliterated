@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-30",
-  "records": 216,
-  "seeded": 186,
+  "records": 221,
+  "seeded": 191,
   "manual_review_required": 47,
   "checks": [
     {
@@ -2013,6 +2013,46 @@
     {
       "id": "ryzen-5-8540u",
       "source": "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-5-8540u.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "core-i3-1215u",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/226263/intel-core-i31215u-processor-10m-cache-up-to-4-40-ghz/specifications.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "core-i5-1135g7",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/208658/intel-core-i51135g7-processor-8m-cache-up-to-4-20-ghz/specifications.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "core-ultra-5-125h",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/236848/intel-core-ultra-5-processor-125h-18m-cache-up-to-4-50-ghz/specifications.html",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "snapdragon-8-gen-2",
+      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-2-mobile-platform",
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    {
+      "id": "snapdragon-7-gen-3",
+      "source": "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-3-mobile-platform",
       "http_status": 200,
       "confirmed": [],
       "unconfirmed": [],
