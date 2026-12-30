@@ -104,6 +104,20 @@ const index = variants.map((v) => ({
   retrieved_at: v.retrieved_at,
 }));
 writeFileSync("public/data/variants-index.json", JSON.stringify(index));
+// Intern repeated repository metadata without changing variant order or provenance.
+const groups = [];
+const groupIds = new Map();
+const rows = index.map(
+  ({ id, precision, weight_size_bytes, file_count, ...shared }) => {
+    const key = JSON.stringify(shared);
+    if (!groupIds.has(key)) {
+      groupIds.set(key, groups.length);
+      groups.push(shared);
+    }
+    return [groupIds.get(key), id, precision, weight_size_bytes, file_count];
+  },
+);
+writeFileSync("public/data/analysis.json", JSON.stringify({ groups, rows }));
 
 const summaries = {};
 const byCheckpoint = new Map();

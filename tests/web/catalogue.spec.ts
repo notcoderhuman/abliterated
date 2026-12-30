@@ -111,7 +111,7 @@ test("documented GPU analysis explains fit classes and runtime limits", async ({
 }) => {
   let requests = 0;
   page.on("request", (request) => {
-    if (request.url().endsWith("/data/variants-index.json")) requests++;
+    if (request.url().endsWith("/data/analysis.json")) requests++;
   });
   await page.goto("/hardware/");
   const component = page.getByLabel("Find a documented component");
@@ -202,7 +202,7 @@ test("mobile, reduced motion, saved setup and errors", async ({ page }) => {
   await expect(
     page.getByLabel("System RAM · GiB", { exact: true }),
   ).toHaveValue("24");
-  await page.route("**/data/variants-index.json", (r) =>
+  await page.route("**/data/analysis.json", (r) =>
     r.fulfill({ status: 503, body: "unavailable" }),
   );
   await page

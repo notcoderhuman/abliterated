@@ -1,4 +1,5 @@
 "use client";
+import { expandInventory } from "../engine/analysis";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef } from "react";
@@ -298,16 +299,16 @@ export default function Forge({ route }: { route: string[] }) {
     try {
       let vs = variants;
       if (!vs.length) {
-        const response = await fetch("/data/variants-index.json");
+        const response = await fetch("/data/analysis.json");
         if (!response.ok)
           throw new Error(
             "Unable to load the published inventory. Please retry.",
           );
-        vs = await response.json();
+        vs = expandInventory(await response.json());
         setVariants(vs);
       }
       const p = { ...profile, basic };
-      setResults(rank(models, vs, p));
+      setResults(bestPerModel(rank(models, vs, p)));
       setAnalysisProfile(p);
       setLimit(12);
       setNotice(
@@ -382,10 +383,7 @@ export default function Forge({ route }: { route: string[] }) {
         ),
       );
   }
-  const ranked = useMemo(
-    () => (results ? bestPerModel(results) : []),
-    [results],
-  );
+  const ranked = useMemo(() => results ?? [], [results]);
   const resultMap = useMemo(
     () => new Map(ranked.map((r) => [r.model.id, r])),
     [ranked],

@@ -16,6 +16,30 @@ async function sample() {
         document.querySelector(".model-table tbody tr") &&
         !document.querySelector("input").disabled,
     );
+    await page.evaluate(() => {
+      document.addEventListener(
+        "input",
+        () => {
+          const start = performance.now();
+          const observer = new MutationObserver(() => {
+            const rows = document.querySelectorAll(".model-table tbody tr");
+            if (
+              rows.length === 1 &&
+              rows[0].textContent.includes("Codestral")
+            ) {
+              window.inputToRowsMs = performance.now() - start;
+              observer.disconnect();
+            }
+          });
+          observer.observe(document.querySelector(".model-table"), {
+            subtree: true,
+            childList: true,
+            characterData: true,
+          });
+        },
+        { capture: true, once: true },
+      );
+    });
     const search = Date.now();
     await box.fill("Codestral");
     await page.waitForFunction(
@@ -26,6 +50,9 @@ async function sample() {
           .innerText.includes("Codestral"),
     );
     const searchMs = Date.now() - search;
+    const inputToRowsMs = await page.evaluate(() => window.inputToRowsMs);
+    if (!Number.isFinite(inputToRowsMs))
+      throw new Error("No search result mutation captured");
     await page.goto("http://127.0.0.1:4173/hardware/");
     const submit = page.getByRole("button", {
       name: "Find models for your hardware",
@@ -38,7 +65,21 @@ async function sample() {
     await submit.click();
     await page.getByText("Analysis complete", { exact: false }).waitFor();
     const analysisMs = Date.now() - start;
-    return { searchMs, analysisMs, heapMiB: await heap() };
+    const heapMiB = await heap();
+    const inventoryTransferMs = await page.evaluate(() => {
+      const entry = performance
+        .getEntriesByType("resource")
+        .find((e) => e.name.endsWith("/data/analysis.json"));
+      if (!entry) throw new Error("Missing inventory timing");
+      return entry.duration;
+    });
+    return {
+      searchMs,
+      inputToRowsMs,
+      analysisMs,
+      inventoryTransferMs,
+      heapMiB,
+    };
   } finally {
     await browser.close();
   }
