@@ -26,6 +26,7 @@ export function updateProfile<K extends keyof Profile>(
     next.backendConfirmed = false;
     next.multiGpuConfirmed = false;
   }
+  if (key === "runtime") delete next.allocationVersion;
   if (key === "cpuArchitecture") delete next.cpuId;
   if (key === "gpus") {
     next.gpus = next.gpus.map((gpu, index) => {
@@ -94,7 +95,10 @@ export function selectComponent(
   next.cpuId = component.id;
   next.cpuArchitecture =
     component.architecture.value ?? profile.cpuArchitecture;
-  if (component.kind === "cpu") return next;
+  if (component.kind === "cpu")
+    return next.mode === "unified"
+      ? { ...next, mode: "cpu", backend: "cpu", gpus: [] }
+      : next;
   const appleUnified =
     component.manufacturer === "Apple" && component.unified_memory;
   return {

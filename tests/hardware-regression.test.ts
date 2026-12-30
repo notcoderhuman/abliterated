@@ -452,3 +452,178 @@ test("M5 Pro and Max use one installed pool and Snapdragon capacity stays user s
   }
   assert.equal(hw("snapdragon-8-gen-3").ram_gib.value, null);
 });
+test("Versioned allocation scenarios never imply full compatibility", () => {
+  const scenarios = load("../data/hardware/allocation-fixtures.json");
+  assert.deepEqual(
+    scenarios.map((s: any) => s.runtime).sort(),
+    runtimes
+      .filter((rt) => !rt.estimator)
+      .map((rt) => rt.id)
+      .sort(),
+  );
+  for (const scenario of scenarios) {
+    const {
+      runtime,
+      version,
+      context,
+      batch,
+      format,
+      backend,
+      os,
+      dimensions,
+      architecture,
+      expectedKvBytes,
+    } = scenario;
+    assert.ok(
+      scenario.source.includes("/blob/") && scenario.source.includes(version),
+    );
+    const m = {
+      ...llama8,
+      family: { ...llama8.family, value: architecture },
+      dimensions: { ...llama8.dimensions, value: dimensions },
+    };
+    const v = { ...q4, format };
+    const p: Profile = {
+      ...cpu(32),
+      runtime,
+      allocationVersion: version,
+      context: context ?? 4096,
+      batch,
+      backend,
+      os,
+      backendConfirmed: true,
+      cpuArchitecture: os === "android" || os === "macos" ? "arm64" : "x86_64",
+      mode:
+        backend === "metal"
+          ? "unified"
+          : backend === "cuda"
+            ? "dedicated"
+            : "cpu",
+      gpus: backend === "cuda" ? [{ manufacturer: "NVIDIA", vramGiB: 16 }] : [],
+    };
+    const a = assess(m, v, p);
+    assert.equal(a.status, "Unknown", runtime);
+    assert.equal(
+      a.kvGiB === null ? null : a.kvGiB * GiB,
+      expectedKvBytes,
+      runtime,
+    );
+    assert.equal(a.tokensPerSecond, null);
+    assert.equal(a.runtimeGiB, null);
+    assert.equal(
+      assess(m, v, { ...p, allocationVersion: "unknown" }).kvGiB,
+      null,
+    );
+    if (runtime === "openvino") {
+      assert.equal(assess(m, v, { ...p, context: 4096 }).kvGiB, 0.5);
+      assert.equal(
+        assess(m, v, { ...p, allocationVersion: undefined }).kvGiB,
+        null,
+      );
+      assert.equal(
+        assess(m, v, {
+          ...p,
+          backend: "npu",
+          mode: "dedicated",
+          gpus: [{ manufacturer: "Intel", vramGiB: 8 }],
+        }).kvGiB,
+        null,
+      );
+    }
+    if (runtime === "onnxruntime-genai") {
+      for (const patch of [
+        { allocationVersion: undefined },
+        { kvCacheBits: 8 as const },
+        { workload: "vision" as const },
+        { context: 9999999 },
+      ]) {
+        assert.equal(assess(m, v, { ...p, ...patch }).kvGiB, null);
+      }
+      assert.equal(assess(m, v, { ...p, batch: 1 }).kvGiB, 0.5);
+      assert.equal(a.weightGiB, null);
+    }
+    if (runtime === "llama-android")
+      assert.equal(assess(m, v, { ...p, context: 4096 }).kvGiB, null);
+  }
+});
+
+test("Memory preference and weight precision only rank feasible configurations", () => {
+  const p = { ...cpu(32), preference: "memory" as const };
+  const choices = [q8, q4, f16];
+  assert.deepEqual(
+    rank([llama8], choices, p).map((r) => r.variant.id),
+    [q4.id, q8.id, f16.id],
+  );
+  assert.deepEqual(
+    rank([llama8], choices, { ...p, weightBits: 8 }).map((r) => r.variant.id),
+    [q8.id],
+  );
+  assert.equal(rank([llama8], choices, { ...p, storageGiB: 1 }).length, 0);
+  assert.equal(rank([llama8], choices, { ...p, weightBits: 3 }).length, 0);
+});
+
+test("Laptop profiles, LOQ and mixed pools require explicit accelerator support", () => {
+  for (const [id, size] of Object.entries({
+    "rx-7900m": 16,
+    "rx-7600m": 8,
+    "rx-7600m-xt": 8,
+    "rx-7600s": 8,
+    "rx-7700s": 8,
+    "rtx-2070-max-q": 8,
+    "rtx-2080-max-q": 8,
+    "arc-a770m": 16,
+    "rtx-3050-laptop-6": 6,
+  })) {
+    const p = selectComponent({ ...cpu(16), cpuId: "core-i5-12450hx" }, hw(id));
+    assert.equal(p.gpus[0].vramGiB, size);
+    assert.equal(assess(llama8, q4, p).status, "Unknown");
+    assert.equal(
+      assess(llama8, q4, {
+        ...p,
+        backendConfirmed: true,
+        multiGpuConfirmed: true,
+        gpus: [
+          ...p.gpus,
+          { manufacturer: "AMD", sharedMemory: true, vramGiB: 16 },
+        ],
+      }).status,
+      "Unknown",
+    );
+  }
+  const integrated = selectComponent(cpu(16), hw("ryzen-7-8840u"));
+  assert.equal(integrated.mode, "cpu");
+  assert.equal(assess(llama8, q4, integrated).vramGiB, 0);
+  const arm = selectComponent(cpu(12), hw("snapdragon-8-gen-3"));
+  assert.equal(arm.cpuArchitecture, "arm64");
+  assert.equal(
+    runtimeSupport("llama.cpp", "GGUF", { ...arm, os: "windows" }).ok,
+    true,
+  );
+  assert.equal(
+    runtimeSupport("llama.cpp", "GGUF", {
+      ...arm,
+      os: "android",
+      mode: "dedicated",
+      backend: "vulkan",
+      gpus: [{ manufacturer: "Qualcomm", vramGiB: 0, sharedMemory: true }],
+    }).ok,
+    true,
+  );
+  assert.equal(
+    runtimeSupport("openvino", "OpenVINO", {
+      ...arm,
+      os: "windows",
+      mode: "dedicated",
+      backend: "npu",
+    }).ok,
+    false,
+  );
+});
+
+test("Switching from Apple Silicon to a laptop CPU clears unified Metal mode", () => {
+  const mac = withComponent("m5-pro-24", 24);
+  const cpuProfile = selectComponent(mac, hw("core-i5-12450hx"));
+  assert.equal(cpuProfile.mode, "cpu");
+  assert.equal(cpuProfile.backend, "cpu");
+  assert.equal(cpuProfile.backendConfirmed, false);
+});
