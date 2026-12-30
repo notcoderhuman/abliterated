@@ -13362,5 +13362,31 @@
     ],
     "quantization_repositories": [],
     "notes": []
+  },
+  {
+    "id": "feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated",
+    "revision": "b0dc6a14f56f58246ac157a90debc471432dd083",
+    "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+    "status": "publisher-claimed",
+    "method": "Publisher-described abliteration",
+    "evidence_anchor": "Abliterated (refusal-direction-orthogonalized) derivative of",
+    "reviewed_at": "2026-12-30T19:42:31.131032Z",
+    "summary": "The publisher identifies the upstream checkpoint and describes abliteration. The pinned repository includes published weights. Modification has not been independently verified.",
+    "model_type": "vision-language",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "capabilities": [
+      {
+        "category": "image-ai",
+        "subcategory": "image-understanding",
+        "provenance": "publisher-reported",
+        "source": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/blob/b0dc6a14f56f58246ac157a90debc471432dd083/README.md",
+        "note": "Publisher pipeline tag image-text-to-text. No independent evaluation."
+      }
+    ],
+    "quantization_repositories": [],
+    "notes": []
   }
 ]

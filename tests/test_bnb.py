@@ -8,12 +8,21 @@ class PublisherHeaderTest(unittest.TestCase):
         record = dict(id='RichardErkhov/Q', revision='abc', card_url='url', weight_files=1,
                       formats=['Safetensors'], lane='conversion-lineage-review')
         text = """Quantization made by Richard Erkhov.
-Demo - bnb 4bits
+[Github](https://github.com/RichardErkhov)
+[Discord](https://discord.gg/pvy7H8DZMG)
+[Request more models](https://github.com/RichardErkhov/quant_request)
+Base - bnb 4bits
 - Model creator: https://huggingface.co/Owner/
 - Original model: https://huggingface.co/Owner/Base/
 Original model description:
 training information"""
         self.assertEqual(classify(record, text)['parent'], 'Owner/Base')
+        awq = record | dict(formats=['AWQ', 'Safetensors'])
+        card = text.replace('bnb 4bits', 'AWQ')
+        self.assertEqual(classify(awq, card)['reason'], 'publisher-awq-header')
+        for invalid in [card.replace('Base - AWQ', 'Other - AWQ'),
+                        card.replace('Base - AWQ', 'Base - AWQ\nAdditional claims'), text]:
+            self.assertEqual(classify(awq, invalid)['outcome'], 'manual')
         for changes in [dict(base_model='Other/Base'), dict(training_claim=True),
                         dict(id='Other/Q'), dict(base_model_relation='adapter')]:
             self.assertEqual(classify(record | changes, text)['outcome'], 'manual')
