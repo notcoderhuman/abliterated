@@ -15,3 +15,15 @@ Hardware, operating system and runtime version:
 Context, batch size, prompt/output lengths and measurement date:
 
 Source URL and reproduction instructions:
+
+For an inference report, attach a redacted forge.compatibility.v1 record validated with node scripts/compatibility.mjs check. See docs/compatibility-testing.md.
+
+- Evidence class (local measurement or published source)
+- Checkpoint and distribution revision pins
+- Backend, driver, offloading and cache configuration
+- Load outcome and error if applicable
+- Peak RAM and dedicated VRAM in MiB, including sampling method
+- Prompt and generation rates, first-token latency and repeat count
+- Exact benign workload and reproduction instructions
+
+Leave unmeasured values null. Never attach model files or private logs.

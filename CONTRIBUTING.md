@@ -15,3 +15,7 @@ The weekly automation and review procedure are documented in [catalogue maintena
 ## Maintainer evidence review
 
 Use the [offline evidence workspace](docs/evidence-workspace.md) to inspect pinned sources, compare lineage and export proposed decisions. Validate the export before manual review. Keep generated pages and private notes outside version control.
+
+## Compatibility evidence
+
+For a load or inference result, follow [the compatibility submission guide](docs/compatibility-testing.md). Validate the record locally and attach only redacted, reproducible evidence. Keep estimates separate from observed runs and never commit weights.

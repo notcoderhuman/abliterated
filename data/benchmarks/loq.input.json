@@ -1,0 +1,36 @@
+{
+  "variantId": "mradermacher/Llama-3-8B-Instruct-abliterated-GGUF:Llama-3-8B-Instruct-abliterated.Q4_K_M.gguf",
+  "profile": {
+    "cpuId": "core-i5-12450hx",
+    "os": "windows",
+    "cpuArchitecture": "x86_64",
+    "ramGiB": 16,
+    "storageGiB": 100,
+    "temporaryStorageGiB": 2,
+    "mode": "dedicated",
+    "backend": "cuda",
+    "runtime": "llama.cpp",
+    "gpus": [
+      {
+        "id": "rtx-3050-laptop-6",
+        "manufacturer": "NVIDIA",
+        "vramGiB": 6
+      }
+    ],
+    "context": 4096,
+    "batch": 1,
+    "workload": "text",
+    "kvCacheBits": 16,
+    "gpuOffload": "auto",
+    "backendConfirmed": false,
+    "multiGpuConfirmed": false,
+    "osReserveGiB": 3,
+    "gpuReserveGiB": 1
+  },
+  "runtimeVersion": "b6000",
+  "date": "2026-12-30",
+  "osVersion": "Windows 11 (scenario)",
+  "instructions": "Replay this simulated LOQ profile with node scripts/compatibility.mjs estimate data/benchmarks/loq.input.json. Storage and reserves are example inputs. No runtime installation or GPU backend is confirmed.",
+  "revision": "dd67dd055661e4cbcedb0ed2431693d9cc3be6e0",
+  "distributionRevision": "a01dac5309c65dd988a510e517ef96e04ee2c5be"
+}
