@@ -43,7 +43,6 @@ import {
   allocationScenario,
   assess,
   rank,
-  bestPerModel,
   compatibleCategories,
   GiB,
   FIT_LABELS,
@@ -318,7 +317,7 @@ export default function Forge({ route }: { route: string[] }) {
         basic,
         allocationVersion: basic ? undefined : profile.allocationVersion,
       };
-      setResults(bestPerModel(rank(models, vs, p)));
+      setResults(rank(models, vs, p, "", "", true));
       setAnalysisProfile(p);
       setAnalysisId((n) => n + 1);
       setLimit(12);

@@ -7,6 +7,7 @@ export default defineConfig({
   reporter: "list",
   use: {
     baseURL: liveURL || "http://127.0.0.1:4173",
+    trace: "retain-on-failure",
     screenshot: "only-on-failure",
     reducedMotion: "reduce",
   },

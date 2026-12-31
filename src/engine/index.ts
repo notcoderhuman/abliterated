@@ -867,6 +867,7 @@ export function rank(
   profile: Profile,
   category = "",
   subcategory = "",
+  bestOnly = false,
 ): Recommendation[] {
   const eligible = new Map(
     models
@@ -882,6 +883,9 @@ export function rank(
       .map((m) => [m.id, m]),
   );
   const formats = new Set(runtimeById(profile.runtime)?.formats ?? []);
+  const winners = new Map<string, Recommendation>();
+  const compare = (a: Recommendation, b: Recommendation) =>
+    b.score - a.score || a.variant.id.localeCompare(b.variant.id);
   const results: Recommendation[] = [];
   for (const variant of variants) {
     const model = eligible.get(variant.checkpoint_id);
@@ -920,7 +924,7 @@ export function rank(
                 headroom * 10 +
                 evidence) +
           native * 2;
-    results.push({
+    const candidate = {
       model,
       variant,
       assessment,
@@ -933,11 +937,15 @@ export function rank(
             : profile.preference === "speed"
               ? "Accelerator residency and weight traffic proxy; tokens per second are unknown."
               : "Balances conventional 4–6-bit precision, estimated headroom and accelerator residency.",
-    });
+    };
+    if (!bestOnly) results.push(candidate);
+    else {
+      const prior = winners.get(model.id);
+      if (!prior || compare(candidate, prior) < 0)
+        winners.set(model.id, candidate);
+    }
   }
-  return results.sort(
-    (a, b) => b.score - a.score || a.variant.id.localeCompare(b.variant.id),
-  );
+  return (bestOnly ? [...winners.values()] : results).sort(compare);
 }
 export function bestPerModel(results: Recommendation[]): Recommendation[] {
   const seen = new Set<string>();
