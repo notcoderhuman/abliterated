@@ -3,11 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "description": "Offline catalogue and conservative inference compatibility estimates",
-  "repository": "github:notcoderhuman/abliterated",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/notcoderhuman/abliterated.git",
+    "directory": "packages/forge"
+  },
+  "homepage": "https://abliterated-forge.vercel.app/",
+  "bugs": {
+    "url": "https://github.com/notcoderhuman/abliterated/issues"
+  },
   "license": "MIT",
   "type": "module",
   "engines": {
-    "node": "24.x"
+    "node": "^22.18.0 || 24.x || 26.x"
   },
   "files": [
     "dist",
