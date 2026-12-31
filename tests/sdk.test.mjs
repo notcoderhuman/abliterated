@@ -13,6 +13,14 @@ const models = read("data/models/catalogue.json"),
   api = catalogue({ models, variants });
 const loq = read("data/benchmarks/loq.input.json");
 const root = "out/api/v1";
+test("Snapshot uses a platform-neutral gzip header", () => {
+  const bytes = fs.readFileSync(root + "/snapshot.gz");
+  assert.equal(bytes[9], 255);
+  assert.equal(
+    createHash("sha256").update(bytes).digest("hex"),
+    read(root + "/index.json").revision,
+  );
+});
 test("Stable IDs and complete static routes", () => {
   const index = read(root + "/models.json");
   assert.deepEqual(
