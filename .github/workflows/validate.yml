@@ -29,6 +29,8 @@ jobs:
           node-version: '24'
       - run: npm run test:engine
       - run: node --test tests/transport.test.cjs
+      - run: node --test tests/compatibility.test.mjs
+      - run: node scripts/compatibility.mjs ledger
   website:
     runs-on: ubuntu-latest
     timeout-minutes: 15
