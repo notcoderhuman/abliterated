@@ -1,0 +1,36 @@
+{
+  "variantId": "mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-GGUF:Huihui-Qwen3-0.6B-abliterated-v2.Q4_K_M.gguf",
+  "profile": {
+    "cpuId": "core-i5-12450hx",
+    "os": "windows",
+    "cpuArchitecture": "x86_64",
+    "ramGiB": 16,
+    "storageGiB": 4,
+    "temporaryStorageGiB": 1,
+    "mode": "dedicated",
+    "backend": "cuda",
+    "runtime": "llama.cpp",
+    "gpus": [
+      {
+        "id": "rtx-3050-laptop-6",
+        "manufacturer": "NVIDIA",
+        "vramGiB": 6
+      }
+    ],
+    "context": 2048,
+    "batch": 1,
+    "workload": "text",
+    "kvCacheBits": 16,
+    "gpuOffload": "auto",
+    "backendConfirmed": false,
+    "multiGpuConfirmed": false,
+    "osReserveGiB": 3,
+    "gpuReserveGiB": 1
+  },
+  "runtimeVersion": "b6000",
+  "date": "2026-12-30",
+  "osVersion": "Windows 11 (scenario)",
+  "instructions": "See docs/release-0.1.md for the benign single-sequence scenario. This is a planning input only.",
+  "revision": "0b07fe64bac9f656135b4f79d9cc6a19ef9d98f9",
+  "distributionRevision": "a79680f3df75798d82d8b84d69054d34ef67ab19"
+}

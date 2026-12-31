@@ -8,6 +8,8 @@ An evidence-led catalogue of locally downloadable, weight-abliterated AI checkpo
 
 **Creator and maintainer: Ayush Vij ([@notcoderhuman](https://github.com/notcoderhuman)).**
 
+[Website](https://abliterated-forge.vercel.app/) | [API v1](https://abliterated-forge.vercel.app/api/v1/index.json) | [CLI and TypeScript SDK](docs/developers.md) | [Release candidate and LOQ test](docs/release-0.1.md)
+
 > [Explore Abliterated Forge](https://abliterated-forge.vercel.app/) — an initial research catalogue with conservative, browser-local hardware estimates. Publisher claims are not independent verification.
 
 **30,748 candidates discovered · 439 reviewed checkpoints · 10629 available weight configurations · 13/13 categories populated**
