@@ -66,6 +66,9 @@ async function main() {
       permitted.add(k);
   for (const k of Object.keys(o))
     if (!permitted.has(k)) fail("Unexpected --" + k + " for " + cmd);
+  for (const [key, value] of Object.entries(o))
+    if (typeof value === "string" && !value.trim())
+      fail("Empty value for --" + key);
   const dir = o.cache ?? join(homedir(), ".abliterated-forge");
   const file = join(dir, "catalogue.cache");
   async function load(name) {
@@ -301,6 +304,14 @@ async function main() {
         fail("Expected a hardware profile");
       p = { ...p, ...(input.profile ?? input) };
     } else {
+      if (
+        o.device &&
+        find(hardware, o.device).kind === "gpu" &&
+        (o.gpu || o.vram || o.shared)
+      )
+        fail("Choose a GPU device or custom GPU memory, not both");
+      if (o.manufacturer && !o.vram && !o.shared)
+        fail("--manufacturer requires --vram or --shared");
       if (o.gpu && find(hardware, o.gpu).kind !== "gpu")
         fail("Expected a GPU ID");
       for (const key of [o.device, o.gpu].filter(Boolean))

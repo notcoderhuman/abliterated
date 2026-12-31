@@ -316,6 +316,11 @@ export function checkLedger(rows) {
       row.kind !== "estimate",
       "Estimates belong outside the measurements ledger",
     );
+    if (row.load === "loaded")
+      assert(
+        metrics.some((key) => row.metrics[key] !== null),
+        "Include at least one observed metric for a successful ledger submission",
+      );
   }
 }
 function main([command, file]) {

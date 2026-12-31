@@ -93,6 +93,10 @@ test("load failures need receipts and cannot report successful inference", () =>
     failure: null,
   };
   validate(external);
+  assert.throws(() => checkLedger([external]), /observed metric/);
+  checkLedger([
+    { ...external, metrics: { ...external.metrics, peakRamMiB: 128 } },
+  ]);
   assert.throws(
     () => validate({ ...external, estimate: base.estimate }),
     /calculated/,
