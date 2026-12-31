@@ -29,6 +29,8 @@ const snapshot = {
   categories: data("categories/taxonomy"),
 };
 const bytes = gzipSync(JSON.stringify(snapshot));
+// RFC 1952 OS field. The same catalogue must have one digest across build hosts.
+bytes[9] = 255;
 const revision = sha(bytes);
 writeFileSync(root + "snapshot.gz", bytes);
 const groups = Map.groupBy(variants, (v) => v.checkpoint_id);
