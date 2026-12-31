@@ -1,3 +1,6 @@
+import scenarios from "../../data/hardware/allocation-fixtures.json" with { type: "json" };
+export const allocationScenario = (runtime: string) =>
+  scenarios.find((x) => x.runtime === runtime);
 import matrix from "../../data/hardware/runtime-matrix.json" with { type: "json" };
 
 export type Fact<T> = {
@@ -90,7 +93,10 @@ export type Profile = {
     manufacturer: string;
   }[];
   context: number;
-  preference: "quality" | "balanced" | "speed";
+  preference: "quality" | "balanced" | "speed" | "memory";
+  weightBits?: number;
+  /** Explicit opt-in to a documented runtime allocation scenario. */
+  allocationVersion?: string;
   backendConfirmed: boolean;
   multiGpuConfirmed: boolean;
   osReserveGiB: number;
@@ -330,7 +336,7 @@ export function runtimeSupport(
 }
 
 // Published download bytes exclude runtime buffers and filesystem overhead.
-function downloadBytes(variant: Variant, projector = 0): number | null {
+export function downloadBytes(variant: Variant, projector = 0): number | null {
   const weights = variant.weight_size_bytes.value;
   if (
     !positive(weights) ||
@@ -445,6 +451,60 @@ export function assess(model: Model, variant: Variant, p: Profile): Assessment {
           out.reasons.push(
             "The download plus any temporary reserve exceeds available storage.",
           );
+      }
+    }
+    const scenario = allocationScenario(rt.id);
+    if (p.allocationVersion && p.allocationVersion !== scenario?.version)
+      return stop(
+        "Unknown",
+        "No allocation scenario for that runtime version.",
+      );
+    if (scenario) {
+      out.reasons.push(
+        scenario.version +
+          " reference: " +
+          scenario.method +
+          " " +
+          scenario.limitations,
+      );
+    }
+    if (
+      rt.id === "llama-android" &&
+      p.allocationVersion === "b6000" &&
+      (p.context !== 2048 || batch !== 1)
+    )
+      return stop(
+        "Unknown",
+        "The b6000 Android example only models one 2048-token context.",
+      );
+    const ov = rt.id === "openvino" && p.allocationVersion === "2025.2.0.0";
+    const ort =
+      rt.id === "onnxruntime-genai" && p.allocationVersion === "0.8.3";
+    if (
+      (ort || ov) &&
+      support.ok &&
+      p.mode === "cpu" &&
+      p.os === "linux" &&
+      p.cpuArchitecture === "x86_64" &&
+      model.family.value === "llama" &&
+      model.model_type.value === "language" &&
+      workload === "text" &&
+      kvBits === 16 &&
+      positive(model.context_length.value) &&
+      p.context <= model.context_length.value
+    ) {
+      const one = cacheBytes(
+        model,
+        ov ? Math.ceil(p.context / 32) * 32 : p.context,
+      );
+      if (one !== null && Number.isSafeInteger(one * batch)) {
+        out.kvGiB = (one * batch) / GiB;
+        out.supportLevel = support.level;
+        out.reasons.push(
+          ov
+            ? "Block-aligned logical FP16 footprint only. Actual pool capacity depends on the scheduler."
+            : "Shared past/present FP16 tensors only. ONNX file size is not an estimate of resident graph memory.",
+        );
       }
     }
     // KVCacheSimple grows in 256-token steps. Show one contiguous F16
@@ -829,37 +889,50 @@ export function rank(
     const assessment = assess(model, variant, profile);
     if (!["Optimal", "Good", "Workable"].includes(assessment.status)) continue;
     const bits = precisionBits(variant);
-    if (bits === null) continue;
+    if (
+      bits === null ||
+      (profile.weightBits !== undefined && bits !== profile.weightBits)
+    )
+      continue;
     const acceleration =
       profile.mode !== "cpu" && !assessment.offloading ? 1 : 0;
     const evidence = model.abliteration.status === "verified" ? 1 : 0;
     const native = assessment.supportLevel === "native" ? 1 : 0;
     const headroom = Math.max(0, assessment.headroom);
     const score =
-      (profile.preference === "quality"
-        ? bits * 10 + acceleration * 3 + headroom + evidence
-        : profile.preference === "speed"
-          ? acceleration * 100 +
-            20 / Math.max(0.1, assessment.weightGiB!) +
-            headroom * 5 +
-            evidence
-          : acceleration * 25 +
-            (bits >= 4 && bits <= 6 ? 12 : 0) +
-            Math.min(bits, 8) +
-            headroom * 10 +
-            evidence) +
-      native * 2;
+      profile.preference === "memory"
+        ? -(
+            assessment.weightGiB! +
+            assessment.kvGiB! +
+            (assessment.projectorGiB ?? 0) +
+            assessment.runtimeGiB!
+          )
+        : (profile.preference === "quality"
+            ? bits * 10 + acceleration * 3 + headroom + evidence
+            : profile.preference === "speed"
+              ? acceleration * 100 +
+                20 / Math.max(0.1, assessment.weightGiB!) +
+                headroom * 5 +
+                evidence
+              : acceleration * 25 +
+                (bits >= 4 && bits <= 6 ? 12 : 0) +
+                Math.min(bits, 8) +
+                headroom * 10 +
+                evidence) +
+          native * 2;
     results.push({
       model,
       variant,
       assessment,
       score,
       rankingExplanation:
-        profile.preference === "quality"
-          ? "Precision-first among feasible configurations; no benchmark-based intelligence claim."
-          : profile.preference === "speed"
-            ? "Accelerator residency and weight traffic proxy; tokens per second are unknown."
-            : "Balances conventional 4–6-bit precision, estimated headroom and accelerator residency.",
+        profile.preference === "memory"
+          ? "Lowest estimated weights, cache, projector and runtime allowance first. Shared memory is counted once."
+          : profile.preference === "quality"
+            ? "Precision-first among feasible configurations; no benchmark-based intelligence claim."
+            : profile.preference === "speed"
+              ? "Accelerator residency and weight traffic proxy; tokens per second are unknown."
+              : "Balances conventional 4–6-bit precision, estimated headroom and accelerator residency.",
     });
   }
   return results.sort(

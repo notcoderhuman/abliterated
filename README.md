@@ -50,14 +50,14 @@ Generated from validated datasets by `python -m scripts.generate`; see [progress
 | Pending without a decision | 84 |
 | Weight configurations | 10,629 |
 | Categories populated | 13 |
-| Hardware records | 228 |
+| Hardware records | 235 |
 | Runtimes documented / with estimator | 14 / 8 |
 
 Decision outcomes: confirmed-conversion 9,972, conflicting-evidence 340, conversion-lineage 426, duplicate-mirror 279, insufficient-evidence 6,081, needs-adapter-review 3, needs-clarification 10, needs-derivative-review 2,061, needs-duplicate-review 1, needs-lineage-review 9,095, needs-manual-review 50, needs-modality-review 107, rejected 1,813.
 
 Formats: AWQ 4, EXL2 1, GGUF 9,832, MLX 33, PyTorch 1, Safetensors 758. Largest families: qwen3 (50), qwen2 (47), qwen3_5 (46), llama (41), qwen3_vl (29), gemma4 (21), gemma3 (17), qwen3_5_moe (17).
 
-Hardware by platform: cloud 18, datacenter 11, desktop 74, embedded 2, laptop 48, mobile 4, server 6, single-board 4, unified 52, workstation 9. 47 capacities are flagged for manual source review.
+Hardware by platform: cloud 18, datacenter 11, desktop 74, embedded 2, laptop 55, mobile 4, server 6, single-board 4, unified 52, workstation 9. 47 capacities are flagged for manual source review.
 
 **Known limitations:** Source inspection extracts review leads; it does not establish acceptance or independent verification. Rule-assisted acceptance records a quoted publisher statement at a pinned revision; it is publisher-claimed, not verified. Discovery covers the configured public Hub queries; it is not proof that every model has been found. No physical hardware measurements or independently verified task benchmarks are claimed.
 

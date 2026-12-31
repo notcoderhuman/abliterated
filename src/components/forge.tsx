@@ -1,5 +1,9 @@
 "use client";
 import { expandInventory } from "../engine/analysis";
+import {
+  ConfigurationExplorer,
+  AllocationReference,
+} from "./configuration-explorer";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef } from "react";
@@ -36,6 +40,7 @@ import { Button } from "./ui/button";
 import { useEffect, useMemo, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import {
+  allocationScenario,
   assess,
   rank,
   bestPerModel,
@@ -213,6 +218,7 @@ export default function Forge({ route }: { route: string[] }) {
   const [variants, setVariants] = useState<Variant[]>([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [analysisId, setAnalysisId] = useState(0);
   const [results, setResults] = useState<Recommendation[] | null>(null);
   const [analysisProfile, setAnalysisProfile] = useState<Profile | null>(null);
   const [compare, setCompare] = useState<string[]>([]);
@@ -307,9 +313,14 @@ export default function Forge({ route }: { route: string[] }) {
         vs = expandInventory(await response.json());
         setVariants(vs);
       }
-      const p = { ...profile, basic };
+      const p = {
+        ...profile,
+        basic,
+        allocationVersion: basic ? undefined : profile.allocationVersion,
+      };
       setResults(bestPerModel(rank(models, vs, p)));
       setAnalysisProfile(p);
+      setAnalysisId((n) => n + 1);
       setLimit(12);
       setNotice(
         "Analysis complete. Results use estimates, not measured performance.",
@@ -344,6 +355,7 @@ export default function Forge({ route }: { route: string[] }) {
       setProfile({
         ...initialHardwareProfile,
         ...saved,
+        allocationVersion: undefined,
         backendConfirmed: false,
         multiGpuConfirmed: false,
       });
@@ -919,6 +931,15 @@ export default function Forge({ route }: { route: string[] }) {
             update results. Unknown or incompatible configurations are omitted.
           </p>
         )}
+        {results && analysisProfile && view === "hardware" && (
+          <ConfigurationExplorer
+            key={analysisId}
+            initial={ranked[0]?.model.id}
+            profile={analysisProfile}
+            models={models}
+            variants={variants}
+          />
+        )}
         {view === "trending" && (
           <p className="notice">
             Trending scores are unavailable in this snapshot. Download counts
@@ -1166,7 +1187,7 @@ export default function Forge({ route }: { route: string[] }) {
                 {runtimes.map((rt) => (
                   <option key={rt.id} value={rt.id}>
                     {rt.name} · {rt.formats.join(", ")}
-                    {rt.estimator ? "" : " · no estimator"}
+                    {rt.estimator ? "" : " · no full estimate"}
                   </option>
                 ))}
               </select>
@@ -1422,9 +1443,52 @@ export default function Forge({ route }: { route: string[] }) {
             )}
           </>
         )}
+        <div className="form-grid">
+          <Field label="Weight precision">
+            <select
+              disabled={!filtersReady}
+              value={profile.weightBits ?? ""}
+              onChange={(e) =>
+                update(
+                  "weightBits",
+                  e.target.value ? Number(e.target.value) : undefined,
+                )
+              }
+            >
+              <option value="">Any documented precision</option>
+              {[2, 3, 4, 5, 6, 8, 16, 32].map((n) => (
+                <option key={n} value={n}>
+                  {n}-bit
+                </option>
+              ))}
+            </select>
+          </Field>
+        </div>
+        <AllocationReference runtime={profile.runtime} />
+        {!basic &&
+          ["onnxruntime-genai", "openvino", "llama-android"].includes(
+            profile.runtime,
+          ) && (
+            <label>
+              <input
+                type="checkbox"
+                checked={Boolean(profile.allocationVersion)}
+                disabled={!filtersReady}
+                onChange={(e) =>
+                  update(
+                    "allocationVersion",
+                    e.target.checked
+                      ? allocationScenario(profile.runtime)?.version
+                      : undefined,
+                  )
+                }
+              />
+              Use this exact version and cache scenario for a partial estimate
+            </label>
+          )}
         <fieldset className="preferences">
           <legend>Optimize for</legend>
-          {(["quality", "balanced", "speed"] as const).map((mode) => (
+          {(["quality", "balanced", "speed", "memory"] as const).map((mode) => (
             <label
               key={mode}
               className={profile.preference === mode ? "selected" : ""}
@@ -1440,7 +1504,9 @@ export default function Forge({ route }: { route: string[] }) {
                 ? "Quality"
                 : mode === "speed"
                   ? "Speed"
-                  : "Balanced"}
+                  : mode === "memory"
+                    ? "Memory"
+                    : "Balanced"}
             </label>
           ))}
         </fieldset>
