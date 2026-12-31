@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import { catalogue } from "../packages/forge/dist/packages/forge/library.js";
-import { rank, assess } from "../src/engine/index.ts";
+import { rank, assess, bestPerModel } from "../src/engine/index.ts";
 const read = (p) => JSON.parse(fs.readFileSync(p));
 const models = read("data/models/catalogue.json"),
   variants = read("data/quantizations/variants.json"),
@@ -49,6 +49,10 @@ test("SDK is equivalent to engine rank including LOQ with and without confirmati
       backendConfirmed,
     };
     const expected = rank(models, variants, profile);
+    assert.deepEqual(
+      rank(models, variants, profile, "", "", true),
+      bestPerModel(expected),
+    );
     assert.deepEqual(api.recommendModels(profile), expected);
     if (backendConfirmed) assert.ok(expected.length);
   }
@@ -132,6 +136,11 @@ test("CLI snapshot install, JSON filters, assessment and failure isolation", (t)
   fs.writeFileSync(join(dir, "snapshot.gz"), "bad");
   run(["update", "--source", dir], false);
   assert.equal(run(["stats"]).revision, meta.revision);
+  fs.writeFileSync(join(dir, "search.index"), "broken");
+  assert.deepEqual(
+    run(["search", "qwen", "--format", "GGUF", "--quant", "Q4_K_M"]).result,
+    search.result,
+  );
   fs.writeFileSync(join(dir, "catalogue.cache"), "damaged");
   run(["stats"], false);
   run(["update", "--source", root]);
@@ -157,6 +166,13 @@ test("Published layout installs offline with only the CLI, declarations, data an
     assert.equal(child.status, 0, child.stderr);
     return child.stdout;
   };
+  const pkg = read("packages/forge/package.json");
+  assert.deepEqual(Object.keys(pkg.dependencies ?? {}), []);
+  assert.equal(pkg.license, "MIT");
+  assert.equal(
+    fs.readFileSync("packages/forge/LICENSE", "utf8").replaceAll("\r", ""),
+    fs.readFileSync("LICENSE", "utf8").replaceAll("\r", ""),
+  );
   const [tar] = JSON.parse(
     npm("pack", "./packages/forge", "--pack-destination", dir, "--json"),
   );

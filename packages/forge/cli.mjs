@@ -103,13 +103,36 @@ async function main() {
   }
   if (digest(bytes) !== revision)
     fail("Cache integrity check failed. Run update.");
-  const data = JSON.parse(
-    gunzipSync(bytes, { maxOutputLength: 128 * 1024 * 1024 }),
-  );
+  // Keep the original snapshot authoritative for old caches and damaged partitions.
+  const bucket = (id) => digest(id).slice(0, 1);
+  const part =
+    cmd === "stats"
+      ? "stats"
+      : cmd === "recommend" && o.variant
+        ? "variant-" + bucket(o.variant)
+        : ["search", "models"].includes(cmd)
+          ? "search"
+          : null;
+  function readPart() {
+    if (!part || cmd === "update") return;
+    try {
+      const buf = fs.readFileSync(join(dir, part + ".index"));
+      const payload = buf.subarray(64);
+      if (buf.toString("ascii", 0, 64) !== digest(payload)) return;
+      const entry = JSON.parse(payload);
+      if (entry.revision === revision && entry.key === part) return entry.data;
+    } catch {
+      return;
+    }
+  }
+  const fast = readPart();
+  const data =
+    fast ??
+    JSON.parse(gunzipSync(bytes, { maxOutputLength: 128 * 1024 * 1024 }));
   const { models, variants, hardware, statistics, benchmarks } = data;
   if (
-    models.length !== statistics.checkpoints ||
-    variants.length !== statistics.variants ||
+    (!fast && models.length !== statistics.checkpoints) ||
+    (!fast && variants.length !== statistics.variants) ||
     JSON.stringify(data.matrix.runtimes) !== JSON.stringify(runtimes) ||
     data.fixtures.some(
       (f) =>
@@ -123,6 +146,67 @@ async function main() {
     fs.writeFileSync(tmp, Buffer.concat([Buffer.from(revision), bytes]), {
       flag: "wx",
     });
+    function writePart(key, content) {
+      const payload = Buffer.from(
+        JSON.stringify({ revision, key, data: content }),
+      );
+      const name = join(dir, key + ".index");
+      const stage = name + "." + randomUUID();
+      fs.writeFileSync(
+        stage,
+        Buffer.concat([Buffer.from(digest(payload)), payload]),
+        { flag: "wx" },
+      );
+      fs.renameSync(stage, name);
+    }
+    const core = {
+      matrix: data.matrix,
+      fixtures: data.fixtures,
+      statistics,
+      hardware: { length: hardware.length },
+      models: [],
+      variants: [],
+    };
+    writePart("stats", core);
+    const summaries = models.map(
+      ({
+        id,
+        name,
+        publisher,
+        base_model,
+        family,
+        architecture,
+        parameter_count,
+        abliteration,
+      }) => ({
+        id,
+        name,
+        publisher,
+        base_model,
+        family,
+        architecture,
+        parameter_count,
+        abliteration: { status: abliteration.status },
+      }),
+    );
+    writePart("search", {
+      ...core,
+      models: summaries,
+      variants: variants.map(({ checkpoint_id, format, precision }) => ({
+        checkpoint_id,
+        format,
+        precision: { value: precision.value },
+      })),
+    });
+    for (const [key, rows] of Map.groupBy(variants, (v) => bucket(v.id))) {
+      const ids = new Set(rows.map((v) => v.checkpoint_id));
+      writePart("variant-" + key, {
+        ...core,
+        hardware,
+        models: models.filter((m) => ids.has(m.id)),
+        variants: rows,
+      });
+    }
     fs.renameSync(tmp, file);
   }
   if (Date.now() - Date.parse(statistics.snapshot_at) > 7 * 86400000)
