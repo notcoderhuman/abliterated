@@ -1,4 +1,4 @@
-import type { Profile } from "./index";
+import type { Profile } from "./index.js";
 
 type Component = {
   id: string;

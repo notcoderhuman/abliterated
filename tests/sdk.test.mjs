@@ -197,4 +197,101 @@ test("Published layout installs offline with only the CLI, declarations, data an
     { encoding: "utf8" },
   );
   assert.equal(installed.stdout.trim(), tar.version);
+  const typed = join(dir, "consumer.mts");
+  fs.writeFileSync(
+    typed,
+    "import {catalogue,assess,rank,selectComponent,type Profile,type Assessment,type Model,type Variant} from 'abliterated-forge'; const estimate:(m:Model,v:Variant,p:Profile)=>Assessment=assess; void [catalogue,rank,selectComponent,estimate]",
+  );
+  const compile = spawnSync(
+    process.execPath,
+    [
+      "node_modules/typescript/bin/tsc",
+      "--ignoreConfig",
+      "--noEmit",
+      "--strict",
+      "--module",
+      "NodeNext",
+      "--target",
+      "ES2023",
+      typed,
+    ],
+    { encoding: "utf8" },
+  );
+  assert.equal(compile.status, 0, compile.stdout + compile.stderr);
+  const prefix = join(dir, "global");
+  npm("install", "--global", "--prefix", prefix, join(dir, tar.filename));
+  const windows = process.platform === "win32";
+  const bin = windows ? prefix : join(prefix, "bin");
+  const execute = (...args) => {
+    const result = spawnSync(
+      windows ? "cmd.exe" : "abliterated-forge",
+      windows ? ["/d", "/c", "abliterated-forge.cmd", ...args] : args,
+      {
+        cwd: dir,
+        encoding: "utf8",
+        env: {
+          ...process.env,
+          PATH: bin + (windows ? ";" : ":") + process.env.PATH,
+        },
+      },
+    );
+    assert.equal(result.status, 0, result.stderr);
+    return JSON.parse(result.stdout);
+  };
+  fs.mkdirSync(join(dir, "source"));
+  for (const file of ["index.json", "snapshot.gz"])
+    fs.copyFileSync(join("public/api/v1", file), join(dir, "source", file));
+  const update = () =>
+    execute("update", "--source", "source", "--cache", "cache", "--json");
+  const receipt = update();
+  assert.equal(receipt.schema, "forge.cli.v1");
+  assert.equal(receipt.revision, read("public/api/v1/index.json").revision);
+  fs.writeFileSync(join(dir, "cache", "stats.index"), "broken");
+  assert.deepEqual(
+    execute("stats", "--cache", "cache", "--json").result,
+    receipt.result,
+  );
+  update();
+  assert.ok(fs.statSync(join(dir, "cache", "stats.index")).size > 64);
+});
+
+test("API v1 and CLI receipt contract", () => {
+  const manifest = read(root + "/index.json");
+  assert.equal(manifest.schema, "forge.catalogue.v1");
+  for (const key of [
+    "checkpoint",
+    "variant",
+    "distribution",
+    "hardware",
+    "runtime",
+    "statistics",
+    "profile",
+    "assessment",
+    "compatibility",
+    "evidence",
+  ]) {
+    const path = manifest.schemas[key];
+    assert.equal(
+      path,
+      key === "compatibility"
+        ? "compatibility/schema.json"
+        : "schemas/" + key + ".json",
+    );
+    assert.equal(read(root + "/" + path).type, "object");
+  }
+  for (const row of read(root + "/models.json")) {
+    for (const key of [
+      "id",
+      "publisher",
+      "name",
+      "evidence",
+      "model",
+      "inventory",
+    ])
+      assert.equal(typeof row[key], "string");
+    assert.equal(row.inventory, row.model.replace(/^models\//, "variants/"));
+  }
+  for (const v of variants)
+    for (const file of v.files)
+      assert.ok(file.url.includes("/resolve/" + v.revision + "/"));
 });
