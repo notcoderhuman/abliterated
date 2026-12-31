@@ -125,3 +125,37 @@ Windows 11 build 26300, Node 24.19.0, Playwright Chromium, reduced motion, 390 Ã
 | Immediate JS heap, MiB | 27.5 / 35 | 35 / 35 |
 
 The end-to-end search, analysis and immediate heap targets were missed. In five separate diagnostic runs per build after explicit garbage collection both retained 13 MiB in every run. This does not remove the transient memory cost. CLI subprocess samples with the local cache (seven per command) gave median / P95 times of 165 / 201 ms for version, 600 / 632 ms for statistics, 569 / 595 ms for Qwen search and 591 / 622 ms for one LOQ variant estimate. These include Node startup. Offline commands decompress the snapshot per process. Reuse a library instance for repeated queries. The API manifest was 722 bytes, model list 173,665 bytes and snapshot 1,867,502 bytes on this build.
+## Phase 5E release candidate
+
+The private 0.1.0 tarball targets Node 24.x on Windows, macOS and Linux. It uses the website engine and requires no runtime dependencies. This release adds offline query indexes, conservative allocation explanations and exact variant lookup. The API v1 data contract is unchanged.
+
+Run `abliterated-forge update` once to build indexes. For an offline machine, use `abliterated-forge update --source out/api/v1`. Statistics and search use separate indexes. Exact assessments use one of sixteen partitions selected by the variant ID digest. Full rankings and model details still use the full snapshot. The CLI validates the snapshot digest on every operation and checks each partition's digest, key and revision. Old caches and missing or damaged indexes fall back to the snapshot. Allow extra disk space for local indexes. A cache is trusted local data. Hashes detect corruption, not malicious replacement of a snapshot and its digest together.
+
+### Using the SDK for repeated assessments
+
+Load the catalogue once as in the typed integration example above. With the repository checkout available, reuse it for a context sweep.
+
+```js
+const scenario = JSON.parse(readFileSync("data/benchmarks/loq.input.json"))
+for (const context of [2048, 4096, 8192]) {
+  const assessment = api.estimateMemory(scenario.variantId, {
+    ...scenario.profile, preference: "balanced", context
+  })
+  console.log(context, assessment.status, assessment.reasons)
+}
+```
+
+The unconfirmed backend may return Unknown. Do not publish estimates as measured performance.
+
+### Release procedure
+
+1. Require explicit maintainer authorization before changing the private package flag or publishing. Check registry name ownership, maintainer credentials and two-factor authentication.
+2. Use a clean checkout and Node 24. Run `npm ci`, `npm run build`, `npm run test:sdk`, `npm run test:package` and `npm audit --omit=dev`. Require the three operating-system jobs and website validation.
+3. In an approved release PR remove the private flag only in packages/forge/package.json. Review MIT licensing, third-party attribution, declarations, CLI executable and bundled runtime fixtures. Keep the root application private.
+4. Run `npm pack ./packages/forge --json`, inspect the files and integrity digest, install the exact tarball into an empty directory, then check `npm publish ./abliterated-forge-0.1.0.tgz --dry-run`. After authorization publish that audited tarball using the maintainer account and verify the registry integrity digest before announcing it.
+
+### Starter contributions
+
+- Add a regression fixture for a second documented unified-memory device. Check that dedicated VRAM stays separate.
+- Document one missing runtime allocation using a pinned source, version, backend and reproduction steps. Keep Unknown where workspace or peak overlap is unresolved.
+- Submit a real compatibility receipt using the benchmark template and validator. Redact local paths and private identifiers.

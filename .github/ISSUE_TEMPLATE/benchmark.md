@@ -27,3 +27,5 @@ For an inference report, attach a redacted forge.compatibility.v1 record validat
 - Exact benign workload and reproduction instructions
 
 Leave unmeasured values null. Never attach model files or private logs.
+
+Attach a redacted JSON receipt validated with `node scripts/compatibility.mjs check FILE`. Include exact runtime and OS versions, model and distribution revisions, driver version and commands to reproduce. Mark the source as measured or published and link external measurements. Leave unknown metrics null. Do not submit generated estimates as observations.
