@@ -1,8 +1,24 @@
 # Abliterated Forge developer guide
 
-## Local installation
+## Install the CLI
 
-Use Node 24 and a checkout of this repository. The CLI has no runtime dependencies. The package is private pending a separate registry release decision. From the repository root run
+[abliterated-forge on npm](https://www.npmjs.com/package/abliterated-forge) | [v0.1.0 release and checksums](https://github.com/notcoderhuman/abliterated/releases/tag/v0.1.0)
+
+Use Node 22.18+ within 22.x, 24.x or 26.x.
+
+```sh
+npm install -g abliterated-forge
+abliterated-forge update
+abliterated-forge stats
+abliterated-forge search qwen
+abliterated-forge hardware list
+```
+
+The update command downloads catalogue metadata only. Install the SDK in a project with `npm install abliterated-forge`.
+
+## Building from source
+
+Use Node 24 and a checkout of this repository. The CLI has no runtime dependencies.
 
 ```sh
 npm ci
@@ -18,7 +34,7 @@ To avoid a global install use `node packages/forge/cli.mjs` after the SDK build.
 
 ## Read-only HTTP interface
 
-Serve the exported out directory. Paths below are relative to `/api/v1/`. The production URL requires deployment of this milestone. Static hosting has no server-side filtering or write interface. Browser integrations should use same-origin requests unless their host explicitly supplies cross-origin headers.
+Serve the exported out directory. Paths below are relative to `/api/v1/`. Static hosting has no server-side filtering or write interface. Browser integrations should use same-origin requests unless their host explicitly supplies cross-origin headers.
 
 | Path | Response |
 | --- | --- |
@@ -125,9 +141,9 @@ Windows 11 build 26300, Node 24.19.0, Playwright Chromium, reduced motion, 390 Ã
 | Immediate JS heap, MiB | 27.5 / 35 | 35 / 35 |
 
 The end-to-end search, analysis and immediate heap targets were missed. In five separate diagnostic runs per build after explicit garbage collection both retained 13 MiB in every run. This does not remove the transient memory cost. CLI subprocess samples with the local cache (seven per command) gave median / P95 times of 165 / 201 ms for version, 600 / 632 ms for statistics, 569 / 595 ms for Qwen search and 591 / 622 ms for one LOQ variant estimate. These include Node startup. Offline commands decompress the snapshot per process. Reuse a library instance for repeated queries. The API manifest was 722 bytes, model list 173,665 bytes and snapshot 1,867,502 bytes on this build.
-## Phase 5E release candidate
+## Release 0.1.0
 
-The private 0.1.0 tarball targets Node 22.18+ within 22.x, 24.x and 26.x on Windows, macOS and Linux. It uses the website engine and requires no runtime dependencies. This release adds offline query indexes, conservative allocation explanations and exact variant lookup. The API v1 data contract is unchanged.
+The 0.1.0 tarball targets Node 22.18+ within 22.x, 24.x and 26.x on Windows, macOS and Linux. It uses the website engine and requires no runtime dependencies. This release adds offline query indexes, conservative allocation explanations and exact variant lookup. The API v1 data contract is unchanged.
 
 Run `abliterated-forge update` once to build indexes. For an offline machine, use `abliterated-forge update --source out/api/v1`. Statistics and search use separate indexes. Exact assessments use one of sixteen partitions selected by the variant ID digest. Full rankings and model details still use the full snapshot. The CLI validates the snapshot digest on every operation and checks each partition's digest, key and revision. Old caches and missing or damaged indexes fall back to the snapshot. Allow extra disk space for local indexes. A cache is trusted local data. Hashes detect corruption, not malicious replacement of a snapshot and its digest together.
 
@@ -147,12 +163,9 @@ for (const context of [2048, 4096, 8192]) {
 
 The unconfirmed backend may return Unknown. Do not publish estimates as measured performance.
 
-### Release procedure
+### Future releases
 
-1. Require explicit maintainer authorization before changing the private package flag or publishing. Check registry name ownership, maintainer credentials and two-factor authentication.
-2. Use a clean checkout and Node 24. Run `npm ci`, `npm run build`, `npm run test:sdk`, `npm run test:package` and `npm audit --omit=dev`. Require the three operating-system jobs and website validation.
-3. In an approved release PR remove the private flag only in packages/forge/package.json. Review MIT licensing, third-party attribution, declarations, CLI executable and bundled runtime fixtures. Keep the root application private.
-4. Run `npm pack ./packages/forge --json`, inspect the files and integrity digest, install the exact tarball into an empty directory, then check `npm publish ./abliterated-forge-0.1.0.tgz --dry-run`. After authorization publish that audited tarball using the maintainer account and verify the registry integrity digest before announcing it.
+Use the [release checklist](release-0.1.md) with the next version and explicit maintainer approval.
 
 ### Starter contributions
 

@@ -10,6 +10,22 @@ An evidence-led catalogue of locally downloadable, weight-abliterated AI checkpo
 
 [Website](https://abliterated-forge.vercel.app/) | [API v1](https://abliterated-forge.vercel.app/api/v1/index.json) | [CLI and TypeScript SDK](docs/developers.md) | [Release candidate and LOQ test](docs/release-0.1.md)
 
+## Install the CLI
+
+[abliterated-forge on npm](https://www.npmjs.com/package/abliterated-forge) | [v0.1.0 release and checksums](https://github.com/notcoderhuman/abliterated/releases/tag/v0.1.0)
+
+Use Node 22.18+ within 22.x, 24.x or 26.x.
+
+```sh
+npm install -g abliterated-forge
+abliterated-forge update
+abliterated-forge stats
+abliterated-forge search qwen
+abliterated-forge hardware list
+```
+
+The update command downloads catalogue metadata only. Install the SDK in a project with `npm install abliterated-forge`.
+
 > [Explore Abliterated Forge](https://abliterated-forge.vercel.app/) — an initial research catalogue with conservative, browser-local hardware estimates. Publisher claims are not independent verification.
 
 **30,748 candidates discovered · 439 reviewed checkpoints · 10629 available weight configurations · 13/13 categories populated**

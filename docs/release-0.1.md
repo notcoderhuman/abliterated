@@ -1,12 +1,28 @@
-# Abliterated Forge 0.1.0 release candidate
+# Abliterated Forge 0.1.0 release
 
-## Proposed GitHub release notes
+## Install the CLI
+
+[abliterated-forge on npm](https://www.npmjs.com/package/abliterated-forge) | [v0.1.0 release and checksums](https://github.com/notcoderhuman/abliterated/releases/tag/v0.1.0)
+
+Use Node 22.18+ within 22.x, 24.x or 26.x.
+
+```sh
+npm install -g abliterated-forge
+abliterated-forge update
+abliterated-forge stats
+abliterated-forge search qwen
+abliterated-forge hardware list
+```
+
+The update command downloads catalogue metadata only. Install the SDK in a project with `npm install abliterated-forge`.
+
+## GitHub release notes
 
 Search publisher-documented checkpoints, inspect revision-pinned files and estimate hardware fit offline. The Node CLI and typed SDK share the website engine. API v1 offers individual inventories and a digest-checked snapshot. Unknown estimates indicate missing evidence. No model weights or measured benchmarks are bundled.
 
 The MIT package contains project code and sourced runtime metadata. Publisher documentation and model licenses remain separate. No third-party runtime modules are bundled. See [developer integrations](developers.md) and [measurement review](compatibility-testing.md).
 
-## Install the local candidate
+## Rebuild the local package
 
 Use Node 24 for the repository build. Run the following from a clean checkout.
 
@@ -23,17 +39,9 @@ abliterated-forge search qwen --format GGUF --json | python -c "import json,sys;
 
 The packer normalizes text endings, stages twelve allowed files, packs twice with the same local toolchain and rejects byte differences. Compare SHA256SUMS with Get-FileHash on Windows or sha256sum on Linux. Repeat checks after any metadata change. The private candidate digest does not identify a future public tarball.
 
-## Release gates
+## Release verification
 
-No tag, GitHub release or npm publication is authorized. After explicit approval, verify registry ownership, branch checks, MIT license and notices. Remove private only in packages/forge/package.json via a reviewed change. Rebuild and inspect the exact tarball. Verify npm account identity with npm whoami and use interactive MFA. Run from the repository root after review.
-
-```sh
-npm publish ./.cache/release/abliterated-forge-0.1.0.tgz --access public --dry-run
-npm publish ./.cache/release/abliterated-forge-0.1.0.tgz --access public
-npm view abliterated-forge@0.1.0 dist.integrity
-```
-
-Compare registry integrity against the approved tarball's base64 SHA-512. With separate release approval, tag the audited commit v0.1.0 and attach the approved tarball and SHA256SUMS to its GitHub release using the proposed notes above. Keep a single audited artifact across both destinations.
+The published artifact has SHA-256 `70c9021a60b4ed68464edbbb578ad619395a9f1c19638b0870250a7daef07098`. Verify downloads against SHA256SUMS. For future versions, obtain explicit maintainer authorization, run the full validation matrix, compare the audited archive to registry integrity, and verify clean installation before tagging.
 
 For future [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/), configure the package for notcoderhuman/abliterated and an exact workflow filename with a protected release environment. Use a supported current npm CLI on a GitHub-hosted runner. Grant contents read and id-token write only to a reviewed publishing job. Never expose publish permissions to pull requests. Verify the public repository association and provenance attestation on npm. The initial manual release does not establish OIDC provenance. No publisher or release credentials are configured by these instructions.
 

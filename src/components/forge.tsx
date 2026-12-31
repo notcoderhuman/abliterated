@@ -2502,6 +2502,14 @@ function InfoPage({ view }: { view: string }) {
           </p>
           <h2>Developer access</h2>
           <p>
+            Install the{" "}
+            <a href="https://www.npmjs.com/package/abliterated-forge">
+              CLI from npm
+            </a>{" "}
+            with <code>npm install -g abliterated-forge</code>, then run{" "}
+            <code>abliterated-forge update</code>.
+          </p>
+          <p>
             Explore the <a href="/api/v1/index.json">read-only API v1</a>,{" "}
             <a href="/api/v1/compatibility/schema.json">compatibility schema</a>{" "}
             and{" "}
