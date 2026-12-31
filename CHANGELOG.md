@@ -1,5 +1,11 @@
 # Changelog
 
+## Phase 3J
+
+- Grouped hardware inventory metadata, retained per-model recommendations and added stage timings.
+- Added Muse-Glimmer, 69 conversion decisions and seven hardware profiles.
+- Bounded weekly evidence fetches and added a [Phase 3 exit assessment](docs/phase-3j.md).
+
 ## Phase 3I
 
 - Added three reviewed originals and resolved 64 conversions with pinned evidence.

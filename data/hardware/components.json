@@ -4947,6 +4947,339 @@
     ]
   },
   {
+    "id": "m5-max-128",
+    "name": "Apple M5 Max · 128 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "ram_gib": {
+      "value": 128,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "Unified LPDDR",
+    "source": "https://support.apple.com/en-us/148301",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Unified memory is shared by the CPU, GPU and operating system; RAM and VRAM are not added. Bandwidth is the chip family upper bound, not measured inference throughput."
+    ]
+  },
+  {
+    "id": "m5-max-48",
+    "name": "Apple M5 Max · 48 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "ram_gib": {
+      "value": 48,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "Unified LPDDR",
+    "source": "https://support.apple.com/en-us/148301",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Unified memory is shared by the CPU, GPU and operating system; RAM and VRAM are not added. Bandwidth is the chip family upper bound, not measured inference throughput."
+    ]
+  },
+  {
+    "id": "m5-max-64",
+    "name": "Apple M5 Max · 64 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "ram_gib": {
+      "value": 64,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "Unified LPDDR",
+    "source": "https://support.apple.com/en-us/148301",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Unified memory is shared by the CPU, GPU and operating system; RAM and VRAM are not added. Bandwidth is the chip family upper bound, not measured inference throughput."
+    ]
+  },
+  {
+    "id": "m5-pro-24",
+    "name": "Apple M5 Pro · 24 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "ram_gib": {
+      "value": 24,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": 307,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301",
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "Unified LPDDR",
+    "source": "https://support.apple.com/en-us/148301",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Unified memory is shared by the CPU, GPU and operating system; RAM and VRAM are not added. Bandwidth is the chip family upper bound, not measured inference throughput."
+    ]
+  },
+  {
+    "id": "m5-pro-48",
+    "name": "Apple M5 Pro · 48 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "ram_gib": {
+      "value": 48,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": 307,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301",
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "Unified LPDDR",
+    "source": "https://support.apple.com/en-us/148301",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Unified memory is shared by the CPU, GPU and operating system; RAM and VRAM are not added. Bandwidth is the chip family upper bound, not measured inference throughput."
+    ]
+  },
+  {
+    "id": "m5-pro-64",
+    "name": "Apple M5 Pro · 64 GB unified",
+    "kind": "device",
+    "manufacturer": "Apple",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "ram_gib": {
+      "value": 64,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301"
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": true,
+    "variant": "unified",
+    "bandwidth_gbps": {
+      "value": 307,
+      "provenance": "publisher-reported",
+      "source": "https://support.apple.com/en-us/148301",
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": "Unified LPDDR",
+    "source": "https://support.apple.com/en-us/148301",
+    "checked_at": "2026-12-31",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [
+        "bandwidth_gbps",
+        "ram_gib"
+      ],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Unified memory is shared by the CPU, GPU and operating system; RAM and VRAM are not added. Bandwidth is the chip family upper bound, not measured inference throughput."
+    ]
+  },
+  {
     "id": "core-ultra-7-258v-32",
     "name": "Intel Core Ultra 7 258V · 32 GB on-package",
     "kind": "device",
@@ -5370,6 +5703,59 @@
     "memory_type": null,
     "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-2-mobile-platform",
     "checked_at": "2026-12-30",
+    "source_check": {
+      "http_status": 200,
+      "confirmed": [],
+      "unconfirmed": [],
+      "manual_review_required": false
+    },
+    "notes": [
+      "Nominal manufacturer capacity; enter actual installed memory and available storage. Runtime and driver compatibility are evaluated separately.",
+      "Enter device RAM. Adreno and Hexagon do not add separate memory. Android runtime, operator coverage and device-specific memory limits require confirmation."
+    ]
+  },
+  {
+    "id": "snapdragon-8-gen-3",
+    "name": "Snapdragon 8 Gen 3 (mobile)",
+    "kind": "device",
+    "manufacturer": "Qualcomm",
+    "architecture": {
+      "value": "arm64",
+      "provenance": "publisher-reported",
+      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-3-mobile-platform"
+    },
+    "ram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "vram_gib": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "unified_memory": false,
+    "variant": "mobile",
+    "bandwidth_gbps": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null,
+      "unit": "GB/s",
+      "qualifier": null
+    },
+    "instruction_sets": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "backend_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "memory_type": null,
+    "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-3-mobile-platform",
+    "checked_at": "2026-12-31",
     "source_check": {
       "http_status": 200,
       "confirmed": [],

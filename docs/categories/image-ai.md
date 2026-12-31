@@ -4,7 +4,7 @@
 
 Capability assignments retain publisher or base-model provenance; they are not measured derivative scores.
 
-**Coverage** · 4 of 11 tasks represented · 6 with publisher task claims · 130 with inherited evidence only.
+**Coverage** · 4 of 11 tasks represented · 7 with publisher task claims · 130 with inherited evidence only.
 
 Neither a general task claim nor an inherited label establishes specialist training.
 
@@ -62,6 +62,7 @@ No reviewed qualifying checkpoint currently recorded.
 | [elysey/Muse-Glimmer-1.5-Abliterated-BF16](https://huggingface.co/elysey/Muse-Glimmer-1.5-Abliterated-BF16) | 29.78B | [publisher-claimed](https://huggingface.co/elysey/Muse-Glimmer-1.5-Abliterated-BF16/blob/2475a1d665c51067fd1586a9ce938dbde3299715/README.md) | Safetensors | 55.46–55.46 GiB | 49 | 0 |
 | [elysey/Qwen4-35B-A3B-Abliterated-BF16](https://huggingface.co/elysey/Qwen4-35B-A3B-Abliterated-BF16) | 56.82B | [publisher-claimed](https://huggingface.co/elysey/Qwen4-35B-A3B-Abliterated-BF16/blob/ec7afa2463a0b0d77984c54f5cb1b368b59141f6/README.md) | Safetensors | 105.84–105.84 GiB | 0 | 0 |
 | [failspy/Phi-3-vision-128k-instruct-abliterated-alpha](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha) | Unknown | [publisher-claimed](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md) | PyTorch | 7.72–7.72 GiB | 133 | 17 |
+| [feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated](https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated) | 29.78B | [publisher-claimed](https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/blob/b0dc6a14f56f58246ac157a90debc471432dd083/README.md) | Safetensors | 55.46–55.46 GiB | 0 | 0 |
 | [filvyb/InternVL3_5-14B-HF-heretic](https://huggingface.co/filvyb/InternVL3_5-14B-HF-heretic) | 15.12B | [publisher-claimed](https://huggingface.co/filvyb/InternVL3_5-14B-HF-heretic/blob/7009e9f876688f786bbbfaad7559ebbcd5cae81c/README.md) | Safetensors | 28.16–28.16 GiB | 31 | 0 |
 | [filvyb/InternVL3_5-1B-HF-heretic](https://huggingface.co/filvyb/InternVL3_5-1B-HF-heretic) | 1.06B | [publisher-claimed](https://huggingface.co/filvyb/InternVL3_5-1B-HF-heretic/blob/30d85b0d0233093fcfec2f51cb9d0fcd57e50657/README.md) | Safetensors | 1.98–1.98 GiB | 22 | 1 |
 | [gearwave00001/Huihui-Qwen3.8-27B-Radiance-NVFP4](https://huggingface.co/gearwave00001/Huihui-Qwen3.8-27B-Radiance-NVFP4) | 20.29B | [publisher-claimed](https://huggingface.co/gearwave00001/Huihui-Qwen3.8-27B-Radiance-NVFP4/blob/6afea7681d7ac0e36d11027823d326392499d714/README.md) | Safetensors | 21.81–21.81 GiB | 47 | 0 |

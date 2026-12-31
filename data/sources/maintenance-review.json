@@ -1,0 +1,280 @@
+{
+  "checkpoint_gaps": [
+    {
+      "id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2",
+      "revision": "ec016a89024e8e9c3b10ae18d134d3d03b46ac13",
+      "source": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.2bpw-exl2",
+      "missing": [
+        "parameter_count"
+      ]
+    },
+    {
+      "id": "Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2",
+      "revision": "91c14645756b1e7e0142b0919325b86b900ca879",
+      "source": "https://huggingface.co/Jongsim/Qwen2.5-72B-Instruct-abliterated-4.5bpw-exl2",
+      "missing": [
+        "parameter_count"
+      ]
+    },
+    {
+      "id": "RowanBird779/cosmos-reason2-8b-abliterated",
+      "revision": "dd4c15bcfff0d0d22c1cc1aac57310879f56c260",
+      "source": "https://huggingface.co/RowanBird779/cosmos-reason2-8b-abliterated",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "Sabomako/Mistral-Small-3.2-24B-Instruct-2506-heretic",
+      "revision": "4092393438d3d8377219e268acc91bd56d851de7",
+      "source": "https://huggingface.co/Sabomako/Mistral-Small-3.2-24B-Instruct-2506-heretic",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "Sabomako/Qwen3.6-27B-MTP-heretic",
+      "revision": "6bf2686223df7270df4829568051baeccfc88d8c",
+      "source": "https://huggingface.co/Sabomako/Qwen3.6-27B-MTP-heretic",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "Sabomako/gemma-4-31B-it-heretic",
+      "revision": "fe873a1150624e3987da65b4871af2b6c9f70164",
+      "source": "https://huggingface.co/Sabomako/gemma-4-31B-it-heretic",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara",
+      "revision": "0a00bf91177e5d31ecd38c36c8ed7defaf1b5a94",
+      "source": "https://huggingface.co/armand0e/Qwen3.8-27B-Fable-Distill-Heretic-ara",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "armand0e/Qwen3.8-27B-Heretic-ara",
+      "revision": "e810f7c3c31b8d90e1f36dcb969f41a14292ff22",
+      "source": "https://huggingface.co/armand0e/Qwen3.8-27B-Heretic-ara",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "coder3101/Big-Tiger-Gemma-27B-v3-heretic",
+      "revision": "3ae5ad53ede22a850396c6733b4c5743f201de65",
+      "source": "https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2",
+      "revision": "6df87952dacc15f667fac645cd6efc946d340b4e",
+      "source": "https://huggingface.co/coder3101/Big-Tiger-Gemma-27B-v3-heretic-v2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "evolveon/Mistral-7B-Instruct-v0.3-abliterated",
+      "revision": "98c57aca142b75355429f7eec121f0b7948fee59",
+      "source": "https://huggingface.co/evolveon/Mistral-7B-Instruct-v0.3-abliterated",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "failspy/Phi-3-vision-128k-instruct-abliterated-alpha",
+      "revision": "ee58e06837d840a5e50ed2d007941c2aff283dde",
+      "source": "https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha",
+      "missing": [
+        "parameter_count"
+      ]
+    },
+    {
+      "id": "foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64",
+      "revision": "46dfdc290f80359e4720374eb940a221f4d5d2da",
+      "source": "https://huggingface.co/foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64",
+      "missing": [
+        "parameter_count"
+      ]
+    },
+    {
+      "id": "ghost-actual/qwen35-0.8b-opus-abliterated-heretic",
+      "revision": "b510aa174629e313a5159a7f4d7429ff9d845215",
+      "source": "https://huggingface.co/ghost-actual/qwen35-0.8b-opus-abliterated-heretic",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "grayarea/Magidonia-24B-v4.3-heretic-v1.2",
+      "revision": "52756d951d28e8466ebd95144422bc1c6095623f",
+      "source": "https://huggingface.co/grayarea/Magidonia-24B-v4.3-heretic-v1.2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "grayarea/Magistral-Small-2509-Heretic-v1.2",
+      "revision": "f4a54de9c07e752036c689ebcd39ea0b78e3edf8",
+      "source": "https://huggingface.co/grayarea/Magistral-Small-2509-Heretic-v1.2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2",
+      "revision": "959337d3004f48565a2c805a09c8ca40790656d7",
+      "source": "https://huggingface.co/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Heretic-v1.2-2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "grayarea/Mistral-Small-3.2-24B-Instruct-2506-Text-Only-Heretic-v1.2",
+      "revision": "ef3cefbf4fa4aaa3e9a1214a46eab3c6b1f99ca5",
+      "source": "https://huggingface.co/grayarea/Mistral-Small-3.2-24B-Instruct-2506-Text-Only-Heretic-v1.2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "grayarea/Skyfall-31B-v4.1-Heretic-v1.2",
+      "revision": "f0040036a72ec2354ef22074bb5bebbf1599416d",
+      "source": "https://huggingface.co/grayarea/Skyfall-31B-v4.1-Heretic-v1.2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "grayarea/gemma-3-27b-it-heretic-v1.2",
+      "revision": "69cf90a76c933b53d64fe6d3f4ca73dcb50f9c43",
+      "source": "https://huggingface.co/grayarea/gemma-3-27b-it-heretic-v1.2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "grayarea/gemma-3-4b-it-heretic-v1.2",
+      "revision": "bace375a3e28bd9c38e9b9bbba6b36eeb353e830",
+      "source": "https://huggingface.co/grayarea/gemma-3-4b-it-heretic-v1.2",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+      "revision": "546fc40530371049c02d9ed8abc95f65a6d69936",
+      "source": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+      "missing": [
+        "direct_inventory"
+      ]
+    },
+    {
+      "id": "nxfx21/LFM3-VL-2B-Heretic",
+      "revision": "feeddd21654be6a23870429fd7bce475e3e64453",
+      "source": "https://huggingface.co/nxfx21/LFM3-VL-2B-Heretic",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "pharrow/DeepSeek-R1-Distill-Llama-8B-abliterated-SuperScaled",
+      "revision": "fee34449d4a8ed3436da2110012a963b31eccb9b",
+      "source": "https://huggingface.co/pharrow/DeepSeek-R1-Distill-Llama-8B-abliterated-SuperScaled",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "sci4ai/Qwen3.8-27B-Med-Ablit-Heretic",
+      "revision": "9a0e26be2a57cb6b191475a8d6eb108830a500e3",
+      "source": "https://huggingface.co/sci4ai/Qwen3.8-27B-Med-Ablit-Heretic",
+      "missing": [
+        "license"
+      ]
+    },
+    {
+      "id": "tgncr/typhoon2.5-qwen3-30b-a3b-abliterated",
+      "revision": "30f07cfe40fee9579d8addbeaff3ad3efe13fc77",
+      "source": "https://huggingface.co/tgncr/typhoon2.5-qwen3-30b-a3b-abliterated",
+      "missing": [
+        "license"
+      ]
+    }
+  ],
+  "hardware_sources": [
+    "https://aws.amazon.com/ec2/instance-types/g4/",
+    "https://aws.amazon.com/ec2/instance-types/g5/",
+    "https://aws.amazon.com/ec2/instance-types/g6/",
+    "https://aws.amazon.com/ec2/instance-types/p5/",
+    "https://cloud.google.com/compute/docs/gpus",
+    "https://www.amd.com/en/products/graphics/desktops/radeon/5000-series/amd-radeon-rx-5700xt.html",
+    "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/",
+    "https://www.apple.com/newsroom/2022/03/apple-unveils-m1-ultra-the-worlds-most-powerful-chip-for-a-personal-computer/",
+    "https://www.apple.com/newsroom/2022/06/apple-unveils-m2-with-breakthrough-performance-and-capabilities/",
+    "https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/",
+    "https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/",
+    "https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/",
+    "https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/",
+    "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/",
+    "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html",
+    "https://www.intel.com/content/www/us/en/support/articles/000091109/graphics.html",
+    "https://www.nvidia.com/en-us/geforce/gaming-laptops/gtx-1650/",
+    "https://www.nvidia.com/en-us/geforce/graphics-cards/16-series/",
+    "https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1060/",
+    "https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1080-ti/",
+    "https://www.qualcomm.com/laptops/products/snapdragon-x-elite"
+  ],
+  "runtime_review": [
+    {
+      "id": "llama-android",
+      "source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md",
+      "limitations": [
+        "Only ARM64 Android CPU inference is recorded. App memory limits, thermal throttling and GPU or NPU support are unverified."
+      ]
+    },
+    {
+      "id": "koboldcpp",
+      "source": "https://github.com/LostRuins/koboldcpp",
+      "limitations": [
+        "Only the CPU text path is recorded here. GPU builds, architecture support and memory overhead require separate validation."
+      ]
+    },
+    {
+      "id": "mlx-swift",
+      "source": "https://github.com/ml-explore/mlx-swift",
+      "limitations": [
+        "Requires a supported model implementation and Apple silicon. Mobile app memory limits and model-specific support remain unverified."
+      ]
+    },
+    {
+      "id": "onnxruntime-genai",
+      "source": "https://onnxruntime.ai/docs/genai/",
+      "limitations": [
+        "No validated memory estimator; ONNX exports vary by graph and execution provider. Results are Insufficient evidence."
+      ]
+    },
+    {
+      "id": "openvino",
+      "source": "https://docs.openvino.ai/2025/openvino-workflow-generative.html",
+      "limitations": [
+        "Requires OpenVINO IR conversions. No validated memory estimator; results are Insufficient evidence."
+      ]
+    },
+    {
+      "id": "diffusers",
+      "source": "https://huggingface.co/docs/diffusers/installation",
+      "limitations": [
+        "Image and video pipelines need workload-specific estimators (resolution, steps, encoders). Text-generation formulas are never applied."
+      ]
+    }
+  ],
+  "runtime_checked_at": "2026-12-24"
+}

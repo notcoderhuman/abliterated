@@ -182116,6 +182116,177 @@
     "link_validation": "repository-file-inventory"
   },
   {
+    "id": "feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated:weights",
+    "checkpoint_id": "feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated",
+    "repository": "feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated",
+    "revision": "b0dc6a14f56f58246ac157a90debc471432dd083",
+    "format": "Safetensors",
+    "precision": {
+      "value": "BF16",
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/revision/b0dc6a14f56f58246ac157a90debc471432dd083"
+    },
+    "files": [
+      {
+        "path": "model-00001-of-00012.safetensors",
+        "size_bytes": 2689663104,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00001-of-00012.safetensors",
+        "sha256": "95c15c00e0da218c88e82349990d7f611edce0621206795886d224c053448bc0"
+      },
+      {
+        "path": "model-00002-of-00012.safetensors",
+        "size_bytes": 5157085800,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00002-of-00012.safetensors",
+        "sha256": "577c3ea9294b631b833df96e3e7f3887902f0dbeb1ede06adef575521dff4fa6"
+      },
+      {
+        "path": "model-00003-of-00012.safetensors",
+        "size_bytes": 5275714584,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00003-of-00012.safetensors",
+        "sha256": "3123d87ac058227108f3b500113ed55eea5805f1dade612092c9aed974e92367"
+      },
+      {
+        "path": "model-00004-of-00012.safetensors",
+        "size_bytes": 5105266576,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00004-of-00012.safetensors",
+        "sha256": "bdacc99a994dc1162add3cde67da709280575bb26cd3058408989c3f3fb3a331"
+      },
+      {
+        "path": "model-00005-of-00012.safetensors",
+        "size_bytes": 5105266600,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00005-of-00012.safetensors",
+        "sha256": "bb2ed45c2773844a16ef15dc89f50b866c5271b4a2ccdcacafe91e188164824d"
+      },
+      {
+        "path": "model-00006-of-00012.safetensors",
+        "size_bytes": 5275714656,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00006-of-00012.safetensors",
+        "sha256": "02916313e9d518dc8e2206fc3eb0506bf5bac35a6197af5682cdf59ab24980c4"
+      },
+      {
+        "path": "model-00007-of-00012.safetensors",
+        "size_bytes": 5105266600,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00007-of-00012.safetensors",
+        "sha256": "544c5cda8d5d825c2a27b018e25808a17826b11906393650f464d173c84fb97f"
+      },
+      {
+        "path": "model-00008-of-00012.safetensors",
+        "size_bytes": 5105266600,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00008-of-00012.safetensors",
+        "sha256": "f03c292723f9d428852f693fad7055017ec7dacabbd69a21a0ace673b22062e5"
+      },
+      {
+        "path": "model-00009-of-00012.safetensors",
+        "size_bytes": 5275714656,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00009-of-00012.safetensors",
+        "sha256": "5453487fb5541e1791ab91abc4d5e9c99728634aa097ad58e71e467bedd13463"
+      },
+      {
+        "path": "model-00010-of-00012.safetensors",
+        "size_bytes": 5105266600,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00010-of-00012.safetensors",
+        "sha256": "3652d072c21ea1271a836c7f811d00189a8d3ab1d08e4de1438cfb14e9e6afc8"
+      },
+      {
+        "path": "model-00011-of-00012.safetensors",
+        "size_bytes": 5105266600,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00011-of-00012.safetensors",
+        "sha256": "5b39b5306c64af8877df2ad47465889d7d3482b38748984666cd71e147638d4e"
+      },
+      {
+        "path": "model-00012-of-00012.safetensors",
+        "size_bytes": 5247940376,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model-00012-of-00012.safetensors",
+        "sha256": "fa33f28ac8217a4334e4e386f72503528f8e080e94cc26ced14aaa8ba351cb56"
+      }
+    ],
+    "weight_size_bytes": {
+      "value": 59553432752,
+      "provenance": "publisher-reported",
+      "source": "https://huggingface.co/api/models/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/revision/b0dc6a14f56f58246ac157a90debc471432dd083"
+    },
+    "companion_files": [
+      {
+        "path": ".gitattributes",
+        "size_bytes": 1570,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/.gitattributes",
+        "sha256": null
+      },
+      {
+        "path": "GETTING_STARTED.md",
+        "size_bytes": 7707,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/GETTING_STARTED.md",
+        "sha256": null
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 4486,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/README.md",
+        "sha256": null
+      },
+      {
+        "path": "USAGE_POLICY.md",
+        "size_bytes": 5238,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/USAGE_POLICY.md",
+        "sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "size_bytes": 17034,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/chat_template.jinja",
+        "sha256": null
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 5179,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/config.json",
+        "sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "size_bytes": 178,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/generation_config.json",
+        "sha256": null
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "size_bytes": 132636,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/model.safetensors.index.json",
+        "sha256": null
+      },
+      {
+        "path": "processor_config.json",
+        "size_bytes": 1119,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/processor_config.json",
+        "sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "size_bytes": 28129897,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/tokenizer.json",
+        "sha256": "c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size_bytes": 79967,
+        "url": "https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/resolve/b0dc6a14f56f58246ac157a90debc471432dd083/tokenizer_config.json",
+        "sha256": null
+      }
+    ],
+    "optional_projector_files": [],
+    "runtime_support": {
+      "value": null,
+      "provenance": "unknown",
+      "source": null
+    },
+    "lineage_source": "https://huggingface.co/api/models/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/revision/b0dc6a14f56f58246ac157a90debc471432dd083",
+    "lineage_status": "publisher-claimed",
+    "gated": false,
+    "license": "apache-2.0",
+    "retrieved_at": "2026-12-30T19:41:44.919771Z",
+    "link_validation": "repository-file-inventory"
+  },
+  {
     "id": "ffygguuhg/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated:weights",
     "checkpoint_id": "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
     "repository": "ffygguuhg/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",

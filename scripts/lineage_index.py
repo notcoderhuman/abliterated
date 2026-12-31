@@ -35,6 +35,31 @@ def classify(record, text):
     if record.get('lane') != 'conversion-lineage-review' or not record.get('weight_files'):
         return dict(result, reason='missing-conversion-inventory')
     formats = set(record.get('formats', []))
+    if text and record['id'].startswith('RichardErkhov/') and formats in (
+            {'Safetensors'}, {'AWQ', 'Safetensors'}):
+        head, marker, inherited = text.replace('\r\n', '\n').partition('Original model description:')
+        refs = ORIGINAL.findall(head)
+        awq = 'AWQ' in formats
+        suffix = 'AWQ' if awq else r'bnb (?:4|8)bits'
+        # Only attribute a training signal to inherited prose when every line
+        # before the boundary belongs to the fixed publisher template.
+        lines = [line.strip() for line in head.splitlines() if line.strip()]
+        if (marker and len(refs) == 1 and refs[0].casefold() != record['id'].casefold()
+                and record.get('base_model_relation') in (None, 'quantized')
+                and (not record.get('base_model') or base == refs[0])):
+            owner, name = refs[0].split('/')
+            if (len(lines) == 7 and lines[:4] == [
+                    'Quantization made by Richard Erkhov.',
+                    '[Github](https://github.com/RichardErkhov)',
+                    '[Discord](https://discord.gg/pvy7H8DZMG)',
+                    '[Request more models](https://github.com/RichardErkhov/quant_request)']
+                    and re.fullmatch(re.escape(name) + ' - ' + suffix, lines[4])
+                    and lines[5].rstrip('/') == '- Model creator: https://huggingface.co/' + owner
+                    and lines[6].rstrip('/') == '- Original model: https://huggingface.co/' + refs[0]
+                    and (not record.get('training_claim') or TRAINING.search(inherited))):
+                return dict(result, parent=refs[0], outcome='confirmed-conversion',
+                            confidence='explicit-publisher',
+                            reason='publisher-awq-header' if awq else 'publisher-bnb-header')
     if text and formats == {'Safetensors'} and record['id'].startswith('RichardErkhov/'):
         head, marker, _ = text.replace('\r\n', '\n').partition('Original model description:')
         refs = ORIGINAL.findall(head)
@@ -143,8 +168,8 @@ def run():
         rule = 'declared-tensor-quantization:v1' if tensor else ('declared-quantization:v1' if structured else VERSION)
         if single_base(r.get('base_model')) and not r.get('training_claim') and {'GGUF','MLX'}.intersection(r.get('formats', [])):
             rule += '+linked-v1'
-        if ident.startswith('RichardErkhov/') and r.get('formats') == ['Safetensors']:
-            rule = 'publisher-bnb-header:v1'
+        if ident.startswith('RichardErkhov/') and 'Safetensors' in r.get('formats', []):
+            rule = 'publisher-tensor-header:v2'
         key = rule + ':' + r['revision']
         item = index.get(ident, {})
         if item.get('revision') == r['revision'] and item.get('reason') in ('restricted','card-unavailable'):
@@ -174,7 +199,7 @@ def run():
     print(additions, Counter(x['reason'] for x in index.values()))
 
 
-def fetch_missing():
+def fetch_missing(limit=None):
     hub = Hub()
     index = read(INDEX, {})
     def load(entry):
@@ -200,6 +225,10 @@ def fetch_missing():
                (x['reason']=='card-not-cached' or
                 (x['reason']=='unrecognized-publisher-template' and x.get('parent')
                  and not ledger[k].get('training_claim') and not ledger[k].get('error')))]
+    if limit is not None:
+        if limit < 1:
+            raise ValueError('Fetch limit must be positive')
+        missing = missing[:limit]
     with ThreadPoolExecutor(max_workers=5) as pool:
         for start in range(0,len(missing),25):
             batch = missing[start:start+25]
@@ -214,6 +243,8 @@ def fetch_missing():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--fetch-missing', action='store_true')
-    if parser.parse_args().fetch_missing:
-        fetch_missing()
+    parser.add_argument('--limit', type=int, help='Maximum missing cards to request in this run')
+    args = parser.parse_args()
+    if args.fetch_missing:
+        fetch_missing(args.limit)
     run()

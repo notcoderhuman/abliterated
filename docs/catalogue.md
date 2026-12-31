@@ -2,7 +2,7 @@
 
 [Back to README](../README.md)
 
-438 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
+439 accepted checkpoints, alphabetical. Evidence links are revision-pinned.
 
 | Model | Parameters | Evidence | Formats | Weight size¹ | Downloads (30d) | Likes |
 |---|---:|---|---|---:|---:|---:|
@@ -204,6 +204,7 @@
 | [failspy/Phi-3-vision-128k-instruct-abliterated-alpha](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha) | Unknown | [publisher-claimed](https://huggingface.co/failspy/Phi-3-vision-128k-instruct-abliterated-alpha/blob/ee58e06837d840a5e50ed2d007941c2aff283dde/README.md) | PyTorch | 7.72–7.72 GiB | 133 | 17 |
 | [failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/Smaug-Llama-3-70B-Instruct-abliterated-v3/blob/6769510451a893c9dc661d14c9d2c1a7711f02a0/README.md) | GGUF, Safetensors | 14.29–131.42 GiB | 9016 | 16 |
 | [failspy/llama-3-70B-Instruct-abliterated](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated) | 70.55B | [publisher-claimed](https://huggingface.co/failspy/llama-3-70B-Instruct-abliterated/blob/53ae9dafe8b3d163e05d75387575f8e9f43253d0/README.md) | GGUF, Safetensors | 14.29–131.43 GiB | 9111 | 156 |
+| [feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated](https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated) | 29.78B | [publisher-claimed](https://huggingface.co/feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated/blob/b0dc6a14f56f58246ac157a90debc471432dd083/README.md) | Safetensors | 55.46–55.46 GiB | 0 | 0 |
 | [filvyb/InternVL3_5-14B-HF-heretic](https://huggingface.co/filvyb/InternVL3_5-14B-HF-heretic) | 15.12B | [publisher-claimed](https://huggingface.co/filvyb/InternVL3_5-14B-HF-heretic/blob/7009e9f876688f786bbbfaad7559ebbcd5cae81c/README.md) | Safetensors | 28.16–28.16 GiB | 31 | 0 |
 | [filvyb/InternVL3_5-1B-HF-heretic](https://huggingface.co/filvyb/InternVL3_5-1B-HF-heretic) | 1.06B | [publisher-claimed](https://huggingface.co/filvyb/InternVL3_5-1B-HF-heretic/blob/30d85b0d0233093fcfec2f51cb9d0fcd57e50657/README.md) | Safetensors | 1.98–1.98 GiB | 22 | 1 |
 | [foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64](https://huggingface.co/foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64) | Unknown | [publisher-claimed](https://huggingface.co/foxAIengineer/Qwen3-Coder-Next-80b-abliterated-colibri-i4-gs64/blob/46dfdc290f80359e4720374eb940a221f4d5d2da/README.md) | Safetensors | 44.91–44.91 GiB | 58 | 0 |

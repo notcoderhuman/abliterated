@@ -32815,12 +32815,12 @@
   },
   "RichardErkhov/Devarui379_-_VersatiLlama-Llama-3.2-3B-Instruct-Abliterated-8bits": {
     "revision": "eeade60d51ec2b136a0fbb149415a7cb288f4a7a",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "Devarui379/VersatiLlama-Llama-3.2-3B-Instruct-Abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/Devarui379_-_VersatiLlama-Llama-3.2-3B-Instruct-Abliterated-8bits/blob/eeade60d51ec2b136a0fbb149415a7cb288f4a7a/README.md",
-    "key": "publisher-bnb-header:v1:eeade60d51ec2b136a0fbb149415a7cb288f4a7a"
+    "key": "publisher-tensor-header:v2:eeade60d51ec2b136a0fbb149415a7cb288f4a7a"
   },
   "RichardErkhov/Devarui379_-_VersatiLlama-Llama-3.2-3B-Instruct-Abliterated-gguf": {
     "revision": "3d8f1e6bcafd84f87391922a6e22ebbf4e932c19",
@@ -32833,30 +32833,30 @@
   },
   "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2-0.5B-Instruct-abliterated-4bits": {
     "revision": "fff5a80f434ac9cc90f02cbf97fb61b7e2125650",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "Goekdeniz-Guelmez/Josiefied-Qwen2-0.5B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2-0.5B-Instruct-abliterated-4bits/blob/fff5a80f434ac9cc90f02cbf97fb61b7e2125650/README.md",
-    "key": "publisher-bnb-header:v1:fff5a80f434ac9cc90f02cbf97fb61b7e2125650"
+    "key": "publisher-tensor-header:v2:fff5a80f434ac9cc90f02cbf97fb61b7e2125650"
   },
   "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2-0.5B-Instruct-abliterated-8bits": {
     "revision": "88a40ee8309af802ec8d2eac3f834cd9253a773c",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "Goekdeniz-Guelmez/Josiefied-Qwen2-0.5B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2-0.5B-Instruct-abliterated-8bits/blob/88a40ee8309af802ec8d2eac3f834cd9253a773c/README.md",
-    "key": "publisher-bnb-header:v1:88a40ee8309af802ec8d2eac3f834cd9253a773c"
+    "key": "publisher-tensor-header:v2:88a40ee8309af802ec8d2eac3f834cd9253a773c"
   },
   "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2-0.5B-Instruct-abliterated-awq": {
     "revision": "ef3fdd028ccda9e21145094c69979a49d75e92b9",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "Goekdeniz-Guelmez/Josiefied-Qwen2-0.5B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2-0.5B-Instruct-abliterated-awq/blob/ef3fdd028ccda9e21145094c69979a49d75e92b9/README.md",
-    "key": "publisher-sections:v2:ef3fdd028ccda9e21145094c69979a49d75e92b9"
+    "key": "publisher-tensor-header:v2:ef3fdd028ccda9e21145094c69979a49d75e92b9"
   },
   "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2-0.5B-Instruct-abliterated-gguf": {
     "revision": "8e483e18216103d2b48e68f1219bf42cce54eccf",
@@ -32869,21 +32869,21 @@
   },
   "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-0.5B-Instruct-abliterated-v1-awq": {
     "revision": "770edce7dc6426f1ec59f10dd9398cd7d6f76830",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-0.5B-Instruct-abliterated-v1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-0.5B-Instruct-abliterated-v1-awq/blob/770edce7dc6426f1ec59f10dd9398cd7d6f76830/README.md",
-    "key": "publisher-sections:v2:770edce7dc6426f1ec59f10dd9398cd7d6f76830"
+    "key": "publisher-tensor-header:v2:770edce7dc6426f1ec59f10dd9398cd7d6f76830"
   },
   "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-awq": {
     "revision": "c6cad3a3036850a02754be5363deff8761ac5ba6",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "Goekdeniz-Guelmez/Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-awq/blob/c6cad3a3036850a02754be5363deff8761ac5ba6/README.md",
-    "key": "publisher-sections:v2:c6cad3a3036850a02754be5363deff8761ac5ba6"
+    "key": "publisher-tensor-header:v2:c6cad3a3036850a02754be5363deff8761ac5ba6"
   },
   "RichardErkhov/Goekdeniz-Guelmez_-_Josiefied-Qwen2.5-1.5B-Instruct-abliterated-v1-gguf": {
     "revision": "45dbd5bb9c672b505400fa625eb592b46e4899ef",
@@ -32932,111 +32932,111 @@
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-dedup-global_minhash-350BT-awq": {
     "revision": "92acd1f309918d7b4839099d4312942e94724616",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-dedup-global_minhash-350BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-dedup-global_minhash-350BT-awq/blob/92acd1f309918d7b4839099d4312942e94724616/README.md",
-    "key": "publisher-sections:v2:92acd1f309918d7b4839099d4312942e94724616"
+    "key": "publisher-tensor-header:v2:92acd1f309918d7b4839099d4312942e94724616"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-dedup-ind_mh-global_3line-350BT-awq": {
     "revision": "64080fe4366a5a4de5a3328519a22f4268e34160",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-dedup-ind_mh-global_3line-350BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-dedup-ind_mh-global_3line-350BT-awq/blob/64080fe4366a5a4de5a3328519a22f4268e34160/README.md",
-    "key": "publisher-sections:v2:64080fe4366a5a4de5a3328519a22f4268e34160"
+    "key": "publisher-tensor-header:v2:64080fe4366a5a4de5a3328519a22f4268e34160"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-dedup-ind_mh-global_line-350BT-awq": {
     "revision": "47701442de18ac6d8ad5a330a79769a23898129b",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-dedup-ind_mh-global_line-350BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-dedup-ind_mh-global_line-350BT-awq/blob/47701442de18ac6d8ad5a330a79769a23898129b/README.md",
-    "key": "publisher-sections:v2:47701442de18ac6d8ad5a330a79769a23898129b"
+    "key": "publisher-tensor-header:v2:47701442de18ac6d8ad5a330a79769a23898129b"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-baseline_c4-28BT-awq": {
     "revision": "ebcb9ec840a54e0a289392f0855ceeae92401d86",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-filter-baseline_c4-28BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-baseline_c4-28BT-awq/blob/ebcb9ec840a54e0a289392f0855ceeae92401d86/README.md",
-    "key": "publisher-sections:v2:ebcb9ec840a54e0a289392f0855ceeae92401d86"
+    "key": "publisher-tensor-header:v2:ebcb9ec840a54e0a289392f0855ceeae92401d86"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-baseline_cc-28BT-awq": {
     "revision": "d4869c85d0a7ebb0a466121fd5ecd5bfc1afc3cc",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-filter-baseline_cc-28BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-baseline_cc-28BT-awq/blob/d4869c85d0a7ebb0a466121fd5ecd5bfc1afc3cc/README.md",
-    "key": "publisher-sections:v2:d4869c85d0a7ebb0a466121fd5ecd5bfc1afc3cc"
+    "key": "publisher-tensor-header:v2:d4869c85d0a7ebb0a466121fd5ecd5bfc1afc3cc"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-c4-all_except_tpunct-28BT-awq": {
     "revision": "b7f94be6cc8adf8aa1a8c14ce4c686cd1ac7532f",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-filter-c4-all_except_tpunct-28BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-c4-all_except_tpunct-28BT-awq/blob/b7f94be6cc8adf8aa1a8c14ce4c686cd1ac7532f/README.md",
-    "key": "publisher-sections:v2:b7f94be6cc8adf8aa1a8c14ce4c686cd1ac7532f"
+    "key": "publisher-tensor-header:v2:b7f94be6cc8adf8aa1a8c14ce4c686cd1ac7532f"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-custom-line_char_duplicated_0.01-28BT-awq": {
     "revision": "887f7bc923f4fc78b2445c919944e7d63bb3f27c",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-filter-custom-line_char_duplicated_0.01-28BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-custom-line_char_duplicated_0.01-28BT-awq/blob/887f7bc923f4fc78b2445c919944e7d63bb3f27c/README.md",
-    "key": "publisher-sections:v2:887f7bc923f4fc78b2445c919944e7d63bb3f27c"
+    "key": "publisher-tensor-header:v2:887f7bc923f4fc78b2445c919944e7d63bb3f27c"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-custom-line_ratio_0.67-28BT-awq": {
     "revision": "23f5e8e1baf573fd63413d450d779ff3cbfec250",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-filter-custom-line_ratio_0.67-28BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-custom-line_ratio_0.67-28BT-awq/blob/23f5e8e1baf573fd63413d450d779ff3cbfec250/README.md",
-    "key": "publisher-sections:v2:23f5e8e1baf573fd63413d450d779ff3cbfec250"
+    "key": "publisher-tensor-header:v2:23f5e8e1baf573fd63413d450d779ff3cbfec250"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-custom-lines_punct_0.12-28BT-awq": {
     "revision": "56d27e9f0785175dcf8f929644c1aad561f39cbb",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-filter-custom-lines_punct_0.12-28BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-filter-custom-lines_punct_0.12-28BT-awq/blob/56d27e9f0785175dcf8f929644c1aad561f39cbb/README.md",
-    "key": "publisher-sections:v2:56d27e9f0785175dcf8f929644c1aad561f39cbb"
+    "key": "publisher-tensor-header:v2:56d27e9f0785175dcf8f929644c1aad561f39cbb"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-exp-textext-warc_trafilatura-28BT-awq": {
     "revision": "8ed1b06967737c416fe2cb6c0e5f03389b139412",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-exp-textext-warc_trafilatura-28BT",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-exp-textext-warc_trafilatura-28BT-awq/blob/8ed1b06967737c416fe2cb6c0e5f03389b139412/README.md",
-    "key": "publisher-sections:v2:8ed1b06967737c416fe2cb6c0e5f03389b139412"
+    "key": "publisher-tensor-header:v2:8ed1b06967737c416fe2cb6c0e5f03389b139412"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-model-c4-awq": {
     "revision": "e37eca7266359a5bfd6109c90178d8213a7b6acf",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-model-c4",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-model-c4-awq/blob/e37eca7266359a5bfd6109c90178d8213a7b6acf/README.md",
-    "key": "publisher-sections:v2:e37eca7266359a5bfd6109c90178d8213a7b6acf"
+    "key": "publisher-tensor-header:v2:e37eca7266359a5bfd6109c90178d8213a7b6acf"
   },
   "RichardErkhov/HuggingFaceFW_-_ablation-model-fineweb-v1-awq": {
     "revision": "26ca998c3e756e2e14577b183b13c110a97756cf",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "HuggingFaceFW/ablation-model-fineweb-v1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/HuggingFaceFW_-_ablation-model-fineweb-v1-awq/blob/26ca998c3e756e2e14577b183b13c110a97756cf/README.md",
-    "key": "publisher-sections:v2:26ca998c3e756e2e14577b183b13c110a97756cf"
+    "key": "publisher-tensor-header:v2:26ca998c3e756e2e14577b183b13c110a97756cf"
   },
   "RichardErkhov/IlyaGusev_-_gemma-2-2b-it-abliterated-4bits": {
     "revision": "8d7602949a5ab96b1b362450eb3a2556250de08f",
@@ -33058,12 +33058,12 @@
   },
   "RichardErkhov/IlyaGusev_-_gemma-2-2b-it-abliterated-awq": {
     "revision": "2f6cce60bc7e0a9c8dcfbc662fb904c37638c705",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "IlyaGusev/gemma-2-2b-it-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/IlyaGusev_-_gemma-2-2b-it-abliterated-awq/blob/2f6cce60bc7e0a9c8dcfbc662fb904c37638c705/README.md",
-    "key": "publisher-sections:v2:2f6cce60bc7e0a9c8dcfbc662fb904c37638c705"
+    "key": "publisher-tensor-header:v2:2f6cce60bc7e0a9c8dcfbc662fb904c37638c705"
   },
   "RichardErkhov/IlyaGusev_-_gemma-2-2b-it-abliterated-gguf": {
     "revision": "d7da5c8fe2c88d016155e39255712e9e38218c16",
@@ -33094,12 +33094,12 @@
   },
   "RichardErkhov/IlyaGusev_-_saiga_tlite_8b_abliterated_sft_m1_d9-awq": {
     "revision": "aab2aaea08153f253e9eb56d8dedb8ae5c2839e4",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "IlyaGusev/saiga_tlite_8b_abliterated_sft_m1_d9",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/IlyaGusev_-_saiga_tlite_8b_abliterated_sft_m1_d9-awq/blob/aab2aaea08153f253e9eb56d8dedb8ae5c2839e4/README.md",
-    "key": "publisher-sections:v2:aab2aaea08153f253e9eb56d8dedb8ae5c2839e4"
+    "key": "publisher-tensor-header:v2:aab2aaea08153f253e9eb56d8dedb8ae5c2839e4"
   },
   "RichardErkhov/IlyaGusev_-_saiga_tlite_8b_abliterated_sft_m1_d9-gguf": {
     "revision": "738f585ae99265dc6f948ea759fd738628575d5a",
@@ -33121,21 +33121,21 @@
   },
   "RichardErkhov/IsakNordgren_-_Llama-3-8B-instruct-x-NeuralDaredevil-8B-abliterated-awq": {
     "revision": "7b07f7bc8e66a061a12b59d09852d7ce35201857",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "IsakNordgren/Llama-3-8B-instruct-x-NeuralDaredevil-8B-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/IsakNordgren_-_Llama-3-8B-instruct-x-NeuralDaredevil-8B-abliterated-awq/blob/7b07f7bc8e66a061a12b59d09852d7ce35201857/README.md",
-    "key": "publisher-sections:v2:7b07f7bc8e66a061a12b59d09852d7ce35201857"
+    "key": "publisher-tensor-header:v2:7b07f7bc8e66a061a12b59d09852d7ce35201857"
   },
   "RichardErkhov/KidIkaros_-_Llama-3.2-1B-Instruct-abliterated-awq": {
     "revision": "4e9eb506be7d6ef2472166217c339ec98429179f",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "KidIkaros/Llama-3.2-1B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/KidIkaros_-_Llama-3.2-1B-Instruct-abliterated-awq/blob/4e9eb506be7d6ef2472166217c339ec98429179f/README.md",
-    "key": "publisher-sections:v2:4e9eb506be7d6ef2472166217c339ec98429179f"
+    "key": "publisher-tensor-header:v2:4e9eb506be7d6ef2472166217c339ec98429179f"
   },
   "RichardErkhov/KidIkaros_-_Llama-3.2-1B-Instruct-abliterated-gguf": {
     "revision": "98091c82abbf36dc7b1100a76500a2103d8cfb0d",
@@ -33229,93 +33229,93 @@
   },
   "RichardErkhov/ShenaoZ_-_0.00001_ablation_iter_1-4bits": {
     "revision": "b427e9fd29ecbaf9ff9a1b386d418eeabdcd4da0",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.00001_ablation_iter_1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.00001_ablation_iter_1-4bits/blob/b427e9fd29ecbaf9ff9a1b386d418eeabdcd4da0/README.md",
-    "key": "publisher-bnb-header:v1:b427e9fd29ecbaf9ff9a1b386d418eeabdcd4da0"
+    "key": "publisher-tensor-header:v2:b427e9fd29ecbaf9ff9a1b386d418eeabdcd4da0"
   },
   "RichardErkhov/ShenaoZ_-_0.00001_ablation_iter_1-8bits": {
     "revision": "eb274b94e0a0ce958dfb98ac897e86ecb9c31389",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.00001_ablation_iter_1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.00001_ablation_iter_1-8bits/blob/eb274b94e0a0ce958dfb98ac897e86ecb9c31389/README.md",
-    "key": "publisher-bnb-header:v1:eb274b94e0a0ce958dfb98ac897e86ecb9c31389"
+    "key": "publisher-tensor-header:v2:eb274b94e0a0ce958dfb98ac897e86ecb9c31389"
   },
   "RichardErkhov/ShenaoZ_-_0.0001_ablation_4iters_bs256_iter_1-8bits": {
     "revision": "dda98cb84f5388b75db6a59c9422a2d7ed811e35",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.0001_ablation_4iters_bs256_iter_1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.0001_ablation_4iters_bs256_iter_1-8bits/blob/dda98cb84f5388b75db6a59c9422a2d7ed811e35/README.md",
-    "key": "publisher-bnb-header:v1:dda98cb84f5388b75db6a59c9422a2d7ed811e35"
+    "key": "publisher-tensor-header:v2:dda98cb84f5388b75db6a59c9422a2d7ed811e35"
   },
   "RichardErkhov/ShenaoZ_-_0.001_ablation_4iters_bs256_decalpha_iter_4-8bits": {
     "revision": "c7a705d8d52b91d0999517b85f4e896110fabf89",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.001_ablation_4iters_bs256_decalpha_iter_4",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.001_ablation_4iters_bs256_decalpha_iter_4-8bits/blob/c7a705d8d52b91d0999517b85f4e896110fabf89/README.md",
-    "key": "publisher-bnb-header:v1:c7a705d8d52b91d0999517b85f4e896110fabf89"
+    "key": "publisher-tensor-header:v2:c7a705d8d52b91d0999517b85f4e896110fabf89"
   },
   "RichardErkhov/ShenaoZ_-_0.001_ablation_4iters_bs256_declr_iter_1-4bits": {
     "revision": "d5aaa729f8166b2084fa1aae01acc16526b24003",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.001_ablation_4iters_bs256_declr_iter_1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.001_ablation_4iters_bs256_declr_iter_1-4bits/blob/d5aaa729f8166b2084fa1aae01acc16526b24003/README.md",
-    "key": "publisher-bnb-header:v1:d5aaa729f8166b2084fa1aae01acc16526b24003"
+    "key": "publisher-tensor-header:v2:d5aaa729f8166b2084fa1aae01acc16526b24003"
   },
   "RichardErkhov/ShenaoZ_-_0.001_ablation_4iters_bs256_declr_iter_1-8bits": {
     "revision": "9583e891245ec747eca34bb29585961a3ef27016",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.001_ablation_4iters_bs256_declr_iter_1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.001_ablation_4iters_bs256_declr_iter_1-8bits/blob/9583e891245ec747eca34bb29585961a3ef27016/README.md",
-    "key": "publisher-bnb-header:v1:9583e891245ec747eca34bb29585961a3ef27016"
+    "key": "publisher-tensor-header:v2:9583e891245ec747eca34bb29585961a3ef27016"
   },
   "RichardErkhov/ShenaoZ_-_0.001_ablation_5iters_bs256_nodpo_iter_1-4bits": {
     "revision": "92d2a696f6b7d71e535b678506721655e999d7ea",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.001_ablation_5iters_bs256_nodpo_iter_1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.001_ablation_5iters_bs256_nodpo_iter_1-4bits/blob/92d2a696f6b7d71e535b678506721655e999d7ea/README.md",
-    "key": "publisher-bnb-header:v1:92d2a696f6b7d71e535b678506721655e999d7ea"
+    "key": "publisher-tensor-header:v2:92d2a696f6b7d71e535b678506721655e999d7ea"
   },
   "RichardErkhov/ShenaoZ_-_0.001_ablation_declr_4iters_iter_1-8bits": {
     "revision": "833c4f560b44ccb8cf5a4b37d14d946dae279453",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.001_ablation_declr_4iters_iter_1",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.001_ablation_declr_4iters_iter_1-8bits/blob/833c4f560b44ccb8cf5a4b37d14d946dae279453/README.md",
-    "key": "publisher-bnb-header:v1:833c4f560b44ccb8cf5a4b37d14d946dae279453"
+    "key": "publisher-tensor-header:v2:833c4f560b44ccb8cf5a4b37d14d946dae279453"
   },
   "RichardErkhov/ShenaoZ_-_0.0_ablation_6iters_iter_2-4bits": {
     "revision": "1947c23dae17c4d67777e9097b583184203e830e",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZ/0.0_ablation_6iters_iter_2",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZ_-_0.0_ablation_6iters_iter_2-4bits/blob/1947c23dae17c4d67777e9097b583184203e830e/README.md",
-    "key": "publisher-bnb-header:v1:1947c23dae17c4d67777e9097b583184203e830e"
+    "key": "publisher-tensor-header:v2:1947c23dae17c4d67777e9097b583184203e830e"
   },
   "RichardErkhov/ShenaoZhang_-_0.0_ablation_4iters_bs128_nodpo_iter_2-4bits": {
     "revision": "d1f19ebe9f9e14a01abfa2faafad8bc39d74da8a",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ShenaoZhang/0.0_ablation_4iters_bs128_nodpo_iter_2",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ShenaoZhang_-_0.0_ablation_4iters_bs128_nodpo_iter_2-4bits/blob/d1f19ebe9f9e14a01abfa2faafad8bc39d74da8a/README.md",
-    "key": "publisher-bnb-header:v1:d1f19ebe9f9e14a01abfa2faafad8bc39d74da8a"
+    "key": "publisher-tensor-header:v2:d1f19ebe9f9e14a01abfa2faafad8bc39d74da8a"
   },
   "RichardErkhov/ShuoGZ_-_llama-3.2-1B-Instruct-abliterated-gguf": {
     "revision": "fcfc5392ae8719be92db24c0aba28347869c3b02",
@@ -33355,12 +33355,12 @@
   },
   "RichardErkhov/Vikhrmodels_-_Vikhr-Llama-3.2-1B-Instruct-abliterated-awq": {
     "revision": "914e4d8e7ca863d0cf72a5110bf57d1e189f7d43",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "Vikhrmodels/Vikhr-Llama-3.2-1B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/Vikhrmodels_-_Vikhr-Llama-3.2-1B-Instruct-abliterated-awq/blob/914e4d8e7ca863d0cf72a5110bf57d1e189f7d43/README.md",
-    "key": "publisher-sections:v2:914e4d8e7ca863d0cf72a5110bf57d1e189f7d43"
+    "key": "publisher-tensor-header:v2:914e4d8e7ca863d0cf72a5110bf57d1e189f7d43"
   },
   "RichardErkhov/Vikhrmodels_-_Vikhr-Llama-3.2-1B-Instruct-abliterated-gguf": {
     "revision": "2bb232217b9db216fa56a6e498985ea1dd3aa36d",
@@ -33454,12 +33454,12 @@
   },
   "RichardErkhov/cognitivecomputations_-_dolphin-2.9.2-Phi-3-Medium-abliterated-4bits": {
     "revision": "44bd83373295af282e8014f72c90cfd3a3dd04d9",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "cognitivecomputations/dolphin-2.9.2-Phi-3-Medium-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/cognitivecomputations_-_dolphin-2.9.2-Phi-3-Medium-abliterated-4bits/blob/44bd83373295af282e8014f72c90cfd3a3dd04d9/README.md",
-    "key": "publisher-bnb-header:v1:44bd83373295af282e8014f72c90cfd3a3dd04d9"
+    "key": "publisher-tensor-header:v2:44bd83373295af282e8014f72c90cfd3a3dd04d9"
   },
   "RichardErkhov/cosmicvalor_-_mistral-orthogonalized-gguf": {
     "revision": "a4a365534a284356d4e8289bd1272b860854d0a1",
@@ -33526,21 +33526,21 @@
   },
   "RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-8bits": {
     "revision": "b54e5062811f275d9443530c9278549f078bf842",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-8bits/blob/b54e5062811f275d9443530c9278549f078bf842/README.md",
-    "key": "publisher-bnb-header:v1:b54e5062811f275d9443530c9278549f078bf842"
+    "key": "publisher-tensor-header:v2:b54e5062811f275d9443530c9278549f078bf842"
   },
   "RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-awq": {
     "revision": "47009fde4c014e7a5172ff56352496a70834d8fc",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-awq/blob/47009fde4c014e7a5172ff56352496a70834d8fc/README.md",
-    "key": "publisher-sections:v2:47009fde4c014e7a5172ff56352496a70834d8fc"
+    "key": "publisher-tensor-header:v2:47009fde4c014e7a5172ff56352496a70834d8fc"
   },
   "RichardErkhov/failspy_-_Meta-Llama-3-8B-Instruct-abliterated-v3-gguf": {
     "revision": "570d90b145bb31bcf17d39e82002d1aa2b13caac",
@@ -33562,21 +33562,21 @@
   },
   "RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-4bits": {
     "revision": "6ad5b33d35d9116ee494ca41860a7eb203524f9a",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-4bits/blob/6ad5b33d35d9116ee494ca41860a7eb203524f9a/README.md",
-    "key": "publisher-bnb-header:v1:6ad5b33d35d9116ee494ca41860a7eb203524f9a"
+    "key": "publisher-tensor-header:v2:6ad5b33d35d9116ee494ca41860a7eb203524f9a"
   },
   "RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-8bits": {
     "revision": "42bc83599eaa7cc0e5292bfdacd1949dfb8eac9f",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "failspy/Phi-3-mini-128k-instruct-abliterated-v3",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-8bits/blob/42bc83599eaa7cc0e5292bfdacd1949dfb8eac9f/README.md",
-    "key": "publisher-bnb-header:v1:42bc83599eaa7cc0e5292bfdacd1949dfb8eac9f"
+    "key": "publisher-tensor-header:v2:42bc83599eaa7cc0e5292bfdacd1949dfb8eac9f"
   },
   "RichardErkhov/failspy_-_Phi-3-mini-128k-instruct-abliterated-v3-gguf": {
     "revision": "1e45db89fb84364210f5b8ff2dded98dcc57e4f6",
@@ -33634,12 +33634,12 @@
   },
   "RichardErkhov/huihui-ai_-_Llama-3.2-1B-Instruct-abliterated-awq": {
     "revision": "e49518b606eca8492cca1c59f0cb4f9752ff9331",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "huihui-ai/Llama-3.2-1B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_Llama-3.2-1B-Instruct-abliterated-awq/blob/e49518b606eca8492cca1c59f0cb4f9752ff9331/README.md",
-    "key": "publisher-sections:v2:e49518b606eca8492cca1c59f0cb4f9752ff9331"
+    "key": "publisher-tensor-header:v2:e49518b606eca8492cca1c59f0cb4f9752ff9331"
   },
   "RichardErkhov/huihui-ai_-_Llama-3.2-1B-Instruct-abliterated-gguf": {
     "revision": "eb1a0ce349eb31f6ba187dade4b2638f66690d12",
@@ -33670,12 +33670,12 @@
   },
   "RichardErkhov/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-awq": {
     "revision": "3aaf044f603d92c77fb474dff75db94aedd7976d",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "huihui-ai/Llama-3.2-3B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-awq/blob/3aaf044f603d92c77fb474dff75db94aedd7976d/README.md",
-    "key": "publisher-sections:v2:3aaf044f603d92c77fb474dff75db94aedd7976d"
+    "key": "publisher-tensor-header:v2:3aaf044f603d92c77fb474dff75db94aedd7976d"
   },
   "RichardErkhov/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-gguf": {
     "revision": "5c673f0fa8bb9c78ddffbf3fe309f58cda4f0667",
@@ -33697,12 +33697,12 @@
   },
   "RichardErkhov/huihui-ai_-_Qwen2.5-0.5B-Instruct-abliterated-awq": {
     "revision": "65034fcd1d169b48cdd525c87c70aca406b8d3f1",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "huihui-ai/Qwen2.5-0.5B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_Qwen2.5-0.5B-Instruct-abliterated-awq/blob/65034fcd1d169b48cdd525c87c70aca406b8d3f1/README.md",
-    "key": "publisher-sections:v2:65034fcd1d169b48cdd525c87c70aca406b8d3f1"
+    "key": "publisher-tensor-header:v2:65034fcd1d169b48cdd525c87c70aca406b8d3f1"
   },
   "RichardErkhov/huihui-ai_-_Qwen2.5-14B-Instruct-abliterated-v2-gguf": {
     "revision": "9d691382d6467ee73f99416791805f051ed2fb70",
@@ -33769,21 +33769,21 @@
   },
   "RichardErkhov/huihui-ai_-_Qwen2.5-Coder-0.5B-Instruct-abliterated-awq": {
     "revision": "8fae401a0eb03c5ba5a952c926852897d9879378",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "huihui-ai/Qwen2.5-Coder-0.5B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_Qwen2.5-Coder-0.5B-Instruct-abliterated-awq/blob/8fae401a0eb03c5ba5a952c926852897d9879378/README.md",
-    "key": "publisher-sections:v2:8fae401a0eb03c5ba5a952c926852897d9879378"
+    "key": "publisher-tensor-header:v2:8fae401a0eb03c5ba5a952c926852897d9879378"
   },
   "RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-awq": {
     "revision": "8a648dc56d30559930b5a3c29fe0b1474dfcd50e",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "huihui-ai/Qwen2.5-Coder-1.5B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-awq/blob/8a648dc56d30559930b5a3c29fe0b1474dfcd50e/README.md",
-    "key": "publisher-sections:v2:8a648dc56d30559930b5a3c29fe0b1474dfcd50e"
+    "key": "publisher-tensor-header:v2:8a648dc56d30559930b5a3c29fe0b1474dfcd50e"
   },
   "RichardErkhov/huihui-ai_-_Qwen2.5-Coder-1.5B-Instruct-abliterated-gguf": {
     "revision": "90da0ed49eaffe7375bd4ad48a70cc43d9345a2d",
@@ -33805,12 +33805,12 @@
   },
   "RichardErkhov/huihui-ai_-_SmolLM2-1.7B-Instruct-abliterated-awq": {
     "revision": "19d73f39d5185d131a6eabaf427b928d2da731db",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "huihui-ai/SmolLM2-1.7B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/huihui-ai_-_SmolLM2-1.7B-Instruct-abliterated-awq/blob/19d73f39d5185d131a6eabaf427b928d2da731db/README.md",
-    "key": "publisher-sections:v2:19d73f39d5185d131a6eabaf427b928d2da731db"
+    "key": "publisher-tensor-header:v2:19d73f39d5185d131a6eabaf427b928d2da731db"
   },
   "RichardErkhov/informatiker_-_Qwen2-7B-Instruct-abliterated-4bits": {
     "revision": "15b59f8f754213bc2658ca94d100213434670935",
@@ -33850,12 +33850,12 @@
   },
   "RichardErkhov/mlabonne_-_Daredevil-8B-abliterated-awq": {
     "revision": "3b7926260f4cdafc758dc0213472f2401eb18238",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlabonne/Daredevil-8B-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/mlabonne_-_Daredevil-8B-abliterated-awq/blob/3b7926260f4cdafc758dc0213472f2401eb18238/README.md",
-    "key": "publisher-sections:v2:3b7926260f4cdafc758dc0213472f2401eb18238"
+    "key": "publisher-tensor-header:v2:3b7926260f4cdafc758dc0213472f2401eb18238"
   },
   "RichardErkhov/mlabonne_-_Hermes-3-Llama-3.1-70B-lorablated-gguf": {
     "revision": "b0f3c1365289aadbc2de3b186580f108c9358404",
@@ -33877,12 +33877,12 @@
   },
   "RichardErkhov/mlabonne_-_Hermes-3-Llama-3.1-8B-lorablated-awq": {
     "revision": "c33bb517ae4d8349bd5f53bdbeceae081834b4de",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlabonne/Hermes-3-Llama-3.1-8B-lorablated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/mlabonne_-_Hermes-3-Llama-3.1-8B-lorablated-awq/blob/c33bb517ae4d8349bd5f53bdbeceae081834b4de/README.md",
-    "key": "publisher-sections:v2:c33bb517ae4d8349bd5f53bdbeceae081834b4de"
+    "key": "publisher-tensor-header:v2:c33bb517ae4d8349bd5f53bdbeceae081834b4de"
   },
   "RichardErkhov/mlabonne_-_Hermes-3-Llama-3.1-8B-lorablated-gguf": {
     "revision": "0362f31a2c62e5384999956c98a8897d3960a8d1",
@@ -33913,12 +33913,12 @@
   },
   "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-awq": {
     "revision": "dd7d530da726b67a8358d6b3f2de6a9f0c5813f1",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-awq/blob/dd7d530da726b67a8358d6b3f2de6a9f0c5813f1/README.md",
-    "key": "publisher-sections:v2:dd7d530da726b67a8358d6b3f2de6a9f0c5813f1"
+    "key": "publisher-tensor-header:v2:dd7d530da726b67a8358d6b3f2de6a9f0c5813f1"
   },
   "RichardErkhov/mlabonne_-_Meta-Llama-3.1-8B-Instruct-abliterated-gguf": {
     "revision": "236707540189e1d8e1ddbf357f72abedc1fb3a72",
@@ -33931,21 +33931,21 @@
   },
   "RichardErkhov/mlabonne_-_NeuralDaredevil-8B-abliterated-8bits": {
     "revision": "867e7d9eca541643728e7d8b65b594f5d5b039a3",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlabonne/NeuralDaredevil-8B-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlabonne_-_NeuralDaredevil-8B-abliterated-8bits/blob/867e7d9eca541643728e7d8b65b594f5d5b039a3/README.md",
-    "key": "publisher-bnb-header:v1:867e7d9eca541643728e7d8b65b594f5d5b039a3"
+    "key": "publisher-tensor-header:v2:867e7d9eca541643728e7d8b65b594f5d5b039a3"
   },
   "RichardErkhov/mlabonne_-_NeuralDaredevil-8B-abliterated-awq": {
     "revision": "db507252dde660c2af8c553809cf37153509eeaf",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlabonne/NeuralDaredevil-8B-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/mlabonne_-_NeuralDaredevil-8B-abliterated-awq/blob/db507252dde660c2af8c553809cf37153509eeaf/README.md",
-    "key": "publisher-sections:v2:db507252dde660c2af8c553809cf37153509eeaf"
+    "key": "publisher-tensor-header:v2:db507252dde660c2af8c553809cf37153509eeaf"
   },
   "RichardErkhov/mlabonne_-_NeuralDaredevil-8B-abliterated-gguf": {
     "revision": "2b6a004325e3a3bdf47dce225201c78a7192eca2",
@@ -34840,39 +34840,39 @@
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz1024-4bits": {
     "revision": "f17a97a39e170089ecac3e84445f9821429491d5",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlfoundations-dev/hp_ablations_qwen_bsz1024",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz1024-4bits/blob/f17a97a39e170089ecac3e84445f9821429491d5/README.md",
-    "key": "publisher-bnb-header:v1:f17a97a39e170089ecac3e84445f9821429491d5"
+    "key": "publisher-tensor-header:v2:f17a97a39e170089ecac3e84445f9821429491d5"
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz1024-8bits": {
     "revision": "fbb4e408bc27010597ee86af76e19f2365ebc1d2",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlfoundations-dev/hp_ablations_qwen_bsz1024",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz1024-8bits/blob/fbb4e408bc27010597ee86af76e19f2365ebc1d2/README.md",
-    "key": "publisher-bnb-header:v1:fbb4e408bc27010597ee86af76e19f2365ebc1d2"
+    "key": "publisher-tensor-header:v2:fbb4e408bc27010597ee86af76e19f2365ebc1d2"
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz256-4bits": {
     "revision": "e6a50137ee2bf8d4a6d69a0cd107858a125c17c2",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlfoundations-dev/hp_ablations_qwen_bsz256",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz256-4bits/blob/e6a50137ee2bf8d4a6d69a0cd107858a125c17c2/README.md",
-    "key": "publisher-bnb-header:v1:e6a50137ee2bf8d4a6d69a0cd107858a125c17c2"
+    "key": "publisher-tensor-header:v2:e6a50137ee2bf8d4a6d69a0cd107858a125c17c2"
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz256-8bits": {
     "revision": "052d6f25275903dbec9a76462715b257b126c33d",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlfoundations-dev/hp_ablations_qwen_bsz256",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_bsz256-8bits/blob/052d6f25275903dbec9a76462715b257b126c33d/README.md",
-    "key": "publisher-bnb-header:v1:052d6f25275903dbec9a76462715b257b126c33d"
+    "key": "publisher-tensor-header:v2:052d6f25275903dbec9a76462715b257b126c33d"
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_epoch1_dcftv1.2-gguf": {
     "revision": "713cfe97f4e5ddd854e39b894e187b5940dedd45",
@@ -34903,21 +34903,21 @@
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_lr5e-6-4bits": {
     "revision": "54c9ebb6ace07a50eb6fc2a2b91b088992911464",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlfoundations-dev/hp_ablations_qwen_lr5e-6",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_lr5e-6-4bits/blob/54c9ebb6ace07a50eb6fc2a2b91b088992911464/README.md",
-    "key": "publisher-bnb-header:v1:54c9ebb6ace07a50eb6fc2a2b91b088992911464"
+    "key": "publisher-tensor-header:v2:54c9ebb6ace07a50eb6fc2a2b91b088992911464"
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_lr5e-6-8bits": {
     "revision": "b0f290594a2fa6f44e7f1a1862f0577d2f1cf145",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlfoundations-dev/hp_ablations_qwen_lr5e-6",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_lr5e-6-8bits/blob/b0f290594a2fa6f44e7f1a1862f0577d2f1cf145/README.md",
-    "key": "publisher-bnb-header:v1:b0f290594a2fa6f44e7f1a1862f0577d2f1cf145"
+    "key": "publisher-tensor-header:v2:b0f290594a2fa6f44e7f1a1862f0577d2f1cf145"
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_lr5e-6_dcftv1.2-gguf": {
     "revision": "92c12da322a7b35eef0fd1971d829911b88d2b2d",
@@ -34939,12 +34939,12 @@
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_scheduler_cosine_warmup0.10_minlr1e-6-4bits": {
     "revision": "c3c2bfda00af9311e7942691cbc41cca75026753",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mlfoundations-dev/hp_ablations_qwen_scheduler_cosine_warmup0.10_minlr1e-6",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_scheduler_cosine_warmup0.10_minlr1e-6-4bits/blob/c3c2bfda00af9311e7942691cbc41cca75026753/README.md",
-    "key": "publisher-bnb-header:v1:c3c2bfda00af9311e7942691cbc41cca75026753"
+    "key": "publisher-tensor-header:v2:c3c2bfda00af9311e7942691cbc41cca75026753"
   },
   "RichardErkhov/mlfoundations-dev_-_hp_ablations_qwen_scheduler_linear_warmup0.10_dcftv1.2-gguf": {
     "revision": "7f071b6cafc30867307d29219ff6f68e1eb8b6c0",
@@ -34966,12 +34966,12 @@
   },
   "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated-awq": {
     "revision": "20e6e2b20e430087361aca410675c3603719e9c2",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mylesgoose/Llama-3.2-1B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated-awq/blob/20e6e2b20e430087361aca410675c3603719e9c2/README.md",
-    "key": "publisher-sections:v2:20e6e2b20e430087361aca410675c3603719e9c2"
+    "key": "publisher-tensor-header:v2:20e6e2b20e430087361aca410675c3603719e9c2"
   },
   "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated-gguf": {
     "revision": "07b2c6ddec5bc0d3ac5850aa1d46c2a9133a6f18",
@@ -34993,12 +34993,12 @@
   },
   "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated3-awq": {
     "revision": "4b2fc39efdbf3215ca7823137f58e6771e86e7ba",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mylesgoose/Llama-3.2-1B-Instruct-abliterated3",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated3-awq/blob/4b2fc39efdbf3215ca7823137f58e6771e86e7ba/README.md",
-    "key": "publisher-sections:v2:4b2fc39efdbf3215ca7823137f58e6771e86e7ba"
+    "key": "publisher-tensor-header:v2:4b2fc39efdbf3215ca7823137f58e6771e86e7ba"
   },
   "RichardErkhov/mylesgoose_-_Llama-3.2-1B-Instruct-abliterated3-gguf": {
     "revision": "e803742bb0bdd74d9d7de8edbb6886281917425c",
@@ -35011,21 +35011,21 @@
   },
   "RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-8bits": {
     "revision": "7aca75e65d24913690ffdc35fadce0cddf2f8319",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mylesgoose/Meta-Llama-3-8B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-8bits/blob/7aca75e65d24913690ffdc35fadce0cddf2f8319/README.md",
-    "key": "publisher-bnb-header:v1:7aca75e65d24913690ffdc35fadce0cddf2f8319"
+    "key": "publisher-tensor-header:v2:7aca75e65d24913690ffdc35fadce0cddf2f8319"
   },
   "RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-awq": {
     "revision": "fd7564d969dfe5532abe3aea3e9c666c13939f4c",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "mylesgoose/Meta-Llama-3-8B-Instruct-abliterated",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-awq/blob/fd7564d969dfe5532abe3aea3e9c666c13939f4c/README.md",
-    "key": "publisher-sections:v2:fd7564d969dfe5532abe3aea3e9c666c13939f4c"
+    "key": "publisher-tensor-header:v2:fd7564d969dfe5532abe3aea3e9c666c13939f4c"
   },
   "RichardErkhov/mylesgoose_-_Meta-Llama-3-8B-Instruct-abliterated-gguf": {
     "revision": "dc45338b0aa33a3d4ca9e337289548984d8a7c8d",
@@ -35092,12 +35092,12 @@
   },
   "RichardErkhov/netcat420_-_MFANN-llama3.1-abliterated-v2-awq": {
     "revision": "cf48a99d27054e68c090839d64358140801db0e4",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "netcat420/MFANN-llama3.1-abliterated-v2",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/netcat420_-_MFANN-llama3.1-abliterated-v2-awq/blob/cf48a99d27054e68c090839d64358140801db0e4/README.md",
-    "key": "publisher-sections:v2:cf48a99d27054e68c090839d64358140801db0e4"
+    "key": "publisher-tensor-header:v2:cf48a99d27054e68c090839d64358140801db0e4"
   },
   "RichardErkhov/nothingiisreal_-_L3-8B-Instruct-Abliterated-DWP-gguf": {
     "revision": "a39f6b40462bf02231e8bff7b5f4345b7bd731da",
@@ -35128,48 +35128,48 @@
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-ORPO-jpn-it-abliterated-18-awq": {
     "revision": "053df464942badcca0b0b7d4a9a597336753b5d5",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-ORPO-jpn-it-abliterated-18",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-ORPO-jpn-it-abliterated-18-awq/blob/053df464942badcca0b0b7d4a9a597336753b5d5/README.md",
-    "key": "publisher-sections:v2:053df464942badcca0b0b7d4a9a597336753b5d5"
+    "key": "publisher-tensor-header:v2:053df464942badcca0b0b7d4a9a597336753b5d5"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-ORPO-jpn-it-abliterated-18-merge-awq": {
     "revision": "682a6103561a83431acb61ba5ba4c46ac61f8bec",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-ORPO-jpn-it-abliterated-18-merge",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-ORPO-jpn-it-abliterated-18-merge-awq/blob/682a6103561a83431acb61ba5ba4c46ac61f8bec/README.md",
-    "key": "publisher-sections:v2:682a6103561a83431acb61ba5ba4c46ac61f8bec"
+    "key": "publisher-tensor-header:v2:682a6103561a83431acb61ba5ba4c46ac61f8bec"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-18-24-4bits": {
     "revision": "ea1b31c13acbcb45950816ea3696a25fa6080301",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-jpn-it-abliterated-17-18-24",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-18-24-4bits/blob/ea1b31c13acbcb45950816ea3696a25fa6080301/README.md",
-    "key": "publisher-bnb-header:v1:ea1b31c13acbcb45950816ea3696a25fa6080301"
+    "key": "publisher-tensor-header:v2:ea1b31c13acbcb45950816ea3696a25fa6080301"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-18-24-8bits": {
     "revision": "52139941a9b5f054a3ac3ee5a01749b6cdaf58b0",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-jpn-it-abliterated-17-18-24",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-bnb-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-18-24-8bits/blob/52139941a9b5f054a3ac3ee5a01749b6cdaf58b0/README.md",
-    "key": "publisher-bnb-header:v1:52139941a9b5f054a3ac3ee5a01749b6cdaf58b0"
+    "key": "publisher-tensor-header:v2:52139941a9b5f054a3ac3ee5a01749b6cdaf58b0"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-ORPO-awq": {
     "revision": "7ee98101b7634f6ecccf4d52ba5059ba599bbadc",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-jpn-it-abliterated-17-ORPO",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-ORPO-awq/blob/7ee98101b7634f6ecccf4d52ba5059ba599bbadc/README.md",
-    "key": "publisher-sections:v2:7ee98101b7634f6ecccf4d52ba5059ba599bbadc"
+    "key": "publisher-tensor-header:v2:7ee98101b7634f6ecccf4d52ba5059ba599bbadc"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-ORPO-gguf": {
     "revision": "349a67681508b75ba9742ade9d42121a3be003ec",
@@ -35182,12 +35182,12 @@
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-awq": {
     "revision": "b0c6a5867aae6450051d18db5b84bec15c0bcff0",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-jpn-it-abliterated-17",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-awq/blob/b0c6a5867aae6450051d18db5b84bec15c0bcff0/README.md",
-    "key": "publisher-sections:v2:b0c6a5867aae6450051d18db5b84bec15c0bcff0"
+    "key": "publisher-tensor-header:v2:b0c6a5867aae6450051d18db5b84bec15c0bcff0"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-17-gguf": {
     "revision": "fd25ad0fa0ef9e4bfebedc09427786c8c1e2dd08",
@@ -35209,12 +35209,12 @@
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-18-awq": {
     "revision": "beccbd48c54f8ec0b90aa78d733543ae244562c9",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-jpn-it-abliterated-18",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-18-awq/blob/beccbd48c54f8ec0b90aa78d733543ae244562c9/README.md",
-    "key": "publisher-sections:v2:beccbd48c54f8ec0b90aa78d733543ae244562c9"
+    "key": "publisher-tensor-header:v2:beccbd48c54f8ec0b90aa78d733543ae244562c9"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-18-gguf": {
     "revision": "25af5dcbf80deec4988ac8596663840da4351511",
@@ -35227,12 +35227,12 @@
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-24-awq": {
     "revision": "f1fd963cada0005e10f99ca441a7e818fdc23bcf",
-    "parent": null,
-    "outcome": "manual",
-    "confidence": "insufficient",
-    "reason": "other-format",
+    "parent": "ymcki/gemma-2-2b-jpn-it-abliterated-24",
+    "outcome": "confirmed-conversion",
+    "confidence": "explicit-publisher",
+    "reason": "publisher-awq-header",
     "source": "https://huggingface.co/RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-24-awq/blob/f1fd963cada0005e10f99ca441a7e818fdc23bcf/README.md",
-    "key": "publisher-sections:v2:f1fd963cada0005e10f99ca441a7e818fdc23bcf"
+    "key": "publisher-tensor-header:v2:f1fd963cada0005e10f99ca441a7e818fdc23bcf"
   },
   "RichardErkhov/ymcki_-_gemma-2-2b-jpn-it-abliterated-24-gguf": {
     "revision": "f3674bda4fa6525053681f892753c0ee0f78278d",

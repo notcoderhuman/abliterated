@@ -1,9 +1,15 @@
-import { rank } from "../src/engine/index.ts";
+import {
+  rank,
+  bestPerModel,
+  compatibleCategories,
+} from "../src/engine/index.ts";
 import fs from "node:fs";
 import assert from "node:assert/strict";
 const read = (p) => JSON.parse(fs.readFileSync(p));
 const models = read("src/lib/models.generated.json");
 const compact = read("public/data/variants-index.json");
+import { expandInventory } from "../src/engine/analysis.ts";
+assert.deepEqual(expandInventory(read("public/data/analysis.json")), compact);
 const full = new Map(
   read("data/quantizations/variants.json").map((v) => [v.id, v]),
 );
@@ -50,6 +56,11 @@ for (const mode of ["cpu", "dedicated", "unified", "mixed"]) {
       r.assessment,
       r.rankingExplanation,
     ]);
+  const ranked = rank(models, compact, profile);
+  assert.deepEqual(
+    compatibleCategories(bestPerModel(ranked)),
+    compatibleCategories(ranked),
+  );
   const expected = measure(original);
   assert.deepEqual(measure(compact), expected);
   console.log(mode, expected.length);

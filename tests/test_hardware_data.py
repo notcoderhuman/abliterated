@@ -29,7 +29,12 @@ class HardwareDataTests(unittest.TestCase):
             if r['id'] == 'ryzen-ai-9-365':
                 self.assertIsNone(r['vram_gib']['value'])
                 self.assertIsNone(r['ram_gib']['value'])
-            self.assertIn(urlparse(r['source']).hostname, [
+            m5 = r['id'].startswith(('m5-pro-', 'm5-max-'))
+            if m5:
+                self.assertEqual(r['source'], 'https://support.apple.com/en-us/148301')
+                self.assertEqual(r['manufacturer'], 'Apple')
+                self.assertIn('ram_gib', r['source_check']['confirmed'])
+            self.assertIn(urlparse(r['source']).hostname, ['support.apple.com'] if m5 else [
                 'www.nvidia.com', 'docs.nvidia.com', 'www.amd.com', 'www.intel.com', 'www.apple.com',
                 'www.raspberrypi.com', 'www.qualcomm.com', 'aws.amazon.com', 'cloud.google.com'] + (['www.msi.com'] if r['id'] in boards else []) + (['learn.microsoft.com'] if r['id'] == 'surface-pro-11-x-plus-16' else []))
             self.assertRegex(r['checked_at'], r'^\d{4}-\d{2}-\d{2}$')

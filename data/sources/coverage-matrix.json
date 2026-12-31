@@ -38,7 +38,7 @@
     "MiniMaxM3SparseForConditionalGeneration": 2,
     "Mistral3ForConditionalGeneration": 7,
     "MistralForCausalLM": 14,
-    "MuseGlimmerForConditionalGeneration": 2,
+    "MuseGlimmerForConditionalGeneration": 3,
     "NanbeigeForCausalLM": 1,
     "NemotronHForCausalLM": 1,
     "Phi3ForCausalLM": 11,
@@ -5431,6 +5431,32 @@
         [
           "general-ai/general-conversation",
           "base-model-inherited"
+        ]
+      ]
+    },
+    "feng-ai-1022/Muse-Glimmer-1.5-30B-Abliterated": {
+      "platform": "huggingface.co",
+      "family": "muse_glimmer",
+      "architecture": [
+        "MuseGlimmerForConditionalGeneration"
+      ],
+      "publisher": "feng-ai-1022",
+      "published": "2026-12-30T04:11:21.000Z",
+      "revision": "b0dc6a14f56f58246ac157a90debc471432dd083",
+      "modality": [
+        "text",
+        "image"
+      ],
+      "parameter_band": "under-32B",
+      "direct_inventory": true,
+      "formats": [
+        "Safetensors"
+      ],
+      "status": "publisher-claimed",
+      "tasks": [
+        [
+          "image-ai/image-understanding",
+          "publisher-reported"
         ]
       ]
     },
