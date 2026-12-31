@@ -147,3 +147,4 @@ writeFileSync("src/lib/summaries.generated.json", JSON.stringify(summaries));
 console.log(
   `Prepared ${slimModels.length} checkpoints, ${index.length} variant index entries and ${slimHardware.length} hardware records.`,
 );
+import "./public-api.mjs";
