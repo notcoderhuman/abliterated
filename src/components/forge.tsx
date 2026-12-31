@@ -2501,6 +2501,16 @@ function InfoPage({ view }: { view: string }) {
             Abliterated Forge is an open-source, hardware-aware discovery
             catalogue created and maintained by Ayush Vij (@notcoderhuman).
           </p>
+          <h2>Developer access</h2>
+          <p>
+            Explore the <a href="/api/v1/index.json">read-only API v1</a>,{" "}
+            <a href="/api/v1/compatibility/schema.json">compatibility schema</a>{" "}
+            and{" "}
+            <a href={repo + "/blob/main/docs/developers.md"}>
+              offline CLI guide
+            </a>
+            . Check individual model licenses before reuse.
+          </p>
           <p>
             The project connects documented abliterated checkpoints to real
             weight configurations and conservative hardware estimates. The
