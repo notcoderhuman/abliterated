@@ -7,6 +7,8 @@
     "node": "24.x"
   },
   "scripts": {
+    "build:sdk": "tsc -p packages/forge",
+    "test:sdk": "npm run build:sdk && node --test tests/sdk.test.mjs && python -m scripts.validate_api",
     "dev": "node scripts/prepare-web.mjs && next dev",
     "build": "node scripts/prepare-web.mjs && next build",
     "typecheck": "tsc --noEmit",
