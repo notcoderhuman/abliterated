@@ -1,0 +1,69 @@
+name: Prepare or publish npm tarball
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact stable package version
+        required: true
+        type: string
+      digest:
+        description: Approved SHA-256 (leave blank for build only)
+        type: string
+permissions:
+  contents: read
+concurrency: npm-release
+env:
+  VERSION: ${{ inputs.version }}
+  DIGEST: ${{ inputs.digest }}
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' && github.repository == 'notcoderhuman/abliterated'
+    runs-on: ubuntu-latest
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          test "$(node -p "require('./packages/forge/package.json').version")" = "$VERSION"
+          npm ci --ignore-scripts
+          npm run test:engine
+          python -m scripts.release_candidate
+          cd .cache/release
+          sha256sum -c SHA256SUMS
+          npm publish "./abliterated-forge-$VERSION.tgz" --ignore-scripts --dry-run --access public
+      - id: upload
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: candidate
+          path: .cache/release/
+          if-no-files-found: error
+  publish:
+    needs: prepare
+    if: inputs.digest != '' && vars.APPROVED_NPM_VERSION == inputs.version
+    environment: npm-production
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      id-token: write
+    steps:
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT: ${{ needs.prepare.outputs.artifact }}
+        run: |
+          [[ "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT/zip" > candidate.zip
+          file="abliterated-forge-$VERSION.tgz"
+          unzip -p candidate.zip "$file" > "$file"
+          echo "$DIGEST  $file" | sha256sum -c -
+      - run: npm publish "./abliterated-forge-$VERSION.tgz" --ignore-scripts --access public --provenance --registry=https://registry.npmjs.org/
