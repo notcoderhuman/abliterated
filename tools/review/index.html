@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; base-uri 'none'; form-action 'none'">
+<title>Evidence review · Abliterated Forge</title>
+<style><!--FONTS--><!--STYLE--></style>
+<header><div class="brand"><!--LOGO--></div><span>Maintainer workspace</span>
+<button id="restore">Import proposals</button><input id="file" type="file" accept=".json" hidden>
+<button id="export" class="primary" disabled>Export JSON</button></header>
+<main>
+<div class="intro"><div><small>LOCAL REVIEW</small><h1>Evidence desk</h1></div>
+<p id="summary"></p></div>
+<div id="status" role="status">Proposals stay on this device. Export before closing. No repository writes.</div>
+<div class="grid">
+<aside aria-label="Candidate queue">
+<label>Queue<select id="queue"><option value="pending">Pending decisions</option><option value="conflicting-evidence">Conflicting evidence</option><option value="insufficient-evidence">Insufficient evidence</option><option value="restricted">Access restricted</option><option value="saved">Staged proposals</option><option value="all">All reviewable</option></select></label>
+<label>Search repositories<input id="search" type="search" placeholder="Publisher or model"></label>
+<label>Publisher<select id="publisher"></select></label>
+<label>Architecture<select id="architecture"></select></label>
+<label>Classification<select id="classification"></select></label>
+<label>Missing metadata<select id="missing"></select></label>
+<div class="pager"><button id="prev" aria-label="Previous page">←</button><output id="count"></output><button id="next" aria-label="Next page">→</button></div>
+<button id="clear">Clear filters</button><div id="list"></div></aside>
+<section aria-label="Evidence"><h2 id="name" tabindex="-1">Choose a candidate</h2><div id="details"></div></section>
+<form id="decision" hidden><small>REVIEW PROPOSAL</small><h2>Decision</h2><p id="target"></p>
+<label>Reviewer<input id="reviewer" required maxlength="100" placeholder="GitHub handle"></label>
+<label>Action<select id="action" required></select></label>
+<label>Parent or canonical repository<input id="parent" placeholder="owner/repository"></label>
+<label>Confidence<select id="confidence"><option>low</option><option>medium</option><option>high</option></select></label>
+<label>Evidence or access receipt<textarea id="evidence" required rows="4" placeholder="Cite the pinned declaration or missing evidence"></textarea></label>
+<label>Reviewer notes<textarea id="notes" required rows="4" placeholder="Reason, conflicts and next steps"></textarea></label>
+<button class="primary" type="submit">Stage proposal</button>
+<button type="button" id="remove" hidden>Remove proposal</button>
+<p>Staging never publishes a model. Validate exported records and review the evidence before applying changes.</p></form>
+</div>
+<details class="groups"><summary id="groupTitle">Duplicate payload groups</summary>
+<label>Filter by repository or SHA-256<input type="search" id="hash"></label>
+<p>Matching full file sets identify shared payloads. They do not establish checkpoint authorship or modification.</p>
+<div id="groups"></div><button id="more">Show more groups</button></details>
+</main>
+<details class="groups"><summary>Font licenses</summary><!--LICENSES--></details>
+<script type="application/json" id="snapshot"><!--DATA--></script>
+<script><!--SCRIPT--></script>
+</html>
