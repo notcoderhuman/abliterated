@@ -11,3 +11,7 @@ Run `python -m scripts.validate`, `python -m unittest discover -s tests -v`, and
 To refresh discovery, run `python -m scripts.discover`. To refresh reviewed snapshots, run `python -m scripts.catalogue collect`; newly changed source revisions require new review. Run `python -m scripts.catalogue conversions` for conversion proposals. Review the audit, then validate and regenerate. Submit a pull request; automation does not approve evidence or merge changes.
 
 The weekly automation and review procedure are documented in [catalogue maintenance](docs/maintenance.md). Refresh proposals must pass catalogue, engine, production-build and browser checks before merge.
+
+## Maintainer evidence review
+
+Use the [offline evidence workspace](docs/evidence-workspace.md) to inspect pinned sources, compare lineage and export proposed decisions. Validate the export before manual review. Keep generated pages and private notes outside version control.
