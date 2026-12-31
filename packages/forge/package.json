@@ -1,7 +1,6 @@
 {
   "name": "abliterated-forge",
   "version": "0.1.0",
-  "private": true,
   "description": "Offline catalogue and conservative inference compatibility estimates",
   "repository": {
     "type": "git",
